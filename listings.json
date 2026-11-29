@@ -638,19 +638,6 @@
     "date_added": "2026-09-05"
   },
   {
-    "company": "Todyl",
-    "role": "Site Reliability Engineer II",
-    "location": "Denver, CO; Atlanta, GA",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Ashby",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-09-29"
-  },
-  {
     "company": "Cisco",
     "role": "Security Consulting Engineer I (Intern) - United States",
     "location": "RTP, NC",
@@ -1630,19 +1617,6 @@
     "closed_date": "2026-10-01"
   },
   {
-    "company": "Northrop Grumman",
-    "role": "2027 Intern - Systems Security/Cybersecurity Engineer",
-    "location": "Melbourne, FL",
-    "type": "intern",
-    "category": "Cloud & Infra Security",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-23",
-    "closed": true,
-    "closed_date": "2026-09-29"
-  },
-  {
     "company": "RTX",
     "role": "Junior DevSecOps Engineer, EDS Platform Services team, Hybrid role",
     "location": "Tucson, AZ; Richardson, TX; Woburn, MA; McKinney, TX; Tewksbury, MA; Andover, MA",
@@ -1684,10 +1658,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://jobs.ashbyhq.com/delinea/544e1b85-1961-4269-86dd-a4b011f34948",
+    "url": "",
     "source": "Ashby",
     "date_added": "2026-09-23",
-    "missing_since": "2026-11-26"
+    "closed": true,
+    "closed_date": "2026-11-29"
   },
   {
     "company": "Northrop Grumman",
@@ -7389,10 +7364,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557043706",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-09",
-    "missing_since": "2026-11-26"
+    "closed": true,
+    "closed_date": "2026-11-29"
   },
   {
     "company": "BAE Systems",
@@ -8665,7 +8641,8 @@
     "clearance": false,
     "url": "https://www.amazon.jobs/en/jobs/10608214/security-engineer-i-security-incident-response-team-sirt",
     "source": "Amazon Jobs",
-    "date_added": "2026-11-18"
+    "date_added": "2026-11-18",
+    "missing_since": "2026-11-29"
   },
   {
     "company": "Salt Security",
@@ -8696,10 +8673,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.pnnl.gov/jobs/13652",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-19",
-    "missing_since": "2026-11-26"
+    "closed": true,
+    "closed_date": "2026-11-29"
   },
   {
     "company": "Amazon",
@@ -8812,10 +8790,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-21",
-    "missing_since": "2026-11-26"
+    "closed": true,
+    "closed_date": "2026-11-29"
   },
   {
     "company": "ServiceNow",

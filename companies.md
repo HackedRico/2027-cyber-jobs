@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (109)
+## Hiring students now (106)
 
 Employers with open roles on the board today.
 
@@ -22,7 +22,7 @@ Employers with open roles on the board today.
 | Palo Alto Networks | 4 | 1 | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | Leidos | 4 |  | 9 |
-| Microsoft | 4 |  | 7 |
+| Microsoft | 4 |  | 6 |
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
@@ -95,7 +95,6 @@ Employers with open roles on the board today.
 | Boeing |  |  | 1 |
 | Chubb |  |  | 1 |
 | Coalfire |  |  | 1 |
-| Delinea |  |  | 1 |
 | DXC Technology |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
@@ -105,7 +104,6 @@ Employers with open roles on the board today.
 | Kyndryl |  |  | 1 |
 | MIT Lincoln Laboratory |  |  | 1 |
 | Obsidian Security |  |  | 1 |
-| PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
 | ReliaQuest |  |  | 1 |
 | SailPoint |  |  | 1 |
@@ -118,7 +116,6 @@ Employers with open roles on the board today.
 | Stripe |  |  | 1 |
 | The Home Depot |  |  | 1 |
 | Trail of Bits |  |  | 1 |
-| Zscaler |  |  | 1 |
 
 ## Every tracked board (396)
 
