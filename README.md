@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**148** internships · **39** new grad · **198** early career open · **13** added in the last 7 days · **173** need a clearance or U.S. citizenship 🇺🇸 · updated Nov 29, 2026
+**144** internships · **39** new grad · **197** early career open · **12** added in the last 7 days · **171** need a clearance or U.S. citizenship 🇺🇸 · updated Nov 30, 2026
 
 <!-- /STATS -->
 
@@ -101,13 +101,10 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | Cybersecurity Engineer Intern (Spring 2027) 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cybersecurity-Engineer-Intern--Spring-2027-_2025347-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Software Engineering Institute Cybersecurity Engineer Intern (Spring 2027)"></a> | Pittsburgh, PA | Nov 13 |
 | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)<br><sub>SOC &amp; Detection</sub> | <a href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: State Street Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)"></a> | Quincy, MA | Nov 13 |
 | Trace3 | Security Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/trace3/jobs/8274792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trace3 Security Intern"></a> | Irvine, CA | Nov 13 |
-| Grant Thornton | Cybersecurity and Privacy Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115637"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Grant Thornton Cybersecurity and Privacy Intern - Summer 2027"></a> | New York, NY | Nov 12 |
-| Lockheed Martin | DevSecOps Intern - Summer 2027 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477633691"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin DevSecOps Intern - Summer 2027"></a> | King of Prussia, PA | Nov 12 |
 | ServiceNow | Assoc Detection Engineering Intern<br><sub>SOC &amp; Detection</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161210069"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Detection Engineering Intern"></a> | Kirkland, WA | Nov 12 |
 | ↳ | Assoc Security Engineering &amp; Automation Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161209810"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Security Engineering &amp; Automation Intern"></a> | Santa Clara, CA | Nov 12 |
 | ↳ | Assoc AI Engineering (Cloud Security Automation) Intern<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161209600"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc AI Engineering (Cloud Security Automation) Intern"></a> | Santa Clara, CA | Nov 12 |
 | ↳ | Assoc Information Security Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161204235"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Information Security Engineer Intern"></a> | San Diego, CA | Nov 12 |
-| Lockheed Martin | Cyber Software Engineer Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477642584"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Cyber Software Engineer Intern - Summer 2027"></a> | Herndon, VA | Nov 11 |
 | Aerospace Corporation | 2027 Defensive Cyber Operations Grad Intern 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aerospace Corporation 2027 Defensive Cyber Operations Grad Intern"></a> | El Segundo, CA | Nov 10 |
 | Illumio | Engineering Intern, SRE<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, SRE"></a> | Sunnyvale, California - HQ | Nov 10 |
 | CACI | Cyber Security Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://caci.wd1.myworkdayjobs.com/External/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CACI Cyber Security Intern - Summer 2027"></a> | Sterling, VA | Nov 9 |
@@ -209,7 +206,6 @@ Cybersecurity internships and co-ops for current students.
 | Walmart | Summer 2027 Intern: Cybersecurity Undergrad<br><sub>Security Engineering</sub> | <a href="https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Cybersecurity-Undergrad_R-2630025"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Walmart Summer 2027 Intern: Cybersecurity Undergrad"></a> | Bentonville, AR | Sep 15 |
 | ↳ | Summer 2027 Intern: Cybersecurity Masters<br><sub>Security Engineering</sub> | <a href="https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Cybersecurity-Masters_R-2630026"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Walmart Summer 2027 Intern: Cybersecurity Masters"></a> | Bentonville, AR | Sep 15 |
 | Tanium | Software Engineering Intern – Summer 2027<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/tanium/jobs/8181017"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tanium Software Engineering Intern – Summer 2027"></a> | <details><summary>**2 locations**</summary>Durham, NC<br>Emeryville, CA</details> | Sep 10 |
-| Tanium | Technical Support Engineer (TSE) Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/tanium/jobs/8176322"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tanium Technical Support Engineer (TSE) Intern"></a> | Addison, TX | Sep 9 |
 | Semgrep | Software Engineer Intern, Cloud Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Semgrep Software Engineer Intern, Cloud Platform"></a> | San Francisco, CA | Sep 8 |
 | Palantir | Information Security Engineer, Internship 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Palantir Information Security Engineer, Internship"></a> | New York, NY | Sep 5 |
 | Prophet Security | Software Engineer, Backend Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Prophet Security Software Engineer, Backend Intern"></a> | Palo Alto, CA | Sep 5 |
@@ -226,10 +222,14 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 147 closed in the last 60 days</summary>
+<details><summary>🔒 151 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Grant Thornton | Cybersecurity and Privacy Intern - Summer 2027 | Nov 30 |
+| Lockheed Martin | Cyber Software Engineer Intern - Summer 2027 | Nov 30 |
+| ↳ | DevSecOps Intern - Summer 2027 | Nov 30 |
+| Tanium | Technical Support Engineer (TSE) Intern | Nov 30 |
 | Lockheed Martin | Cyber Intelligence Intern - Summer 2027 | Nov 28 |
 | ↳ | DevSecOps Engineering Intern - Summer 2027 | Nov 28 |
 | ↳ | Cybersecurity Intern | Nov 28 |
@@ -489,7 +489,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ------- | ---- | ----- | -------- | ----- |
 | Amazon | 🆕 Security Engineer II - AMZ10403565<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10614150/security-engineer-ii-amz10403565"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10403565"></a> | Seattle, WA | Nov 26 |
 | Amazon | 🆕 Security Engineer II - AMZ10563762<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563762"></a> | Seattle, WA | Nov 25 |
-| Tines | 🆕 Technical Support Engineer I<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/tines/jobs/6270033004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tines Technical Support Engineer I"></a> | East (US) | Nov 25 |
 | Amazon | 🆕 Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center"></a> | Austin, TX | Nov 24 |
 | Accenture Federal Services | 🆕 Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required)"></a> | St. Louis, MO | Nov 23 |
 | Amazon | Security Engineer II - AMZ10563834<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563834"></a> | Seattle, WA | Nov 21 |
@@ -694,6 +693,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Tines | Technical Support Engineer I | Nov 30 |
 | Delinea | Advanced Support Engineer I | Nov 29 |
 | Microsoft | Cloud Network Engineer II | Nov 29 |
 | PNNL | Cyber Security Analyst 1 | Nov 29 |
@@ -878,7 +878,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Fireblocks | Technical Support Engineer - West Coast | Oct 1 |
 | RTX | Systems Security Engineer I – Anti-Tamper / Program Protection (Onsite-Tucson, AZ) – P1 | Oct 1 |
 | The Home Depot | Cybersecurity Analyst II \| Fraud (Remote) | Oct 1 |
-| Northrop Grumman | Security Innovation &amp; Integrations Analyst (Level 2 or 3) | Sep 30 |
 
 </details>
 

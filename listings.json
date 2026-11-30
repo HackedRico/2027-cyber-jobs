@@ -998,10 +998,11 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176322",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-09-09",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-11-30"
   },
   {
     "company": "Tanium",
@@ -1689,19 +1690,6 @@
     "date_added": "2026-09-23",
     "closed": true,
     "closed_date": "2026-10-29"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "Security Innovation & Integrations Analyst (Level 2 or 3)",
-    "location": "Irving, TX; Remote (US)",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-23",
-    "closed": true,
-    "closed_date": "2026-09-30"
   },
   {
     "company": "State Street",
@@ -7506,10 +7494,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-11",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-11-30"
   },
   {
     "company": "ServiceNow",
@@ -7562,10 +7551,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115637",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-12",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-11-30"
   },
   {
     "company": "Lockheed Martin",
@@ -7574,10 +7564,11 @@
     "type": "intern",
     "category": "AppSec & ProdSec",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477633691",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-12",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-11-30"
   },
   {
     "company": "CrowdStrike",
@@ -8922,10 +8913,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/tines/jobs/6270033004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-25",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-11-30"
   },
   {
     "company": "Amazon",

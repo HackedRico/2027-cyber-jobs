@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (106)
+## Hiring students now (105)
 
 Employers with open roles on the board today.
 
@@ -18,7 +18,6 @@ Employers with open roles on the board today.
 | MITRE | 6 |  | 3 |
 | Illumio | 5 |  | 3 |
 | HPE | 3 | 2 | 2 |
-| Lockheed Martin | 5 |  | 1 |
 | Palo Alto Networks | 4 | 1 | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | Leidos | 4 |  | 9 |
@@ -28,11 +27,11 @@ Employers with open roles on the board today.
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
 | Amazon | 1 | 2 | 22 |
+| Lockheed Martin | 3 |  | 1 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | HP Inc | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Tanium | 3 |  |  |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
 | Appian | 1 | 1 | 2 |
@@ -46,6 +45,7 @@ Employers with open roles on the board today.
 | Qualcomm | 2 |  |  |
 | Salesforce | 1 | 1 |  |
 | State Street | 2 |  |  |
+| Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | RTX | 1 |  | 11 |
@@ -64,7 +64,6 @@ Employers with open roles on the board today.
 | Deloitte |  | 1 |  |
 | Elevance Health | 1 |  |  |
 | Figma | 1 |  |  |
-| Grant Thornton | 1 |  |  |
 | ICF | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
@@ -87,7 +86,6 @@ Employers with open roles on the board today.
 | SAIC |  |  | 2 |
 | Salt Security |  |  | 2 |
 | Tenable |  |  | 2 |
-| Tines |  |  | 2 |
 | AeroVironment |  |  | 1 |
 | Affirm |  |  | 1 |
 | Anthropic |  |  | 1 |
@@ -115,6 +113,7 @@ Employers with open roles on the board today.
 | Southern Company |  |  | 1 |
 | Stripe |  |  | 1 |
 | The Home Depot |  |  | 1 |
+| Tines |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 
 ## Every tracked board (396)
