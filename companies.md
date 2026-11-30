@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (105)
+## Hiring students now (102)
 
 Employers with open roles on the board today.
 
@@ -26,7 +26,7 @@ Employers with open roles on the board today.
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
-| Amazon | 1 | 2 | 22 |
+| Amazon | 1 | 2 | 21 |
 | Lockheed Martin | 3 |  | 1 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
@@ -61,7 +61,6 @@ Employers with open roles on the board today.
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
 | BDO | 1 |  |  |
-| Deloitte |  | 1 |  |
 | Elevance Health | 1 |  |  |
 | Figma | 1 |  |  |
 | ICF | 1 |  |  |
@@ -96,11 +95,9 @@ Employers with open roles on the board today.
 | DXC Technology |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
-| HII |  |  | 1 |
 | Instacart |  |  | 1 |
 | JPMorgan Chase |  |  | 1 |
 | Kyndryl |  |  | 1 |
-| MIT Lincoln Laboratory |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Praetorian |  |  | 1 |
 | ReliaQuest |  |  | 1 |

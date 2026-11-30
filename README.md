@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**144** internships · **39** new grad · **197** early career open · **12** added in the last 7 days · **171** need a clearance or U.S. citizenship 🇺🇸 · updated Nov 30, 2026
+**144** internships · **38** new grad · **194** early career open · **12** added in the last 7 days · **169** need a clearance or U.S. citizenship 🇺🇸 · updated Nov 30, 2026
 
 <!-- /STATS -->
 
@@ -429,17 +429,17 @@ Full-time roles and rotational programs for students in their final year or just
 | ↳ | Technology Leadership Program - Risk &amp; Security (Analyst) (NC)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard Technology Leadership Program - Risk &amp; Security (Analyst) (NC)"></a> | Charlotte, NC | Sep 28 |
 | Amazon | Security Engineer – 2027 (US)<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10557132/security-engineer-2027-us"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer – 2027 (US)"></a> | Seattle, WA | Sep 23 |
 | Applied Intuition | Cybersecurity Software Engineer - New Grad (December 2027)<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Applied Intuition Cybersecurity Software Engineer - New Grad (December 2027)"></a> | Sunnyvale, CA | Sep 5 |
-| Deloitte | Consultative Offerings - Analyst - Cyber<br><sub>GRC &amp; Risk</sub> | <a href="https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Analyst-Cyber/350255"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Deloitte Consultative Offerings - Analyst - Cyber"></a> | <details><summary>**14 locations**</summary>Austin, TX<br>Boston, MA<br>Chicago, IL<br>Dallas, TX<br>Detroit, MI<br>Houston, TX<br>Los Angeles, CA<br>McLean, VA<br>Miami, FL<br>Minneapolis, MN<br>Nashville, TN<br>New York, NY<br>San Francisco, CA<br>Seattle, WA</details> | Aug 2 |
 | TRM Labs | University Grad – Product Engineer (2026-2027) - Los Angeles Only<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: TRM Labs University Grad – Product Engineer (2026-2027) - Los Angeles Only"></a> | Los Angeles, CA | Jul 20 |
 
 <!-- TABLE_END newgrad -->
 
 <!-- CLOSED_START newgrad -->
 
-<details><summary>🔒 32 closed in the last 60 days</summary>
+<details><summary>🔒 33 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Deloitte | Consultative Offerings - Analyst - Cyber | Nov 30 |
 | Grant Thornton | Cybersecurity and Privacy Associate - Summer 2027 | Nov 28 |
 | MITRE | Cyber New Professionals Program | Nov 24 |
 | American Express | Campus Undergraduate Full-Time Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- New York, NY | Nov 23 |
@@ -497,7 +497,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Amazon | Security Engineer,AWS Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer,AWS Security"></a> | Austin, TX | Nov 19 |
 | ↳ | Security Engineer I, Stores Security- Healthcare Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Stores Security- Healthcare Security"></a> | Seattle, WA | Nov 19 |
 | Salt Security | Technical Support Engineer (1) EAST<br><sub>Engineering @ Security Co</sub> | <a href="https://salt.security/job-board?gh_jid=5301012007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salt Security Technical Support Engineer (1) EAST"></a> | EAST (US) | Nov 19 |
-| Amazon | Security Engineer I, Security Incident Response Team (SIRT)<br><sub>SOC &amp; Detection</sub> | <a href="https://www.amazon.jobs/en/jobs/10608214/security-engineer-i-security-incident-response-team-sirt"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Security Incident Response Team (SIRT)"></a> | Arlington, VA | Nov 18 |
 | Fortinet | Early Careers: Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer"></a> | Sunnyvale, CA | Nov 17 |
 | ↳ | Early Careers: Software Developer Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Developer Engineer"></a> | Sunnyvale, CA | Nov 17 |
 | Johns Hopkins APL | Associate Cyber-Physical Systems Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/60979"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL Associate Cyber-Physical Systems Engineer"></a> | Laurel, MD | Nov 17 |
@@ -661,8 +660,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Pinterest | Machine Learning Engineer II, Responsible AI<br><sub>AI Security &amp; Safety</sub> | <a href="https://www.pinterestcareers.com/jobs/?gh_jid=7697137"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Pinterest Machine Learning Engineer II, Responsible AI"></a> | <details><summary>**2 locations**</summary>San Francisco, CA<br>Remote (US)</details> | Sep 5 |
 | RTX | Systems Security Engineer II (P2) (Onsite) 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Systems-Security-Engineer-II--P2---Onsite-_01871309"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: RTX Systems Security Engineer II (P2) (Onsite)"></a> | <details><summary>**2 locations**</summary>Tewksbury, MA<br>Portsmouth, RI</details> | Sep 5 |
 | Two Six Technologies | Junior Software Developer 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Two Six Technologies Junior Software Developer"></a> | <details><summary>**2 locations**</summary>Aurora, CO<br>Herndon, VA</details> | Sep 5 |
-| HII | Cyberspace Operations Analyst 1 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-Cyberspace-Operations-Analyst-1-Mary/1391937800/"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: HII Cyberspace Operations Analyst 1"></a> | Fort Meade, MD | Aug 2 |
-| MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.ll.mit.edu/job/Lexington-Cyber-Resilience-and-Operations-Assistant-Researcher-MA-02420/1380589700/"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MIT Lincoln Laboratory Cyber Resilience and Operations Assistant Researcher"></a> | Lexington, MA | Aug 2 |
 | KBR | Junior Reverse Engineer 🇺🇸<br><sub>Forensics &amp; IR</sub> | <a href="https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Beavercreek-Ohio/Junior-Reverse-Engineer_R2127496"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: KBR Junior Reverse Engineer"></a> | Beavercreek, OH | Jul 30 |
 | Amazon | Security Engineer II, Security Incident Response Team (SIRT)<br><sub>SOC &amp; Detection</sub> | <a href="https://www.amazon.jobs/en/jobs/10606772/security-engineer-ii-security-incident-response-team-sirt"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Security Incident Response Team (SIRT)"></a> | Seattle, WA | Jul 22 |
 | Anthropic | Anthropic Fellows Program, AI Safety<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5183044008"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Anthropic Anthropic Fellows Program, AI Safety"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>San Francisco, CA</details> | Jul 22 |
@@ -689,10 +686,13 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 185 closed in the last 60 days</summary>
+<details><summary>🔒 188 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Amazon | Security Engineer I, Security Incident Response Team (SIRT) | Nov 30 |
+| HII | Cyberspace Operations Analyst 1 | Nov 30 |
+| MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
 | Tines | Technical Support Engineer I | Nov 30 |
 | Delinea | Advanced Support Engineer I | Nov 29 |
 | Microsoft | Cloud Network Engineer II | Nov 29 |
