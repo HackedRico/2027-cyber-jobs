@@ -47,6 +47,7 @@
     "Flexera (workday/flexerasoftware)",
     "Forcepoint (workday/forcepoint)",
     "Freddie Mac (workday/freddiemac)",
+    "GDIT (workday/gdit)",
     "GDIT (workday/gdit/GDIT_EarlyTalent)",
     "Guidehouse (workday/guidehouse)",
     "HP Inc (workday/hp)",
@@ -96,7 +97,6 @@
     "Salesforce (workday/salesforce)",
     "Secureframe (lever/secureframe)",
     "Sierra Nevada Corporation (workday/snc)",
-    "Software Engineering Institute (workday/cmu)",
     "State Street (workday/statestreet)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -114,12 +114,17 @@
     "Unisys (workday/unisys)",
     "Vanguard (workday/vanguard)",
     "Visa (workday/visa)",
-    "Walmart (workday/walmart)",
     "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
+    "Xage Security (lever/xage-security)",
     "Zoom (workday/zoom)"
   ],
-  "regressed": [],
+  "regressed": [
+    {
+      "board": "Xage Security (lever/xage-security)",
+      "had": 8
+    }
+  ],
   "silent": 10,
   "refused": {
     "hosts": [
@@ -278,6 +283,7 @@
       "Flexera (workday/flexerasoftware)",
       "Forcepoint (workday/forcepoint)",
       "Freddie Mac (workday/freddiemac)",
+      "GDIT (workday/gdit)",
       "GDIT (workday/gdit/GDIT_EarlyTalent)",
       "Guidehouse (workday/guidehouse)",
       "HP Inc (workday/hp)",
@@ -326,7 +332,6 @@
       "SailPoint (workday/sailpoint)",
       "Salesforce (workday/salesforce)",
       "Sierra Nevada Corporation (workday/snc)",
-      "Software Engineering Institute (workday/cmu)",
       "State Street (workday/statestreet)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",
@@ -344,7 +349,6 @@
       "Unisys (workday/unisys)",
       "Vanguard (workday/vanguard)",
       "Visa (workday/visa)",
-      "Walmart (workday/walmart)",
       "Wells Fargo (workday/wf)",
       "Workday (workday/workday)",
       "Zoom (workday/zoom)"
