@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (103)
+## Hiring students now (105)
 
 Employers with open roles on the board today.
 
@@ -26,11 +26,11 @@ Employers with open roles on the board today.
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
+| Lockheed Martin | 4 |  |  |
 | Amazon | 1 | 2 | 22 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | HP Inc | 3 |  |  |
-| Lockheed Martin | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
@@ -68,6 +68,7 @@ Employers with open roles on the board today.
 | KeyBank |  | 1 |  |
 | PayPal | 1 |  |  |
 | Prophet Security | 1 |  |  |
+| Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
@@ -108,6 +109,7 @@ Employers with open roles on the board today.
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
 | Southern Company |  |  | 1 |
+| SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
 | The Home Depot |  |  | 1 |
 | Tines |  |  | 1 |

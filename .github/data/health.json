@@ -119,12 +119,7 @@
     "Zoom (workday/zoom)",
     "xAI (greenhouse/xai)"
   ],
-  "regressed": [
-    {
-      "board": "xAI (greenhouse/xai)",
-      "had": 300
-    }
-  ],
+  "regressed": [],
   "silent": 9,
   "refused": {
     "hosts": [

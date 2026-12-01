@@ -3300,7 +3300,8 @@
     "clearance": true,
     "url": "https://careers.jhuapl.edu/jobs/60339",
     "source": "Jibe",
-    "date_added": "2026-10-01"
+    "date_added": "2026-10-01",
+    "missing_since": "2026-12-01"
   },
   {
     "company": "RTX",
@@ -8963,5 +8964,38 @@
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284",
     "source": "Workday",
     "date_added": "2026-11-27"
+  },
+  {
+    "company": "Robinhood",
+    "role": "Enterprise Security Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+    "source": "Greenhouse",
+    "date_added": "2026-12-01"
+  },
+  {
+    "company": "SpyCloud",
+    "role": "Support Engineer I",
+    "location": "Austin, TX",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/spycloud/jobs/8220059003",
+    "source": "Greenhouse",
+    "date_added": "2026-12-01"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Information System Security Officer- Intern",
+    "location": "Liverpool, NY",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
+    "source": "Eightfold",
+    "date_added": "2026-12-01"
   }
 ]
