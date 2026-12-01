@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (102)
+## Hiring students now (103)
 
 Employers with open roles on the board today.
 
@@ -26,11 +26,11 @@ Employers with open roles on the board today.
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
-| Amazon | 1 | 2 | 21 |
-| Lockheed Martin | 3 |  | 1 |
+| Amazon | 1 | 2 | 22 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | HP Inc | 3 |  |  |
+| Lockheed Martin | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
@@ -81,6 +81,7 @@ Employers with open roles on the board today.
 | Amentum |  |  | 2 |
 | Battelle |  |  | 2 |
 | HUMAN Security |  |  | 2 |
+| JPMorgan Chase |  |  | 2 |
 | Proofpoint |  |  | 2 |
 | SAIC |  |  | 2 |
 | Salt Security |  |  | 2 |
@@ -96,7 +97,6 @@ Employers with open roles on the board today.
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Instacart |  |  | 1 |
-| JPMorgan Chase |  |  | 1 |
 | Kyndryl |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Praetorian |  |  | 1 |
@@ -112,6 +112,7 @@ Employers with open roles on the board today.
 | The Home Depot |  |  | 1 |
 | Tines |  |  | 1 |
 | Trail of Bits |  |  | 1 |
+| Zscaler |  |  | 1 |
 
 ## Every tracked board (396)
 

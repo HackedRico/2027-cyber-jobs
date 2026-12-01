@@ -68,7 +68,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10471418/security-engineer-ii-security-incident-response-team-sirt",
     "source": "Amazon Jobs",
     "date_added": "2026-07-12",
-    "dead_since": "2026-11-30"
+    "dead_since": "2026-11-30",
+    "missing_since": "2026-12-01"
   },
   {
     "company": "Amazon",
@@ -447,19 +448,6 @@
     "url": "https://job-boards.greenhouse.io/appian/jobs/8088496",
     "source": "Greenhouse",
     "date_added": "2026-07-27"
-  },
-  {
-    "company": "Fireblocks",
-    "role": "Technical Support Engineer - West Coast",
-    "location": "United States",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-07-27",
-    "closed": true,
-    "closed_date": "2026-10-01"
   },
   {
     "company": "KBR",
@@ -963,19 +951,6 @@
     "closed_date": "2026-10-02"
   },
   {
-    "company": "RTX",
-    "role": "Systems Security Engineer I \u2013 Anti-Tamper / Program Protection (Onsite-Tucson, AZ) \u2013 P1",
-    "location": "Tucson, AZ",
-    "type": "earlycareer",
-    "category": "Cloud & Infra Security",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-08",
-    "closed": true,
-    "closed_date": "2026-10-01"
-  },
-  {
     "company": "Rapid7",
     "role": "Security Operations Analyst II",
     "location": "Remote (US)",
@@ -1469,19 +1444,6 @@
     "closed_date": "2026-10-26"
   },
   {
-    "company": "The Home Depot",
-    "role": "Cybersecurity Analyst II | Fraud (Remote)",
-    "location": "Remote, GA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-17",
-    "closed": true,
-    "closed_date": "2026-10-01"
-  },
-  {
     "company": "SAIC",
     "role": "DevSecOps Engineer Associate",
     "location": "Newport, RI",
@@ -1613,19 +1575,6 @@
     "date_added": "2026-09-22",
     "closed": true,
     "closed_date": "2026-10-26"
-  },
-  {
-    "company": "Duke Energy",
-    "role": "Associate Cybersecurity Governance & Risk Analyst",
-    "location": "Charlotte, NC",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-22",
-    "closed": true,
-    "closed_date": "2026-10-01"
   },
   {
     "company": "RTX",
@@ -2895,7 +2844,8 @@
     "clearance": true,
     "url": "https://careers.jhuapl.edu/jobs/59798",
     "source": "Jibe",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-01"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3545,7 +3495,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/appian/jobs/8035742",
     "source": "Greenhouse",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "missing_since": "2026-12-01"
   },
   {
     "company": "Verkada",
@@ -7624,10 +7575,11 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477730520",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-12",
-    "missing_since": "2026-11-28"
+    "closed": true,
+    "closed_date": "2026-12-01"
   },
   {
     "company": "Abnormal AI",
@@ -8572,11 +8524,9 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790526",
     "source": "Oracle",
-    "date_added": "2026-11-17",
-    "closed": true,
-    "closed_date": "2026-11-20"
+    "date_added": "2026-11-17"
   },
   {
     "company": "Fortinet",
@@ -8640,12 +8590,10 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "",
+    "url": "https://www.amazon.jobs/en/jobs/10608212/security-engineer-i-security-incident-response-team-sirt",
     "source": "Amazon Jobs",
     "date_added": "2026-11-18",
-    "last_url": "https://www.amazon.jobs/en/jobs/10608214/security-engineer-i-security-incident-response-team-sirt",
-    "closed": true,
-    "closed_date": "2026-11-30"
+    "last_url": "https://www.amazon.jobs/en/jobs/10608214/security-engineer-i-security-incident-response-team-sirt"
   },
   {
     "company": "Salt Security",
@@ -8793,11 +8741,9 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21",
-    "closed": true,
-    "closed_date": "2026-11-29"
+    "date_added": "2026-11-21"
   },
   {
     "company": "ServiceNow",

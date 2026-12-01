@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "boards": 402,
-  "ok": 278,
-  "empty": 10,
+  "ok": 279,
+  "empty": 9,
   "failed": [
     "AT&T (workday/att)",
     "Adobe (workday/adobe)",
@@ -29,7 +29,6 @@
     "Cardinal Health (workday/cardinalhealth)",
     "Cisco (workday/cisco)",
     "Citi (workday/citi)",
-    "Comcast (workday/comcast)",
     "CrowdStrike (workday/crowdstrike)",
     "DXC Technology (workday/dxctechnology)",
     "Draper (workday/draper)",
@@ -117,15 +116,16 @@
     "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
     "Xage Security (lever/xage-security)",
-    "Zoom (workday/zoom)"
+    "Zoom (workday/zoom)",
+    "xAI (greenhouse/xai)"
   ],
   "regressed": [
     {
-      "board": "Xage Security (lever/xage-security)",
-      "had": 8
+      "board": "xAI (greenhouse/xai)",
+      "had": 300
     }
   ],
-  "silent": 10,
+  "silent": 9,
   "refused": {
     "hosts": [
       "adobe.wd5.myworkdayjobs.com",
@@ -265,7 +265,6 @@
       "Cardinal Health (workday/cardinalhealth)",
       "Cisco (workday/cisco)",
       "Citi (workday/citi)",
-      "Comcast (workday/comcast)",
       "CrowdStrike (workday/crowdstrike)",
       "DXC Technology (workday/dxctechnology)",
       "Draper (workday/draper)",

@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**144** internships · **38** new grad · **194** early career open · **12** added in the last 7 days · **169** need a clearance or U.S. citizenship 🇺🇸 · updated Nov 30, 2026
+**144** internships · **38** new grad · **196** early career open · **11** added in the last 7 days · **168** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 1, 2026
 
 <!-- /STATS -->
 
@@ -490,16 +490,19 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Amazon | 🆕 Security Engineer II - AMZ10403565<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10614150/security-engineer-ii-amz10403565"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10403565"></a> | Seattle, WA | Nov 26 |
 | Amazon | 🆕 Security Engineer II - AMZ10563762<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563762"></a> | Seattle, WA | Nov 25 |
 | Amazon | 🆕 Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center"></a> | Austin, TX | Nov 24 |
-| Accenture Federal Services | 🆕 Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required)"></a> | St. Louis, MO | Nov 23 |
+| Accenture Federal Services | Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required)"></a> | St. Louis, MO | Nov 23 |
 | Amazon | Security Engineer II - AMZ10563834<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563834"></a> | Seattle, WA | Nov 21 |
+| Zscaler | Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Zscaler Software Development Engineer"></a> | Santa Clara, CA | Nov 21 |
 | Southern Company | Infrastructure Security Analyst<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/22891"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Southern Company Infrastructure Security Analyst"></a> | <details><summary>**2 locations**</summary>Atlanta, GA<br>Birmingham, AL</details> | Nov 20 |
 | STR | Associate Signal Processing Engineer 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4703073006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: STR Associate Signal Processing Engineer"></a> | Woburn, MA | Nov 20 |
 | Amazon | Security Engineer,AWS Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer,AWS Security"></a> | Austin, TX | Nov 19 |
 | ↳ | Security Engineer I, Stores Security- Healthcare Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Stores Security- Healthcare Security"></a> | Seattle, WA | Nov 19 |
 | Salt Security | Technical Support Engineer (1) EAST<br><sub>Engineering @ Security Co</sub> | <a href="https://salt.security/job-board?gh_jid=5301012007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salt Security Technical Support Engineer (1) EAST"></a> | EAST (US) | Nov 19 |
+| Amazon | Security Engineer I, Security Incident Response Team (SIRT)<br><sub>SOC &amp; Detection</sub> | <a href="https://www.amazon.jobs/en/jobs/10608212/security-engineer-i-security-incident-response-team-sirt"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Security Incident Response Team (SIRT)"></a> | Arlington, VA | Nov 18 |
 | Fortinet | Early Careers: Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer"></a> | Sunnyvale, CA | Nov 17 |
 | ↳ | Early Careers: Software Developer Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Developer Engineer"></a> | Sunnyvale, CA | Nov 17 |
 | Johns Hopkins APL | Associate Cyber-Physical Systems Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/60979"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL Associate Cyber-Physical Systems Engineer"></a> | Laurel, MD | Nov 17 |
+| JPMorgan Chase | AWS Software Engineer II - Full Stack/Java/React<br><sub>Cloud Engineering</sub> | <a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790526"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: JPMorgan Chase AWS Software Engineer II - Full Stack/Java/React"></a> | Jersey City, NJ | Nov 17 |
 | Accenture Federal Services | CNO Reverse Engineer 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4705012006?gh_jid=4705012006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services CNO Reverse Engineer"></a> | Fort Meade, MD | Nov 16 |
 | ↳ | DevSecOps Engineer 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4646344006?gh_jid=4646344006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services DevSecOps Engineer"></a> | Fort Belvoir, VA | Nov 16 |
 | ↳ | IAM Engineer<br><sub>Identity &amp; IAM</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4691258006?gh_jid=4691258006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services IAM Engineer"></a> | Washington, DC | Nov 16 |
@@ -553,7 +556,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | CrowdStrike | Front End Engineer II (Remote)<br><sub>Engineering @ Security Co</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Front-End-Engineer-II--Remote-_R30597"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Front End Engineer II (Remote)"></a> | Remote, CA | Nov 13 |
 | DXC Technology | Cybersecurity Analyst, Tier 2 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/USA---WA---ANY-CITY/AMS-US-Security-ID1294-Sr-Analyst-III-Security-Operations-JL12_51594531"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: DXC Technology Cybersecurity Analyst, Tier 2"></a> | WA - ANY CITY | Nov 13 |
 | CrowdStrike | Engineer II - SDET, NG-SIEM (Hybrid) 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sr-Engineer-II---SDET--NG-SIEM--Hybrid-_R29401"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II - SDET, NG-SIEM (Hybrid)"></a> | Austin, TX | Nov 12 |
-| Lockheed Martin | Cyber Systems Security Engineering Asc - Early Career 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477730520"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Cyber Systems Security Engineering Asc - Early Career"></a> | Fort Worth, TX | Nov 12 |
 | Amazon | Security Engineer II–AMZ011502<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10601784/security-engineer-ii-amz011502"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II–AMZ011502"></a> | Austin, TX | Nov 11 |
 | Cisco | Cloud Engineer II (Full Time) - United States<br><sub>Cloud Engineering</sub> | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Cloud-Engineer-II--Full-Time----United-States_2031378"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Cisco Cloud Engineer II (Full Time) - United States"></a> | <details><summary>**2 locations**</summary>RTP, NC<br>Richardson, TX</details> | Nov 11 |
 | PwC | Google Cloud Engineer, Experienced Associate<br><sub>Cloud Engineering</sub> | <a href="https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_773194WD"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: PwC Google Cloud Engineer, Experienced Associate"></a> | <details><summary>**64 locations**</summary>Chicago, IL<br>Raleigh, NC<br>Charlotte, NC<br>Cincinnati, OH<br>Cleveland, OH<br>Columbia, SC<br>Columbus, OH<br>Dallas, TX<br>Baltimore, MD<br>Richmond, VA<br>Rochester, NY<br>Rosemont, IL<br>Sacramento, CA<br>Boston, MA<br>St. Louis, MO<br>Salt Lake City, UT<br>San Antonio, TX<br>San Diego, CA<br>San Francisco, CA<br>Silicon Valley, CA<br>Seattle, WA<br>Spartanburg, SC<br>Stamford, CT<br>Tampa, FL<br>Atlanta, GA<br>Toledo, OH<br>Austin, TX<br>Tulsa, OK<br>Washington, DC<br>Denver, CO<br>Des Moines, IA<br>Detroit, MI<br>Boca Raton, FL<br>Buffalo, NY<br>Florham Park, NJ<br>Fort Worth, TX<br>Greensboro, NC<br>Hartford, CT<br>Houston, TX<br>Grand Rapids, MI<br>Indianapolis, IN<br>Irvine, CA<br>Jacksonville, FL<br>Kansas City, MO<br>Las Vegas, NV<br>Little Rock, AR<br>Los Angeles, CA<br>Louisville, KY<br>Birmingham, AL<br>Fayetteville, AR<br>Melville, NY<br>Miami, FL<br>Milwaukee, WI<br>Minneapolis, MN<br>Montpelier, VT<br>Nashville, TN<br>New Orleans, LA<br>New York, NY<br>Oklahoma City, OK<br>Orlando, FL<br>Philadelphia, PA<br>Phoenix, AZ<br>Pittsburgh, PA<br>Portland, OR</details> | Nov 10 |
@@ -686,18 +688,17 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 188 closed in the last 60 days</summary>
+<details><summary>🔒 182 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
-| Amazon | Security Engineer I, Security Incident Response Team (SIRT) | Nov 30 |
+| Lockheed Martin | Cyber Systems Security Engineering Asc - Early Career | Dec 1 |
 | HII | Cyberspace Operations Analyst 1 | Nov 30 |
 | MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
 | Tines | Technical Support Engineer I | Nov 30 |
 | Delinea | Advanced Support Engineer I | Nov 29 |
 | Microsoft | Cloud Network Engineer II | Nov 29 |
 | PNNL | Cyber Security Analyst 1 | Nov 29 |
-| Zscaler | Software Development Engineer | Nov 29 |
 | JPMorgan Chase | Security Engineer II | Nov 28 |
 | Lockheed Martin | Dev Sec Engineering Asc - Early Career | Nov 28 |
 | Microsoft | Cyber Security Analyst | Nov 28 |
@@ -725,7 +726,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | BDO | Experienced Associate, Cyber | Nov 20 |
 | GuidePoint Security | Security Engineer- Corporate Information Security- Remote (Anywhere in the U.S.) | Nov 20 |
 | Idaho National Laboratory | Safeguards Materials Management Specialist | Nov 20 |
-| JPMorgan Chase | AWS Software Engineer II - Full Stack/Java/React | Nov 20 |
 | Microsoft | Software Engineer 2 - Microsoft Red Team | Nov 20 |
 | Trail of Bits | Security Engineer I, Application Security | Nov 20 |
 | Amazon | AI Security Engineer, AWS Security, AWS Security - AISec | Nov 19 |
@@ -874,10 +874,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Action1 | Technical Support Engineer Tier 1 - USA | Oct 2 |
 | CrowdStrike | Automation Engineer II, Falcon Complete (Remote) | Oct 2 |
 | Northrop Grumman | Classified Cybersecurity Analyst 2/3 - Secret | Oct 2 |
-| Duke Energy | Associate Cybersecurity Governance &amp; Risk Analyst | Oct 1 |
-| Fireblocks | Technical Support Engineer - West Coast | Oct 1 |
-| RTX | Systems Security Engineer I – Anti-Tamper / Program Protection (Onsite-Tucson, AZ) – P1 | Oct 1 |
-| The Home Depot | Cybersecurity Analyst II \| Fraud (Remote) | Oct 1 |
 
 </details>
 
