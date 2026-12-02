@@ -65,11 +65,12 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10471418/security-engineer-ii-security-incident-response-team-sirt",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-07-12",
-    "dead_since": "2026-11-30",
-    "missing_since": "2026-12-01"
+    "last_url": "https://www.amazon.jobs/en/jobs/10471418/security-engineer-ii-security-incident-response-team-sirt",
+    "closed": true,
+    "closed_date": "2026-12-02"
   },
   {
     "company": "Amazon",

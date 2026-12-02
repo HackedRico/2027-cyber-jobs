@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**147** internships · **38** new grad · **199** early career open · **13** added in the last 7 days · **170** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 2, 2026
+**147** internships · **38** new grad · **198** early career open · **13** added in the last 7 days · **170** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 2, 2026
 
 <!-- /STATS -->
 
@@ -679,7 +679,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ReliaQuest | Associate Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/Tampa-FL/Associate-Software-Engineer_R15047"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ReliaQuest Associate Software Engineer"></a> | Tampa, FL | Jul 18 |
 | Booz Allen Hamilton | Cybersecurity Analyst, Junior 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton Cybersecurity Analyst, Junior"></a> | Rome, NY | Jul 17 |
 | Amazon | Security Engineer II - AMZ27587.1<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10464931/security-engineer-ii-amz27587-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ27587.1"></a> | Minneapolis, MN | Jul 12 |
-| ↳ | Security Engineer II, Security Incident Response Team (SIRT)<br><sub>SOC &amp; Detection</sub> | <a href="https://www.amazon.jobs/en/jobs/10471418/security-engineer-ii-security-incident-response-team-sirt"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Security Incident Response Team (SIRT)"></a> | Arlington, VA | Jul 12 |
 | ↳ | Security Engineer II, Amazon Stores Security Healthcare<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10444035/security-engineer-ii-amazon-stores-security-healthcare"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Amazon Stores Security Healthcare"></a> | Austin, TX | Jul 12 |
 | Leidos | Junior Cyber Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Meade-MD/Junior-Cyber-Analyst_R-00183704"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Leidos Junior Cyber Analyst"></a> | Fort Meade, MD | Jul 12 |
 | Nightwing | Cyber Network Defense Analyst II 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Cyber-Network-Defense-Analyst-II_JR100581"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Cyber Network Defense Analyst II"></a> | Sterling, VA | Jul 12 |
@@ -694,10 +693,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 178 closed in the last 60 days</summary>
+<details><summary>🔒 179 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Amazon | Security Engineer II, Security Incident Response Team (SIRT) | Dec 2 |
 | Lockheed Martin | Cyber Systems Security Engineering Asc - Early Career | Dec 1 |
 | HII | Cyberspace Operations Analyst 1 | Nov 30 |
 | MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
