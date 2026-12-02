@@ -938,19 +938,6 @@
     "date_added": "2026-09-08"
   },
   {
-    "company": "Northrop Grumman",
-    "role": "Classified Cybersecurity Analyst 2/3 - Secret",
-    "location": "Melbourne, FL",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-08",
-    "closed": true,
-    "closed_date": "2026-10-02"
-  },
-  {
     "company": "Rapid7",
     "role": "Security Operations Analyst II",
     "location": "Remote (US)",
@@ -1290,19 +1277,6 @@
     "closed_date": "2026-11-12"
   },
   {
-    "company": "CrowdStrike",
-    "role": "Automation Engineer II, Falcon Complete (Remote)",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-16",
-    "closed": true,
-    "closed_date": "2026-10-02"
-  },
-  {
     "company": "Northrop Grumman",
     "role": "2027 Cyber Software Engineer\u00a0Intern - Cincinnati OH",
     "location": "Cincinnati, OH",
@@ -1618,11 +1592,9 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
+    "url": "https://jobs.ashbyhq.com/delinea/544e1b85-1961-4269-86dd-a4b011f34948",
     "source": "Ashby",
-    "date_added": "2026-09-23",
-    "closed": true,
-    "closed_date": "2026-11-29"
+    "date_added": "2026-09-23"
   },
   {
     "company": "Northrop Grumman",
@@ -2444,19 +2416,6 @@
     "url": "https://apply.workable.com/trailofbits/j/C7FEA82CF5/",
     "source": "Workable",
     "date_added": "2026-09-29"
-  },
-  {
-    "company": "Action1",
-    "role": "Technical Support Engineer Tier 1 - USA",
-    "location": "NC (US); Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Workable",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-10-02"
   },
   {
     "company": "HP Inc",
@@ -8997,5 +8956,27 @@
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
     "source": "Eightfold",
     "date_added": "2026-12-01"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Research Intern - AI-Assisted Hardware Design and Security",
+    "location": "Redmond, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557113289",
+    "source": "Eightfold",
+    "date_added": "2026-12-02"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II, Vulnerability Management, US ADC Security",
+    "location": "Herndon, VA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://www.amazon.jobs/en/jobs/10618503/security-engineer-ii-vulnerability-management-us-adc-security",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-02"
   }
 ]

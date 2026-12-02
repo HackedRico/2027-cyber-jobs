@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**146** internships · **38** new grad · **197** early career open · **14** added in the last 7 days · **169** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 1, 2026
+**147** internships · **38** new grad · **199** early career open · **13** added in the last 7 days · **170** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 2, 2026
 
 <!-- /STATS -->
 
@@ -73,6 +73,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Microsoft | 🆕 Research Intern - AI-Assisted Hardware Design and Security<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557113289"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - AI-Assisted Hardware Design and Security"></a> | Redmond, WA | Dec 2 |
 | Lockheed Martin | 🆕 Information System Security Officer- Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478092398"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Information System Security Officer- Intern"></a> | Liverpool, NY | Dec 1 |
 | Robinhood | 🆕 Enterprise Security Intern (Summer 2027)<br><sub>Security Engineering</sub> | <a href="https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&amp;gh_jid=8383312"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Robinhood Enterprise Security Intern (Summer 2027)"></a> | Menlo Park, CA | Dec 1 |
 | State Street | 🆕 AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)<br><sub>AI Security &amp; Safety</sub> | <a href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: State Street AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)"></a> | <details><summary>**3 locations**</summary>Austin, TX<br>BOSTON, MA<br>Quincy, MA</details> | Nov 27 |
@@ -81,8 +82,8 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | 🆕 Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2413"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Idaho National Laboratory Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027"></a> | Idaho Falls, ID | Nov 26 |
 | ↳ | 🆕 Cybersecurity Awareness Program Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2416"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Idaho National Laboratory Cybersecurity Awareness Program Intern - Summer 2027"></a> | Idaho Falls, ID | Nov 26 |
 | Lockheed Martin | 🆕 FPGA Engineer (Security Focus) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478169364"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin FPGA Engineer (Security Focus) - Intern"></a> | Owego, NY | Nov 26 |
-| Illumio | 🆕 Engineering Intern, Architecture Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Architecture Platform"></a> | Sunnyvale, California - HQ | Nov 24 |
-| ↳ | 🆕 Engineering Intern, Security Platforms<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Security Platforms"></a> | Sunnyvale, California - HQ | Nov 24 |
+| Illumio | Engineering Intern, Architecture Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Architecture Platform"></a> | Sunnyvale, California - HQ | Nov 24 |
+| ↳ | Engineering Intern, Security Platforms<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Security Platforms"></a> | Sunnyvale, California - HQ | Nov 24 |
 | ServiceNow | Security Software Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000162827365"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Security Software Engineer Intern"></a> | Kirkland, WA | Nov 21 |
 | Lawrence Livermore National Laboratory | Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/LLNL/3743990016985966"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lawrence Livermore National Laboratory Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027"></a> | Livermore, CA | Nov 20 |
 | ↳ | Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/LLNL/3743990016985836"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lawrence Livermore National Laboratory Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027"></a> | Livermore, CA | Nov 20 |
@@ -489,10 +490,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Amazon | 🆕 Security Engineer II, Vulnerability Management, US ADC Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10618503/security-engineer-ii-vulnerability-management-us-adc-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Vulnerability Management, US ADC Security"></a> | Herndon, VA | Dec 2 |
 | SpyCloud | 🆕 Support Engineer I<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/spycloud/jobs/8220059003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SpyCloud Support Engineer I"></a> | Austin, TX | Dec 1 |
 | Amazon | 🆕 Security Engineer II - AMZ10403565<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10614150/security-engineer-ii-amz10403565"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10403565"></a> | Seattle, WA | Nov 26 |
 | Amazon | 🆕 Security Engineer II - AMZ10563762<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563762"></a> | Seattle, WA | Nov 25 |
-| Amazon | 🆕 Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center"></a> | Austin, TX | Nov 24 |
+| Amazon | Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center"></a> | Austin, TX | Nov 24 |
 | Accenture Federal Services | Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required) 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required)"></a> | St. Louis, MO | Nov 23 |
 | Amazon | Security Engineer II - AMZ10563834<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563834"></a> | Seattle, WA | Nov 21 |
 | Zscaler | Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Zscaler Software Development Engineer"></a> | Santa Clara, CA | Nov 21 |
@@ -646,6 +648,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | MITRE | AI Security Engineer 🇺🇸<br><sub>AI Security &amp; Safety</sub> | <a href="https://careers.mitre.org/us/en/job/R116626"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE AI Security Engineer"></a> | <details><summary>**2 locations**</summary>McLean, VA<br>Bedford, MA</details> | Sep 28 |
 | CrowdStrike | Engineer II - Virtualization (Remote) 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Virtualization--Remote-_R30160"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II - Virtualization (Remote)"></a> | Remote (US) | Sep 24 |
 | RTX | Systems Security Engineer II - P2 (Onsite - McKinney, TX) 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WC--2501-W-University-Dr--WING-C-BLDG/Systems-Security-Engineer-II---P2--Onsite---McKinney--TX-_01877893-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: RTX Systems Security Engineer II - P2 (Onsite - McKinney, TX)"></a> | McKinney, TX | Sep 24 |
+| Delinea | Advanced Support Engineer I<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/delinea/544e1b85-1961-4269-86dd-a4b011f34948"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Delinea Advanced Support Engineer I"></a> | Remote (US) | Sep 23 |
 | Appian | AI Security Engineer<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/appian/jobs/8201099"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Appian AI Security Engineer"></a> | McLean, VA | Sep 18 |
 | SAIC | DevSecOps Engineer Associate 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2616945"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC DevSecOps Engineer Associate"></a> | Newport, RI | Sep 17 |
 | CrowdStrike | Analyst I, Falcon Complete (Remote, PST/MST)<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Remote, PST/MST)"></a> | Remote (US) | Sep 16 |
@@ -691,7 +694,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 182 closed in the last 60 days</summary>
+<details><summary>🔒 178 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -699,7 +702,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | HII | Cyberspace Operations Analyst 1 | Nov 30 |
 | MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
 | Tines | Technical Support Engineer I | Nov 30 |
-| Delinea | Advanced Support Engineer I | Nov 29 |
 | Microsoft | Cloud Network Engineer II | Nov 29 |
 | PNNL | Cyber Security Analyst 1 | Nov 29 |
 | JPMorgan Chase | Security Engineer II | Nov 28 |
@@ -874,9 +876,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | RTX | Junior DevSecOps Engineer, EDS Platform Services team, Hybrid role | Oct 4 |
 | CrowdStrike | Engineer II, Advanced Research (Remote) | Oct 3 |
 | ExtraHop | Support Engineer I - Raleigh, NC | Oct 3 |
-| Action1 | Technical Support Engineer Tier 1 - USA | Oct 2 |
-| CrowdStrike | Automation Engineer II, Falcon Complete (Remote) | Oct 2 |
-| Northrop Grumman | Classified Cybersecurity Analyst 2/3 - Secret | Oct 2 |
 
 </details>
 

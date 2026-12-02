@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (105)
+## Hiring students now (106)
 
 Employers with open roles on the board today.
 
@@ -16,18 +16,18 @@ Employers with open roles on the board today.
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
 | MITRE | 6 |  | 3 |
+| Microsoft | 5 |  | 6 |
 | Illumio | 5 |  | 3 |
 | HPE | 3 | 2 | 2 |
 | Palo Alto Networks | 4 | 1 | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | Leidos | 4 |  | 9 |
-| Microsoft | 4 |  | 6 |
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
 | Lockheed Martin | 4 |  |  |
-| Amazon | 1 | 2 | 22 |
+| Amazon | 1 | 2 | 23 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | HP Inc | 3 |  |  |
@@ -94,6 +94,7 @@ Employers with open roles on the board today.
 | Boeing |  |  | 1 |
 | Chubb |  |  | 1 |
 | Coalfire |  |  | 1 |
+| Delinea |  |  | 1 |
 | DXC Technology |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
