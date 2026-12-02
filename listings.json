@@ -60,20 +60,6 @@
   },
   {
     "company": "Amazon",
-    "role": "Security Engineer II, Security Incident Response Team (SIRT)",
-    "location": "Arlington, VA",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-07-12",
-    "last_url": "https://www.amazon.jobs/en/jobs/10471418/security-engineer-ii-security-incident-response-team-sirt",
-    "closed": true,
-    "closed_date": "2026-12-02"
-  },
-  {
-    "company": "Amazon",
     "role": "Security Engineer II, Amazon Stores Security Healthcare",
     "location": "Austin, TX",
     "type": "earlycareer",
@@ -3125,7 +3111,8 @@
     "clearance": false,
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788918",
     "source": "Oracle",
-    "date_added": "2026-10-01"
+    "date_added": "2026-10-01",
+    "missing_since": "2026-12-02"
   },
   {
     "company": "Microsoft",
@@ -4650,7 +4637,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/tines/jobs/6220150004",
     "source": "Greenhouse",
-    "date_added": "2026-10-08"
+    "date_added": "2026-10-08",
+    "missing_since": "2026-12-02"
   },
   {
     "company": "RTX",
@@ -8476,7 +8464,8 @@
     "clearance": false,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477674824",
     "source": "Eightfold",
-    "date_added": "2026-11-17"
+    "date_added": "2026-11-17",
+    "missing_since": "2026-12-02"
   },
   {
     "company": "JPMorgan Chase",

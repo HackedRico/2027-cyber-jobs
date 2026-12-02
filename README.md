@@ -693,11 +693,10 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 179 closed in the last 60 days</summary>
+<details><summary>🔒 178 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
-| Amazon | Security Engineer II, Security Incident Response Team (SIRT) | Dec 2 |
 | Lockheed Martin | Cyber Systems Security Engineering Asc - Early Career | Dec 1 |
 | HII | Cyberspace Operations Analyst 1 | Nov 30 |
 | MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
