@@ -21,13 +21,13 @@ Employers with open roles on the board today.
 | HPE | 3 | 2 | 2 |
 | Palo Alto Networks | 4 | 1 | 1 |
 | Idaho National Laboratory | 5 |  |  |
+| Lockheed Martin | 5 |  |  |
 | Leidos | 4 |  | 9 |
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
-| Lockheed Martin | 4 |  |  |
-| Amazon | 1 | 2 | 22 |
+| Amazon | 1 | 2 | 23 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | HP Inc | 3 |  |  |
@@ -38,6 +38,7 @@ Employers with open roles on the board today.
 | Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
 | Motorola Solutions | 2 |  | 1 |
+| BDO | 2 |  |  |
 | CACI | 2 |  |  |
 | Honeywell | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
@@ -52,6 +53,7 @@ Employers with open roles on the board today.
 | Northrop Grumman |  | 1 | 9 |
 | Nightwing | 1 |  | 8 |
 | GDIT | 1 |  | 5 |
+| SAIC |  | 1 | 3 |
 | Cisco | 1 |  | 2 |
 | PwC |  | 1 | 2 |
 | STR | 1 |  | 2 |
@@ -60,7 +62,6 @@ Employers with open roles on the board today.
 | Pinterest | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
-| BDO | 1 |  |  |
 | Elevance Health | 1 |  |  |
 | Figma | 1 |  |  |
 | ICF | 1 |  |  |
@@ -78,13 +79,12 @@ Employers with open roles on the board today.
 | GuidePoint Security |  |  | 6 |
 | BAE Systems |  |  | 5 |
 | KBR |  |  | 5 |
-| Abnormal AI |  |  | 2 |
+| Abnormal AI |  |  | 3 |
 | Amentum |  |  | 2 |
 | Battelle |  |  | 2 |
 | HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
 | Proofpoint |  |  | 2 |
-| SAIC |  |  | 2 |
 | Salt Security |  |  | 2 |
 | Tenable |  |  | 2 |
 | AeroVironment |  |  | 1 |
