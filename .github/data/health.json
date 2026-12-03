@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "boards": 402,
-  "ok": 280,
+  "ok": 279,
   "empty": 9,
   "failed": [
     "AT&T (workday/att)",
@@ -33,6 +33,7 @@
     "DXC Technology (workday/dxctechnology)",
     "Draper (workday/draper)",
     "Duke Energy (workday/dukeenergy)",
+    "ESET (workday/eset)",
     "Elevance Health (workday/elevancehealth)",
     "Entrust (workday/entrust)",
     "Equinix (workday/equinix)",
@@ -263,6 +264,7 @@
       "DXC Technology (workday/dxctechnology)",
       "Draper (workday/draper)",
       "Duke Energy (workday/dukeenergy)",
+      "ESET (workday/eset)",
       "Elevance Health (workday/elevancehealth)",
       "Entrust (workday/entrust)",
       "Equinix (workday/equinix)",
