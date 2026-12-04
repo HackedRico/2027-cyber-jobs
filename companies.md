@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (90)
+## Hiring students now (91)
 
 Employers with open roles on the board today.
 
@@ -40,14 +40,15 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | Nightwing | 1 |  | 8 |
+| BAE Systems | 1 |  | 5 |
 | GDIT | 1 |  | 5 |
 | SAIC |  | 1 | 5 |
+| Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
 | Coinbase | 1 |  | 2 |
 | PwC |  | 1 | 2 |
 | STR | 1 |  | 2 |
-| Anduril |  | 1 | 1 |
 | HPE | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
@@ -66,7 +67,6 @@ Employers with open roles on the board today.
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 6 |
 | GuidePoint Security |  |  | 6 |
-| BAE Systems |  |  | 5 |
 | KBR |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Battelle |  |  | 2 |
@@ -84,6 +84,7 @@ Employers with open roles on the board today.
 | Delinea |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
+| Horizon3.ai |  |  | 1 |
 | Instacart |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Oracle |  |  | 1 |

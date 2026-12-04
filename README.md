@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**118** internships · **26** new grad · **168** early career open · **19** added in the last 7 days · **127** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 4, 2026
+**119** internships · **26** new grad · **170** early career open · **22** added in the last 7 days · **128** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 4, 2026
 
 <!-- /STATS -->
 
@@ -73,6 +73,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| BAE Systems | 🆕 Forensic Analyst Intern<br><sub>Forensics &amp; IR</sub> | <a href="https://jobs.baesystems.com/global/en/job/133532BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Forensic Analyst Intern"></a> | San Diego, CA | Dec 4 |
 | Microsoft | 🆕 Research Intern - Cryptography<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557114581"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Cryptography"></a> | Redmond, WA | Dec 4 |
 | Sonatype | 🆕 Software Engineer Intern - 2027 Summer<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Sonatype Software Engineer Intern - 2027 Summer"></a> | Atlanta, GA - Hybrid | Dec 4 |
 | Lockheed Martin | 🆕 Cyber Security Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478013947"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Cyber Security Intern - Summer 2027"></a> | <details><summary>**2 locations**</summary>Longmont, CO<br>Boulder, CO</details> | Dec 3 |
@@ -489,7 +490,9 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ------- | ---- | ----- | -------- | ----- |
 | Amazon | 🆕 Security Engineer II - AMZ10108368<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10620419/security-engineer-ii-amz10108368"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10108368"></a> | Seattle, WA | Dec 4 |
 | ↳ | 🆕 AWS Application Security Engineer, AppSec - SW<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon AWS Application Security Engineer, AppSec - SW"></a> | Arlington, VA | Dec 4 |
+| Anduril | 🆕 Information Systems Security Officer, Secure Communications 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5314258007?gh_jid=5314258007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Anduril Information Systems Security Officer, Secure Communications"></a> | Reston, VA | Dec 4 |
 | Coinbase | 🆕 Cyber Defense &amp; Response Engineer<br><sub>SOC &amp; Detection</sub> | <a href="https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Cyber Defense &amp; Response Engineer"></a> | Remote (US) | Dec 4 |
+| Horizon3.ai | 🆕 Backend Engineer II, Image Build &amp; Release<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Horizon3.ai Backend Engineer II, Image Build &amp; Release"></a> | Remote (US) | Dec 4 |
 | Oracle | 🆕 Cloud Solution Engineer 2<br><sub>Cloud Engineering</sub> | <a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352305"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Oracle Cloud Solution Engineer 2"></a> | United States | Dec 4 |
 | SAIC | 🆕 Jr. Cybersecurity Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619688"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Jr. Cybersecurity Analyst"></a> | Washington, DC | Dec 4 |
 | ↳ | 🆕 Junior Cyber Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619709"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Junior Cyber Engineer"></a> | Remote (US) | Dec 4 |

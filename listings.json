@@ -8710,8 +8710,7 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21",
-    "missing_since": "2026-12-04"
+    "date_added": "2026-11-21"
   },
   {
     "company": "ServiceNow",
@@ -9085,7 +9084,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619709",
     "source": "Oracle",
-    "date_added": "2026-12-04"
+    "date_added": "2026-12-04",
+    "missing_since": "2026-12-04"
   },
   {
     "company": "Microsoft",
@@ -9129,6 +9129,39 @@
     "clearance": false,
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352305",
     "source": "Oracle",
+    "date_added": "2026-12-04"
+  },
+  {
+    "company": "Anduril",
+    "role": "Information Systems Security Officer, Secure Communications",
+    "location": "Reston, VA",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314258007?gh_jid=5314258007",
+    "source": "Greenhouse",
+    "date_added": "2026-12-04"
+  },
+  {
+    "company": "Horizon3.ai",
+    "role": "Backend Engineer II, Image Build & Release",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da",
+    "source": "Ashby",
+    "date_added": "2026-12-04"
+  },
+  {
+    "company": "BAE Systems",
+    "role": "Forensic Analyst Intern",
+    "location": "San Diego, CA",
+    "type": "intern",
+    "category": "Forensics & IR",
+    "clearance": false,
+    "url": "https://jobs.baesystems.com/global/en/job/133532BR",
+    "source": "Phenom",
     "date_added": "2026-12-04"
   }
 ]
