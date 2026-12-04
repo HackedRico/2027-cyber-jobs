@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (102)
+## Hiring students now (90)
 
 Employers with open roles on the board today.
 
@@ -22,8 +22,6 @@ Employers with open roles on the board today.
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Intel | 4 |  |  |
-| Leidos | 3 |  | 4 |
-| Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 25 |
@@ -33,11 +31,8 @@ Employers with open roles on the board today.
 | Citi | 1 | 1 | 1 |
 | BDO | 2 |  |  |
 | CACI | 2 |  |  |
-| Federal Reserve System | 2 |  |  |
 | Honeywell | 2 |  |  |
-| HP Inc | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
-| NVIDIA | 1 | 1 |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 1 | 1 |  |
 | State Street | 2 |  |  |
@@ -57,12 +52,9 @@ Employers with open roles on the board today.
 | Pinterest | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
-| Elevance Health | 1 |  |  |
 | Figma | 1 |  |  |
-| ICF | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
-| Motorola Solutions | 1 |  |  |
 | PayPal | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
@@ -72,12 +64,10 @@ Employers with open roles on the board today.
 | Sonatype | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| RTX |  |  | 7 |
 | Accenture Federal Services |  |  | 6 |
 | GuidePoint Security |  |  | 6 |
 | BAE Systems |  |  | 5 |
 | KBR |  |  | 5 |
-| Northrop Grumman |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Battelle |  |  | 2 |
 | HUMAN Security |  |  | 2 |
@@ -87,18 +77,16 @@ Employers with open roles on the board today.
 | Tenable |  |  | 2 |
 | AeroVironment |  |  | 1 |
 | Affirm |  |  | 1 |
-| Amentum |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
-| Boeing |  |  | 1 |
 | Chubb |  |  | 1 |
 | Coalfire |  |  | 1 |
 | Delinea |  |  | 1 |
-| DXC Technology |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Instacart |  |  | 1 |
 | Obsidian Security |  |  | 1 |
+| Oracle |  |  | 1 |
 | Praetorian |  |  | 1 |
 | SailPoint |  |  | 1 |
 | Samsara |  |  | 1 |
