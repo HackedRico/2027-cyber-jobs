@@ -22,11 +22,11 @@ Employers with open roles on the board today.
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Intel | 4 |  |  |
-| Amazon | 1 | 2 | 25 |
 | Leidos | 3 |  | 4 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
+| Amazon | 1 | 1 | 25 |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
 | Applied Intuition |  | 2 | 1 |

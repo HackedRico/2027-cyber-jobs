@@ -7021,12 +7021,12 @@
     "type": "newgrad",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10581072/solutions-architect-ags-tech-early-career-2027-us",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-11-06",
     "last_url": "https://www.amazon.jobs/en/jobs/10581072/solutions-architect-ags-tech-early-career-2027-us",
-    "missing_since": "2026-12-03",
-    "dead_since": "2026-12-03"
+    "closed": true,
+    "closed_date": "2026-12-04"
   },
   {
     "company": "Abnormal AI",
