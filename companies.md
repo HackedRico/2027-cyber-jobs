@@ -4,43 +4,38 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (106)
+## Hiring students now (102)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 8 | 13 | 4 |
-| Vanguard | 5 | 6 |  |
+| Johns Hopkins APL | 6 | 13 | 4 |
 | ServiceNow | 10 |  |  |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
+| Microsoft | 6 |  | 6 |
 | MITRE | 6 |  | 3 |
-| Microsoft | 5 |  | 6 |
 | Illumio | 5 |  | 3 |
-| HPE | 3 | 2 | 2 |
-| Palo Alto Networks | 4 | 1 | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | Lockheed Martin | 5 |  |  |
-| Leidos | 4 |  | 9 |
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
-| Federal Reserve System | 4 |  |  |
 | Intel | 4 |  |  |
-| Amazon | 1 | 2 | 23 |
+| Amazon | 1 | 2 | 25 |
+| Leidos | 3 |  | 4 |
 | Entrust | 3 |  |  |
 | Goldman Sachs | 3 |  |  |
-| HP Inc | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
-| Appian | 1 | 1 | 2 |
 | Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
-| Motorola Solutions | 2 |  | 1 |
 | BDO | 2 |  |  |
 | CACI | 2 |  |  |
+| Federal Reserve System | 2 |  |  |
 | Honeywell | 2 |  |  |
+| HP Inc | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
 | NVIDIA | 1 | 1 |  |
 | Qualcomm | 2 |  |  |
@@ -49,16 +44,16 @@ Employers with open roles on the board today.
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
-| RTX | 1 |  | 11 |
-| Northrop Grumman |  | 1 | 9 |
 | Nightwing | 1 |  | 8 |
 | GDIT | 1 |  | 5 |
-| SAIC |  | 1 | 3 |
+| SAIC |  | 1 | 5 |
+| Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
+| Coinbase | 1 |  | 2 |
 | PwC |  | 1 | 2 |
 | STR | 1 |  | 2 |
 | Anduril |  | 1 | 1 |
-| Coinbase | 1 |  | 1 |
+| HPE | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
@@ -67,20 +62,23 @@ Employers with open roles on the board today.
 | ICF | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
+| Motorola Solutions | 1 |  |  |
 | PayPal | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
+| Sonatype | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
+| RTX |  |  | 7 |
 | Accenture Federal Services |  |  | 6 |
 | GuidePoint Security |  |  | 6 |
 | BAE Systems |  |  | 5 |
 | KBR |  |  | 5 |
+| Northrop Grumman |  |  | 4 |
 | Abnormal AI |  |  | 3 |
-| Amentum |  |  | 2 |
 | Battelle |  |  | 2 |
 | HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
@@ -89,6 +87,7 @@ Employers with open roles on the board today.
 | Tenable |  |  | 2 |
 | AeroVironment |  |  | 1 |
 | Affirm |  |  | 1 |
+| Amentum |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
 | Boeing |  |  | 1 |
@@ -99,10 +98,8 @@ Employers with open roles on the board today.
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Instacart |  |  | 1 |
-| Kyndryl |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Praetorian |  |  | 1 |
-| ReliaQuest |  |  | 1 |
 | SailPoint |  |  | 1 |
 | Samsara |  |  | 1 |
 | Scale AI |  |  | 1 |
@@ -112,7 +109,6 @@ Employers with open roles on the board today.
 | Southern Company |  |  | 1 |
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
-| The Home Depot |  |  | 1 |
 | Tines |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 | Zscaler |  |  | 1 |

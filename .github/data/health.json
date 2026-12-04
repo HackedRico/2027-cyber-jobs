@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "boards": 402,
-  "ok": 279,
-  "empty": 9,
+  "ok": 280,
+  "empty": 10,
   "failed": [
     "AT&T (workday/att)",
     "Adobe (workday/adobe)",
@@ -20,12 +20,10 @@
     "BlackRock (workday/blackrock)",
     "Boeing (workday/boeing)",
     "Boeing (workday/boeing/INTERN)",
-    "Booz Allen Hamilton (workday/bah)",
     "Broadcom (workday/broadcom)",
     "CACI (workday/caci)",
     "CDW (workday/cdw)",
     "CVS Health (workday/cvshealth)",
-    "Capital One (workday/capitalone)",
     "Cardinal Health (workday/cardinalhealth)",
     "Cisco (workday/cisco)",
     "Citi (workday/citi)",
@@ -70,7 +68,6 @@
     "NVIDIA (workday/nvidia)",
     "National Laboratory of the Rockies (workday/nrel)",
     "Nationwide (workday/nationwide)",
-    "Nightwing (workday/nwis)",
     "Nike (workday/nike)",
     "Northern Trust (workday/ntrs)",
     "Northrop Grumman (workday/ngc)",
@@ -96,6 +93,7 @@
     "Salesforce (workday/salesforce)",
     "Secureframe (lever/secureframe)",
     "Sierra Nevada Corporation (workday/snc)",
+    "Software Engineering Institute (workday/cmu)",
     "State Street (workday/statestreet)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -119,7 +117,12 @@
     "Zoom (workday/zoom)",
     "xAI (greenhouse/xai)"
   ],
-  "regressed": [],
+  "regressed": [
+    {
+      "board": "ServiceNow (smartrecruiters/ServiceNow)",
+      "had": 536
+    }
+  ],
   "silent": 9,
   "refused": {
     "hosts": [
@@ -251,12 +254,10 @@
       "BlackRock (workday/blackrock)",
       "Boeing (workday/boeing)",
       "Boeing (workday/boeing/INTERN)",
-      "Booz Allen Hamilton (workday/bah)",
       "Broadcom (workday/broadcom)",
       "CACI (workday/caci)",
       "CDW (workday/cdw)",
       "CVS Health (workday/cvshealth)",
-      "Capital One (workday/capitalone)",
       "Cardinal Health (workday/cardinalhealth)",
       "Cisco (workday/cisco)",
       "Citi (workday/citi)",
@@ -301,7 +302,6 @@
       "NVIDIA (workday/nvidia)",
       "National Laboratory of the Rockies (workday/nrel)",
       "Nationwide (workday/nationwide)",
-      "Nightwing (workday/nwis)",
       "Nike (workday/nike)",
       "Northern Trust (workday/ntrs)",
       "Northrop Grumman (workday/ngc)",
@@ -326,6 +326,7 @@
       "SailPoint (workday/sailpoint)",
       "Salesforce (workday/salesforce)",
       "Sierra Nevada Corporation (workday/snc)",
+      "Software Engineering Institute (workday/cmu)",
       "State Street (workday/statestreet)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",
