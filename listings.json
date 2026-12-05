@@ -841,19 +841,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "Vanguard",
-    "role": "College to Corporate IT Internship - Risk & Security - Engineer  (NC)",
-    "location": "Charlotte, NC",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-05"
-  },
-  {
     "company": "The Home Depot",
     "role": "2027 Summer Internship - Cybersecurity",
     "location": "Atlanta, GA",
@@ -1108,19 +1095,6 @@
     "date_added": "2026-09-11",
     "closed": true,
     "closed_date": "2026-10-31"
-  },
-  {
-    "company": "Vanguard",
-    "role": "College to Corporate IT Internship - Risk & Security - Engineer  (PA)",
-    "location": "Malvern, PA",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-11",
-    "closed": true,
-    "closed_date": "2026-10-05"
   },
   {
     "company": "Amazon",
@@ -1498,7 +1472,8 @@
     "clearance": true,
     "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Springfield-VA/Multidisciplinary-Engineer-Intern_JR102090",
     "source": "Workday",
-    "date_added": "2026-09-22"
+    "date_added": "2026-09-22",
+    "missing_since": "2026-12-05"
   },
   {
     "company": "Northrop Grumman",
@@ -2072,19 +2047,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "U.S. Bank",
-    "role": "2027 Information Security Summer Intern",
-    "location": "Cincinnati, OH",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-10-05"
-  },
-  {
     "company": "AeroVironment",
     "role": "Computer Network Defense Analyst (CNDA) Level 1",
     "location": "420 National Business Parkway, Jessup, MD",
@@ -2172,19 +2134,6 @@
     "date_added": "2026-09-28",
     "closed": true,
     "closed_date": "2026-12-04"
-  },
-  {
-    "company": "Lockheed Martin",
-    "role": "Cyber Systems Security Engineering Associate - Early Career",
-    "location": "Colorado Springs, CO",
-    "type": "earlycareer",
-    "category": "Cloud & Infra Security",
-    "clearance": false,
-    "url": "",
-    "source": "Eightfold",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-10-05"
   },
   {
     "company": "Lockheed Martin",
@@ -3030,10 +2979,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788918",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-10-01",
-    "missing_since": "2026-12-02"
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "Microsoft",
@@ -3134,19 +3084,6 @@
     "date_added": "2026-10-01",
     "closed": true,
     "closed_date": "2026-10-13"
-  },
-  {
-    "company": "Duke Energy",
-    "role": "PGO Cybersecurity Summer 2027 Internship",
-    "location": "Lake Mary, FL",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-01",
-    "closed": true,
-    "closed_date": "2026-10-05"
   },
   {
     "company": "Microsoft",
@@ -3555,9 +3492,11 @@
     "type": "earlycareer",
     "category": "AI Security & Safety",
     "clearance": false,
-    "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/AI-Governance-Experienced-Associate_742625WD-1",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "DXC Technology",
@@ -4586,10 +4525,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/tines/jobs/6220150004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-10-08",
-    "missing_since": "2026-12-02"
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "RTX",
@@ -7152,7 +7092,8 @@
     "clearance": false,
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/Associate-Security-Consultant--PSSA--Early-Talent_JR367671",
     "source": "Workday",
-    "date_added": "2026-11-07"
+    "date_added": "2026-11-07",
+    "missing_since": "2026-12-05"
   },
   {
     "company": "Fortinet",
@@ -7341,9 +7282,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_773194WD",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-11-10"
+    "date_added": "2026-11-10",
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "Anduril",
@@ -7708,9 +7651,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Rosemont/Cybersecurity-Consulting-Associate---Winter-2027_773946WD",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-11-14"
+    "date_added": "2026-11-14",
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "CrowdStrike",
@@ -8477,10 +8422,11 @@
     "type": "intern",
     "category": "AppSec & ProdSec",
     "clearance": false,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477674824",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-17",
-    "missing_since": "2026-12-02"
+    "closed": true,
+    "closed_date": "2026-12-05"
   },
   {
     "company": "JPMorgan Chase",
@@ -8699,7 +8645,8 @@
     "clearance": false,
     "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/22891",
     "source": "Oracle",
-    "date_added": "2026-11-20"
+    "date_added": "2026-11-20",
+    "missing_since": "2026-12-05"
   },
   {
     "company": "Zscaler",
@@ -8710,7 +8657,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21"
+    "date_added": "2026-11-21",
+    "missing_since": "2026-12-05"
   },
   {
     "company": "ServiceNow",
@@ -9163,5 +9111,16 @@
     "url": "https://jobs.baesystems.com/global/en/job/133532BR",
     "source": "Phenom",
     "date_added": "2026-12-04"
+  },
+  {
+    "company": "Nightwing",
+    "role": "Vulnerability Researcher Intern \u2013 2027",
+    "location": "Palm Bay, FL",
+    "type": "intern",
+    "category": "Offensive Security",
+    "clearance": true,
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271",
+    "source": "Workday",
+    "date_added": "2026-12-05"
   }
 ]

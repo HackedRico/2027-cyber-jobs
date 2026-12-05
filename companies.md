@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (91)
+## Hiring students now (89)
 
 Employers with open roles on the board today.
 
@@ -18,14 +18,15 @@ Employers with open roles on the board today.
 | MITRE | 6 |  | 3 |
 | Illumio | 5 |  | 3 |
 | Idaho National Laboratory | 5 |  |  |
-| Lockheed Martin | 5 |  |  |
 | Software Engineering Institute | 4 |  | 4 |
 | Aerospace Corporation | 4 |  |  |
 | Intel | 4 |  |  |
+| Lockheed Martin | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 25 |
 | CrowdStrike | 2 |  | 10 |
+| Nightwing | 2 |  | 8 |
 | Two Six Technologies | 2 |  | 3 |
 | Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
@@ -39,7 +40,6 @@ Employers with open roles on the board today.
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
-| Nightwing | 1 |  | 8 |
 | BAE Systems | 1 |  | 5 |
 | GDIT | 1 |  | 5 |
 | SAIC |  | 1 | 5 |
@@ -47,7 +47,6 @@ Employers with open roles on the board today.
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
 | Coinbase | 1 |  | 2 |
-| PwC |  | 1 | 2 |
 | STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
@@ -71,7 +70,6 @@ Employers with open roles on the board today.
 | Abnormal AI |  |  | 3 |
 | Battelle |  |  | 2 |
 | HUMAN Security |  |  | 2 |
-| JPMorgan Chase |  |  | 2 |
 | Proofpoint |  |  | 2 |
 | Salt Security |  |  | 2 |
 | Tenable |  |  | 2 |
@@ -86,6 +84,7 @@ Employers with open roles on the board today.
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |
 | Instacart |  |  | 1 |
+| JPMorgan Chase |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Oracle |  |  | 1 |
 | Praetorian |  |  | 1 |
@@ -98,7 +97,6 @@ Employers with open roles on the board today.
 | Southern Company |  |  | 1 |
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
-| Tines |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 | Zscaler |  |  | 1 |
 
