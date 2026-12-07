@@ -1671,7 +1671,8 @@
     "clearance": false,
     "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6191766004?gh_jid=6191766004",
     "source": "Greenhouse",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "missing_since": "2026-12-07"
   },
   {
     "company": "GuidePoint Security",
@@ -2785,11 +2786,9 @@
     "type": "intern",
     "category": "Offensive Security",
     "clearance": true,
-    "url": "",
+    "url": "https://careers.jhuapl.edu/jobs/59991",
     "source": "Jibe",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-11-14"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Johns Hopkins APL",
@@ -5532,11 +5531,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799827",
     "source": "Oracle",
-    "date_added": "2026-10-20",
-    "closed": true,
-    "closed_date": "2026-11-27"
+    "date_added": "2026-10-20"
   },
   {
     "company": "Fortinet",
@@ -6958,11 +6955,9 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619768",
     "source": "Oracle",
-    "date_added": "2026-11-06",
-    "closed": true,
-    "closed_date": "2026-11-28"
+    "date_added": "2026-11-06"
   },
   {
     "company": "Microsoft",
@@ -8329,7 +8324,8 @@
     "clearance": true,
     "url": "https://microsoft.eightfold.ai/careers/job/1970393556955881",
     "source": "Eightfold",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-07"
   },
   {
     "company": "BAE Systems",
@@ -8669,8 +8665,7 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21",
-    "missing_since": "2026-12-05"
+    "date_added": "2026-11-21"
   },
   {
     "company": "ServiceNow",
@@ -8856,7 +8851,8 @@
     "clearance": false,
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2416",
     "source": "Oracle",
-    "date_added": "2026-11-26"
+    "date_added": "2026-11-26",
+    "missing_since": "2026-12-07"
   },
   {
     "company": "Lockheed Martin",
@@ -9034,7 +9030,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619688",
     "source": "Oracle",
-    "date_added": "2026-12-04"
+    "date_added": "2026-12-04",
+    "missing_since": "2026-12-07"
   },
   {
     "company": "SAIC",
@@ -9136,5 +9133,71 @@
     "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271",
     "source": "Workday",
     "date_added": "2026-12-05"
+  },
+  {
+    "company": "MongoDB",
+    "role": "Associate Solutions Architect",
+    "location": "Austin, TX; Boston, MA",
+    "type": "earlycareer",
+    "category": "Solutions Architecture",
+    "clearance": false,
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8443438",
+    "source": "Greenhouse",
+    "date_added": "2026-12-07"
+  },
+  {
+    "company": "SAIC",
+    "role": "Cybersecurity Ops Analyst",
+    "location": "Charleston, SC; New Orleans, LA; Norfolk, VA; Tampa, FL",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619792",
+    "source": "Oracle",
+    "date_added": "2026-12-07"
+  },
+  {
+    "company": "BDO",
+    "role": "Assurance Associate, Technology Risk Assurance - Summer 2027 (Boston)",
+    "location": "Boston, MA",
+    "type": "newgrad",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14934",
+    "source": "Oracle",
+    "date_added": "2026-12-07"
+  },
+  {
+    "company": "BDO",
+    "role": "Assurance Associate, Technology Risk Assurance - Summer 2027 (Los Angeles/Orange County)",
+    "location": "Los Angeles, CA; Costa Mesa, CA",
+    "type": "newgrad",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14936",
+    "source": "Oracle",
+    "date_added": "2026-12-07"
+  },
+  {
+    "company": "BDO",
+    "role": "Assurance Associate, Technology Risk Assurance - Summer 2027 (Houston)",
+    "location": "Houston, TX",
+    "type": "newgrad",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14942",
+    "source": "Oracle",
+    "date_added": "2026-12-07"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Software Engineer (Cyber/Information Systems) - Intern",
+    "location": "Huntsville, AL",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
+    "source": "Eightfold",
+    "date_added": "2026-12-07"
   }
 ]

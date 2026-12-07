@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**116** internships · **25** new grad · **156** early career open · **20** added in the last 7 days · **120** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 7, 2026
+**118** internships · **28** new grad · **160** early career open · **26** added in the last 7 days · **124** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 7, 2026
 
 <!-- /STATS -->
 
@@ -73,6 +73,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Lockheed Martin | 🆕 Software Engineer (Cyber/Information Systems) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478226301"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Software Engineer (Cyber/Information Systems) - Intern"></a> | Huntsville, AL | Dec 7 |
 | Nightwing | 🆕 Vulnerability Researcher Intern – 2027 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Vulnerability Researcher Intern – 2027"></a> | Palm Bay, FL | Dec 5 |
 | BAE Systems | 🆕 Forensic Analyst Intern<br><sub>Forensics &amp; IR</sub> | <a href="https://jobs.baesystems.com/global/en/job/133532BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Forensic Analyst Intern"></a> | San Diego, CA | Dec 4 |
 | Microsoft | 🆕 Research Intern - Cryptography<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557114581"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Cryptography"></a> | Redmond, WA | Dec 4 |
@@ -168,6 +169,7 @@ Cybersecurity internships and co-ops for current students.
 | Johns Hopkins APL | 2027 Internship - Cyber Security - Cyber Dominance 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59772"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Cyber Security - Cyber Dominance"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Internship – Wireless Communications Engineer – Wireless Cyber Capabilities 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59865"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship – Wireless Communications Engineer – Wireless Cyber Capabilities"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Internship - Military Systems Cybersecurity Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59759"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Military Systems Cybersecurity Engineer"></a> | Laurel, MD | Sep 29 |
+| ↳ | 2027 Internship - Engineering/Science - Signals Exploitation Systems 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://careers.jhuapl.edu/jobs/59991"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Engineering/Science - Signals Exploitation Systems"></a> | Laurel, MD | Sep 29 |
 | Booz Allen Hamilton | University, 2027 Summer Games Cyber Security Intern - Colorado Springs, CO 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University, 2027 Summer Games Cyber Security Intern - Colorado Springs, CO"></a> | Colorado Springs, CO | Sep 28 |
 | ↳ | University - 2027 Summer Games Cyber Security Intern - Honolulu, HI 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University - 2027 Summer Games Cyber Security Intern - Honolulu, HI"></a> | Honolulu, HI | Sep 28 |
 | ↳ | University – Summer 27, Enterprise Cybersecurity Vulnerability Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University – Summer 27, Enterprise Cybersecurity Vulnerability Intern"></a> | McLean, VA | Sep 28 |
@@ -194,7 +196,7 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 177 closed in the last 60 days</summary>
+<details><summary>🔒 176 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -261,7 +263,6 @@ Cybersecurity internships and co-ops for current students.
 | RTX | Internship – Raytheon Systems Security Engineer -Onsite | Nov 15 |
 | 1Password | Security Intern, Threat Operations - Winter 2027 | Nov 14 |
 | American Express | Campus Undergraduate Summer Internship Program - 2027 Cybersecurity AI Engineer, Enterprise Technology Services- Phoenix, AZ | Nov 14 |
-| Johns Hopkins APL | 2027 Internship - Engineering/Science - Signals Exploitation Systems | Nov 14 |
 | BDO | Assurance Intern, Technology Risk Assurance - Summer 2027 (Dallas) | Nov 13 |
 | Booz Allen Hamilton | University – Summer 27, Cybersecurity Analyst Intern | Nov 13 |
 | Immuta | Product Engineering Intern - Summer 2027 | Nov 13 |
@@ -390,6 +391,9 @@ Full-time roles and rotational programs for students in their final year or just
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| BDO | 🆕 Assurance Associate, Technology Risk Assurance - Summer 2027 (Boston)<br><sub>GRC &amp; Risk</sub> | <a href="https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14934"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BDO Assurance Associate, Technology Risk Assurance - Summer 2027 (Boston)"></a> | Boston, MA | Dec 7 |
+| ↳ | 🆕 Assurance Associate, Technology Risk Assurance - Summer 2027 (Los Angeles/Orange County)<br><sub>GRC &amp; Risk</sub> | <a href="https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14936"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BDO Assurance Associate, Technology Risk Assurance - Summer 2027 (Los Angeles/Orange County)"></a> | <details><summary>**2 locations**</summary>Los Angeles, CA<br>Costa Mesa, CA</details> | Dec 7 |
+| ↳ | 🆕 Assurance Associate, Technology Risk Assurance - Summer 2027 (Houston)<br><sub>GRC &amp; Risk</sub> | <a href="https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14942"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BDO Assurance Associate, Technology Risk Assurance - Summer 2027 (Houston)"></a> | Houston, TX | Dec 7 |
 | SAIC | 🆕 Cybersecurity Assessor 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619663"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Cybersecurity Assessor"></a> | Oklahoma City, OK | Dec 3 |
 | Johns Hopkins APL | 2027 PhD Graduate – Engineer or Scientist - Critical Infrastructure Protection 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/60567"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 PhD Graduate – Engineer or Scientist - Critical Infrastructure Protection"></a> | Laurel, MD | Nov 16 |
 | Anduril | 2027 New Grad Information Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Anduril 2027 New Grad Information Security Engineer"></a> | Costa Mesa, CA | Nov 11 |
@@ -485,6 +489,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| MongoDB | 🆕 Associate Solutions Architect<br><sub>Solutions Architecture</sub> | <a href="https://www.mongodb.com/careers/job/?gh_jid=8443438"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MongoDB Associate Solutions Architect"></a> | <details><summary>**2 locations**</summary>Austin, TX<br>Boston, MA</details> | Dec 7 |
+| SAIC | 🆕 Cybersecurity Ops Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Cybersecurity Ops Analyst"></a> | <details><summary>**4 locations**</summary>Charleston, SC<br>New Orleans, LA<br>Norfolk, VA<br>Tampa, FL</details> | Dec 7 |
 | Amazon | 🆕 Security Engineer II - AMZ10108368<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10620419/security-engineer-ii-amz10108368"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10108368"></a> | Seattle, WA | Dec 4 |
 | ↳ | 🆕 AWS Application Security Engineer, AppSec - SW<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon AWS Application Security Engineer, AppSec - SW"></a> | Arlington, VA | Dec 4 |
 | Anduril | 🆕 Information Systems Security Officer, Secure Communications 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5314258007?gh_jid=5314258007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Anduril Information Systems Security Officer, Secure Communications"></a> | Reston, VA | Dec 4 |
@@ -568,6 +574,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Abnormal AI | Software Engineer II, Attack Detection<br><sub>SOC &amp; Detection</sub> | <a href="https://abnormal.ai/careers/jobs/8197230003?gh_jid=8197230003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Abnormal AI Software Engineer II, Attack Detection"></a> | Remote (US) | Nov 7 |
 | Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM)<br><sub>SOC &amp; Detection</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer – Cloud Platform (FortiSIEM)"></a> | Santa Clara, CA | Nov 7 |
 | Scale AI | AI Safety Residency - SLPreP<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/scaleai/jobs/4744402005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Scale AI AI Safety Residency - SLPreP"></a> | United States | Nov 7 |
+| SAIC | Junior Azure Cloud Administrator 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619768"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Junior Azure Cloud Administrator"></a> | Rockville, MD | Nov 6 |
 | Amazon | Software Dev Engineer I, Security Platform<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Software Dev Engineer I, Security Platform"></a> | San Francisco, CA | Nov 5 |
 | Proofpoint | Associate Triage Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Colorado/Associate-Triage-Analyst_R14848-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Proofpoint Associate Triage Analyst"></a> | CO (US) | Nov 5 |
 | Cisco | Associate Solutions Engineer (Full Time) – United States<br><sub>Solutions Architecture</sub> | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Associate-Solutions-Engineer---United-States_2017853"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Cisco Associate Solutions Engineer (Full Time) – United States"></a> | RTP, NC | Nov 2 |
@@ -582,6 +589,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Fortinet | Jr. Software QA Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24747"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Jr. Software QA Engineer"></a> | Union City, CA | Oct 23 |
 | Amazon | Security Engineer I, Secure Third Party Tools (S3T)<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10585308/security-engineer-i-secure-third-party-tools-s3t"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Secure Third Party Tools (S3T)"></a> | Arlington, VA | Oct 22 |
 | Fortinet | Early Careers: Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Development Engineer"></a> | Sunnyvale, CA | Oct 20 |
+| JPMorgan Chase | Security Engineer II -Python Developer<br><sub>Security Engineering</sub> | <a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799827"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: JPMorgan Chase Security Engineer II -Python Developer"></a> | Jersey City, NJ | Oct 20 |
 | CrowdStrike | Software Engineer II - Engine Team, LogScale (Hybrid) 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Software-Engineer-II---Engine-Team--LogScale--Hybrid-_R30387"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Software Engineer II - Engine Team, LogScale (Hybrid)"></a> | Austin, TX | Oct 19 |
 | Abnormal AI | Software Engineer 1 - Cloud Infrastructure<br><sub>Engineering @ Security Co</sub> | <a href="https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Abnormal AI Software Engineer 1 - Cloud Infrastructure"></a> | Remote (US) | Oct 17 |
 | CrowdStrike | Analyst I, Falcon Complete (Hybrid, San Antonio)<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Hybrid, San Antonio)"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>San Antonio, TX</details> | Oct 16 |
@@ -646,7 +654,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 225 closed in the last 60 days</summary>
+<details><summary>🔒 223 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -712,10 +720,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | JPMorgan Chase | Security Engineer II | Nov 28 |
 | Lockheed Martin | Dev Sec Engineering Asc - Early Career | Nov 28 |
 | Microsoft | Cyber Security Analyst | Nov 28 |
-| SAIC | Junior Azure Cloud Administrator | Nov 28 |
-| ↳ | Junior Cybersecurity Specialist | Nov 28 |
+| SAIC | Junior Cybersecurity Specialist | Nov 28 |
 | American Express | Agentic AI Cybersecurity Engineer - Identity Access Lifecycle Management | Nov 27 |
-| JPMorgan Chase | Security Engineer II -Python Developer | Nov 27 |
 | Corelight | Associate Escalation Engineer | Nov 26 |
 | JPMorgan Chase | Global Cybersecurity Education and Awareness Associate | Nov 26 |
 | Amazon | Salesforce Security Engineer, Salesforce Success Central | Nov 25 |
