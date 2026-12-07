@@ -2054,9 +2054,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": true,
-    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "Vanguard",
@@ -2170,10 +2172,11 @@
     "type": "earlycareer",
     "category": "AI Security & Safety",
     "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557001498",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-04"
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "Microsoft",
@@ -7906,10 +7909,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://jobs.lever.co/coalfire/20c11af4-9b77-4865-97c9-641de598a4b7",
+    "url": "",
     "source": "Lever",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-04"
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "Avertium",
@@ -8616,10 +8620,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4703073006",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-20",
-    "missing_since": "2026-12-04"
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "Lawrence Livermore National Laboratory",
@@ -8959,10 +8964,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619634",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-03",
-    "missing_since": "2026-12-04"
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "SAIC",
@@ -9037,10 +9043,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619709",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-04",
-    "missing_since": "2026-12-04"
+    "closed": true,
+    "closed_date": "2026-12-07"
   },
   {
     "company": "Microsoft",

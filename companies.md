@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (87)
+## Hiring students now (85)
 
 Employers with open roles on the board today.
 
@@ -14,7 +14,7 @@ Employers with open roles on the board today.
 | ServiceNow | 10 |  |  |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
-| Microsoft | 6 |  | 6 |
+| Microsoft | 6 |  | 5 |
 | MITRE | 6 |  | 3 |
 | Illumio | 5 |  | 3 |
 | Idaho National Laboratory | 5 |  |  |
@@ -42,14 +42,14 @@ Employers with open roles on the board today.
 | Walmart | 2 |  |  |
 | BAE Systems | 1 |  | 5 |
 | GDIT | 1 |  | 5 |
-| SAIC |  | 1 | 5 |
+| SAIC |  | 1 | 3 |
 | Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
 | Coinbase | 1 |  | 2 |
-| STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
+| STR | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
 | Figma | 1 |  |  |
@@ -72,12 +72,10 @@ Employers with open roles on the board today.
 | HUMAN Security |  |  | 2 |
 | Proofpoint |  |  | 2 |
 | Tenable |  |  | 2 |
-| AeroVironment |  |  | 1 |
 | Affirm |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
 | Chubb |  |  | 1 |
-| Coalfire |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |
