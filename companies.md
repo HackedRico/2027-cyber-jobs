@@ -4,17 +4,17 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (84)
+## Hiring students now (87)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 5 | 13 | 4 |
+| Johns Hopkins APL | 6 | 13 | 4 |
 | ServiceNow | 10 |  |  |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
-| Microsoft | 6 |  | 5 |
+| Microsoft | 6 |  | 6 |
 | MITRE | 6 |  | 3 |
 | Illumio | 5 |  | 3 |
 | BDO | 2 | 3 |  |
@@ -63,19 +63,22 @@ Employers with open roles on the board today.
 | Sonatype | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| GuidePoint Security |  |  | 6 |
+| GuidePoint Security |  |  | 7 |
 | Accenture Federal Services |  |  | 5 |
 | KBR |  |  | 5 |
 | Abnormal AI |  |  | 3 |
+| Tenable |  |  | 3 |
 | Battelle |  |  | 2 |
+| Everfox |  |  | 2 |
 | HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
 | Proofpoint |  |  | 2 |
-| Tenable |  |  | 2 |
 | Affirm |  |  | 1 |
+| Aikido Security |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
 | Chubb |  |  | 1 |
+| Coalition |  |  | 1 |
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |

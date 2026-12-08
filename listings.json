@@ -1090,11 +1090,9 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "",
+    "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763",
     "source": "Workday",
-    "date_added": "2026-09-11",
-    "closed": true,
-    "closed_date": "2026-10-31"
+    "date_added": "2026-09-11"
   },
   {
     "company": "Amazon",
@@ -7767,7 +7765,8 @@
     "clearance": false,
     "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6238473004?gh_jid=6238473004",
     "source": "Greenhouse",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-08"
   },
   {
     "company": "GuidePoint Security",
@@ -8615,7 +8614,8 @@
     "clearance": true,
     "url": "https://jobs.smartrecruiters.com/LLNL/3743990016985966",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-20"
+    "date_added": "2026-11-20",
+    "missing_since": "2026-12-08"
   },
   {
     "company": "Lawrence Livermore National Laboratory",
@@ -9161,7 +9161,8 @@
     "clearance": false,
     "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14936",
     "source": "Oracle",
-    "date_added": "2026-12-07"
+    "date_added": "2026-12-07",
+    "missing_since": "2026-12-08"
   },
   {
     "company": "BDO",
@@ -9184,5 +9185,82 @@
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
     "source": "Eightfold",
     "date_added": "2026-12-07"
+  },
+  {
+    "company": "GuidePoint Security",
+    "role": "Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Tenable",
+    "role": "Associate Pre-Sales Engineer - Cybersecurity",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5504997008",
+    "source": "Greenhouse",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Coalition",
+    "role": "Associate Incident Response Analyst",
+    "location": "Denver, CO",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://www.coalitioninc.com/job-posting?gh_jid=4760677005",
+    "source": "Greenhouse",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Aikido Security",
+    "role": "Incident Responder (DFIR)",
+    "location": "Chicago, IL",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://aikidosecurity.recruitee.com/o/incident-responder-dfir",
+    "source": "Recruitee",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Everfox",
+    "role": "Workday HRIS Analyst II",
+    "location": "Herndon, VA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": true,
+    "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/HRIS-Analyst-II_JR501020-1",
+    "source": "Workday",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Threat Intelligence Analyst",
+    "location": "US",
+    "type": "earlycareer",
+    "category": "Threat Intelligence",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557079276",
+    "source": "Eightfold",
+    "date_added": "2026-12-08"
+  },
+  {
+    "company": "Johns Hopkins APL",
+    "role": "2027 Internship - Security Analyst",
+    "location": "Laurel, MD",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://careers.jhuapl.edu/jobs/61407",
+    "source": "Jibe",
+    "date_added": "2026-12-08"
   }
 ]

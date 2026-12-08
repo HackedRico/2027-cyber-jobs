@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**113** internships · **27** new grad · **159** early career open · **26** added in the last 7 days · **119** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 8, 2026
+**114** internships · **27** new grad · **166** early career open · **33** added in the last 7 days · **122** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 8, 2026
 
 <!-- /STATS -->
 
@@ -73,6 +73,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Johns Hopkins APL | 🆕 2027 Internship - Security Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/61407"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Security Analyst"></a> | Laurel, MD | Dec 8 |
 | Lockheed Martin | 🆕 Software Engineer (Cyber/Information Systems) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478226301"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Software Engineer (Cyber/Information Systems) - Intern"></a> | Huntsville, AL | Dec 7 |
 | Nightwing | 🆕 Vulnerability Researcher Intern – 2027 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Vulnerability Researcher Intern – 2027"></a> | Palm Bay, FL | Dec 5 |
 | BAE Systems | 🆕 Forensic Analyst Intern<br><sub>Forensics &amp; IR</sub> | <a href="https://jobs.baesystems.com/global/en/job/133532BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Forensic Analyst Intern"></a> | San Diego, CA | Dec 4 |
@@ -487,6 +488,12 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Aikido Security | 🆕 Incident Responder (DFIR)<br><sub>SOC &amp; Detection</sub> | <a href="https://aikidosecurity.recruitee.com/o/incident-responder-dfir"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aikido Security Incident Responder (DFIR)"></a> | Chicago, IL | Dec 8 |
+| Coalition | 🆕 Associate Incident Response Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://www.coalitioninc.com/job-posting?gh_jid=4760677005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coalition Associate Incident Response Analyst"></a> | Denver, CO | Dec 8 |
+| Everfox | 🆕 Workday HRIS Analyst II 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/HRIS-Analyst-II_JR501020-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Everfox Workday HRIS Analyst II"></a> | Herndon, VA | Dec 8 |
+| GuidePoint Security | 🆕 Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)"></a> | Remote (US) | Dec 8 |
+| Microsoft | 🆕 Threat Intelligence Analyst<br><sub>Threat Intelligence</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557079276"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Threat Intelligence Analyst"></a> | US | Dec 8 |
+| Tenable | 🆕 Associate Pre-Sales Engineer - Cybersecurity<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/tenableinc/jobs/5504997008"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tenable Associate Pre-Sales Engineer - Cybersecurity"></a> | Remote (US) | Dec 8 |
 | MongoDB | 🆕 Associate Solutions Architect<br><sub>Solutions Architecture</sub> | <a href="https://www.mongodb.com/careers/job/?gh_jid=8443438"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MongoDB Associate Solutions Architect"></a> | <details><summary>**2 locations**</summary>Austin, TX<br>Boston, MA</details> | Dec 7 |
 | SAIC | 🆕 Cybersecurity Ops Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Cybersecurity Ops Analyst"></a> | <details><summary>**4 locations**</summary>Charleston, SC<br>New Orleans, LA<br>Norfolk, VA<br>Tampa, FL</details> | Dec 7 |
 | Amazon | 🆕 Security Engineer II - AMZ10108368<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10620419/security-engineer-ii-amz10108368"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10108368"></a> | Seattle, WA | Dec 4 |
@@ -624,6 +631,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Appian | AI Security Engineer<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/appian/jobs/8201099"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Appian AI Security Engineer"></a> | McLean, VA | Sep 18 |
 | SAIC | DevSecOps Engineer Associate 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2616945"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC DevSecOps Engineer Associate"></a> | Newport, RI | Sep 17 |
 | CrowdStrike | Analyst I, Falcon Complete (Remote, PST/MST)<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Remote, PST/MST)"></a> | Remote (US) | Sep 16 |
+| Everfox | Software Engineer I 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Everfox Software Engineer I"></a> | Richardson, TX | Sep 11 |
 | SailPoint | Associate Security Software Engineer<br><sub>Security Engineering</sub> | <a href="https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/Remote-Texas-USA/Associate-Security-Software-Engineer_R013786"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SailPoint Associate Security Software Engineer"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>United States</details> | Sep 9 |
 | Amazon | Security Engineer II - AMZ9802161<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10487669/security-engineer-ii-amz9802161"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ9802161"></a> | Austin, TX | Sep 5 |
 | Nightwing | Vulnerability Researcher/ CNO Developer II (Onsite) 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/San-Antonio-TX/Vulnerability-Researcher-II_JR100412"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Vulnerability Researcher/ CNO Developer II (Onsite)"></a> | San Antonio, TX | Sep 5 |
@@ -651,7 +659,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 224 closed in the last 60 days</summary>
+<details><summary>🔒 223 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -820,7 +828,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | BDO | Assurance Experienced Associate, Technology Risk Assurance | Oct 31 |
 | BeyondTrust | Associate Data Engineer | Oct 31 |
 | Dragos | Junior OT/ICS Lab Engineer | Oct 31 |
-| Everfox | Software Engineer I | Oct 31 |
 | ID.me | SOC Analyst | Oct 31 |
 | Northrop Grumman | Cyber Systems Engineer - Level 2 | Oct 31 |
 | ExtraHop | Support Engineer I - Dallas, TX | Oct 30 |
