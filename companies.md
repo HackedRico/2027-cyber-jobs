@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (86)
+## Hiring students now (84)
 
 Employers with open roles on the board today.
 
@@ -20,14 +20,12 @@ Employers with open roles on the board today.
 | BDO | 2 | 3 |  |
 | Idaho National Laboratory | 5 |  |  |
 | Software Engineering Institute | 4 |  | 4 |
-| Aerospace Corporation | 4 |  |  |
 | Intel | 4 |  |  |
 | Lockheed Martin | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 25 |
 | CrowdStrike | 2 |  | 10 |
-| Nightwing | 2 |  | 8 |
 | Two Six Technologies | 2 |  | 3 |
 | Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
@@ -35,11 +33,11 @@ Employers with open roles on the board today.
 | Honeywell | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
 | Qualcomm | 2 |  |  |
-| Salesforce | 1 | 1 |  |
 | State Street | 2 |  |  |
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
+| Nightwing | 1 |  | 8 |
 | BAE Systems | 1 |  | 5 |
 | GDIT | 1 |  | 5 |
 | SAIC |  | 1 | 5 |
@@ -59,6 +57,7 @@ Employers with open roles on the board today.
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
+| Salesforce | 1 |  |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
 | Sonatype | 1 |  |  |
@@ -91,7 +90,6 @@ Employers with open roles on the board today.
 | Sierra Nevada Corporation |  |  | 1 |
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
-| Southern Company |  |  | 1 |
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
 | Trail of Bits |  |  | 1 |

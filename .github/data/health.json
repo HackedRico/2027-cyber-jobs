@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "boards": 402,
-  "ok": 281,
+  "ok": 280,
   "empty": 10,
   "failed": [
     "AT&T (workday/att)",
@@ -23,6 +23,7 @@
     "Boeing (workday/boeing/INTERN)",
     "Booz Allen Hamilton (workday/bah)",
     "Broadcom (workday/broadcom)",
+    "CACI (workday/caci)",
     "CDW (workday/cdw)",
     "CVS Health (workday/cvshealth)",
     "Cardinal Health (workday/cardinalhealth)",
@@ -40,7 +41,6 @@
     "Everfox (workday/evergreenix)",
     "F5 (workday/ffive)",
     "Fannie Mae (workday/fanniemae)",
-    "Federal Reserve System (workday/rb)",
     "Fidelity Investments (workday/fmr)",
     "Fifth Third (workday/fifththird)",
     "Flexera (workday/flexerasoftware)",
@@ -60,6 +60,7 @@
     "KeyBank (workday/keybank)",
     "Kyndryl (workday/kyndryl)",
     "Kyndryl (workday/kyndryl/KyndrylProfessionalCareers)",
+    "Leidos (workday/leidos)",
     "Mastercard (workday/mastercard)",
     "McKesson (workday/mckesson)",
     "Medtronic (workday/medtronic)",
@@ -74,6 +75,7 @@
     "Northrop Grumman (workday/ngc)",
     "Optiv (workday/optiv)",
     "PNC (workday/pnc)",
+    "Palo Alto Networks (workday/paloaltonetworks)",
     "Parsons (workday/parsons)",
     "PayPal (workday/paypal)",
     "Pfizer (workday/pfizer)",
@@ -92,7 +94,6 @@
     "SailPoint (workday/sailpoint)",
     "Secureframe (lever/secureframe)",
     "Sierra Nevada Corporation (workday/snc)",
-    "Software Engineering Institute (workday/cmu)",
     "State Street (workday/statestreet)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -116,12 +117,7 @@
     "Zoom (workday/zoom)",
     "xAI (greenhouse/xai)"
   ],
-  "regressed": [
-    {
-      "board": "Cribl (greenhouse/cribl)",
-      "had": 73
-    }
-  ],
+  "regressed": [],
   "silent": 10,
   "refused": {
     "hosts": [
@@ -252,6 +248,7 @@
       "Boeing (workday/boeing/INTERN)",
       "Booz Allen Hamilton (workday/bah)",
       "Broadcom (workday/broadcom)",
+      "CACI (workday/caci)",
       "CDW (workday/cdw)",
       "CVS Health (workday/cvshealth)",
       "Cardinal Health (workday/cardinalhealth)",
@@ -268,7 +265,6 @@
       "Everfox (workday/evergreenix)",
       "F5 (workday/ffive)",
       "Fannie Mae (workday/fanniemae)",
-      "Federal Reserve System (workday/rb)",
       "Fidelity Investments (workday/fmr)",
       "Fifth Third (workday/fifththird)",
       "Flexera (workday/flexerasoftware)",
@@ -288,6 +284,7 @@
       "KeyBank (workday/keybank)",
       "Kyndryl (workday/kyndryl)",
       "Kyndryl (workday/kyndryl/KyndrylProfessionalCareers)",
+      "Leidos (workday/leidos)",
       "Mastercard (workday/mastercard)",
       "McKesson (workday/mckesson)",
       "Medtronic (workday/medtronic)",
@@ -302,6 +299,7 @@
       "Northrop Grumman (workday/ngc)",
       "Optiv (workday/optiv)",
       "PNC (workday/pnc)",
+      "Palo Alto Networks (workday/paloaltonetworks)",
       "Parsons (workday/parsons)",
       "PayPal (workday/paypal)",
       "Pfizer (workday/pfizer)",
@@ -319,7 +317,6 @@
       "ReliaQuest (workday/reliaquest)",
       "SailPoint (workday/sailpoint)",
       "Sierra Nevada Corporation (workday/snc)",
-      "Software Engineering Institute (workday/cmu)",
       "State Street (workday/statestreet)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",

@@ -1470,10 +1470,11 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Springfield-VA/Multidisciplinary-Engineer-Intern_JR102090",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-22",
-    "missing_since": "2026-12-05"
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Northrop Grumman",
@@ -3822,32 +3823,6 @@
   },
   {
     "company": "BDO",
-    "role": "Advisory Intern, Cyber, Compliance & Assessment - Summer 2027 (Multiple Locations)",
-    "location": "McLean, VA; Chicago, IL; Cincinnati, OH; Houston, TX; Jacksonville, FL; Minneapolis, MN; Nashville, TN; New York, NY; Pittsburgh, PA",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-08"
-  },
-  {
-    "company": "BDO",
-    "role": "Advisory Associate, Cyber, Compliance & Assessment - Summer 2027 (Multiple Locations)",
-    "location": "McLean, VA; Chicago, IL; Cincinnati, OH; Houston, TX; Jacksonville, FL; Minneapolis, MN; Nashville, TN; New York, NY; Pittsburgh, PA",
-    "type": "newgrad",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-08"
-  },
-  {
-    "company": "BDO",
     "role": "Assurance Intern, Technology Risk Assurance - Summer 2027 (San Diego)",
     "location": "San Diego, CA",
     "type": "intern",
@@ -5625,9 +5600,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-21"
+    "date_added": "2026-10-21",
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Aerospace Corporation",
@@ -5636,9 +5613,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Undergrad--Intern_R016954",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-21"
+    "date_added": "2026-10-21",
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "T-Mobile",
@@ -6032,9 +6011,11 @@
     "type": "intern",
     "category": "SOC & Detection",
     "clearance": true,
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-24"
+    "date_added": "2026-10-24",
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Citi",
@@ -7093,10 +7074,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/Associate-Security-Consultant--PSSA--Early-Talent_JR367671",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-07",
-    "missing_since": "2026-12-05"
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Fortinet",
@@ -7248,9 +7230,11 @@
     "type": "intern",
     "category": "SOC & Detection",
     "clearance": true,
-    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-11-10"
+    "date_added": "2026-11-10",
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Honeywell",
@@ -8651,10 +8635,11 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": false,
-    "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/22891",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-20",
-    "missing_since": "2026-12-05"
+    "closed": true,
+    "closed_date": "2026-12-08"
   },
   {
     "company": "Zscaler",
