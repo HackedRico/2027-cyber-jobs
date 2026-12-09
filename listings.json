@@ -7337,9 +7337,11 @@
     "type": "intern",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161210069",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "ServiceNow",
@@ -7348,9 +7350,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209810",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "ServiceNow",
@@ -7359,9 +7363,11 @@
     "type": "intern",
     "category": "Cloud & Infra Security",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209600",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "ServiceNow",
@@ -7370,9 +7376,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161204235",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "Grant Thornton",
@@ -7483,9 +7491,11 @@
     "type": "intern",
     "category": "AppSec & ProdSec",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161385779",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-13"
+    "date_added": "2026-11-13",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "Trace3",
@@ -7505,9 +7515,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161550869",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-13"
+    "date_added": "2026-11-13",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "ServiceNow",
@@ -7529,9 +7541,11 @@
     "type": "intern",
     "category": "AI Security & Safety",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161548289",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-13"
+    "date_added": "2026-11-13",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "CrowdStrike",
@@ -7610,9 +7624,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161592679",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-14"
+    "date_added": "2026-11-14",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "PwC",
@@ -8361,9 +8377,11 @@
     "type": "intern",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161936020",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-17"
+    "date_added": "2026-11-17",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "Fortinet",
@@ -8646,9 +8664,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365",
+    "url": "",
     "source": "SmartRecruiters",
-    "date_added": "2026-11-21"
+    "date_added": "2026-11-21",
+    "closed": true,
+    "closed_date": "2026-12-09"
   },
   {
     "company": "JPMorgan Chase",
@@ -9292,6 +9312,17 @@
     "clearance": true,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478009368",
     "source": "Eightfold",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Sonatype",
+    "role": "Associate Sales Engineer",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://jobs.lever.co/sonatype/00951e07-ea57-44c0-93f3-76956c469ad3",
+    "source": "Lever",
     "date_added": "2026-12-09"
   }
 ]

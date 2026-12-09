@@ -4,14 +4,13 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (87)
+## Hiring students now (86)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
 | Johns Hopkins APL | 6 | 13 | 4 |
-| ServiceNow | 10 |  |  |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
 | Microsoft | 6 |  | 6 |
@@ -48,6 +47,7 @@ Employers with open roles on the board today.
 | HPE | 1 |  | 1 |
 | Oracle | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
+| Sonatype | 1 |  | 1 |
 | STR | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
@@ -61,7 +61,6 @@ Employers with open roles on the board today.
 | Salesforce | 1 |  |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
-| Sonatype | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
 | GuidePoint Security |  |  | 7 |

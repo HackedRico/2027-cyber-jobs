@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**119** internships · **27** new grad · **166** early career open · **34** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 9, 2026
+**109** internships · **27** new grad · **167** early career open · **35** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 9, 2026
 
 <!-- /STATS -->
 
@@ -95,28 +95,18 @@ Cybersecurity internships and co-ops for current students.
 | Lockheed Martin | FPGA Engineer (Security Focus) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478169364"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin FPGA Engineer (Security Focus) - Intern"></a> | Owego, NY | Nov 26 |
 | Illumio | Engineering Intern, Architecture Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Architecture Platform"></a> | Sunnyvale, California - HQ | Nov 24 |
 | ↳ | Engineering Intern, Security Platforms<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Security Platforms"></a> | Sunnyvale, California - HQ | Nov 24 |
-| ServiceNow | Security Software Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000162827365"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Security Software Engineer Intern"></a> | Kirkland, WA | Nov 21 |
 | Lawrence Livermore National Laboratory | Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/LLNL/3743990016985966"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lawrence Livermore National Laboratory Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027"></a> | Livermore, CA | Nov 20 |
 | ↳ | Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/LLNL/3743990016985836"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lawrence Livermore National Laboratory Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027"></a> | Livermore, CA | Nov 20 |
 | Microsoft | Research Intern - AI Safety, Alignment, and Post-Training<br><sub>AI Security &amp; Safety</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557076142"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - AI Safety, Alignment, and Post-Training"></a> | <details><summary>**2 locations**</summary>Redmond, WA<br>Mountain View, CA</details> | Nov 19 |
 | Microsoft | Research Intern - Firmware Security<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557075140"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Firmware Security"></a> | Redmond, WA | Nov 18 |
 | Illumio | Security and Compliance Analyst Intern<br><sub>GRC &amp; Risk</sub> | <a href="https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Security and Compliance Analyst Intern"></a> | Sunnyvale, California - HQ | Nov 17 |
 | Microsoft | Security Research: PhD Internship Opportunities<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557074642"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Research: PhD Internship Opportunities"></a> | Redmond, WA | Nov 17 |
-| ServiceNow | Forward Deployed Solution Engineer Intern (Masters Summer 2027)<br><sub>Solutions Architecture</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161936020"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Forward Deployed Solution Engineer Intern (Masters Summer 2027)"></a> | Santa Clara, CA | Nov 17 |
 | MITRE | Critical Infrastructure Protection Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117877"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Critical Infrastructure Protection Intern"></a> | <details><summary>**2 locations**</summary>McLean, VA<br>Bedford, MA</details> | Nov 16 |
 | CrowdStrike | Insider Risk Engineering Intern - Summer 2027<br><sub>GRC &amp; Risk</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Insider Risk Engineering Intern - Summer 2027"></a> | <details><summary>**3 locations**</summary>Arlington, VA<br>Redmond, WA<br>Sunnyvale, CA</details> | Nov 14 |
-| ServiceNow | Security Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161592679"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Security Engineer Intern"></a> | Kirkland, WA | Nov 14 |
-| ServiceNow | Product Security Intern<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161385779"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Product Security Intern"></a> | San Diego, CA | Nov 13 |
-| ↳ | Information Security Analyst Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161550869"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Information Security Analyst Intern"></a> | San Diego, CA | Nov 13 |
-| ↳ | AI Security Engineer Intern<br><sub>AI Security &amp; Safety</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161548289"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow AI Security Engineer Intern"></a> | San Diego, CA | Nov 13 |
 | Software Engineering Institute | Cyber AI Engineering Intern (Spring 2027)<br><sub>Security Engineering</sub> | <a href="https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-AI-Engineering-Intern--Spring-2027-_2025346-2"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Software Engineering Institute Cyber AI Engineering Intern (Spring 2027)"></a> | Pittsburgh, PA | Nov 13 |
 | ↳ | Cybersecurity Engineer Intern (Spring 2027) 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cybersecurity-Engineer-Intern--Spring-2027-_2025347-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Software Engineering Institute Cybersecurity Engineer Intern (Spring 2027)"></a> | Pittsburgh, PA | Nov 13 |
 | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)<br><sub>SOC &amp; Detection</sub> | <a href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: State Street Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)"></a> | Quincy, MA | Nov 13 |
 | Trace3 | Security Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/trace3/jobs/8274792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trace3 Security Intern"></a> | Irvine, CA | Nov 13 |
-| ServiceNow | Assoc Detection Engineering Intern<br><sub>SOC &amp; Detection</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161210069"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Detection Engineering Intern"></a> | Kirkland, WA | Nov 12 |
-| ↳ | Assoc Security Engineering &amp; Automation Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161209810"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Security Engineering &amp; Automation Intern"></a> | Santa Clara, CA | Nov 12 |
-| ↳ | Assoc AI Engineering (Cloud Security Automation) Intern<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161209600"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc AI Engineering (Cloud Security Automation) Intern"></a> | Santa Clara, CA | Nov 12 |
-| ↳ | Assoc Information Security Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/ServiceNow/744000161204235"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ServiceNow Assoc Information Security Engineer Intern"></a> | San Diego, CA | Nov 12 |
 | Illumio | Engineering Intern, SRE<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, SRE"></a> | Sunnyvale, California - HQ | Nov 10 |
 | CACI | Cyber Security Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://caci.wd1.myworkdayjobs.com/External/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CACI Cyber Security Intern - Summer 2027"></a> | Sterling, VA | Nov 9 |
 | Lockheed Martin | DevSecOps Engineering Intern - Summer 2027 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477564738"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin DevSecOps Engineering Intern - Summer 2027"></a> | King of Prussia, PA | Nov 9 |
@@ -197,10 +187,20 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 179 closed in the last 60 days</summary>
+<details><summary>🔒 189 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| ServiceNow | Assoc Detection Engineering Intern | Dec 9 |
+| ↳ | Assoc Security Engineering &amp; Automation Intern | Dec 9 |
+| ↳ | Assoc AI Engineering (Cloud Security Automation) Intern | Dec 9 |
+| ↳ | Assoc Information Security Engineer Intern | Dec 9 |
+| ↳ | Product Security Intern | Dec 9 |
+| ↳ | Information Security Analyst Intern | Dec 9 |
+| ↳ | AI Security Engineer Intern | Dec 9 |
+| ↳ | Security Engineer Intern | Dec 9 |
+| ↳ | Forward Deployed Solution Engineer Intern (Masters Summer 2027) | Dec 9 |
+| ↳ | Security Software Engineer Intern | Dec 9 |
 | Aerospace Corporation | 2027 Hardware Security Engineering Grad Intern | Dec 8 |
 | ↳ | 2027 Hardware Security Engineering Undergrad Intern | Dec 8 |
 | ↳ | 2027 Defensive Cyber Operations Undergrad Intern | Dec 8 |
@@ -492,6 +492,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Sonatype | 🆕 Associate Sales Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.lever.co/sonatype/00951e07-ea57-44c0-93f3-76956c469ad3"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Sonatype Associate Sales Engineer"></a> | Remote (US) | Dec 9 |
 | Aikido Security | 🆕 Incident Responder (DFIR)<br><sub>SOC &amp; Detection</sub> | <a href="https://aikidosecurity.recruitee.com/o/incident-responder-dfir"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aikido Security Incident Responder (DFIR)"></a> | Chicago, IL | Dec 8 |
 | Coalition | 🆕 Associate Incident Response Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://www.coalitioninc.com/job-posting?gh_jid=4760677005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coalition Associate Incident Response Analyst"></a> | Denver, CO | Dec 8 |
 | Everfox | 🆕 Workday HRIS Analyst II 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/HRIS-Analyst-II_JR501020-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Everfox Workday HRIS Analyst II"></a> | Herndon, VA | Dec 8 |
