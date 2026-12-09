@@ -16,12 +16,13 @@ Employers with open roles on the board today.
 | Lawrence Livermore National Laboratory | 8 |  |  |
 | Microsoft | 6 |  | 6 |
 | MITRE | 6 |  | 3 |
+| Lockheed Martin | 6 |  |  |
 | Illumio | 5 |  | 3 |
 | BDO | 2 | 3 |  |
 | Idaho National Laboratory | 5 |  |  |
 | Software Engineering Institute | 4 |  | 4 |
+| Honeywell | 4 |  |  |
 | Intel | 4 |  |  |
-| Lockheed Martin | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 25 |
@@ -30,7 +31,6 @@ Employers with open roles on the board today.
 | Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
 | CACI | 2 |  |  |
-| Honeywell | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | State Street | 2 |  |  |
@@ -46,6 +46,7 @@ Employers with open roles on the board today.
 | Cisco | 1 |  | 2 |
 | Coinbase | 1 |  | 2 |
 | HPE | 1 |  | 1 |
+| Oracle | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | STR | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
@@ -85,7 +86,6 @@ Employers with open roles on the board today.
 | Instacart |  |  | 1 |
 | MongoDB |  |  | 1 |
 | Obsidian Security |  |  | 1 |
-| Oracle |  |  | 1 |
 | Praetorian |  |  | 1 |
 | SailPoint |  |  | 1 |
 | Salt Security |  |  | 1 |

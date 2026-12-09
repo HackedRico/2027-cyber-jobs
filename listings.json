@@ -2787,7 +2787,8 @@
     "clearance": true,
     "url": "https://careers.jhuapl.edu/jobs/59991",
     "source": "Jibe",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-09"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3993,20 +3994,6 @@
     "last_url": "https://www.amazon.jobs/en/jobs/10558472/associate-solutions-architect-ags-tech-early-career-2027",
     "closed": true,
     "closed_date": "2026-10-16"
-  },
-  {
-    "company": "Amazon",
-    "role": "Cloud Systems Engineer I, ADC System Security Engineering",
-    "location": "Herndon, VA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-10-03",
-    "last_url": "https://www.amazon.jobs/en/jobs/10440067/cloud-systems-engineer-i-adc-system-security-engineering",
-    "closed": true,
-    "closed_date": "2026-10-09"
   },
   {
     "company": "Amazon",
@@ -7180,11 +7167,9 @@
     "type": "intern",
     "category": "AppSec & ProdSec",
     "clearance": true,
-    "url": "",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
     "source": "Eightfold",
-    "date_added": "2026-11-09",
-    "closed": true,
-    "closed_date": "2026-11-28"
+    "date_added": "2026-11-09"
   },
   {
     "company": "Microsoft",
@@ -8555,7 +8540,8 @@
     "clearance": false,
     "url": "https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security",
     "source": "Amazon Jobs",
-    "date_added": "2026-11-19"
+    "date_added": "2026-11-19",
+    "missing_since": "2026-12-09"
   },
   {
     "company": "Snowflake",
@@ -8650,7 +8636,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21"
+    "date_added": "2026-11-21",
+    "missing_since": "2026-12-09"
   },
   {
     "company": "ServiceNow",
@@ -9262,5 +9249,49 @@
     "url": "https://careers.jhuapl.edu/jobs/61407",
     "source": "Jibe",
     "date_added": "2026-12-08"
+  },
+  {
+    "company": "Honeywell",
+    "role": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
+    "location": "Phoenix, AZ",
+    "type": "intern",
+    "category": "Identity & IAM",
+    "clearance": true,
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455",
+    "source": "Oracle",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Honeywell",
+    "role": "Global Cyber Security Software Intern (Masters)",
+    "location": "Atlanta, GA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427",
+    "source": "Oracle",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Oracle",
+    "role": "Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027",
+    "location": "Nashville, TN",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353333",
+    "source": "Oracle",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Cyber Security Intern",
+    "location": "Cherry Hill Township, NJ",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478009368",
+    "source": "Eightfold",
+    "date_added": "2026-12-09"
   }
 ]
