@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**109** internships · **27** new grad · **167** early career open · **33** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 10, 2026
+**108** internships · **27** new grad · **172** early career open · **37** added in the last 7 days · **128** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 10, 2026
 
 <!-- /STATS -->
 
@@ -91,7 +91,6 @@ Cybersecurity internships and co-ops for current students.
 | Coinbase | Security Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Security Engineer Intern"></a> | Hybrid - New York, NY | Nov 26 |
 | Idaho National Laboratory | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027<br><sub>Security Engineering</sub> | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2412"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Idaho National Laboratory Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027"></a> | Idaho Falls, ID | Nov 26 |
 | ↳ | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2413"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Idaho National Laboratory Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027"></a> | Idaho Falls, ID | Nov 26 |
-| ↳ | Cybersecurity Awareness Program Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2416"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Idaho National Laboratory Cybersecurity Awareness Program Intern - Summer 2027"></a> | Idaho Falls, ID | Nov 26 |
 | Lockheed Martin | FPGA Engineer (Security Focus) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478169364"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin FPGA Engineer (Security Focus) - Intern"></a> | Owego, NY | Nov 26 |
 | Illumio | Engineering Intern, Architecture Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Architecture Platform"></a> | Sunnyvale, California - HQ | Nov 24 |
 | ↳ | Engineering Intern, Security Platforms<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, Security Platforms"></a> | Sunnyvale, California - HQ | Nov 24 |
@@ -187,10 +186,11 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 189 closed in the last 60 days</summary>
+<details><summary>🔒 190 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Idaho National Laboratory | Cybersecurity Awareness Program Intern - Summer 2027 | Dec 10 |
 | ServiceNow | Assoc Detection Engineering Intern | Dec 9 |
 | ↳ | Assoc Security Engineering &amp; Automation Intern | Dec 9 |
 | ↳ | Assoc AI Engineering (Cloud Security Automation) Intern | Dec 9 |
@@ -492,6 +492,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Amazon | 🆕 Security Engineer II - AMZ10587298<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10623475/security-engineer-ii-amz10587298"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10587298"></a> | Seattle, WA | Dec 10 |
+| ↳ | 🆕 Security Engineer II - AMZ10618343<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10624771/security-engineer-ii-amz10618343"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10618343"></a> | Seattle, WA | Dec 10 |
+| ↳ | 🆕 Security Engineer II - AMZ10593776<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10624765/security-engineer-ii-amz10593776"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10593776"></a> | Seattle, WA | Dec 10 |
+| BAE Systems | 🆕 Cyber Analyst II 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.baesystems.com/global/en/job/133562BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Cyber Analyst II"></a> | Merrimack, NH | Dec 10 |
+| Illumio | 🆕 Software Engineer, Cloud Security<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.ashbyhq.com/illumio/f2b92f0a-eb68-49f4-9b90-9980b688b204"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Software Engineer, Cloud Security"></a> | Sunnyvale, California - HQ | Dec 10 |
 | Sonatype | 🆕 Associate Sales Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.lever.co/sonatype/00951e07-ea57-44c0-93f3-76956c469ad3"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Sonatype Associate Sales Engineer"></a> | Remote (US) | Dec 9 |
 | Aikido Security | 🆕 Incident Responder (DFIR)<br><sub>SOC &amp; Detection</sub> | <a href="https://aikidosecurity.recruitee.com/o/incident-responder-dfir"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aikido Security Incident Responder (DFIR)"></a> | Chicago, IL | Dec 8 |
 | Coalition | 🆕 Associate Incident Response Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://www.coalitioninc.com/job-posting?gh_jid=4760677005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coalition Associate Incident Response Analyst"></a> | Denver, CO | Dec 8 |
@@ -507,7 +512,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Coinbase | 🆕 Cyber Defense &amp; Response Engineer<br><sub>SOC &amp; Detection</sub> | <a href="https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Cyber Defense &amp; Response Engineer"></a> | Remote (US) | Dec 4 |
 | Horizon3.ai | 🆕 Backend Engineer II, Image Build &amp; Release<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Horizon3.ai Backend Engineer II, Image Build &amp; Release"></a> | Remote (US) | Dec 4 |
 | Oracle | 🆕 Cloud Solution Engineer 2<br><sub>Cloud Engineering</sub> | <a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352305"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Oracle Cloud Solution Engineer 2"></a> | United States | Dec 4 |
-| SAIC | 🆕 Jr. Cybersecurity Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619688"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Jr. Cybersecurity Analyst"></a> | Washington, DC | Dec 4 |
 | Abnormal AI | 🆕 Software Engineer 2 - Development Infrastructure<br><sub>Engineering @ Security Co</sub> | <a href="https://abnormal.ai/careers/jobs/8015189003?gh_jid=8015189003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Abnormal AI Software Engineer 2 - Development Infrastructure"></a> | Remote (US) | Dec 3 |
 | Amazon | 🆕 Security Engineer II - AMZ27364.1<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10618124/security-engineer-ii-amz27364-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ27364.1"></a> | Austin, TX | Dec 3 |
 | Amazon | Security Engineer II, Vulnerability Management, US ADC Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10618503/security-engineer-ii-vulnerability-management-us-adc-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Vulnerability Management, US ADC Security"></a> | Herndon, VA | Dec 2 |
@@ -520,6 +524,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Zscaler | Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Zscaler Software Development Engineer"></a> | Santa Clara, CA | Nov 21 |
 | Amazon | Security Engineer,AWS Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer,AWS Security"></a> | Austin, TX | Nov 19 |
 | ↳ | Security Engineer I, Stores Security- Healthcare Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Stores Security- Healthcare Security"></a> | Seattle, WA | Nov 19 |
+| PNNL | Cyber Security Analyst 1 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.pnnl.gov/jobs/14408"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: PNNL Cyber Security Analyst 1"></a> | Richland, WA | Nov 19 |
 | Salt Security | Technical Support Engineer (1) EAST<br><sub>Engineering @ Security Co</sub> | <a href="https://salt.security/job-board?gh_jid=5301012007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salt Security Technical Support Engineer (1) EAST"></a> | EAST (US) | Nov 19 |
 | Amazon | Security Engineer I, Security Incident Response Team (SIRT)<br><sub>SOC &amp; Detection</sub> | <a href="https://www.amazon.jobs/en/jobs/10608212/security-engineer-i-security-incident-response-team-sirt"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Security Incident Response Team (SIRT)"></a> | Arlington, VA | Nov 18 |
 | Fortinet | Early Careers: Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer"></a> | Sunnyvale, CA | Nov 17 |
@@ -564,7 +569,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ↳ | Reverse Engineer / Cyber Capabilities Engineer 🇺🇸<br><sub>Forensics &amp; IR</sub> | <a href="https://careers.jhuapl.edu/jobs/59495"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL Reverse Engineer / Cyber Capabilities Engineer"></a> | Laurel, MD | Nov 16 |
 | ↳ | Reverse Engineer and AI Workflow Developer 🇺🇸<br><sub>Forensics &amp; IR</sub> | <a href="https://careers.jhuapl.edu/jobs/59969"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL Reverse Engineer and AI Workflow Developer"></a> | Laurel, MD | Nov 16 |
 | Microsoft | Security Researcher<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557026728"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Researcher"></a> | Redmond, WA | Nov 16 |
-| ↳ | Security Researcher II 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393556955881"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Researcher II"></a> | Redmond, WA | Nov 16 |
 | SAIC | PKI Engineer 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2617995"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC PKI Engineer"></a> | Springfield, VA | Nov 16 |
 | Snowflake | Software Engineer - Trust &amp; Platform Security<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Snowflake Software Engineer - Trust &amp; Platform Security"></a> | Bellevue, WA | Nov 16 |
 | Stripe | Software Engineer, Vulnerability Management<br><sub>Security Engineering</sub> | <a href="https://stripe.com/jobs/search?gh_jid=8089353"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Stripe Software Engineer, Vulnerability Management"></a> | Remote (US) | Nov 16 |
@@ -592,6 +596,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Proofpoint | Associate Triage Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Saipan-Northern-Mariana-Islands/Associate-Triage-Analyst_R14923-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Proofpoint Associate Triage Analyst"></a> | Saipan, MP | Oct 30 |
 | Socure | Associate Solution Consultant<br><sub>Solutions Architecture</sub> | <a href="https://jobs.ashbyhq.com/socure/f2330d9e-1c1d-493e-adb7-e7602efc789f"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Socure Associate Solution Consultant"></a> | <details><summary>**6 locations**</summary>Hub - New York<br>Hub - San Francisco<br>Hub - Miami<br>Hub - Washington DC<br>Hub - Seattle<br>Hub - Austin</details> | Oct 30 |
 | Nightwing | Jr. Computational Engineer 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Jr-Computational-Engineer_JR102201"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Jr. Computational Engineer"></a> | Annapolis Junction, MD | Oct 28 |
+| BAE Systems | Cyber Analyst II – ISSO 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://jobs.baesystems.com/global/en/job/131921BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Cyber Analyst II – ISSO"></a> | <details><summary>**2 locations**</summary>Broomfield, CO<br>Boulder, CO</details> | Oct 27 |
 | Fortinet | Early Careers: AI Automation Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: AI Automation Engineer"></a> | Sunnyvale, CA | Oct 27 |
 | Amazon | Security Engineer II, AWS Proactive Security Team<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, AWS Proactive Security Team"></a> | Seattle, WA | Oct 26 |
 | Fortinet | Early Careers: Verification Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23622"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Verification Engineer"></a> | Sunnyvale, CA | Oct 24 |
@@ -606,7 +611,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | HPE | Cloud Developer II<br><sub>Cloud Engineering</sub> | <a href="https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-II_1214980"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: HPE Cloud Developer II"></a> | San Jose, CA | Oct 16 |
 | Sierra Nevada Corporation | Systems Security Engineer I 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Systems-Security-Engineer-I_R0031080"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Sierra Nevada Corporation Systems Security Engineer I"></a> | Lone Tree, CO | Oct 15 |
 | STR | Associate Embedded Systems Emulation Engineer 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4721162006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: STR Associate Embedded Systems Emulation Engineer"></a> | Woburn, MA | Oct 12 |
-| MITRE | Associate Wireless Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R116389"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Associate Wireless Security Engineer"></a> | <details><summary>**2 locations**</summary>Bedford, MA<br>McLean, VA</details> | Oct 8 |
+| MITRE | Associate Cloud Developer 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117424"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Associate Cloud Developer"></a> | McLean, VA | Oct 8 |
+| ↳ | Associate Wireless Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R116389"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Associate Wireless Security Engineer"></a> | <details><summary>**2 locations**</summary>Bedford, MA<br>McLean, VA</details> | Oct 8 |
 | Amazon | Security Engineer II, Amazon Vulnerability Management - Container Domain<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10568811/security-engineer-ii-amazon-vulnerability-management-container-domain"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Amazon Vulnerability Management - Container Domain"></a> | Arlington, VA | Oct 5 |
 | Battelle | Embedded Reverse Engineer/Vulnerability Researcher (Early Career) 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://jobs.battelle.org/us/en/job/76524"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Battelle Embedded Reverse Engineer/Vulnerability Researcher (Early Career)"></a> | COLUMBUS, OH | Oct 3 |
 | ↳ | Junior Embedded Reverse Engineer/Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://jobs.battelle.org/us/en/job/76523"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Battelle Junior Embedded Reverse Engineer/Vulnerability Researcher"></a> | COLUMBUS, OH | Oct 3 |
@@ -628,7 +634,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Trail of Bits | Security Engineer II, Application Security<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://apply.workable.com/trailofbits/j/C7FEA82CF5/"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trail of Bits Security Engineer II, Application Security"></a> | Remote (US) | Sep 29 |
 | BAE Systems | Engineer II - Information System Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.baesystems.com/global/en/job/128460BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Engineer II - Information System Security"></a> | <details><summary>**2 locations**</summary>Broomfield, CO<br>Boulder, CO</details> | Sep 28 |
 | CrowdStrike | CrowdStrike Platform Associate Resident Consultant (Remote) 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike CrowdStrike Platform Associate Resident Consultant (Remote)"></a> | Remote (US) | Sep 28 |
-| GuidePoint Security | Associate Cloud Security Engineer- AWS- Remote (Anywhere in the U.S.)<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6191766004?gh_jid=6191766004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Associate Cloud Security Engineer- AWS- Remote (Anywhere in the U.S.)"></a> | Remote (US) | Sep 28 |
 | KBR | Threat Analyst – Junior 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Springfield-Virginia/Threat-Analyst---Junior_R2123090"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: KBR Threat Analyst – Junior"></a> | Springfield, VA | Sep 28 |
 | Microsoft | Security Engineer II<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393556988227"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Engineer II"></a> | <details><summary>**2 locations**</summary>US<br>Redmond, WA</details> | Sep 28 |
 | MITRE | AI Security Engineer 🇺🇸<br><sub>AI Security &amp; Safety</sub> | <a href="https://careers.mitre.org/us/en/job/R116626"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE AI Security Engineer"></a> | <details><summary>**2 locations**</summary>McLean, VA<br>Bedford, MA</details> | Sep 28 |
@@ -664,10 +669,13 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 222 closed in the last 60 days</summary>
+<details><summary>🔒 219 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| GuidePoint Security | Associate Cloud Security Engineer- AWS- Remote (Anywhere in the U.S.) | Dec 10 |
+| Microsoft | Security Researcher II | Dec 10 |
+| SAIC | Jr. Cybersecurity Analyst | Dec 10 |
 | Southern Company | Infrastructure Security Analyst | Dec 8 |
 | AeroVironment | Computer Network Defense Analyst (CNDA) Level 1 | Dec 7 |
 | Coalfire | Security Engineer (ConMon) | Dec 7 |
@@ -727,7 +735,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | MIT Lincoln Laboratory | Cyber Resilience and Operations Assistant Researcher | Nov 30 |
 | Tines | Technical Support Engineer I | Nov 30 |
 | Microsoft | Cloud Network Engineer II | Nov 29 |
-| PNNL | Cyber Security Analyst 1 | Nov 29 |
 | JPMorgan Chase | Security Engineer II | Nov 28 |
 | Lockheed Martin | Dev Sec Engineering Asc - Early Career | Nov 28 |
 | Microsoft | Cyber Security Analyst | Nov 28 |
@@ -737,7 +744,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | JPMorgan Chase | Global Cybersecurity Education and Awareness Associate | Nov 26 |
 | Amazon | Salesforce Security Engineer, Salesforce Success Central | Nov 25 |
 | American Express | Associate - Cryptographic Payment Key Management | Nov 25 |
-| MITRE | Associate Cloud Developer | Nov 23 |
 | SpecterOps | Associate WordPress Developer | Nov 23 |
 | Amazon | Hardware Security Lab Engineer, Devices and Services Security | Nov 22 |
 | SAIC | Cybersecurity Specialist Cloud Engineer | Nov 22 |
@@ -756,7 +762,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Microsoft | Software Engineer 2 - Microsoft Red Team | Nov 20 |
 | Trail of Bits | Security Engineer I, Application Security | Nov 20 |
 | Amazon | AI Security Engineer, AWS Security, AWS Security - AISec | Nov 19 |
-| BAE Systems | Cyber Analyst II – ISSO | Nov 19 |
 | Amazon | Security &amp; Compliance Engineer I, AWS Security Assurance Services, LLC | Nov 18 |
 | Pinterest | Security Software Engineer II, Detection and Response | Nov 17 |
 | BAE Systems | Cyber Analyst II – ISSO | Nov 16 |
@@ -887,9 +892,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ↳ | Cloud Software Engineer (Level 2 or 3) - AHT | Oct 11 |
 | PNNL | Entry Level Cyber Security Engineer | Oct 11 |
 | Snowflake | Associate Solution Engineer | Oct 11 |
-| Lumen | Cloud Security Engineer II | Oct 10 |
-| Netskope | Associate Solutions Engineer | Oct 10 |
-| Nightwing | Multidisciplinary Engineer II | Oct 10 |
 
 </details>
 
