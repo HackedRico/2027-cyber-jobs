@@ -8559,7 +8559,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security",
     "source": "Amazon Jobs",
     "date_added": "2026-11-19",
-    "missing_since": "2026-12-09"
+    "missing_since": "2026-12-09",
+    "dead_since": "2026-12-10"
   },
   {
     "company": "Snowflake",
