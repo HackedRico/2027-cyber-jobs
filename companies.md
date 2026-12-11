@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (87)
+## Hiring students now (85)
 
 Employers with open roles on the board today.
 
@@ -13,18 +13,18 @@ Employers with open roles on the board today.
 | Johns Hopkins APL | 6 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
-| Microsoft | 6 |  | 5 |
+| Lockheed Martin | 7 |  |  |
+| Microsoft | 6 |  | 6 |
 | MITRE | 6 |  | 4 |
-| Lockheed Martin | 6 |  |  |
-| Illumio | 5 |  | 4 |
-| BDO | 2 | 3 |  |
+| Illumio | 5 |  | 5 |
+| Idaho National Laboratory | 5 |  |  |
 | Software Engineering Institute | 4 |  | 4 |
+| BDO | 2 | 2 |  |
 | Honeywell | 4 |  |  |
-| Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 28 |
+| Amazon | 1 | 1 | 30 |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
 | Applied Intuition |  | 2 | 1 |
@@ -32,7 +32,7 @@ Employers with open roles on the board today.
 | CACI | 2 |  |  |
 | National Laboratory of the Rockies | 2 |  |  |
 | Qualcomm | 2 |  |  |
-| State Street | 2 |  |  |
+| Salesforce | 2 |  |  |
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
@@ -58,15 +58,14 @@ Employers with open roles on the board today.
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
-| Salesforce | 1 |  |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| GuidePoint Security |  |  | 6 |
 | Accenture Federal Services |  |  | 5 |
-| KBR |  |  | 5 |
+| GuidePoint Security |  |  | 5 |
 | Abnormal AI |  |  | 3 |
+| Brex |  |  | 3 |
 | Tenable |  |  | 3 |
 | Battelle |  |  | 2 |
 | Everfox |  |  | 2 |
@@ -90,7 +89,6 @@ Employers with open roles on the board today.
 | SailPoint |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
-| Sierra Nevada Corporation |  |  | 1 |
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
 | SpyCloud |  |  | 1 |
