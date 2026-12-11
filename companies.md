@@ -44,11 +44,11 @@ Employers with open roles on the board today.
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
 | Coinbase | 1 |  | 2 |
+| STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
 | Oracle | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
-| STR | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
 | Figma | 1 |  |  |
@@ -66,12 +66,12 @@ Employers with open roles on the board today.
 | GuidePoint Security |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
-| Tenable |  |  | 3 |
 | Battelle |  |  | 2 |
 | Everfox |  |  | 2 |
 | HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
 | Proofpoint |  |  | 2 |
+| Tenable |  |  | 2 |
 | Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |
 | Anthropic |  |  | 1 |

@@ -5546,7 +5546,8 @@
     "clearance": false,
     "url": "https://www.amazon.jobs/en/jobs/10585308/security-engineer-i-secure-third-party-tools-s3t",
     "source": "Amazon Jobs",
-    "date_added": "2026-10-22"
+    "date_added": "2026-10-22",
+    "missing_since": "2026-12-11"
   },
   {
     "company": "STR",
@@ -6050,7 +6051,8 @@
     "clearance": true,
     "url": "https://careers.jhuapl.edu/jobs/60115",
     "source": "Jibe",
-    "date_added": "2026-10-27"
+    "date_added": "2026-10-27",
+    "missing_since": "2026-12-11"
   },
   {
     "company": "Leidos",
@@ -8716,7 +8718,8 @@
     "clearance": true,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478169364",
     "source": "Eightfold",
-    "date_added": "2026-11-26"
+    "date_added": "2026-11-26",
+    "missing_since": "2026-12-11"
   },
   {
     "company": "Amazon",
@@ -9011,7 +9014,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619792",
     "source": "Oracle",
-    "date_added": "2026-12-07"
+    "date_added": "2026-12-07",
+    "missing_since": "2026-12-11"
   },
   {
     "company": "BDO",
@@ -9071,17 +9075,6 @@
     "source": "Greenhouse",
     "date_added": "2026-12-08",
     "missing_since": "2026-12-11"
-  },
-  {
-    "company": "Tenable",
-    "role": "Associate Pre-Sales Engineer - Cybersecurity",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5504997008",
-    "source": "Greenhouse",
-    "date_added": "2026-12-08"
   },
   {
     "company": "Coalition",
@@ -9270,7 +9263,8 @@
     "clearance": false,
     "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
     "source": "Greenhouse",
-    "date_added": "2026-12-11"
+    "date_added": "2026-12-11",
+    "twin": 1
   },
   {
     "company": "Brex",
@@ -9281,7 +9275,8 @@
     "clearance": false,
     "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "source": "Greenhouse",
-    "date_added": "2026-12-11"
+    "date_added": "2026-12-11",
+    "twin": 2
   },
   {
     "company": "Illumio",
@@ -9347,6 +9342,17 @@
     "clearance": true,
     "url": "https://www.amazon.jobs/en/jobs/10626264/security-engineer-hardware-us-adc-security",
     "source": "Amazon Jobs",
+    "date_added": "2026-12-11"
+  },
+  {
+    "company": "STR",
+    "role": "Associate RF Hardware Engineer",
+    "location": "Woburn, MA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": true,
+    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006",
+    "source": "Greenhouse",
     "date_added": "2026-12-11"
   }
 ]
