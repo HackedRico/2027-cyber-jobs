@@ -8415,11 +8415,12 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-11-19",
-    "missing_since": "2026-12-09",
-    "dead_since": "2026-12-10"
+    "last_url": "https://www.amazon.jobs/en/jobs/10608873/security-engineer-aws-security",
+    "closed": true,
+    "closed_date": "2026-12-11"
   },
   {
     "company": "Snowflake",

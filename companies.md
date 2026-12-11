@@ -24,7 +24,7 @@ Employers with open roles on the board today.
 | Intel | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 30 |
+| Amazon | 1 | 1 | 29 |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
 | Applied Intuition |  | 2 | 1 |
