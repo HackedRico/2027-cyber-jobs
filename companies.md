@@ -38,7 +38,6 @@ Employers with open roles on the board today.
 | Walmart | 2 |  |  |
 | Nightwing | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
-| GDIT | 1 |  | 5 |
 | SAIC |  | 1 | 4 |
 | Coinbase | 1 |  | 3 |
 | Anduril |  | 1 | 2 |
@@ -64,6 +63,7 @@ Employers with open roles on the board today.
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 5 |
 | GuidePoint Security |  |  | 5 |
+| GDIT |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
 | Battelle |  |  | 2 |
