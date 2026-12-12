@@ -1356,6 +1356,76 @@ def test_workday_flags_a_cut_short_sweep():
           sj.scrape_workday('X', 't', 'wd5', 'B'), None)
 
 
+@responses.activate
+def test_workday_counts_what_each_term_costs_and_finds():
+    """The run summary's term table: a candidate every term returns costs nothing
+    to drop, one only a single term returns is what dropping it would lose."""
+    def posting(slug, title, posted):
+        return {'title': title, 'externalPath': f'/job/Austin-TX/{slug}',
+                'locationsText': 'Austin, TX', 'postedOn': posted}
+
+    sj._workday_terms.clear()
+    responses.add_callback(responses.POST, WD_API, callback=_workday_pages({
+        'cyber': [{'total': 3, 'jobPostings': [
+            posting('C', 'Cyber Defense Analyst', 'Posted Today'),
+            posting('A', 'Security Analyst', 'Posted 2 Days Ago'),
+            posting('B', 'Accountant', 'Posted 30+ Days Ago')]}],
+        'security': [{'total': 2, 'jobPostings': [
+            posting('A', 'Security Analyst', 'Posted 5 Days Ago'),
+            posting('D', 'Network Security Engineer', 'Posted Today')]}]}))
+    sj.run_board(sj.BoardTask('X (workday/t)', sj.scrape_workday, ('X', 't', 'wd5', 'B')))
+    stats = sj._workday_terms['X (workday/t)']
+    pick = ('requests', 'postings', 'new', 'candidates', 'only_here', 'capped', 'order')
+    check('a term is charged its requests and credited the candidates it alone found',
+          {term: tuple(stats[term][k] for k in pick) for term in ('cyber', 'security', 'new grad')},
+          {'cyber': (1, 3, 3, 2, 1, False, 'date'),
+           'security': (1, 2, 1, 2, 1, False, 'other'),
+           'new grad': (1, 0, 0, 0, 0, False, None)})
+    check('every default term is counted', list(stats),
+          ['cyber', 'security', 'cloud engineer', 'new grad', 'early career'])
+
+    original = sj.WORKDAY_MAX_PAGES
+    try:
+        sj.WORKDAY_MAX_PAGES = 2
+        responses.reset()
+        responses.add_callback(responses.POST, WD_API, callback=_workday_pages({
+            'cyber': [_wd_page(100, 0, 20), _wd_page(0, 20, 20), _wd_page(0, 40, 20)]}))
+        sj.scrape_workday('Y', 't', 'wd5', 'B')
+        cyber = sj._workday_terms['Y']['cyber']
+        check('a term that hits the page cap is marked capped',
+              (cyber['requests'], cyber['capped'], cyber['total']), (2, True, 100))
+    finally:
+        sj.WORKDAY_MAX_PAGES = original
+        sj._workday_terms.clear()
+
+
+def test_report_workday_terms_sums_each_term_over_tenants():
+    def stat(requests, candidates, only_here, capped=False, order='date', opt_in=False):
+        return {'requests': requests, 'postings': requests * 20, 'new': 0, 'total': 0,
+                'capped': capped, 'seconds': 1.5, 'opt_in': opt_in,
+                'candidates': candidates, 'only_here': only_here, 'order': order}
+    boards = {'A (workday/a)': {'cyber': stat(2, 5, 1), 'new grad': stat(15, 3, 0, True, 'other')},
+              'B (workday/b)': {'cyber': stat(1, 2, 2, order=None), 'new grad': stat(15, 0, 0, True),
+                                'grc': stat(3, 1, 1, opt_in=True)}}
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        lines = sj.report_workday_terms(boards)
+    check('the summary heads the table with tenants and requests', lines[1],
+          '<details><summary>Workday search terms (2 tenants, 36 search requests)</summary>')
+    check('a term row sums its tenants', [x for x in lines if x.startswith('| `new grad`')],
+          ['| `new grad` | 2 | 30 | 3 | 600 | 3 | 0 | 2 | 1/2 |'])
+    check('an unreadable order counts toward neither side',
+          [x for x in lines if x.startswith('| `cyber`')],
+          ['| `cyber` | 2 | 3 | 3 | 60 | 7 | 3 | 0 | 1/1 |'])
+    check('opt-in terms come after the defaults', lines[-3],
+          '| `grc` (opt-in) | 1 | 3 | 2 | 60 | 1 | 1 | 0 | 1/1 |')
+    logged = out.getvalue().strip()
+    check('the full per-tenant stats go to the log as one JSON line',
+          logged.startswith('WORKDAY_TERMS {')
+          and json.loads(logged.removeprefix('WORKDAY_TERMS ')) == boards, True)
+    check('no Workday boards, no section', sj.report_workday_terms({}), [])
+
+
 def test_incomplete_sweep_retires_nothing():
     wd = 'https://acme.wd1.myworkdayjobs.com/Ext/job/Austin-TX/'
     gh = 'https://boards.greenhouse.io/acme/jobs/'
@@ -4374,6 +4444,8 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_compare_runs_reports_flips_only,
            test_check_links_closes_after_two_dead_days,
            test_workday_total_only_on_first_page, test_workday_flags_a_cut_short_sweep,
+           test_workday_counts_what_each_term_costs_and_finds,
+           test_report_workday_terms_sums_each_term_over_tenants,
            test_incomplete_sweep_retires_nothing,
            test_partial_workday_sweep_asks_the_detail_endpoint,
            test_cut_short_sweep_without_a_probe_retires_after_a_longer_streak,
@@ -4475,6 +4547,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_check_links_stops_asking_a_host_that_refuses):
     # A host refused in one test must not stay refused in the next.
     sj._refused_hosts.clear()
+    sj._workday_terms.clear()
     fn()
 
 if failures:

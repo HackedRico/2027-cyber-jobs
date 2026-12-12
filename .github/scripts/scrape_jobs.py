@@ -934,6 +934,97 @@ MULTI_LOCATION_RE = re.compile(r'^\d+ locations$|(?:^|[\s,])more\.{3}$', re.IGNO
 # retire_vanished_listings asks the detail endpoint about its missing rows.
 WORKDAY_MAX_PAGES = 15
 
+# What each search term costs and finds, per tenant, for the run summary.
+# Workday was four fifths of a scrape in November 2026 and 42 tenants hit the
+# page cap every run, and nothing showed which terms paid for it: a term whose
+# title candidates every other term also returns can be dropped without losing
+# a row. Keyed by board label and written once per sweep, so the worker
+# threads never share an entry.
+_workday_terms = {}
+
+_POSTED_RE = re.compile(r'\bposted\s+(today|yesterday|(\d+)\+?\s+days?\s+ago)', re.IGNORECASE)
+
+
+def _posted_age(text):
+    m = _POSTED_RE.search(text or '')
+    if not m:
+        return None
+    if m.group(2):
+        return int(m.group(2))
+    return 0 if m.group(1).lower() == 'today' else 1
+
+
+def _result_order(ages):
+    # The code has said both that cxs ranks by relevance and that it sorts by
+    # date, and which one decides what the page cap cuts off. Newest first
+    # leaves ages non-decreasing down the result list.
+    ages = [a for a in ages if a is not None]
+    if len(set(ages)) < 2:
+        return None
+    return 'date' if ages == sorted(ages) else 'other'
+
+
+def _record_workday_terms(label, term_stats, path_terms, candidates):
+    stats = {}
+    for term, stat in term_stats.items():
+        found = [p for p in candidates if term in path_terms[p]]
+        stats[term] = {
+            **{k: v for k, v in stat.items() if k != 'ages'},
+            'candidates': len(found),
+            'only_here': sum(1 for p in found if len(path_terms[p]) == 1),
+            'order': _result_order(stat['ages']),
+        }
+    _workday_terms[label] = stats
+
+
+def report_workday_terms(terms_by_board):
+    """Summarise what each Workday search term cost and found this run.
+
+    `terms_by_board` maps a board label to its per-term stats from
+    `scrape_workday`. Returns the run-summary lines and prints one
+    `WORKDAY_TERMS` JSON line holding every board's stats, so a week of runs
+    can be read back from the job logs.
+    """
+    if not terms_by_board:
+        return []
+    totals = {}
+    for stats in terms_by_board.values():
+        for term, stat in stats.items():
+            row = totals.setdefault(term, {
+                'opt_in': stat['opt_in'], 'tenants': 0, 'requests': 0, 'seconds': 0.0,
+                'postings': 0, 'candidates': 0, 'only_here': 0, 'capped': 0,
+                'date': 0, 'ordered': 0})
+            row['tenants'] += 1
+            for key in ('requests', 'seconds', 'postings', 'candidates', 'only_here'):
+                row[key] += stat[key]
+            row['capped'] += stat['capped']
+            row['date'] += stat['order'] == 'date'
+            row['ordered'] += stat['order'] is not None
+    requests_total = sum(row['requests'] for row in totals.values())
+    lines = [
+        '', f'<details><summary>Workday search terms ({len(terms_by_board)} tenants, '
+            f'{requests_total} search requests)</summary>', '',
+        'Summed over tenants. **Candidates** are postings whose title passes the cyber '
+        'title rules; **only here** counts those no other term returned at the same '
+        'tenant, what dropping the term would lose. **Capped** tenants hit the '
+        f'{WORKDAY_MAX_PAGES}-page cap on the term. **Seconds** add up the tenants\' '
+        'sweeps, which run in parallel. **Newest first** counts the tenants '
+        'whose results came back in date order, of those whose order could be read.', '',
+        '| Term | Tenants | Requests | Seconds | Postings | Candidates | Only here '
+        '| Capped | Newest first |',
+        '|---|--:|--:|--:|--:|--:|--:|--:|--:|',
+    ]
+    ordered = sorted(totals.items(), key=lambda item: item[1]['opt_in'])
+    for term, row in ordered:
+        name = f'`{_oneline(term)}`' + (' (opt-in)' if row['opt_in'] else '')
+        lines.append(f'| {name} | {row["tenants"]} | {row["requests"]} | '
+                     f'{row["seconds"]:.0f} | {row["postings"]} | {row["candidates"]} | '
+                     f'{row["only_here"]} | {row["capped"]} | '
+                     f'{row["date"]}/{row["ordered"]} |')
+    lines += ['', '</details>']
+    print('WORKDAY_TERMS ' + json.dumps(terms_by_board, sort_keys=True))
+    return lines
+
 
 def _is_flat_title(title):
     return classify_level(title) is None and not AI_CATEGORY_RE.search(fold_title(title))
@@ -1086,12 +1177,22 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
     # past that point went unseen, so their absence says nothing about closure
     # and retire_vanished_listings must not judge this board this run.
     complete = True
+    term_stats = {}
+    # Every term that returned a path, before the dedup, so a candidate only
+    # one term finds can be told from one every term finds.
+    path_terms = {}
+    candidates = set()
     for term in search_terms:
         offset = 0
         total = None
+        stat = term_stats[term] = {'requests': 0, 'postings': 0, 'new': 0, 'total': None,
+                                   'capped': False, 'seconds': 0.0, 'ages': [],
+                                   'opt_in': term in opt_in_terms}
+        term_started = time.monotonic()
         for page in range(WORKDAY_MAX_PAGES):
             payload = {'appliedFacets': {}, 'limit': limit, 'offset': offset,
                        'searchText': term}
+            stat['requests'] += 1
             data = fetch_json(api_url, method='POST', json=payload,
                               headers=wd_headers,
                               label=f'{company} Workday "{term}"')
@@ -1106,8 +1207,18 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
                 # per page, it stopped every term after 40 postings and hid
                 # Booz Allen's 2027 Summer Games cyber interns at position 93.
                 total = data.get('total')
+                stat['total'] = total
+            stat['postings'] += len(postings)
             for job in postings:
                 path = job.get('externalPath', '')
+                stat['ages'].append(_posted_age(job.get('postedOn')))
+                if path and _safe_path(path):
+                    if path not in path_terms:
+                        path_terms[path] = set()
+                        title = job.get('title', '')
+                        if is_cyber_title(title, security_company) and not is_rejected_title(title):
+                            candidates.add(path)
+                    path_terms[path].add(term)
                 # Marked before the dedup, since an earlier term may have
                 # listed the same req.
                 if path and term in opt_in_terms:
@@ -1122,6 +1233,7 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
                           f'{_oneline(repr(path))}, skipping')
                     continue
                 seen_paths.add(path)
+                stat['new'] += 1
                 # Job pages 404 without the board segment in the URL.
                 public_root = f'{base_url}/{board}' if board else base_url
                 jobs.append({
@@ -1141,6 +1253,14 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
             time.sleep(0.3)
         else:
             complete = False
+            stat['capped'] = True
+        stat['seconds'] = round(time.monotonic() - term_started, 1)
+
+    # A board that never answered sent at most one request per term, or none
+    # past a refused host, and the board health lines already name it.
+    if any_ok:
+        _record_workday_terms(getattr(_thread_local, 'board', None) or company,
+                              term_stats, path_terms, candidates)
 
     # No page fetched at all -> a real failure, not an empty board. A sweep
     # that lost pages and found nothing is not proof of an empty board either.
@@ -3090,6 +3210,13 @@ def main():
     full_run = not args.dry_run and not args.board and not args.limit
     today = datetime.now().strftime('%Y-%m-%d')
     report_board_health(board_stats, today, persist=full_run)
+    terms_summary = report_workday_terms(_workday_terms)
+    if terms_summary:
+        print('\n'.join(terms_summary))
+        step_summary = os.environ.get('GITHUB_STEP_SUMMARY')
+        if step_summary:
+            with open(step_summary, 'a') as f:
+                f.write('\n'.join(terms_summary) + '\n')
     print(f'\nScraped {len(raw_jobs)} raw postings; filtering...')
 
     listings = load_listings()
