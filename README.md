@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**109** internships · **26** new grad · **171** early career open · **32** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 12, 2026
+**108** internships · **26** new grad · **175** early career open · **36** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 12, 2026
 
 <!-- /STATS -->
 
@@ -161,7 +161,6 @@ Cybersecurity internships and co-ops for current students.
 | Johns Hopkins APL | 2027 Internship - Cyber Security - Cyber Dominance 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59772"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Cyber Security - Cyber Dominance"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Internship – Wireless Communications Engineer – Wireless Cyber Capabilities 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59865"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship – Wireless Communications Engineer – Wireless Cyber Capabilities"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Internship - Military Systems Cybersecurity Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.jhuapl.edu/jobs/59759"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Military Systems Cybersecurity Engineer"></a> | Laurel, MD | Sep 29 |
-| ↳ | 2027 Internship - Engineering/Science - Signals Exploitation Systems 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://careers.jhuapl.edu/jobs/59991"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Engineering/Science - Signals Exploitation Systems"></a> | Laurel, MD | Sep 29 |
 | Booz Allen Hamilton | University, 2027 Summer Games Cyber Security Intern - Colorado Springs, CO 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University, 2027 Summer Games Cyber Security Intern - Colorado Springs, CO"></a> | Colorado Springs, CO | Sep 28 |
 | ↳ | University - 2027 Summer Games Cyber Security Intern - Honolulu, HI 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University - 2027 Summer Games Cyber Security Intern - Honolulu, HI"></a> | Honolulu, HI | Sep 28 |
 | ↳ | University – Summer 27, Enterprise Cybersecurity Vulnerability Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University – Summer 27, Enterprise Cybersecurity Vulnerability Intern"></a> | McLean, VA | Sep 28 |
@@ -187,10 +186,11 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 186 closed in the last 60 days</summary>
+<details><summary>🔒 187 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Johns Hopkins APL | 2027 Internship - Engineering/Science - Signals Exploitation Systems | Dec 12 |
 | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Dec 11 |
 | ↳ | AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027) | Dec 11 |
 | ServiceNow | Assoc Detection Engineering Intern | Dec 9 |
@@ -489,6 +489,10 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Coinbase | 🆕 Security Engineer, Infrastructure<br><sub>Security Engineering</sub> | <a href="https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Security Engineer, Infrastructure"></a> | Remote (US) | Dec 12 |
+| Microsoft | 🆕 SoC Integration Engineer<br><sub>SOC &amp; Detection</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557135709"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft SoC Integration Engineer"></a> | <details><summary>**5 locations**</summary>Raleigh, NC<br>Austin, TX<br>Mountain View, CA<br>Hillsboro, OR<br>Redmond, WA</details> | Dec 12 |
+| Nightwing | 🆕 IT Infrastructure &amp; Integration Technician I 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/IT-Infrastructure---Integration-Technician-I_JR102332"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing IT Infrastructure &amp; Integration Technician I"></a> | VA543: 22270 Pacific Boulevard, Sterling, VA | Dec 12 |
+| Roblox | 🆕 Software Engineer, Identity and Access Management<br><sub>Identity &amp; IAM</sub> | <a href="https://careers.roblox.com/jobs/8402973?gh_jid=8402973"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Roblox Software Engineer, Identity and Access Management"></a> | San Mateo, CA | Dec 12 |
 | Amazon | 🆕 Application Security Engineer, US ADC Security 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://www.amazon.jobs/en/jobs/10626268/application-security-engineer-us-adc-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Application Security Engineer, US ADC Security"></a> | Herndon, VA | Dec 11 |
 | ↳ | 🆕 Security Engineer - Hardware, US ADC Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10626264/security-engineer-hardware-us-adc-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer - Hardware, US ADC Security"></a> | Jessup, MD | Dec 11 |
 | Brex | 🆕 GRC Engineer II<br><sub>GRC &amp; Risk</sub> | <a href="https://www.brex.com/careers/8978901002?gh_jid=8978901002"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Brex GRC Engineer II"></a> | New York, NY | Dec 11 |

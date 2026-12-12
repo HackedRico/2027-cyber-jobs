@@ -4,17 +4,17 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (85)
+## Hiring students now (86)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 6 | 13 | 4 |
+| Johns Hopkins APL | 5 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
 | Lockheed Martin | 7 |  |  |
-| Microsoft | 6 |  | 6 |
+| Microsoft | 6 |  | 7 |
 | MITRE | 6 |  | 4 |
 | Illumio | 5 |  | 5 |
 | Idaho National Laboratory | 5 |  |  |
@@ -36,14 +36,14 @@ Employers with open roles on the board today.
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
-| Nightwing | 1 |  | 8 |
+| Nightwing | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 5 |
 | SAIC |  | 1 | 4 |
+| Coinbase | 1 |  | 3 |
 | Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
-| Coinbase | 1 |  | 2 |
 | STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
 | Oracle | 1 |  | 1 |
@@ -86,6 +86,7 @@ Employers with open roles on the board today.
 | Obsidian Security |  |  | 1 |
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
+| Roblox |  |  | 1 |
 | SailPoint |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |

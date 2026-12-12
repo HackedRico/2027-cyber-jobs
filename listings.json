@@ -2178,7 +2178,8 @@
     "clearance": true,
     "url": "https://jobs.baesystems.com/global/en/job/128460BR",
     "source": "Phenom",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "missing_since": "2026-12-12"
   },
   {
     "company": "MITRE",
@@ -2715,10 +2716,11 @@
     "type": "intern",
     "category": "Offensive Security",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59991",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "missing_since": "2026-12-09"
+    "closed": true,
+    "closed_date": "2026-12-12"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3679,7 +3681,8 @@
     "clearance": false,
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170698",
     "source": "Oracle",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "missing_since": "2026-12-12"
   },
   {
     "company": "Goldman Sachs",
@@ -9355,5 +9358,49 @@
     "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006",
     "source": "Greenhouse",
     "date_added": "2026-12-11"
+  },
+  {
+    "company": "Coinbase",
+    "role": "Security Engineer, Infrastructure",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+    "source": "Greenhouse",
+    "date_added": "2026-12-12"
+  },
+  {
+    "company": "Roblox",
+    "role": "Software Engineer, Identity and Access Management",
+    "location": "San Mateo, CA",
+    "type": "earlycareer",
+    "category": "Identity & IAM",
+    "clearance": false,
+    "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
+    "source": "Greenhouse",
+    "date_added": "2026-12-12"
+  },
+  {
+    "company": "Nightwing",
+    "role": "IT Infrastructure & Integration Technician I",
+    "location": "VA543: 22270 Pacific Boulevard, Sterling, VA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": true,
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/IT-Infrastructure---Integration-Technician-I_JR102332",
+    "source": "Workday",
+    "date_added": "2026-12-12"
+  },
+  {
+    "company": "Microsoft",
+    "role": "SoC Integration Engineer",
+    "location": "Raleigh, NC; Austin, TX; Mountain View, CA; Hillsboro, OR; Redmond, WA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557135709",
+    "source": "Eightfold",
+    "date_added": "2026-12-12"
   }
 ]
