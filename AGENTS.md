@@ -20,14 +20,22 @@ A row belongs only if it is all three: a cybersecurity role (or any engineering 
 `security_company: true` employer, or a cloud engineering or early-career solutions
 architecture role at any employer), internship or new grad or 0 to 2 years, and in the US
 or Remote (US). CONTRIBUTING.md states the rules for humans; `classify.evaluate_job` is the
-executable version, and the two must agree.
+executable version, and the two must agree. The title rules match words, so they propose a
+row and a reader confirms it: `reader.py` gives Claude the posting and the role rules of
+CONTRIBUTING.md, and a posting goes on the board only on an accept.
 
 ## Who writes what
 
 Bots own these on `main`: `listings.json`, the README tables and stats block, `companies.md`,
-and `.github/data/`. Change the board by changing its inputs (`companies.yml`, the scripts, or
-an approved issue), never by editing the outputs. The one exception: a maintainer closes a
-bad Community row in `listings.json` from a Report a Listing issue, since no rule re-judges it.
+and `.github/data/`. Change the board by changing its inputs (`companies.yml`,
+`overrides.yml`, the scripts, or an approved issue), never by editing the outputs. The one
+exception: a maintainer closes a bad Community row in `listings.json` from a Report a Listing
+issue, since no rule and no reading re-judges it.
+
+`overrides.yml` is the maintainer's verdict on one scraped posting: a list of `url`,
+`verdict` (`accept` or `reject`) and `reason` entries, with no comments. A `reject` removes
+the row on the next scrape and keeps its posting off the board. An `accept` posts a row the
+reader rejected or was unsure of. It works with the reader off.
 
 Three workflows share the `readme-updates` concurrency group and commit as
 `github-actions[bot]`: the scrape with slots at 11:17 and 23:17 UTC, the link check at 09:43
@@ -59,7 +67,17 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
   (a row whose company has no board for its source in `companies.yml`) and the unreachable
   retire (a board whose host has not answered for `UNREACHABLE_DAYS`, closed in batches under
   the mass-close limit, revived when the host answers) over existing rows before dedup and
-  insert of new ones.
+  insert of new ones. `insert_new_listings` asks `reader.Readings` about each posting that
+  would join the board, and `read_stored_listings` then reads up to `STORED_READS_PER_RUN`
+  open rows that have no reading yet and drops the ones a reading rejects.
+- `reader.py` reads a posting with Claude and returns accept, reject or unsure with a
+  one-line reason. `.github/data/readings.json` keeps each verdict by `posting_key`, so a
+  posting is read once and a dry run or a test decides from stored data. A reject or an
+  unsure posting stays off the board. A posting the reader could not answer is deferred and
+  asked again on the next run. `health_check.py` raises each unsure posting and a reader
+  that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
+  with the secret unset, or in a dry run, the title rules and `overrides.yml` decide alone.
+  `test_reader.py` covers it with a fake reader, so no suite calls Claude.
 - `check_links.py` is the daily link check. It visits the rows the scraper cannot retire,
   Community rows and rows with no req id in the URL, plus amazon.jobs rows, which answer a real
   404 and so close here sooner than the scraper's retire. A 404 or 410 closes the row on its
@@ -122,8 +140,9 @@ never inside a rule change.
 ## Verifying a scraper change
 
 1. `ruff check .github/scripts`, then every test script under `.github/scripts/`:
-   `test_classification.py`, `test_corpus.py`, `test_scrapers.py`, `test_community.py`,
-   `test_health.py`, `test_notify.py`, `test_site.py` and `test_wiring.py`. All offline, and
+   `test_classification.py`, `test_corpus.py`, `test_scrapers.py`, `test_reader.py`,
+   `test_community.py`, `test_health.py`, `test_notify.py`, `test_site.py` and
+   `test_wiring.py`. All offline, and
    `tests.yml` runs the same set.
 2. `scrape_jobs.py --dry-run --board <ats> --limit 3` while iterating on one parser.
 3. A full `--dry-run` on `main` and on the branch, minutes apart, each redirected to a log,
@@ -178,7 +197,7 @@ root. Beyond what the linter enforces:
   broke and the issue number; match that.
 - Public functions carry a short docstring; private helpers do not.
 - `classify.py` and `common.py` import from the standard library only. New third-party
-  dependencies belong in `scrape_jobs.py`. Add them to `requirements.in`, then regenerate the
+  dependencies belong in `scrape_jobs.py`, and `reader.py` holds the Anthropic SDK. Add them to `requirements.in`, then regenerate the
   hash-locked `requirements.txt` and `requirements-dev.txt` with the `uv pip compile` command
   at the top of each `.in` file. The workflows install with `--require-hashes`.
 - Tests are plain scripts run with `python <file>`, no pytest. `test_classification.py` is
@@ -187,7 +206,8 @@ root. Beyond what the linter enforces:
   file. Add a row or a function in the same shape.
 - Every test script imports `testkit.py` before the modules it tests. It pins the clock to
   the date the fixtures were written, refuses the network past loopback and clears the runner
-  variables the writers read (`ALLOW_MASS_CLOSE`, `GITHUB_STEP_SUMMARY`, `GITHUB_OUTPUT`), so
+  variables the writers read (`ALLOW_MASS_CLOSE`, `GITHUB_STEP_SUMMARY`, `GITHUB_OUTPUT`,
+  `ANTHROPIC_API_KEY`), so
   a suite gives the same result on any day and machine. A test passes `today=` to cover a
   date rollover.
 - Reshape a suite, an invariant or a review checklist when the code moves, and keep what

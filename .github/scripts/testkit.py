@@ -113,8 +113,10 @@ os.environ['NO_PROXY'] = os.environ['no_proxy'] = '*'
 # and GITHUB_OUTPUT, so each Tests run's summary page carried nine fake 'Scrape
 # run summary' blocks, two flagging a failed and a regressed board. An
 # ALLOW_MASS_CLOSE exported in a shell let check_outputs pass the mass close
-# test_health expects it to fail.
-for _name in ('ALLOW_MASS_CLOSE', 'GITHUB_STEP_SUMMARY', 'GITHUB_OUTPUT'):
+# test_health expects it to fail. An ANTHROPIC_API_KEY turns the reader on in
+# every suite that runs the scraper's main().
+for _name in ('ALLOW_MASS_CLOSE', 'GITHUB_STEP_SUMMARY', 'GITHUB_OUTPUT',
+              'ANTHROPIC_API_KEY'):
     os.environ.pop(_name, None)
 
 _real_connect = socket.socket.connect

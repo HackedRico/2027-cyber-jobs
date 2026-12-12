@@ -7,13 +7,15 @@ Flags a scrape that has not succeeded in 30 hours, a writer workflow whose
 latest run in the last 3 days failed, was cancelled or timed out, boards that fail or fell to
 zero postings, hosts that refused the scraper (named once, since a refusal is
 not a broken board), and a board with no new row for 7 days while employers
-post student roles. The issue body stores the current problem keys; the maintainer
+post student roles, a reader that answered no posting, and each posting the
+reader is unsure of. The issue body stores the current problem keys; the maintainer
 is mentioned only when that set changes, and the issue closes when it empties.
 From Aug 2 to Sep 4 every scheduled scrape was cancelled and nothing said so.
 Stdlib only.
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -49,6 +51,7 @@ LABEL_COLOR = 'b60205'
 STATE_RE = re.compile(r'<!-- health-state: (\[.*?\]) -->')
 
 HEALTH_FILE = Path('.github/data/health.json')
+READINGS_FILE = Path('.github/data/readings.json')
 BASELINE_FILE = Path('.github/data/board_baseline.json')
 LISTINGS_FILE = Path('listings.json')
 
@@ -126,8 +129,44 @@ def _read_json(path, default):
         return default
 
 
+def reader_held_key(posting_key):
+    """Problem key of a posting the reader is unsure of.
+
+    Hashed because the key lives in the issue's `health-state` comment, which
+    a `]` or `-->` in a posting URL would cut short.
+    """
+    return 'reader-held:' + hashlib.sha256(posting_key.encode()).hexdigest()[:12]
+
+
+def _code(text):
+    # A code span renders no mention, link or markup from a scraped posting.
+    return '`' + ' '.join(str(text).replace('`', ' ').split()) + '`'
+
+
+def reader_problems(readings):
+    """Return {problem key: markdown line} from the scrape's readings.json."""
+    readings = readings if isinstance(readings, dict) else {}
+    status = readings.get('reader') if isinstance(readings.get('reader'), dict) else {}
+    postings = readings.get('postings') if isinstance(readings.get('postings'), dict) else {}
+    problems = {}
+    if status.get('state') == 'on' and status.get('unanswered') and not status.get('read'):
+        problems['reader-failing'] = (
+            f"The reader answered none of {status['unanswered']} posting(s) on the last "
+            f"scrape ({_code(status.get('error') or 'no error recorded')}). New postings "
+            'wait off the board until it answers. Check the `ANTHROPIC_API_KEY` secret.')
+    for key, entry in postings.items():
+        if not isinstance(entry, dict):
+            continue
+        if entry.get('by') == 'reader' and entry.get('verdict') == 'unsure':
+            posting = _code(f"{entry.get('company')}, {entry.get('title')}")
+            problems[reader_held_key(key)] = (
+                f"The reader is unsure of {posting}: {_code(entry.get('reason'))} "
+                f"<{entry.get('url')}> Decide it with an entry in `overrides.yml`.")
+    return problems
+
+
 def find_problems(now, writer_runs, last_success, health, baseline, listings,
-                  previous=frozenset()):
+                  previous=frozenset(), readings=None):
     """Return {problem key: markdown line} for the current state.
 
     `previous` is the key set stored on the issue. A board flagged as
@@ -207,6 +246,7 @@ def find_problems(now, writer_runs, last_success, health, baseline, listings,
             problems['no-new-rows'] = (
                 f'No new row in {QUIET_DAYS} days during recruiting season '
                 f'(newest date_added: {newest or "none"})')
+    problems.update(reader_problems(readings))
     return problems
 
 
@@ -342,7 +382,8 @@ def main():
     problems = find_problems(
         now, latest_writer_runs(gh), last_successful_scrape(gh),
         _read_json(HEALTH_FILE, {}), _read_json(BASELINE_FILE, {}),
-        _read_json(LISTINGS_FILE, []), merged_state(issue, extras))
+        _read_json(LISTINGS_FILE, []), merged_state(issue, extras),
+        _read_json(READINGS_FILE, None))
 
     print(f'{len(problems)} problem(s):')
     for key in sorted(problems):
