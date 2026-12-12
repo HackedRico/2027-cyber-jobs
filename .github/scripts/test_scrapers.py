@@ -1426,7 +1426,7 @@ def test_report_workday_terms_sums_each_term_over_tenants():
     check('no Workday boards, no section', sj.report_workday_terms({}), [])
 
 
-def test_incomplete_sweep_retires_nothing():
+def test_incomplete_sweep_with_no_answer_retires_nothing_yet():
     wd = 'https://acme.wd1.myworkdayjobs.com/Ext/job/Austin-TX/'
     gh = 'https://boards.greenhouse.io/acme/jobs/'
     listings = [
@@ -1443,12 +1443,12 @@ def test_incomplete_sweep_retires_nothing():
            {'company': 'Acme', 'board': 'Greenhouse', 'url': gh + '8'}]
     retired = sj.retire_vanished_listings(listings, raw, '2026-09-10',
                                           probe=lambda url: None)
-    check('a partial sweep retires none of its rows',
+    check('a partial sweep with no answer retires none of its rows inside the long streak',
           [e['role'] for e in retired], ['Greenhouse Gone'])
-    check('rows behind a partial sweep keep their streak as it was',
+    check('rows behind a partial sweep keep their streak or start one',
           [(e['role'], e.get('missing_since'), e.get('closed')) for e in listings[:3]],
           [('Seen', None, None), ('Past The Cap', '2026-09-01', None),
-           ('Not Yet Missing', None, None)])
+           ('Not Yet Missing', '2026-09-10', None)])
 
 
 def test_partial_workday_sweep_asks_the_detail_endpoint():
@@ -1478,7 +1478,60 @@ def test_partial_workday_sweep_asks_the_detail_endpoint():
     check('only rows missing from the sweep are asked about', len(asked), 3)
 
 
-MS_JOB = 'https://microsoft.eightfold.ai/careers/job/'
+GDIT_JOB = 'https://gdit.wd5.myworkdayjobs.com/'
+
+
+def _gdit_rows():
+    return [_listing('GDIT', 'Information Technology/Assurance (IT/IA) Specialist I (24/7)',
+                     GDIT_JOB + 'External_Career_Site/job/USA-CO-Colorado-Springs/'
+                     'Information-Technology-Assurance--IT-IA--Specialist-I--24-7-_RQ229810-1',
+                     source='Workday'),
+            _listing('GDIT', 'Summer 2027 Cybersecurity Associate Internship',
+                     GDIT_JOB + 'GDIT_EarlyTalent/job/USA-LA-Bossier-City/'
+                     'Summer-2027-Cybersecurity-Associate-Internship_RQ228929-2',
+                     source='Workday')]
+
+
+def test_an_unanswered_workday_probe_waits_the_long_streak():
+    """GDIT 'IT/IA Specialist I (24/7)' stayed open after req RQ229810 closed (#94).
+
+    gdit.wd5.myworkdayjobs.com answers a page or two of the sweep and then
+    refuses, so External_Career_Site is cut short, GDIT_EarlyTalent fails and
+    no probe of that run gets an answer.
+    """
+    roles = [e['role'] for e in _gdit_rows()]
+    feed = [{'company': 'GDIT', 'board': 'Workday', 'partial_sweep': True,
+             'url': GDIT_JOB + 'External_Career_Site/job/USA-CO-Colorado-Springs/ISSO-II_RQ226644-1'}]
+    refused = {'probe': lambda url: None, 'failed_companies': {'GDIT'}}
+
+    listings = _gdit_rows()
+    retired_on = {}
+    for day in range(1, 21):
+        today = f'2026-12-{day:02d}'
+        for entry in sj.retire_vanished_listings(listings, feed, today, **refused):
+            retired_on[entry['role']] = today
+    check('a Workday row whose probe never answers retires after PARTIAL_VANISHED_DAYS',
+          retired_on, dict.fromkeys(roles, '2026-12-15'))
+
+    listings = _gdit_rows()
+    whole_feed = [dict(feed[0], partial_sweep=False)]
+    sj.retire_vanished_listings(listings, whole_feed, '2026-12-01', **refused)
+    check('a failed sibling board alone starts the streak too',
+          [e.get('missing_since') for e in listings], ['2026-12-01', '2026-12-01'])
+    sj.retire_vanished_listings(listings, feed, '2026-12-10', probe=lambda url: 'live',
+                                failed_companies={'GDIT'})
+    check('one live answer clears the streak',
+          [e.get('missing_since') for e in listings], [None, None])
+
+    listings = _gdit_rows()
+    sj.retire_vanished_listings(listings, feed, '2026-12-01', **refused)
+    check('a gone answer retires on the short streak',
+          [e['role'] for e in sj.retire_vanished_listings(
+              listings, feed, '2026-12-04', probe=lambda url: 'gone',
+              failed_companies={'GDIT'})], roles)
+
+
+MS_JOB ='https://microsoft.eightfold.ai/careers/job/'
 BAE_JOB = 'https://jobs.baesystems.com/global/en/job/'
 
 
@@ -4446,8 +4499,9 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_workday_total_only_on_first_page, test_workday_flags_a_cut_short_sweep,
            test_workday_counts_what_each_term_costs_and_finds,
            test_report_workday_terms_sums_each_term_over_tenants,
-           test_incomplete_sweep_retires_nothing,
+           test_incomplete_sweep_with_no_answer_retires_nothing_yet,
            test_partial_workday_sweep_asks_the_detail_endpoint,
+           test_an_unanswered_workday_probe_waits_the_long_streak,
            test_cut_short_sweep_without_a_probe_retires_after_a_longer_streak,
            test_cut_short_sweep_asks_eightfold_and_phenom_about_a_missing_row,
            test_retire_asks_the_real_eightfold_and_phenom_probes_by_default,

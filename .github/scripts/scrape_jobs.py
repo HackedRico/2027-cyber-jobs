@@ -2262,13 +2262,17 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
       * a board whose sweep was cut short (postings flagged `partial_sweep`,
         from a page cap or a failed page) may have missed a live req past the
         cut. A Workday row there is asked about directly through `probe`, and
-        only a 'gone' answer counts as a miss; the big tenants (CVS, RTX,
+        a 'live' answer clears its streak; the big tenants (CVS, RTX,
         Northrop) cut short every run. A row there on a platform in
         `gone_probes` is asked about the same way: Microsoft (Eightfold), BAE
         and MITRE (Phenom) are cut short every run too. A 'gone' answer puts
         it on the VANISHED_DAYS streak. Without one, or on any other
         platform, it must be missing for PARTIAL_VANISHED_DAYS, since
-        retiring nothing there kept closed reqs open for weeks;
+        retiring nothing there kept closed reqs open for weeks. A Workday
+        probe with no answer counts the same way: GDIT's host answers a page
+        or two and then refuses every probe, which held 'Information
+        Technology/Assurance (IT/IA) Specialist I (24/7)' open with no streak
+        after its req closed (#94);
       * a company in `failed_companies` had a board fail or crash this run, so
         its Workday rows are probed as above and its other rows keep their
         streak as it was. Idaho National Laboratory has two Oracle sites, and
@@ -2318,8 +2322,9 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
             state = probe(entry['url'])
             if state == 'live':
                 entry.pop('missing_since', None)
-            if state != 'gone':
                 continue
+            if state != 'gone':
+                grace = PARTIAL_VANISHED_DAYS
         elif company in failed_companies:
             continue
         elif cut_short:
