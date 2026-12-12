@@ -16,7 +16,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**108** internships · **26** new grad · **175** early career open · **36** added in the last 7 days · **126** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 12, 2026
+**107** internships · **26** new grad · **174** early career open · **36** added in the last 7 days · **124** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 12, 2026
 
 <!-- /STATS -->
 
@@ -152,7 +152,6 @@ Cybersecurity internships and co-ops for current students.
 | Qualcomm | IT Infrastructure &amp; Cloud Engineering Internship – Summer 2027<br><sub>Cloud Engineering</sub> | <a href="https://qualcomm.eightfold.ai/careers/job/446720741668"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Qualcomm IT Infrastructure &amp; Cloud Engineering Internship – Summer 2027"></a> | San Diego, CA | Oct 3 |
 | CACI | Cyber Security Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://caci.wd1.myworkdayjobs.com/External/job/Springfield-VA-US/Cyber-Security-Intern---Summer-2027_333046"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CACI Cyber Security Intern - Summer 2027"></a> | Springfield, VA | Oct 2 |
 | Microsoft | Research Intern - Security Research Group, Microsoft Research Redmond<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557022480"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Security Research Group, Microsoft Research Redmond"></a> | Redmond, WA | Oct 2 |
-| GDIT | GDIT Summer Internship Program – Summer 2027 Cybersecurity Associate Internship 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/GDIT_EarlyTalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Cybersecurity-Associate-Internship_RQ228929-2"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT GDIT Summer Internship Program – Summer 2027 Cybersecurity Associate Internship"></a> | Bossier City, LA | Oct 1 |
 | Palantir | Privacy and Civil Liberties Software Engineer, Internship<br><sub>Security Engineering</sub> | <a href="https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Palantir Privacy and Civil Liberties Software Engineer, Internship"></a> | New York, NY | Oct 1 |
 | Honeywell | Information Systems, IT, Cyber Engineer &amp; Data Science - Summer 2027 Intern (US Person Required) 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155554"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Honeywell Information Systems, IT, Cyber Engineer &amp; Data Science - Summer 2027 Intern (US Person Required)"></a> | United States | Sep 29 |
 | ↳ | Information Systems, IT, Cyber Engineer &amp; Data Science - Summer 2027 Intern<br><sub>Security Engineering</sub> | <a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155555"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Honeywell Information Systems, IT, Cyber Engineer &amp; Data Science - Summer 2027 Intern"></a> | United States | Sep 29 |
@@ -186,10 +185,11 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 187 closed in the last 60 days</summary>
+<details><summary>🔒 188 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| GDIT | GDIT Summer Internship Program – Summer 2027 Cybersecurity Associate Internship | Dec 12 |
 | Johns Hopkins APL | 2027 Internship - Engineering/Science - Signals Exploitation Systems | Dec 12 |
 | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Dec 11 |
 | ↳ | AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027) | Dec 11 |
@@ -559,8 +559,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Coinbase | Threat Intelligence Platform Engineer<br><sub>Threat Intelligence</sub> | <a href="https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Threat Intelligence Platform Engineer"></a> | Remote (US) | Nov 16 |
 | Fortinet | Early Careers: Embedded Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Embedded Software Engineer"></a> | Sunnyvale, CA | Nov 16 |
 | ↳ | DevOps Engineer (FortiAppSec) 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22906"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet DevOps Engineer (FortiAppSec)"></a> | Sunnyvale, CA | Nov 16 |
-| GDIT | Information Technology/Assurance (IT/IA) Specialist I (24/7) 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Information-Technology-Assurance--IT-IA--Specialist-I--24-7-_RQ229810-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I (24/7)"></a> | Colorado Springs, CO | Nov 16 |
-| ↳ | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Los Angeles, CA | Nov 16 |
+| GDIT | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Los Angeles, CA | Nov 16 |
 | ↳ | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-OH-Springfield/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231813-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Springfield, OH | Nov 16 |
 | GuidePoint Security | DFIR Consultant - Remote (Anywhere in the U.S.)<br><sub>Forensics &amp; IR</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6240609004?gh_jid=6240609004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security DFIR Consultant - Remote (Anywhere in the U.S.)"></a> | Remote (US) | Nov 16 |
 | ↳ | Fortinet Network Security Engineer - North Central region<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Fortinet Network Security Engineer - North Central region"></a> | Remote (US) | Nov 16 |
@@ -669,10 +668,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 223 closed in the last 60 days</summary>
+<details><summary>🔒 224 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| GDIT | Information Technology/Assurance (IT/IA) Specialist I (24/7) | Dec 12 |
 | Amazon | Security Engineer,AWS Security | Dec 11 |
 | GuidePoint Security | Threat Actor Engagement &amp; Intelligence Consultant - Remote (Anywhere in the U.S.) | Dec 11 |
 | KBR | Junior Reverse Engineer | Dec 11 |
