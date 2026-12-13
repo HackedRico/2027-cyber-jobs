@@ -5374,11 +5374,12 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10585308/security-engineer-i-secure-third-party-tools-s3t",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-10-22",
-    "missing_since": "2026-12-11",
-    "dead_since": "2026-12-12"
+    "last_url": "https://www.amazon.jobs/en/jobs/10585308/security-engineer-i-secure-third-party-tools-s3t",
+    "closed": true,
+    "closed_date": "2026-12-13"
   },
   {
     "company": "STR",
