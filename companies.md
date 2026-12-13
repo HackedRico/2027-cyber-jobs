@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (86)
+## Hiring students now (85)
 
 Employers with open roles on the board today.
 
@@ -16,7 +16,7 @@ Employers with open roles on the board today.
 | Lockheed Martin | 7 |  |  |
 | Microsoft | 6 |  | 7 |
 | MITRE | 6 |  | 4 |
-| Illumio | 5 |  | 5 |
+| Illumio | 5 |  | 4 |
 | Idaho National Laboratory | 5 |  |  |
 | Software Engineering Institute | 4 |  | 4 |
 | BDO | 2 | 2 |  |
@@ -27,10 +27,9 @@ Employers with open roles on the board today.
 | Amazon | 1 | 1 | 29 |
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
-| Applied Intuition |  | 2 | 1 |
 | Citi | 1 | 1 | 1 |
+| Applied Intuition |  | 2 |  |
 | CACI | 2 |  |  |
-| National Laboratory of the Rockies | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Tanium | 2 |  |  |
@@ -45,7 +44,6 @@ Employers with open roles on the board today.
 | Cisco | 1 |  | 2 |
 | STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
-| Oracle | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
@@ -53,6 +51,7 @@ Employers with open roles on the board today.
 | Figma | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
+| Oracle | 1 |  |  |
 | PayPal | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
