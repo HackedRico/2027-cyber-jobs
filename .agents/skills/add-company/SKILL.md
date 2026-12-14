@@ -24,8 +24,8 @@ scraper reads it.
    on none of these platforms cannot be scraped; tell the user to submit roles through the
    issue form instead.
 
-   **Workday is the last choice.** Since 2026-11-16 Cloudflare has refused most Workday
-   tenants from GitHub's runners, while Phenom, Eightfold, Jibe and the other platforms
+   **Workday is the last choice.** Cloudflare refuses most Workday tenants from GitHub's
+   runners, while Phenom, Eightfold, Jibe and the other platforms
    above answer. When the careers site shows another platform in front of its
    `myworkdayjobs.com` apply links, write the entry for that platform: RTX's
    `careers.rtx.com` is a Phenom site over the same reqs as its Workday board. An employer

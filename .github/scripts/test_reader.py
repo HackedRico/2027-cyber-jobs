@@ -352,6 +352,38 @@ _, revived = insert(blanked, raw[:1], readings(VERDICTS))
 check('a rejected posting does not revive its closed row',
       (revived, blanked[0].get('closed')), ([], True))
 
+# Simplify carries a title and no description, and the title rules accepted
+# Samsung 'Memory Subsystem Intern - SoC Architecture' from it.
+SIMPLIFY_URL = 'https://acme.wd5.myworkdayjobs.com/External/job/Austin-TX/{}_R{}?utm_source=Simplify'
+
+
+def simplify(title, n):
+    return {'id': f'simplify_{n}', 'company': 'Acme', 'title': title, 'location': 'Austin, TX',
+            'url': SIMPLIFY_URL.format(title.replace(' ', '-'), n), 'board': 'Simplify'}
+
+
+postings = [simplify('Cybersecurity Intern', 1), simplify('Security Operations Intern', 2),
+            simplify('SOC Analyst Intern', 3)]
+book = readings(VERDICTS)
+added, _ = insert([], postings, book)
+check('a simplify posting is read on its title and joins only on an accept',
+      ([r['role'] for r in added], [t for t, _ in book.reader.asked]),
+      (['Cybersecurity Intern'],
+       ['Cybersecurity Intern', 'Security Operations Intern', 'SOC Analyst Intern']))
+added, _ = insert([], postings, readings())
+check('with the reader off no simplify posting joins', added, [])
+override_url = SIMPLIFY_URL.format('Cybersecurity-Intern', 1).replace('?utm_source=Simplify', '')
+added, _ = insert([], postings[:1], readings(VERDICTS, overrides=sj.override_index(
+    [(override_url, Reading(REJECT, 'Not security work.', 'maintainer'))])))
+check('an override on the apply link holds the simplify posting', added, [])
+on_board = [dict(stored('Acme', 'Cybersecurity Intern', 1), source='Simplify',
+                 url=postings[0]['url'])]
+_, dropped, _ = quiet(sj.read_stored_listings, on_board, [], readings(
+    overrides=sj.override_index(
+        [(override_url, Reading(REJECT, 'Not security work.', 'maintainer'))])), {}, 10)
+check('...and removes its row once it is on the board', [r['role'] for r, _ in dropped],
+      ['Cybersecurity Intern'])
+
 
 # --- the pass over rows already on the board ----------------------------------------
 def read_stored(listings, raw, book, limit=10, flags=None):

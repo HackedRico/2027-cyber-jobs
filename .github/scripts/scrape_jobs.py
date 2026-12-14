@@ -2208,6 +2208,13 @@ def unreachable_boards(board_stats, history, today):
     return {key for key, is_gone in unreachable.items() if is_gone}
 
 
+def _board_of(entry):
+    # A Simplify row names its employer, but its board is the Simplify feed.
+    if entry.get('source') == 'Simplify':
+        return ('Simplify', 'simplify')
+    return (entry.get('company', ''), entry.get('source', '').lower())
+
+
 def unreachable_cap(open_at_start, closed_so_far):
     """How many rows the unreachable pass may close this run.
 
@@ -2236,7 +2243,7 @@ def retire_unreachable_listings(listings, unreachable, today, limit):
     """
     due = [e for e in listings
            if e.get('source') != 'Community' and not e.get('closed') and e.get('url')
-           and (e.get('company', ''), e.get('source', '').lower()) in unreachable]
+           and _board_of(e) in unreachable]
     due.sort(key=lambda e: (e.get('date_added', ''), e.get('company', ''), e.get('role', '')))
     retired = due[:max(limit, 0)]
     for entry in retired:
@@ -2312,7 +2319,7 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
                 or not entry.get('url')):
             continue
         company, source = entry.get('company', ''), entry.get('source', '')
-        if (company, source.lower()) in silent_boards:
+        if _board_of(entry) in silent_boards:
             _retire(entry, today)
             retired.append(entry)
             continue
@@ -2398,7 +2405,7 @@ def override_index(overrides):
     """
     index = {}
     for url, reading in overrides:
-        for source in ('', *_REQ_PATTERNS):
+        for source in ('', 'Simplify', *_REQ_PATTERNS):
             index[posting_key(source, url)] = reading
     return index
 
@@ -2738,7 +2745,7 @@ _BOARD_KEYS = {
     'workable': ('apply.workable.com/{slug}',),
     'recruitee': ('{slug}.recruitee.com',),
     'pinpoint': ('{slug}.pinpointhq.com',),
-    'workday': ('{tenant}.{instance}.myworkdayjobs.com',),
+    'workday': ('{tenant}.{instance}.myworkdayjobs.com/{board}',),
     'oracle': ('{host}',),
     'eightfold': ('{tenant}.eightfold.ai',),
     'phenom': ('{host}',),
@@ -2760,13 +2767,19 @@ def board_owners(config):
     return owners
 
 
+_LOCALE_RE = re.compile(r'[a-z]{2}-[a-z]{2}')
+
+
 def _board_owner(url, owners):
     try:
         parts = urlparse(url)
     except ValueError:
         return None
     host = (parts.hostname or '').lower()
-    first = parts.path.strip('/').split('/', 1)[0].lower()
+    segments = [s.lower() for s in parts.path.split('/') if s]
+    if segments and _LOCALE_RE.fullmatch(segments[0]):
+        segments = segments[1:]
+    first = segments[0] if segments else ''
     return owners.get(f'{host}/{first}') or owners.get(host)
 
 
@@ -2776,14 +2789,15 @@ def scrape_simplify(owners):
     Each open row keeps its employer's own apply link. An employer whose link
     lands on a configured board takes that entry's name and security flag;
     any other keeps Simplify's name and judges its titles as a non-security
-    employer. One failed file fails the source, since the vanished pass would
-    read the other file's rows as the whole feed.
+    employer. One failed or emptied file fails the source, since the
+    vanished pass would read the other file's rows as the whole feed.
     """
     jobs = []
     for feed, internship in SIMPLIFY_FEEDS:
         rows = fetch_json(feed, label='Simplify')
         if not isinstance(rows, list):
             return None
+        before = len(jobs)
         for row in rows:
             if not isinstance(row, dict) or not (row.get('active') and row.get('is_visible')):
                 continue
@@ -2803,6 +2817,8 @@ def scrape_simplify(owners):
                 'intern_hint': internship,
                 'security_company': flag,
             })
+        if len(jobs) == before:
+            return None
     return jobs
 
 
@@ -2814,9 +2830,12 @@ def uncovered_simplify_jobs(raw_jobs):
     full pipeline turned down. A refused Workday tenant answers nothing, so
     its employer's Simplify postings stay.
     """
-    answered = {job.get('company') for job in raw_jobs if job.get('board') != 'Simplify'}
+    def name(job):
+        return ' '.join(str(job.get('company') or '').split()).casefold()
+
+    answered = {name(job) for job in raw_jobs if job.get('board') != 'Simplify'}
     return [job for job in raw_jobs
-            if job.get('board') != 'Simplify' or job.get('company') not in answered]
+            if job.get('board') != 'Simplify' or name(job) not in answered]
 
 
 # ---------------------------------------------------------------------------
@@ -3295,13 +3314,22 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             label = f'{_oneline(job["company"])} — {_oneline(job["title"])}'
             # An unsure made on a title alone would hold the posting for good,
             # since a stored reading is never asked again.
+            from_simplify = job.get('board') == 'Simplify'
             reading = readings.settle(posting_key(job.get('board', ''), url), job,
-                                      sec_flags.get(jid, False), ask=_has_description(job))
-            if reading is None and readings.reader_on:
-                # An API key with no credit left answers nothing for days, and
-                # the board must keep taking new rows through that.
-                print(f'  UNREAD [reader] {label}')
-            elif reading is not None and reading.verdict != reader.ACCEPT:
+                                      sec_flags.get(jid, False),
+                                      ask=_has_description(job) or from_simplify)
+            if reading is None and not from_simplify:
+                if readings.reader_on:
+                    # An API key with no credit left answers nothing for days, and
+                    # the board must keep taking new rows through that.
+                    print(f'  UNREAD [reader] {label}')
+            elif reading is None:
+                # A Simplify posting never gains a description, and the title
+                # rules alone accepted Samsung 'Memory Subsystem Intern - SoC
+                # Architecture', so it waits for a reading.
+                print(f'  HELD [unread] {label}')
+                continue
+            elif reading.verdict != reader.ACCEPT:
                 print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
                       f'{_oneline(reading.reason)}')
                 continue

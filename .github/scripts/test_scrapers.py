@@ -759,7 +759,9 @@ def test_simplify_names_each_employer_as_companies_yml_does():
     interns, new_grad = (url for url, _ in sj.SIMPLIFY_FEEDS)
     responses.get(interns, json=[
         _simplify_row('a1', 'General Dynamics Information Technology', 'Cyber Intern',
-                      'https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/X_R1'),
+                      'https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/X_R1'),
+        _simplify_row('a6', 'Carnegie Mellon University', 'Agentic Development Intern',
+                      'https://gdit.wd5.myworkdayjobs.com/cmu/job/X_R2'),
         _simplify_row('a2', 'Nintendo', 'Platform Security Intern',
                       'https://boards.greenhouse.io/nintendo/jobs/7',
                       locations=['Redmond, WA', 'Remote in USA']),
@@ -773,16 +775,18 @@ def test_simplify_names_each_employer_as_companies_yml_does():
                       'https://jobs.ashbyhq.com/acme/0f6b2f8e-1111-2222-3333-444455556666'),
     ])
     owners = sj.board_owners({
-        'workday': [{'name': 'GDIT', 'tenant': 'gdit', 'instance': 'wd5'}],
+        'workday': [{'name': 'GDIT', 'tenant': 'gdit', 'instance': 'wd5',
+                     'board': 'External_Career_Site'}],
         'ashby': [{'name': 'Acme', 'slug': 'acme', 'security_company': True}]})
     jobs = sj.scrape_simplify(owners)
     check('simplify keeps open, visible https rows and names configured employers our way',
           [(j['id'], j['company'], j['security_company'], j['intern_hint'], j['board'])
            for j in jobs],
           [('simplify_a1', 'GDIT', False, True, 'Simplify'),
+           ('simplify_a6', 'Carnegie Mellon University', False, True, 'Simplify'),
            ('simplify_a2', 'Nintendo', False, True, 'Simplify'),
            ('simplify_b1', 'Acme', True, False, 'Simplify')])
-    check('simplify joins a row\'s locations', jobs[1]['location'], 'Redmond, WA; Remote in USA')
+    check('simplify joins a row\'s locations', jobs[2]['location'], 'Redmond, WA; Remote in USA')
 
 
 @responses.activate
@@ -794,9 +798,20 @@ def test_simplify_fails_whole_when_one_file_fails():
     check('one failed simplify file fails the source', sj.scrape_simplify({}), None)
 
 
+@responses.activate
+def test_simplify_fails_whole_when_one_file_empties():
+    interns, new_grad = (url for url, _ in sj.SIMPLIFY_FEEDS)
+    responses.get(interns, json=[_simplify_row('a1', 'Acme', 'Security Intern',
+                                               'https://x.example/1')])
+    responses.get(new_grad, json=[_simplify_row('b1', 'Acme', 'Security Analyst I',
+                                                'https://x.example/2', active=False)])
+    check('a simplify file with no open rows fails the source, so its rows are not '
+          'read as closed', sj.scrape_simplify({}), None)
+
+
 def test_simplify_postings_yield_to_an_employer_that_answered_itself():
     raw = [{'company': 'Acme', 'board': 'Greenhouse', 'id': 'gh_1'},
-           {'company': 'Acme', 'board': 'Simplify', 'id': 'simplify_1'},
+           {'company': 'acme ', 'board': 'Simplify', 'id': 'simplify_1'},
            {'company': 'Boeing', 'board': 'Simplify', 'id': 'simplify_2'}]
     check('a simplify posting joins only for an employer no board of ours answered for',
           [j['id'] for j in sj.uncovered_simplify_jobs(raw)], ['gh_1', 'simplify_2'])
@@ -822,6 +837,12 @@ def test_retire_vanished_judges_simplify_rows_by_the_whole_feed():
                          missing_since='2026-09-01')]
     check('simplify rows wait while the feed did not answer',
           sj.retire_vanished_listings(listings, [], '2026-09-10'), [])
+    stats = [{'label': 'Simplify (simplify/github)', 'status': 'FAILED', 'count': 0}]
+    gone = sj.unreachable_boards(stats, {'Simplify (simplify/github)':
+                                         {'last_answered': '2026-08-01'}}, '2026-09-10')
+    retired, _ = sj.retire_unreachable_listings(listings, gone, '2026-09-10', 10)
+    check('simplify rows close once the feed has been unreachable for UNREACHABLE_DAYS',
+          [e['role'] for e in retired], ['Gone Intern'])
 
 
 def test_repair_broken_locations():
@@ -4017,7 +4038,8 @@ def test_main_never_judges_a_row_by_its_simplify_copy():
     url = 'https://boards.greenhouse.io/acme/jobs/1'
     interns, new_grad = (feed for feed, _ in sj.SIMPLIFY_FEEDS)
     responses.get(interns, json=[_simplify_row('a1', 'Acme Inc', 'Barista', url)])
-    responses.get(new_grad, json=[])
+    responses.get(new_grad, json=[_simplify_row('b1', 'Beta', 'Barista',
+                                                'https://x.example/1')])
     rows = [_listing('Acme', 'Security Analyst I', url, date_added='2026-09-01')]
     out, after = _run_main('greenhouse:\n  - name: Acme\n    slug: acme\n', rows,
                            ['--dry-run', '--board', 'simplify'])
@@ -4583,6 +4605,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_retire_vanished_needs_the_whole_board_not_one_posting,
            test_simplify_names_each_employer_as_companies_yml_does,
            test_simplify_fails_whole_when_one_file_fails,
+    test_simplify_fails_whole_when_one_file_empties,
            test_simplify_postings_yield_to_an_employer_that_answered_itself,
            test_retire_vanished_judges_simplify_rows_by_the_whole_feed,
            test_repair_broken_locations,
