@@ -6,3 +6,5 @@ pyyaml
 # check_links streams with read1 (2.3+) and relies on the per-read
 # decompression bound added in 2.6.
 urllib3>=2.6
+# reader.py asks Claude whether a posting the title rules accepted is cyber work.
+anthropic

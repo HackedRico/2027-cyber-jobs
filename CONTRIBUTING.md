@@ -88,7 +88,7 @@ The application link must go to the posting itself, not a careers homepage, and 
 
 ## 2. Report a bad row
 
-Use the **Report a Listing** form when a row is closed, is not a security role, is too senior, is outside the US, sits in the wrong table, or duplicates another row. Quote what the posting says, such as the years it asks for. Deleting a row by hand only sticks once its posting is gone, because the scraper re-adds any live posting it finds, so a report often leads to a rule change instead.
+Use the **Report a Listing** form when a row is closed, is not a security role, is too senior, is outside the US, sits in the wrong table, or duplicates another row. Quote what the posting says, such as the years it asks for. Deleting a row by hand only sticks once its posting is gone, because the scraper re-adds any live posting it finds. A maintainer takes a scraped row down with an entry in `overrides.yml`, which holds the posting's `url`, `verdict: reject` and a one-line `reason`. The next scrape removes the row and keeps the posting off the board. When several rows share one cause, a report leads to a rule change as well.
 
 ## 3. Add a company to the scraper
 
@@ -140,12 +140,14 @@ ruff check .github/scripts                            # lint
 python .github/scripts/test_classification.py         # classification spot checks (run after keyword changes)
 python .github/scripts/test_corpus.py                 # title-verdict snapshot of a full scrape; --update after an intended move
 python .github/scripts/test_scrapers.py               # offline ATS-parser tests
+python .github/scripts/test_reader.py                 # the posting reader and its gate on the board
 python .github/scripts/test_community.py              # issue forms, submission checks, approval flow
 python .github/scripts/test_health.py                 # output checks and the scraper health alarm
 python .github/scripts/test_site.py                   # the Pages board and its feeds
 python .github/scripts/test_notify.py                 # release notes and alert-issue comments
 python .github/scripts/test_wiring.py                 # CI runs every suite, pinned actions, form categories
 python .github/scripts/check_outputs.py               # validate listings.json and the README tables
+python .github/scripts/reader.py < posting.json       # one live reader verdict; calls Claude, needs ANTHROPIC_API_KEY
 python .github/scripts/scrape_jobs.py --dry-run       # full scrape + classify, writes NOTHING
 python .github/scripts/scrape_jobs.py --dry-run --board greenhouse --limit 3  # fast single-board iteration
 python .github/scripts/check_slugs.py                 # find configured slugs that return no jobs (exits 1 if any)

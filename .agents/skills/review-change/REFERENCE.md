@@ -88,7 +88,8 @@ One checklist per area, then the probe families. Each line is a trap a past chan
 
 - **Determinism.** A suite reads no clock and no network: `testkit.py` pins `datetime`,
   cuts sockets, DNS and proxies, and clears the runner variables the writers read
-  (`ALLOW_MASS_CLOSE`, `GITHUB_STEP_SUMMARY`, `GITHUB_OUTPUT`). `test_wiring.py` proves the
+  (`ALLOW_MASS_CLOSE`, `GITHUB_STEP_SUMMARY`, `GITHUB_OUTPUT`, `ANTHROPIC_API_KEY`).
+  `test_wiring.py` proves the
   pins hold and that each suite imports testkit first and reads no clock itself,
   `time.time()` included. Run a changed suite twice with different `PYTHONHASHSEED` values
   and with the OS clock moved a year ahead; the output should not change.

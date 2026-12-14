@@ -26,6 +26,7 @@ from typing import NamedTuple
 from urllib.parse import parse_qs, urlparse
 
 import check_outputs
+import reader
 import rebuild_readme
 import requests
 import yaml
@@ -2372,6 +2373,78 @@ def _community_req(url):
     return _req_identity('Workday', normalize_url(url))
 
 
+def posting_key(source, url):
+    """Name one posting for the reader's store: its req identity, else its normalized URL."""
+    url = normalize_url(url)
+    identity = _req_identity(source, url)
+    return '|'.join(identity) if identity else url
+
+
+def override_index(overrides):
+    """Map every key a maintainer's override URL can take to its `Reading`.
+
+    An override names a URL alone, and `posting_key` needs the row's source
+    to find the req id, so the URL is keyed under each source that reads one.
+    """
+    index = {}
+    for url, reading in overrides:
+        for source in ('', *_REQ_PATTERNS):
+            index[posting_key(source, url)] = reading
+    return index
+
+
+# The first run with the reader on finds every open row unread. Twenty a run
+# clears a 300-row board in about a week without crowding out new postings.
+STORED_READS_PER_RUN = 20
+
+
+def read_stored_listings(listings, raw_jobs, readings, sec_flags, limit):
+    """Drop each open scraped row whose reading rejects it.
+
+    Returns (kept, dropped, unread). `dropped` holds (row, reason) pairs,
+    reason 'reader-reject' or 'maintainer-reject', and `unread` counts the
+    open rows no reading covers yet.
+
+    The title rules accepted BDO 'Advisory Intern, Forensics, Claims Recovery'
+    on 2026-11-03 and no rule ever re-judged it. Closing it by hand did not
+    hold either, since `insert_new_listings` revived it from its live posting.
+    A reject here removes the row, and the stored reading keeps its posting
+    off the board on every later run.
+
+    At most `limit` unread rows are read, each on this run's copy of its
+    posting and only when that copy has a description. An unsure row stays,
+    and health_check raises it for the maintainer. Community rows carry a
+    maintainer's judgment and are never read.
+    """
+    live = {}
+    for job in raw_jobs:
+        if not job.get('url'):
+            continue
+        key = posting_key(job.get('board', ''), job['url'])
+        if key not in live or (not _has_description(live[key]) and _has_description(job)):
+            live[key] = job
+    dropped, unread = [], 0
+    for entry in listings:
+        if entry.get('source') == 'Community' or entry.get('closed') or not entry.get('url'):
+            continue
+        key = posting_key(entry.get('source', ''), entry['url'])
+        job = live.get(key)
+        asked_before = readings.asked
+        reading = readings.settle(
+            key,
+            job or {'company': entry.get('company', ''), 'title': entry.get('role', ''),
+                    'url': entry['url']},
+            sec_flags.get(entry.get('company', ''), False),
+            ask=limit > 0 and job is not None and _has_description(job))
+        limit -= readings.asked - asked_before
+        if reading is None:
+            unread += 1
+        elif reading.verdict == reader.REJECT:
+            dropped.append((entry, f'{reading.by}-reject'))
+    gone = {id(e) for e, _ in dropped}
+    return [e for e in listings if id(e) not in gone], dropped, unread
+
+
 def retire_orphaned_listings(listings, config, today, raw_jobs=()):
     """Close open rows whose company no longer has a board for their source.
 
@@ -3011,7 +3084,8 @@ def scrape_boards(tasks, workers=SCRAPE_WORKERS):
         yield from pool.map(run_board, tasks)
 
 
-def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=None):
+def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=None,
+                        readings=None):
     """Add each accepted posting that no row holds yet, and revive blanked rows.
 
     Mutates `listings` and `seen` and returns (added_rows, revived_rows).
@@ -3032,6 +3106,12 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
 
     A posting whose detail fetch failed and that no row holds is deferred:
     neither judged nor stamped seen, so the next run fetches it again.
+
+    With `readings`, a posting the reader or the maintainer rejects, or the
+    reader is unsure of, stays off the board and unseen. One the reader could
+    not answer joins on the title rules, and `read_stored_listings` reads its
+    row on a later run. The title rules alone put Microsoft 'SoC Integration
+    Engineer', a chip role, on the board on 2026-12-12.
     """
     existing_urls = {normalize_url(e.get('url', '')) for e in listings if e.get('url')}
     # Secondary key catches the same role reposted per-location under distinct
@@ -3096,6 +3176,19 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             # Don't record a URL-less posting as seen — otherwise it's skipped
             # forever even after the ATS later populates the URL.
             continue
+        joins_board = not on_board or (key in blanked and not held and key not in open_keys)
+        if readings is not None and joins_board:
+            label = f'{_oneline(job["company"])} — {_oneline(job["title"])}'
+            reading = readings.settle(posting_key(job.get('board', ''), url), job,
+                                      sec_flags.get(jid, False))
+            if reading is None and readings.reader_on:
+                # An API key with no credit left answers nothing for days, and
+                # the board must keep taking new rows through that.
+                print(f'  UNREAD [reader] {label}')
+            elif reading is not None and reading.verdict != reader.ACCEPT:
+                print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
+                      f'{_oneline(reading.reason)}')
+                continue
         seen[jid] = today
         # ExtraHop's Dallas req moved from 'Dallas, TX' to 'Remote | Dallas, TX',
         # the key of a closed row, and reviving it put the open row's url on
@@ -3189,6 +3282,11 @@ def main():
         sys.exit(1)
 
     seen = load_seen_jobs()
+    try:
+        overrides = override_index(reader.load_overrides())
+    except ValueError as e:
+        print(f'ERROR: {e}')
+        sys.exit(1)
     raw_jobs = []
     sec_flags = {}
     # Read from the whole config, not this run's tasks, so a --board run still
@@ -3332,9 +3430,25 @@ def main():
         print(f'  RENAMED [company] {_oneline(old)} -> {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}')
 
+    # A dry run never calls the reader, so two dry runs of one tree agree and
+    # compare_runs.py stays an equivalence proof.
+    reader_enabled = bool(os.environ.get('ANTHROPIC_API_KEY')) and not args.dry_run
+    readings = reader.Readings(reader.load_postings(), overrides, today,
+                               reader=reader.connect() if reader_enabled else None)
     deferred = []
     added_rows, revived_rows = insert_new_listings(listings, raw_jobs, seen, sec_flags, today,
-                                                   deferred)
+                                                   deferred, readings)
+    # After the insert, so a backlog of unread rows never spends the reader's
+    # time budget ahead of a new posting.
+    closed_so_far += len(stale)
+    listings, unposted, unread = read_stored_listings(
+        listings, raw_jobs, readings, company_flags,
+        min(STORED_READS_PER_RUN, unreachable_cap(open_at_start, closed_so_far)))
+    for entry, reason in unposted:
+        print(f'  DROP [{reason}] {_oneline(entry.get("company", ""))} — '
+              f'{_oneline(entry.get("role", ""))}')
+    drops += unposted
+    drop_counts.update(reason for _, reason in unposted)
 
     # Refresh last-seen for every still-live id, then expire the stale ones.
     for job in raw_jobs:
@@ -3355,6 +3469,9 @@ def main():
     # stops every new candidate and leaves its board 'ok', so the summary
     # counts deferrals. Left off at zero, a run with none prints its usual line.
     deferral = f', deferred {len(deferred)} on a failed detail fetch' if deferred else ''
+    reading_line = (f'Reader {"on" if readings.reader_on else "off"}: read {readings.read} '
+                    f'posting(s), {readings.unanswered} unanswered, '
+                    f'{unread} open row(s) unread')
     print(f'\nAdded {added} new listing(s), revived {revived}, '
           f'reclassified {reclassified}, purged {purged}, '
           f'repaired {len(repaired)} location(s) + folded {len(folded)} duplicate(s), '
@@ -3362,6 +3479,11 @@ def main():
           f'+ {len(stale)} unreachable, '
           f'dropped {len(drops)} ({dropped_by or "none"}), '
           f'refreshed {len(refreshed) - relevelled} category or clearance field(s){deferral}')
+    print(reading_line)
+    step_summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if step_summary:
+        with open(step_summary, 'a') as f:
+            f.write(f'- {reading_line}\n')
 
     if args.dry_run:
         print('[dry-run] no files written; skipping README rebuild')
@@ -3373,6 +3495,7 @@ def main():
         rebuild_readme.main()
 
     save_seen_jobs(seen)
+    readings.save()
     events_file = os.environ.get('RUN_EVENTS_FILE')
     if events_file:
         write_run_events(events_file, added_rows, revived_rows, vanished + orphaned + stale)

@@ -1,0 +1,15 @@
+- url: https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676
+  verdict: reject
+  reason: Forensic accounting on insurance claims and damages, not digital forensics.
+- url: https://jobs.smartrecruiters.com/LLNL/3743990017312816
+  verdict: reject
+  reason: Nuclear chemistry research at the Seaborg Institute, no computer security work.
+- url: https://jobs.smartrecruiters.com/LLNL/3743990016985836
+  verdict: reject
+  reason: Nuclear chemistry research at the Seaborg Institute, no computer security work.
+- url: https://job-boards.greenhouse.io/twosixtechnologies/jobs/6142957004
+  verdict: reject
+  reason: Physical, personnel and industrial security. The posting says it is not a cybersecurity role.
+- url: https://microsoft.eightfold.ai/careers/job/1970393557135709
+  verdict: reject
+  reason: System on a chip integration in Silicon Engineering, not a security operations center.
