@@ -2122,6 +2122,9 @@ def job_fingerprint(company, source, url):
         jid = (parse_qs(parts.query).get('gh_jid') or [''])[0].strip()
         if jid:
             return (company, source, jid)
+    # A Simplify link can point at any ATS, so the whole link is the req.
+    if source == 'Simplify':
+        return (company, source, normalize_url(url))
     for pattern in _REQ_PATTERNS.get(source, ()):
         match = re.search(pattern, parts.path)
         if match:
@@ -2289,9 +2292,15 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
     `purge_stale_listings` does the eventual removal.
     """
     live, healthy = set(), set()
+    # A Simplify posting names an employer it did not ask, so it never vouches
+    # for that employer's own board; the feed answering vouches for its rows.
+    simplify_answered = False
     for job in raw_jobs:
         company = job.get('company', '')
-        healthy.add(company)
+        if job.get('board') == 'Simplify':
+            simplify_answered = True
+        else:
+            healthy.add(company)
         fingerprint = job_fingerprint(company, job.get('board', ''), job.get('url', ''))
         if fingerprint:
             live.add(fingerprint)
@@ -2307,7 +2316,8 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
             _retire(entry, today)
             retired.append(entry)
             continue
-        if company not in healthy:
+        from_simplify = source == 'Simplify'
+        if not (simplify_answered if from_simplify else company in healthy):
             continue
         fingerprint = job_fingerprint(company, source, entry.get('url', ''))
         if fingerprint is None:
@@ -2326,7 +2336,7 @@ def retire_vanished_listings(listings, raw_jobs, today, silent_boards=frozenset(
                 continue
             if state != 'gone':
                 grace = PARTIAL_VANISHED_DAYS
-        elif company in failed_companies:
+        elif company in failed_companies and not from_simplify:
             continue
         elif cut_short:
             ask = gone_probes.get(source)
@@ -2708,6 +2718,107 @@ def scrape_amazon():
     return jobs
 
 
+# SimplifyJobs' two student lists, each one JSON file in a public GitHub repo,
+# with whether its rows are internships.
+SIMPLIFY_FEEDS = (
+    ('https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/'
+     '.github/scripts/listings.json', True),
+    ('https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/'
+     '.github/scripts/listings.json', False),
+)
+
+# The host, or host and first path segment, of each configured board, so a
+# Simplify apply link names the employer as companies.yml spells it: Simplify
+# writes "General Dynamics Information Technology" for gdit.wd5.
+_BOARD_KEYS = {
+    'greenhouse': ('boards.greenhouse.io/{slug}', 'job-boards.greenhouse.io/{slug}'),
+    'lever': ('jobs.lever.co/{slug}',),
+    'ashby': ('jobs.ashbyhq.com/{slug}',),
+    'smartrecruiters': ('jobs.smartrecruiters.com/{slug}',),
+    'workable': ('apply.workable.com/{slug}',),
+    'recruitee': ('{slug}.recruitee.com',),
+    'pinpoint': ('{slug}.pinpointhq.com',),
+    'workday': ('{tenant}.{instance}.myworkdayjobs.com',),
+    'oracle': ('{host}',),
+    'eightfold': ('{tenant}.eightfold.ai',),
+    'phenom': ('{host}',),
+    'jibe': ('{host}',),
+}
+
+
+def board_owners(config):
+    """Map each configured board's host key to its entry's (name, security_company)."""
+    owners = {}
+    for ats, patterns in _BOARD_KEYS.items():
+        for entry in (config or {}).get(ats) or []:
+            for pattern in patterns:
+                try:
+                    key = pattern.format(**entry).lower()
+                except KeyError:
+                    continue
+                owners.setdefault(key, (entry['name'], bool(entry.get('security_company'))))
+    return owners
+
+
+def _board_owner(url, owners):
+    try:
+        parts = urlparse(url)
+    except ValueError:
+        return None
+    host = (parts.hostname or '').lower()
+    first = parts.path.strip('/').split('/', 1)[0].lower()
+    return owners.get(f'{host}/{first}') or owners.get(host)
+
+
+def scrape_simplify(owners):
+    """Read SimplifyJobs' internship and new-grad lists, all or nothing.
+
+    Each open row keeps its employer's own apply link. An employer whose link
+    lands on a configured board takes that entry's name and security flag;
+    any other keeps Simplify's name and judges its titles as a non-security
+    employer. One failed file fails the source, since the vanished pass would
+    read the other file's rows as the whole feed.
+    """
+    jobs = []
+    for feed, internship in SIMPLIFY_FEEDS:
+        rows = fetch_json(feed, label='Simplify')
+        if not isinstance(rows, list):
+            return None
+        for row in rows:
+            if not isinstance(row, dict) or not (row.get('active') and row.get('is_visible')):
+                continue
+            url, row_id = str(row.get('url') or ''), str(row.get('id') or '')
+            if not url.startswith('https://') or not _valid_slug(row_id):
+                continue
+            name, flag = (_board_owner(url, owners)
+                          or (str(row.get('company_name') or ''), False))
+            locations = row.get('locations') if isinstance(row.get('locations'), list) else []
+            jobs.append({
+                'id': f'simplify_{row_id}',
+                'company': name,
+                'title': str(row.get('title') or ''),
+                'location': '; '.join(str(x) for x in locations if x),
+                'url': url,
+                'board': 'Simplify',
+                'intern_hint': internship,
+                'security_company': flag,
+            })
+    return jobs
+
+
+def uncovered_simplify_jobs(raw_jobs):
+    """Drop each Simplify posting whose employer answered on a board of its own.
+
+    That board's scraper judged the same req with its description, which
+    Simplify does not carry, so the Simplify copy could only admit what the
+    full pipeline turned down. A refused Workday tenant answers nothing, so
+    its employer's Simplify postings stay.
+    """
+    answered = {job.get('company') for job in raw_jobs if job.get('board') != 'Simplify'}
+    return [job for job in raw_jobs
+            if job.get('board') != 'Simplify' or job.get('company') not in answered]
+
+
 # ---------------------------------------------------------------------------
 # Persistence
 # ---------------------------------------------------------------------------
@@ -3037,6 +3148,9 @@ def build_tasks(config, board=None, limit=None):
                 entry.get('security_company', False)))
     if want('amazon'):
         tasks.append(BoardTask('Amazon (amazon.jobs)', scrape_amazon, ()))
+    if want('simplify'):
+        tasks.append(BoardTask('Simplify (simplify/github)', scrape_simplify,
+                               (board_owners(config),)))
     return tasks
 
 
@@ -3262,7 +3376,7 @@ def parse_args(argv=None):
                              'README rebuild — safe to run locally')
     parser.add_argument('--board',
                         help='only run this ATS (e.g. greenhouse, workday, '
-                             'eightfold, phenom, jibe, amazon) for fast '
+                             'eightfold, phenom, jibe, amazon, simplify) for fast '
                              'local iteration')
     parser.add_argument('--limit', type=int,
                         help='only scrape the first N configured companies per board')
@@ -3300,9 +3414,11 @@ def main():
         print(f'Checking {_oneline(result["label"])}... {result["status"]} '
               f'({result["count"]} postings, {result["seconds"]:.1f}s)')
         for job in result['jobs']:
-            sec_flags[job['id']] = result['security_company']
+            # A Simplify posting carries its own employer's flag.
+            flag = job.pop('security_company', result['security_company'])
+            sec_flags[job['id']] = flag
             # Amazon has no companies.yml entry to read.
-            company_flags.setdefault(job['company'], result['security_company'])
+            company_flags.setdefault(job['company'], flag)
         raw_jobs.extend(result['jobs'])
         board_stats.append({**{key: result[key] for key in ('label', 'status', 'count', 'refused')},
                             'partial': any(job.get('partial_sweep') for job in result['jobs'])})
@@ -3321,6 +3437,10 @@ def main():
             with open(step_summary, 'a') as f:
                 f.write('\n'.join(terms_summary) + '\n')
     print(f'\nScraped {len(raw_jobs)} raw postings; filtering...')
+    # A Simplify posting carries no description and may share its URL with a
+    # row another board owns, so the passes that judge or read a stored row
+    # match only postings from the employers' own boards.
+    own_jobs = [job for job in raw_jobs if job.get('board') != 'Simplify']
 
     listings = load_listings()
     # check_outputs judges this run's closes against main's listings.json, so
@@ -3369,7 +3489,7 @@ def main():
         return probed[url]
 
     listings, reevaluated, refreshed = reevaluate_stored_listings(
-        listings, raw_jobs, company_flags, probe=probe, failed_companies=failed_companies)
+        listings, own_jobs, company_flags, probe=probe, failed_companies=failed_companies)
     drops = rejected + reevaluated
     for entry, reason in drops:
         print(f'  DROP [{reason}] {_oneline(entry.get("company", ""))} — '
@@ -3387,7 +3507,7 @@ def main():
     # A location the normalizer destroyed cannot be recovered by normalizing it
     # again, so re-read it off the live posting. Runs after the drop passes so a
     # row leaving the board this run is not logged as repaired first.
-    listings, repaired, folded = repair_broken_locations(listings, raw_jobs)
+    listings, repaired, folded = repair_broken_locations(listings, own_jobs)
     for entry, before, after in repaired:
         print(f'  REPAIRED [location] {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}: {before!r} -> {after!r}')
@@ -3406,7 +3526,7 @@ def main():
     for entry in vanished:
         print(f'  RETIRED [vanished] {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}')
-    orphaned, renamed = retire_orphaned_listings(listings, config, today, raw_jobs)
+    orphaned, renamed = retire_orphaned_listings(listings, config, today, own_jobs)
     for entry in orphaned:
         print(f'  RETIRED [orphaned] {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}')
@@ -3436,13 +3556,14 @@ def main():
     readings = reader.Readings(reader.load_postings(), overrides, today,
                                reader=reader.connect() if reader_enabled else None)
     deferred = []
-    added_rows, revived_rows = insert_new_listings(listings, raw_jobs, seen, sec_flags, today,
+    added_rows, revived_rows = insert_new_listings(listings, uncovered_simplify_jobs(raw_jobs),
+                                                   seen, sec_flags, today,
                                                    deferred, readings)
     # After the insert, so a backlog of unread rows never spends the reader's
     # time budget ahead of a new posting.
     closed_so_far += len(stale)
     listings, unposted, unread = read_stored_listings(
-        listings, raw_jobs, readings, company_flags,
+        listings, own_jobs, readings, company_flags,
         min(STORED_READS_PER_RUN, unreachable_cap(open_at_start, closed_so_far)))
     for entry, reason in unposted:
         print(f'  DROP [{reason}] {_oneline(entry.get("company", ""))} — '

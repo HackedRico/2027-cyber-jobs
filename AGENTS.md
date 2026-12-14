@@ -70,6 +70,10 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
   insert of new ones. `insert_new_listings` asks `reader.Readings` about each posting that
   would join the board, and `read_stored_listings` then reads up to `STORED_READS_PER_RUN`
   open rows that have no reading yet and drops the ones a reading rejects.
+  `scrape_simplify` reads SimplifyJobs' two public lists. A Simplify posting carries no
+  description, so it joins only for an employer none of its own boards answered for that run
+  (`uncovered_simplify_jobs`), the passes that judge or read stored rows match only
+  `own_jobs`, and a Simplify row closes when the feed drops it.
 - `reader.py` reads a posting with Claude and returns accept, reject or unsure with a
   one-line reason. `.github/data/readings.json` keeps each verdict by `posting_key`, so a
   posting is read once and a dry run or a test decides from stored data. A reject or an
