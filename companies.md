@@ -4,23 +4,22 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **396 companies tracked.**
 
-## Hiring students now (85)
+## Hiring students now (84)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 5 | 13 | 4 |
+| Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lawrence Livermore National Laboratory | 8 |  |  |
-| Lockheed Martin | 7 |  |  |
 | Microsoft | 6 |  | 7 |
 | MITRE | 6 |  | 4 |
-| Illumio | 5 |  | 4 |
-| Idaho National Laboratory | 5 |  |  |
+| Lockheed Martin | 6 |  |  |
+| Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
 | BDO | 2 | 2 |  |
-| Honeywell | 4 |  |  |
+| Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
@@ -28,8 +27,8 @@ Employers with open roles on the board today.
 | CrowdStrike | 2 |  | 10 |
 | Two Six Technologies | 2 |  | 3 |
 | Citi | 1 | 1 | 1 |
-| Applied Intuition |  | 2 |  |
 | CACI | 2 |  |  |
+| Honeywell | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Tanium | 2 |  |  |
@@ -37,17 +36,18 @@ Employers with open roles on the board today.
 | Walmart | 2 |  |  |
 | Nightwing | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
-| SAIC |  | 1 | 4 |
 | Coinbase | 1 |  | 3 |
+| SAIC |  | 1 | 3 |
 | Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
-| STR | 1 |  | 2 |
 | HPE | 1 |  | 1 |
 | Pinterest | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
+| STR | 1 |  | 1 |
 | Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
+| Applied Intuition |  | 1 |  |
 | Figma | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
@@ -61,8 +61,8 @@ Employers with open roles on the board today.
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 5 |
-| GuidePoint Security |  |  | 5 |
 | GDIT |  |  | 4 |
+| GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
 | Battelle |  |  | 2 |
@@ -94,7 +94,6 @@ Employers with open roles on the board today.
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
 | Trail of Bits |  |  | 1 |
-| Zscaler |  |  | 1 |
 
 ## Every tracked board (396)
 

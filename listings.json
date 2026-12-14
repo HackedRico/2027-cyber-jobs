@@ -2647,19 +2647,6 @@
     "closed_date": "2026-12-12"
   },
   {
-    "company": "Johns Hopkins APL",
-    "role": "2027 Internship - Software Engineer/Data Scientist/Ontologist - Threat Analytic Systems",
-    "location": "Laurel, MD",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Jibe",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-10-14"
-  },
-  {
     "company": "RTX",
     "role": "Embedded Software Security Engineer I - S3E",
     "location": "Tucson, AZ",
@@ -3153,10 +3140,11 @@
     "type": "newgrad",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://jobs.ashbyhq.com/applied/e5ec6599-5ae4-4f0f-b0fd-cd6f4cad8d95",
+    "url": "",
     "source": "Ashby",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "GDIT",
@@ -3442,32 +3430,6 @@
     "date_added": "2026-10-03",
     "closed": true,
     "closed_date": "2026-11-13"
-  },
-  {
-    "company": "TD Bank",
-    "role": "2027 Spring Co-op - Global Technology & Solutions - Cyber Security",
-    "location": "Mount Laurel, NJ",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-14"
-  },
-  {
-    "company": "TD Bank",
-    "role": "2027 Summer Internship Program - Global Technology & Solutions - Cyber Security",
-    "location": "Mount Laurel, NJ",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-14"
   },
   {
     "company": "Fifth Third",
@@ -4463,10 +4425,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4721162006",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-10-12",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "GDIT",
@@ -5881,10 +5844,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60115",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-27",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Leidos",
@@ -7663,10 +7627,11 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": false,
-    "url": "https://jobs.ashbyhq.com/illumio/408f6ef5-f51c-4112-8e70-f0dc35f6b7c0",
+    "url": "",
     "source": "Ashby",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Snowflake",
@@ -8353,10 +8318,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-21",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "ServiceNow",
@@ -8531,10 +8497,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2413",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-26",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Idaho National Laboratory",
@@ -8554,10 +8521,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478169364",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-26",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Amazon",
@@ -8851,10 +8819,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619792",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-07",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "BDO",
@@ -8909,10 +8878,11 @@
     "type": "earlycareer",
     "category": "AppSec & ProdSec",
     "clearance": false,
-    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-12-08",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Coalition",
@@ -8976,10 +8946,11 @@
     "type": "intern",
     "category": "Identity & IAM",
     "clearance": true,
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-09",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Honeywell",
@@ -8988,10 +8959,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161427",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-09",
-    "missing_since": "2026-12-11"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "Oracle",
