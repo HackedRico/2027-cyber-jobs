@@ -3293,8 +3293,10 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
         joins_board = not on_board or (key in blanked and not held and key not in open_keys)
         if readings is not None and joins_board:
             label = f'{_oneline(job["company"])} — {_oneline(job["title"])}'
+            # An unsure made on a title alone would hold the posting for good,
+            # since a stored reading is never asked again.
             reading = readings.settle(posting_key(job.get('board', ''), url), job,
-                                      sec_flags.get(jid, False))
+                                      sec_flags.get(jid, False), ask=_has_description(job))
             if reading is None and readings.reader_on:
                 # An API key with no credit left answers nothing for days, and
                 # the board must keep taking new rows through that.

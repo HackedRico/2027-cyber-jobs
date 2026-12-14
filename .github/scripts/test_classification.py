@@ -159,6 +159,8 @@ CASES = [
     ('SoC HW (Digital, Analog or PnP) Validation Engineer', 'Hillsboro, OR, US',
      "Bachelor's Degree in Electrical Engineering, Computer Engineering, Computer Science, "
      'or related field AND 2+ years technical engineering experience', False, None),
+    # Samsung Research America's chip architecture team.
+    ('Memory Subsystem Intern - SoC Architecture', 'San Jose, CA', '', False, None),
     # Mechanical engineering at a security company is still not security work.
     ('Mechanical Engineering Co-Op', 'Shakopee, MN', '', True, None),
     ('Electrical Engineering Intern', 'Shakopee, MN', '', True, None),
@@ -173,6 +175,9 @@ CASES = [
     # Bank model validation under an AI team name.
     ('Model Risk Management, AI Risk, Dallas, Analyst/Associate', 'Dallas, TX', '', False, None),
     ('Associate - AI Governance & Reporting - Model Risk', 'New York, NY', '', False, None),
+    ('Model & AI Risk Management Intern', 'Hartford, CT', '', False, None),
+    # AI governance alone is policy over a company's AI use, not AI security.
+    ('AI Governance & Automation Intern', 'Allentown, PA', '', False, None),
     ('Security (Product, Systems, Cyber) Engineering Internship - Summer 2027', 'San Diego, CA', '', False, ('intern', 'Security Engineering')),
     # ...but a technical support engineer at a security company still counts.
     ('Support Engineer I', 'Dallas, TX', '', True, ('earlycareer', 'Engineering @ Security Co')),
@@ -427,6 +432,8 @@ CASES = [
     ('Software Engineer II - Compromise & Fraud Protection', 'Redmond, WA', '', False, ('earlycareer', 'Security Engineering')),
     ('Privacy & Civil Liberties Engineer - New Grad', 'New York, NY', '', False, ('newgrad', 'Security Engineering')),
     ('Software Engineer I, Authentication', 'Seattle, WA', '', False, ('earlycareer', 'Identity & IAM')),
+    # ...but privacy beside ads names ad measurement, not privacy engineering.
+    ('Frontend Software Engineer Intern - Ads Measurement Signal and Privacy', 'San Jose, CA', '', False, None),
     # Terms the 2026-11-15 scrape carried under no other cyber word: Amazon,
     # Lockheed Martin, Affirm, GDIT, RTX, MITRE and Johns Hopkins APL.
     ('Sec Engineer II – AMZ006250', 'US, NY, New York', '', False, ('earlycareer', 'Security Engineering')),
@@ -460,6 +467,7 @@ CASES = [
     ('Cloud Engineer II', 'San Francisco, CA', '', False, ('earlycareer', 'Cloud Engineering')),
     ('Cloud Network Engineer II', 'Redmond, WA', '', False, ('earlycareer', 'Cloud Engineering')),
     ('Associate AWS DevOps Engineer', 'Sioux Falls, SD', '', False, ('earlycareer', 'Cloud Engineering')),
+    ('AWS Developer Intern', 'Akron, OH', '', False, ('intern', 'Cloud Engineering')),
     (f'IT Infrastructure & Cloud Engineering Internship - Summer {SEASON}', 'San Diego, CA', '', False, ('intern', 'Cloud Engineering')),
     ('Cloud Engineer, New Grad', 'Austin, TX', '', False, ('newgrad', 'Cloud Engineering')),
     ('Junior Azure Cloud Engineer', 'Remote (US)', '', False, ('earlycareer', 'Cloud Engineering')),
@@ -549,6 +557,11 @@ CASES = [
     # A non-technical job on a solutions team: only NON_TECH_ROLE_RE rejects these.
     ('Solutions Architect Intern, Learning & Development', 'Austin, TX', '', False, None),
     ('Solutions Consultant Intern - Contracts', 'Austin, TX', '', False, None),
+    # A solutions title in data engineering or a hardware or materials discipline.
+    ('Materials Solutions Engineer Intern', 'Billerica, MA', '', False, None),
+    ('Signal Integrity Solutions Architect Intern', 'Santa Clara, CA', '', False, None),
+    ('Data Solution Engineer Intern', 'West Bend, WI', '', False, None),
+    ('Associate Solutions Engineer Intern - Data Warehouse', 'Effingham, IL', '', False, None),
     # A security title on a cloud or presales team keeps its security category.
     ('Cloud Vulnerability Analyst I', 'Austin, TX', '', False, ('earlycareer', 'Security Engineering')),
     ('Vulnerability Solutions Engineer, Associate', 'Austin, TX', '', False, ('earlycareer', 'Security Engineering')),
