@@ -162,6 +162,10 @@ def reader_problems(readings):
     for key, entry in postings.items():
         if not isinstance(entry, dict):
             continue
+        # A Simplify posting is read on its title alone, so unsure is common
+        # there and the posting already waits off the board.
+        if key.startswith('Simplify|'):
+            continue
         if entry.get('by') == 'reader' and entry.get('verdict') == 'unsure':
             posting = _code(f"{entry.get('company')}, {entry.get('title')}")
             problems[reader_held_key(key)] = (

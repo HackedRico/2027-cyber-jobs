@@ -2410,6 +2410,14 @@ def override_index(overrides):
     return index
 
 
+def _own_board_reading(readings, url):
+    for source in _REQ_PATTERNS:
+        entry = readings.postings.get(posting_key(source, url))
+        if entry:
+            return entry
+    return None
+
+
 # The first run with the reader on finds every open row unread. Twenty a run
 # clears a 300-row board in about a week without crowding out new postings.
 STORED_READS_PER_RUN = 20
@@ -3315,6 +3323,12 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             # An unsure made on a title alone would hold the posting for good,
             # since a stored reading is never asked again.
             from_simplify = job.get('board') == 'Simplify'
+            own = _own_board_reading(readings, url) if from_simplify else None
+            if own is not None and own.get('verdict') != reader.ACCEPT:
+                # The employer's board gave the reader the description, and a
+                # read of the Simplify title alone must not overturn that.
+                print(f'  HELD [{own.get("by")}-{own.get("verdict")}] {label}: own board')
+                continue
             reading = readings.settle(posting_key(job.get('board', ''), url), job,
                                       sec_flags.get(jid, False),
                                       ask=_has_description(job) or from_simplify)

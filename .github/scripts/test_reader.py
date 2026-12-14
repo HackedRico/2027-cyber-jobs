@@ -384,6 +384,17 @@ _, dropped, _ = quiet(sj.read_stored_listings, on_board, [], readings(
 check('...and removes its row once it is on the board', [r['role'] for r, _ in dropped],
       ['Cybersecurity Intern'])
 
+# SEL's tenant was read with its description and rejected, then refused, and a
+# read of the Simplify title alone could have accepted the same req.
+sel = simplify('Cybersecurity Intern', 4)
+own_key = sj.posting_key('Workday', sel['url'])
+book = readings(VERDICTS, stored_postings={own_key: {
+    'company': 'Acme', 'title': 'Cybersecurity Intern', 'url': sel['url'],
+    'verdict': REJECT, 'reason': 'Power system protection.', 'by': 'reader'}})
+added, _ = insert([], [sel], book)
+check('a reading from the employer\'s own board holds its simplify copy',
+      (added, book.asked), ([], 0))
+
 
 # --- the pass over rows already on the board ----------------------------------------
 def read_stored(listings, raw, book, limit=10, flags=None):
@@ -459,6 +470,10 @@ with tempfile.TemporaryDirectory() as tmp:
     book.save(path)
     found = problems(json.loads(path.read_text()))
 check('only the unsure posting is raised for a decision', len(found), 1)
+check('an unsure simplify posting waits off the board without a health line',
+      problems({'postings': {sj.posting_key('Simplify', SIMPLIFY_URL.format('X', 9)): {
+          'company': 'Acme', 'title': 'X', 'url': 'https://x.example/9',
+          'verdict': UNSURE, 'reason': 'Title alone.', 'by': 'reader'}}}), {})
 line = next(iter(found.values()))
 check('...naming the posting, the reason and where to decide it',
       all(part in line for part in ('Two Six', 'Security Operations Intern',
