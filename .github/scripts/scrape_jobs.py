@@ -3324,29 +3324,33 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             # since a stored reading is never asked again.
             from_simplify = job.get('board') == 'Simplify'
             own = _own_board_reading(readings, url) if from_simplify else None
-            if own is not None and own.get('verdict') != reader.ACCEPT:
-                # The employer's board gave the reader the description, and a
-                # read of the Simplify title alone must not overturn that.
-                print(f'  HELD [{own.get("by")}-{own.get("verdict")}] {label}: own board')
-                continue
-            reading = readings.settle(posting_key(job.get('board', ''), url), job,
-                                      sec_flags.get(jid, False),
-                                      ask=_has_description(job) or from_simplify)
-            if reading is None and not from_simplify:
-                if readings.reader_on:
-                    # An API key with no credit left answers nothing for days, and
-                    # the board must keep taking new rows through that.
-                    print(f'  UNREAD [reader] {label}')
-            elif reading is None:
-                # A Simplify posting never gains a description, and the title
-                # rules alone accepted Samsung 'Memory Subsystem Intern - SoC
-                # Architecture', so it waits for a reading.
-                print(f'  HELD [unread] {label}')
-                continue
-            elif reading.verdict != reader.ACCEPT:
-                print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
-                      f'{_oneline(reading.reason)}')
-                continue
+            if own is not None:
+                # The employer's board gave the reader the description, so its
+                # reading decides the Simplify copy, and a held copy keeps that
+                # reading stored past KEEP_DAYS while the tenant stays refused.
+                own['seen'] = readings.today
+                if own.get('verdict') != reader.ACCEPT:
+                    print(f'  HELD [{own.get("by")}-{own.get("verdict")}] {label}: own board')
+                    continue
+            else:
+                reading = readings.settle(posting_key(job.get('board', ''), url), job,
+                                          sec_flags.get(jid, False),
+                                          ask=_has_description(job) or from_simplify)
+                if reading is None and not from_simplify:
+                    if readings.reader_on:
+                        # An API key with no credit left answers nothing for days, and
+                        # the board must keep taking new rows through that.
+                        print(f'  UNREAD [reader] {label}')
+                elif reading is None:
+                    # A Simplify posting never gains a description, and the title
+                    # rules alone accepted Samsung 'Memory Subsystem Intern - SoC
+                    # Architecture', so it waits for a reading.
+                    print(f'  HELD [unread] {label}')
+                    continue
+                elif reading.verdict != reader.ACCEPT:
+                    print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
+                          f'{_oneline(reading.reason)}')
+                    continue
         seen[jid] = today
         # ExtraHop's Dallas req moved from 'Dallas, TX' to 'Remote | Dallas, TX',
         # the key of a closed row, and reviving it put the open row's url on

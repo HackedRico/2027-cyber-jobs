@@ -11,7 +11,7 @@ import io
 import json
 import sys
 import tempfile
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -394,6 +394,19 @@ book = readings(VERDICTS, stored_postings={own_key: {
 added, _ = insert([], [sel], book)
 check('a reading from the employer\'s own board holds its simplify copy',
       (added, book.asked), ([], 0))
+later = (datetime.strptime(TODAY, '%Y-%m-%d') + timedelta(days=30)).strftime('%Y-%m-%d')
+book.today = later
+insert([], [sel], book)
+with tempfile.TemporaryDirectory() as tmp:
+    book.save(Path(tmp) / 'readings.json')
+    kept = json.loads((Path(tmp) / 'readings.json').read_text())['postings']
+check('...and keeps that reading stored while the tenant stays refused', own_key in kept, True)
+book = readings({}, stored_postings={own_key: {
+    'company': 'Acme', 'title': 'Cybersecurity Intern', 'url': sel['url'],
+    'verdict': ACCEPT, 'reason': 'SOC work.', 'by': 'reader'}})
+added, _ = insert([], [sel], book)
+check('an accept from the own board posts the simplify copy without a title read',
+      ([r['role'] for r in added], book.asked), (['Cybersecurity Intern'], 0))
 
 
 # --- the pass over rows already on the board ----------------------------------------
