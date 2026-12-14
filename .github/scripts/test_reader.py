@@ -166,6 +166,16 @@ UNAVAILABLE = [
     ('a connection error', anthropic.APIConnectionError(
         request=httpx2.Request('POST', 'https://api.anthropic.com/v1/messages'))),
 ]
+fallback = SimpleNamespace(stop_reason='end_turn', content=[
+    SimpleNamespace(type='text', text='I cannot help with'),
+    SimpleNamespace(type='fallback'),
+    SimpleNamespace(type='text', text=json.dumps({'verdict': 'accept', 'reason': 'SOC work.'}))])
+check('a fallback reply is read from its last text block',
+      reader.ClaudeReader(FakeClient(fallback), '')(job, False).verdict, ACCEPT)
+broken_emoji = json.loads('"Join us \\ud83d"')
+check('a lone surrogate in a description can still be sent',
+      reader.posting_text(dict(job, description=broken_emoji), False).encode('utf-8')[-24:],
+      b'Join us ?\n</description>')
 for name, answer in UNAVAILABLE:
     try:
         reader.ClaudeReader(FakeClient(answer), '')(job, False)
@@ -201,10 +211,26 @@ check('a withdrawn override is not answered from the store',
 book = readings({})
 answers = [quiet(book.settle, f'k{n}', live('Acme', f'Role {n}', n), False) for n in range(5)]
 check('the reader is left alone after three failures in a row',
-      (answers, book.asked, book.unanswered), ([None] * 5, reader.MAX_FAILURES, 5))
-check('the status names the failure',
-      book.status(), {'state': 'on', 'read': 0, 'unanswered': 5,
+      (answers, book.asked, book.unanswered), ([None] * 5, reader.MAX_FAILURES, 3))
+check('the status counts only the postings it asked about',
+      book.status(), {'state': 'on', 'read': 0, 'unanswered': 3,
                       'error': 'APIConnectionError: Connection error.'})
+
+
+
+def crashing_reader(job, security_company):
+    raise TypeError("'NoneType' object is not iterable")
+
+
+book = reader.Readings({}, {}, TODAY, reader=crashing_reader, clock=lambda: 0.0)
+check('an error the reader did not expect is a failure, not a crash',
+      (quiet(book.settle, 'k1', live('Acme', 'Cybersecurity Intern', 1), False), book.error),
+      (None, "TypeError: 'NoneType' object is not iterable"))
+
+book = readings(VERDICTS)
+quiet(book.settle, 'k1', live('Acme', 'Cybersecurity\x0b Intern', 1), False)
+quiet(book.settle, 'k1', live('Acme', 'Cybersecurity Intern', 1), False)
+check('a control character in a title does not make it another posting', book.asked, 1)
 
 ticks = iter([0.0, 10.0, reader.READ_BUDGET_SECONDS + 1.0])
 book = readings(VERDICTS, clock=lambda: next(ticks))
@@ -301,6 +327,10 @@ unread_listings, unread_book = listings, book
 
 added, _ = insert([], raw, readings())
 check('with the reader off the title rules decide alone', len(added), 3)
+book = readings(VERDICTS)
+added, _ = insert([], [dict(raw[2], description='')], book)
+check('a posting with no description joins unread, so a title alone never holds it',
+      ([r['role'] for r in added], book.asked), (['Security Operations Intern'], 0))
 added, _ = insert([], raw, readings(overrides={
     sj.posting_key('Greenhouse', raw[0]['url']): Reading(REJECT, 'Accounting.', 'maintainer')}))
 check('...but a maintainer reject still holds',
@@ -404,9 +434,10 @@ check('...naming the posting, the reason and where to decide it',
                                     raw[2]['url'])), True)
 check('a posting text cannot break out of its code span',
       problems({'postings': {'k': {
-          'company': 'A`B', 'title': 'T', 'url': 'https://x.example/1', 'verdict': UNSURE,
+          'company': 'A`B', 'title': 'T', 'url': 'https://x.example/1> @octocat',
+          'verdict': UNSURE,
           'reason': 'r` @everyone', 'by': 'reader'}}})[hc.reader_held_key('k')],
-      'The reader is unsure of `A B, T`: `r @everyone` <https://x.example/1> '
+      'The reader is unsure of `A B, T`: `r @everyone` `https://x.example/1> @octocat` '
       'Decide it with an entry in `overrides.yml`.')
 
 book = readings({})

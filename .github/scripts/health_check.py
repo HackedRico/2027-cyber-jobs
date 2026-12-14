@@ -162,7 +162,7 @@ def reader_problems(readings):
             posting = _code(f"{entry.get('company')}, {entry.get('title')}")
             problems[reader_held_key(key)] = (
                 f"The reader is unsure of {posting}: {_code(entry.get('reason'))} "
-                f"<{entry.get('url')}> Decide it with an entry in `overrides.yml`.")
+                f"{_code(entry.get('url'))} Decide it with an entry in `overrides.yml`.")
     return problems
 
 

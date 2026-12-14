@@ -21,6 +21,7 @@ reads one posting, a JSON object with `company`, `title`, `location`,
 so it needs ANTHROPIC_API_KEY.
 """
 import json
+import re
 import sys
 import time
 from datetime import date, timedelta
@@ -127,13 +128,18 @@ def charter(contributing):
 def posting_text(job, security_company):
     """Return the posting as the reader's user turn."""
     description = (job.get('description') or '').strip()
-    return (f'Company: {job.get("company", "")}\n'
+    text = (f'Company: {job.get("company", "")}\n'
             f'Security company: {"yes" if security_company else "no"}\n'
             f'Title: {job.get("title", "")}\n'
             f'Location: {job.get("location", "")}\n'
             '<description>\n'
             f'{description or "(the board gave no description)"}\n'
             '</description>')
+    # A lone surrogate from a board's broken emoji cannot be sent as UTF-8.
+    return text.encode('utf-8', 'replace').decode('utf-8')
+
+
+_CONTROL_RE = re.compile(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]')
 
 
 def _one_line(text):
@@ -164,7 +170,9 @@ class ClaudeReader:
             raise ReaderUnavailable(f'{type(e).__name__}: {_one_line(str(e))}') from e
         if response.stop_reason != 'end_turn':
             raise ReaderUnavailable(f'the reply stopped on {response.stop_reason}')
-        text = next((block.text for block in response.content if block.type == 'text'), '')
+        # A fallback reply keeps the declining model's text ahead of the answer.
+        text = next((block.text for block in reversed(response.content or [])
+                     if block.type == 'text'), '')
         try:
             answer = json.loads(text)
         except ValueError as e:
@@ -177,7 +185,8 @@ class ClaudeReader:
 
 def connect():
     """Return a `ClaudeReader` on the environment's credentials."""
-    client = anthropic.Anthropic(timeout=REQUEST_TIMEOUT_SECONDS, max_retries=1)
+    # The SDK sleeps a whole retry-after before a retry, outside the read budget.
+    client = anthropic.Anthropic(timeout=REQUEST_TIMEOUT_SECONDS, max_retries=0)
     return ClaudeReader(client, charter(CHARTER_FILE.read_text()))
 
 
@@ -249,8 +258,9 @@ class Readings:
         """
         reading = self.overrides.get(key) or self._stored(key, job)
         if reading is None and ask and self.reader_on and key not in self.unanswered_keys:
+            asked_before = self.asked
             reading = self._ask(job, security_company)
-            if reading is None:
+            if reading is None and self.asked > asked_before:
                 self.unanswered_keys.add(key)
         if reading is None:
             return None
@@ -275,9 +285,10 @@ class Readings:
         self.asked += 1
         try:
             reading = self.reader(job, security_company)
-        except ReaderUnavailable as e:
+        except Exception as e:  # noqa: BLE001
+            # One posting or one reply the reader chokes on must not fail the scrape.
             self.failures += 1
-            self.error = str(e)
+            self.error = str(e) if isinstance(e, ReaderUnavailable) else f'{type(e).__name__}: {e}'
             print(f'  READER FAILED {" ".join(_title(job).split())}: {self.error}')
             return None
         self.failures = 0
@@ -300,7 +311,9 @@ class Readings:
 
 
 def _title(job):
-    return (job.get('title') or '').strip()
+    # insert_new_listings strips control characters from a title and the stored
+    # pass does not, and both must name one posting by one title.
+    return _CONTROL_RE.sub('', job.get('title') or '').strip()
 
 
 def _same(entry, reading):
