@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**96** internships · **25** new grad · **170** early career open · **41** added in the last 7 days · **119** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 14, 2026
+**94** internships · **25** new grad · **169** early career open · **41** added in the last 7 days · **117** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 14, 2026
 
 <!-- /STATS -->
 
@@ -106,7 +106,6 @@ Cybersecurity internships and co-ops for current students.
 | Trace3 | Security Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/trace3/jobs/8274792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trace3 Security Intern"></a> | Irvine, CA | Nov 13 |
 | Illumio | Engineering Intern, SRE<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Engineering Intern, SRE"></a> | Sunnyvale, California - HQ | Nov 10 |
 | Lockheed Martin | DevSecOps Engineering Intern - Summer 2027 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477564738"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin DevSecOps Engineering Intern - Summer 2027"></a> | King of Prussia, PA | Nov 9 |
-| CrowdStrike | Professional Services Pathfinder Intern - Red Team - Summer 2027<br><sub>Offensive Security</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Professional-Services-Pathfinder-Intern---Red-Team---Summer-2027_R30780"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Professional Services Pathfinder Intern - Red Team - Summer 2027"></a> | Arlington, VA | Nov 7 |
 | PayPal | Cybersecurity Intern - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Cybersecurity-Intern---Summer-2027_R0138587"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: PayPal Cybersecurity Intern - Summer 2027"></a> | <details><summary>**4 locations**</summary>San Jose, CA<br>Chicago, IL<br>Scottsdale, AZ<br>Austin, TX</details> | Nov 5 |
 | STR | 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op) 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4726405006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: STR 5G SA O-RAN Test Bed Co-Op (Engineering Co-Op)"></a> | Woburn, MA | Nov 2 |
 | Software Engineering Institute | Cyber Range Development Intern<br><sub>Security Engineering</sub> | <a href="https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Software Engineering Institute Cyber Range Development Intern"></a> | Pittsburgh, PA | Oct 30 |
@@ -158,8 +157,7 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | Enterprise Cybersecurity Data Loss Prevention Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249131-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton Enterprise Cybersecurity Data Loss Prevention Intern"></a> | McLean, VA | Sep 28 |
 | ↳ | University – Summer 27, Enterprise Cybersecurity IT Policy Intern 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-IT-Policy-Intern_R0249077"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University – Summer 27, Enterprise Cybersecurity IT Policy Intern"></a> | McLean, VA | Sep 28 |
 | ↳ | University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249083"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern"></a> | McLean, VA | Sep 28 |
-| MITRE | Internships in Cybersecurity and Information Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117314"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Internships in Cybersecurity and Information Security"></a> | <details><summary>**25 locations**</summary>McLean, VA<br>Aberdeen, MD<br>Ann Arbor, MI<br>Bedford, MA<br>Bellevue, NE<br>Bethesda, MD<br>Charlottesville, VA<br>Bridgeport, WV<br>Colorado Springs, CO<br>El Segundo, CA<br>Fort Meade - Annapolis Junction, MD<br>Fort Walton Beach, FL<br>Gaithersburg, MD<br>Honolulu, HI<br>Huntsville, AL<br>Lexington Park, MD<br>Offutt AFB, NE<br>Stafford, VA<br>San Antonio, TX<br>San Diego, CA<br>Shaw AFB, SC<br>Shrewsbury, NJ<br>Tampa, FL<br>Windsor, MD<br>Wright-Patterson AFB - Fairborn, OH</details> | Sep 28 |
-| ↳ | Embedded Security Intern - Electronics Prototype 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117380"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Embedded Security Intern - Electronics Prototype"></a> | Bedford, MA | Sep 28 |
+| MITRE | Embedded Security Intern - Electronics Prototype 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117380"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Embedded Security Intern - Electronics Prototype"></a> | Bedford, MA | Sep 28 |
 | Qualcomm | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027<br><sub>Security Engineering</sub> | <a href="https://qualcomm.eightfold.ai/careers/job/446720740636"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Qualcomm Security (Product, Systems, Cyber) Engineering Internship - Summer 2027"></a> | San Diego, CA | Sep 28 |
 | Amazon | Security Engineer Internship – 2027 (US)<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer Internship – 2027 (US)"></a> | Seattle, WA | Sep 23 |
 | Tanium | Cloud Security Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/tanium/jobs/8176398"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tanium Cloud Security Intern"></a> | Durham, NC | Sep 22 |
@@ -175,11 +173,12 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 186 closed in the last 60 days</summary>
+<details><summary>🔒 187 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
 | CACI | Cyber Security Intern - Summer 2027 | Dec 14 |
+| CrowdStrike | Professional Services Pathfinder Intern - Red Team - Summer 2027 | Dec 14 |
 | Honeywell | Cyber Security Intern – Identity &amp; Access Management (IAM) | Dec 14 |
 | ↳ | Global Cyber Security Software Intern (Masters) | Dec 14 |
 | Idaho National Laboratory | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027 | Dec 14 |
@@ -594,7 +593,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Fortinet | Jr. Software QA Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24747"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Jr. Software QA Engineer"></a> | Union City, CA | Oct 23 |
 | Fortinet | Early Careers: Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Development Engineer"></a> | Sunnyvale, CA | Oct 20 |
 | JPMorgan Chase | Security Engineer II -Python Developer<br><sub>Security Engineering</sub> | <a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799827"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: JPMorgan Chase Security Engineer II -Python Developer"></a> | Jersey City, NJ | Oct 20 |
-| CrowdStrike | Software Engineer II - Engine Team, LogScale (Hybrid) 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Software-Engineer-II---Engine-Team--LogScale--Hybrid-_R30387"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Software Engineer II - Engine Team, LogScale (Hybrid)"></a> | Austin, TX | Oct 19 |
 | Abnormal AI | Software Engineer 1 - Cloud Infrastructure<br><sub>Engineering @ Security Co</sub> | <a href="https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Abnormal AI Software Engineer 1 - Cloud Infrastructure"></a> | Remote (US) | Oct 17 |
 | CrowdStrike | Analyst I, Falcon Complete (Hybrid, San Antonio)<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Hybrid, San Antonio)"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>San Antonio, TX</details> | Oct 16 |
 | ↳ | Analyst I, Falcon Complete GovCloud (Hybrid, St. Louis)<br><sub>SOC &amp; Detection</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote-_R29479"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete GovCloud (Hybrid, St. Louis)"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>St. Louis, MO</details> | Oct 16 |
@@ -650,7 +648,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 229 closed in the last 60 days</summary>
+<details><summary>🔒 228 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -688,8 +686,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Salt Security | Technical Support Engineer (1) | Dec 6 |
 | Samsara | Security Operations Engineer I | Dec 6 |
 | JPMorgan Chase | Security Engineer II | Dec 5 |
-| PwC | AI Governance Experienced Associate | Dec 5 |
-| ↳ | Google Cloud Engineer, Experienced Associate | Dec 5 |
+| PwC | Google Cloud Engineer, Experienced Associate | Dec 5 |
 | Tines | Technical Support Engineer I | Dec 5 |
 | Amentum | Cyber Intelligence Analyst – Junior | Dec 4 |
 | ↳ | Junior DevSecOps Engineer | Dec 4 |

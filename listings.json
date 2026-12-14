@@ -201,7 +201,8 @@
     "clearance": true,
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510",
     "source": "Workday",
-    "date_added": "2026-07-17"
+    "date_added": "2026-07-17",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "ReliaQuest",
@@ -1180,7 +1181,8 @@
     "clearance": false,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575",
     "source": "Workday",
-    "date_added": "2026-09-16"
+    "date_added": "2026-09-16",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -1481,7 +1483,8 @@
     "clearance": true,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Virtualization--Remote-_R30160",
     "source": "Workday",
-    "date_added": "2026-09-24"
+    "date_added": "2026-09-24",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "RTX",
@@ -1531,7 +1534,8 @@
     "clearance": true,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "GuidePoint Security",
@@ -2108,17 +2112,6 @@
   },
   {
     "company": "MITRE",
-    "role": "Internships in Cybersecurity and Information Security",
-    "location": "McLean, VA; Aberdeen, MD; Ann Arbor, MI; Bedford, MA; Bellevue, NE; Bethesda, MD; Charlottesville, VA; Bridgeport, WV; Colorado Springs, CO; El Segundo, CA; Fort Meade - Annapolis Junction, MD; Fort Walton Beach, FL; Gaithersburg, MD; Honolulu, HI; Huntsville, AL; Lexington Park, MD; Offutt AFB, NE; Stafford, VA; San Antonio, TX; San Diego, CA; Shaw AFB, SC; Shrewsbury, NJ; Tampa, FL; Windsor, MD; Wright-Patterson AFB - Fairborn, OH",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://careers.mitre.org/us/en/job/R117314",
-    "source": "Phenom",
-    "date_added": "2026-09-28"
-  },
-  {
-    "company": "MITRE",
     "role": "AI Security Engineer",
     "location": "McLean, VA; Bedford, MA",
     "type": "earlycareer",
@@ -2233,7 +2226,8 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Software Engineering Institute",
@@ -3252,19 +3246,6 @@
     "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Junior-Solution-Architect_26993769",
     "source": "Workday",
     "date_added": "2026-10-03"
-  },
-  {
-    "company": "PwC",
-    "role": "AI Governance Experienced Associate",
-    "location": "New York, NY; Stamford, CT; Los Angeles, CA; Chicago, IL; Washington, DC; Boston, MA; Detroit, MI; Florham Park, NJ; Dallas, TX; San Francisco, CA; Silicon Valley, CA; Philadelphia, PA",
-    "type": "earlycareer",
-    "category": "AI Security & Safety",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-12-05"
   },
   {
     "company": "DXC Technology",
@@ -4823,7 +4804,8 @@
     "clearance": false,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220",
     "source": "Workday",
-    "date_added": "2026-10-16"
+    "date_added": "2026-10-16",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -4834,7 +4816,8 @@
     "clearance": false,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote-_R29479",
     "source": "Workday",
-    "date_added": "2026-10-16"
+    "date_added": "2026-10-16",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Guidehouse",
@@ -5040,17 +5023,6 @@
     "date_added": "2026-10-19",
     "closed": true,
     "closed_date": "2026-10-26"
-  },
-  {
-    "company": "CrowdStrike",
-    "role": "Software Engineer II - Engine Team, LogScale (Hybrid)",
-    "location": "Austin, TX",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Software-Engineer-II---Engine-Team--LogScale--Hybrid-_R30387",
-    "source": "Workday",
-    "date_added": "2026-10-19"
   },
   {
     "company": "Johns Hopkins APL",
@@ -6665,10 +6637,11 @@
     "type": "intern",
     "category": "Offensive Security",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Professional-Services-Pathfinder-Intern---Red-Team---Summer-2027_R30780",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-07",
-    "missing_since": "2026-11-14"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "NVIDIA",
@@ -6729,7 +6702,8 @@
     "clearance": true,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Data-Center-Capacity-Engineer-II---Remote-_R30720",
     "source": "Workday",
-    "date_added": "2026-11-09"
+    "date_added": "2026-11-09",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -6740,7 +6714,8 @@
     "clearance": true,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Bend-OR/Engineer-II--Systems-Integration_R30851-1",
     "source": "Workday",
-    "date_added": "2026-11-09"
+    "date_added": "2026-11-09",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "GDIT",
@@ -7051,7 +7026,8 @@
     "clearance": true,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sr-Engineer-II---SDET--NG-SIEM--Hybrid-_R29401",
     "source": "Workday",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Idaho National Laboratory",
@@ -7190,7 +7166,8 @@
     "clearance": false,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Front-End-Engineer-II--Remote-_R30597",
     "source": "Workday",
-    "date_added": "2026-11-13"
+    "date_added": "2026-11-13",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Boeing",
@@ -7290,7 +7267,8 @@
     "clearance": false,
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718",
     "source": "Workday",
-    "date_added": "2026-11-14"
+    "date_added": "2026-11-14",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Affirm",

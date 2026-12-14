@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 31,
+    "read": 20,
     "unanswered": 0,
     "error": ""
   },
@@ -22,6 +22,36 @@
       "url": "https://www.amazon.jobs/en/jobs/10464931/security-engineer-ii-amz27587-1",
       "verdict": "accept",
       "reason": "AWS information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10487669|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II - AMZ9802161",
+      "url": "https://www.amazon.jobs/en/jobs/10487669/security-engineer-ii-amz9802161",
+      "verdict": "accept",
+      "reason": "Information security engineering at AWS covering penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10557132|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer \u2013 2027 (US)",
+      "url": "https://www.amazon.jobs/en/jobs/10557132/security-engineer-2027-us",
+      "verdict": "accept",
+      "reason": "New-grad security engineering at Amazon: building security controls and countermeasures, assessing risk, handling incidents and running penetration tests and vulnerability assessments.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10557133|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer Internship \u2013 2027 (US)",
+      "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
+      "verdict": "accept",
+      "reason": "Security engineering internship building security controls, countermeasures, penetration tests and risk assessments to protect Amazon systems and customer data.",
       "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
@@ -56,12 +86,32 @@
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
+    "Ashby|8e64dc7f-e925-4361-86d5-b01ee518c987|jobs.ashbyhq.com": {
+      "company": "Semgrep",
+      "title": "Software Engineer Intern",
+      "url": "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987",
+      "verdict": "accept",
+      "reason": "Software engineering internship at Semgrep, a code security company, building developer-focused application security tools; engineering at a security company.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
     "Ashby|a561fff8-aa38-4a5d-8b29-66c191f7328e|jobs.ashbyhq.com": {
       "company": "Applied Intuition",
       "title": "Cybersecurity Software Engineer - New Grad (2027)",
       "url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e",
       "verdict": "accept",
       "reason": "New-grad cybersecurity engineer on a product security team doing security assessments, secure boot, HSM integration and cryptography for embedded vehicle platforms.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|1970393556988227|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Security Engineer II",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393556988227",
+      "verdict": "accept",
+      "reason": "Offensive security engineering on Windows: penetration testing, vulnerability research, code audits, fuzzing and security mitigations for the OS.",
       "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
@@ -103,6 +153,16 @@
       "verdict": "reject",
       "reason": "System on a chip integration in Silicon Engineering, not a security operations center.",
       "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|446720740636|qualcomm.eightfold.ai": {
+      "company": "Qualcomm",
+      "title": "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720740636",
+      "verdict": "accept",
+      "reason": "Security engineering internship covering product security, secure systems, and cybersecurity: threat modeling, fuzzing, vulnerability research, secure boot, incident response and GRC.",
+      "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
@@ -216,12 +276,62 @@
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
+    "Greenhouse|8176398|boards.greenhouse.io": {
+      "company": "Tanium",
+      "title": "Security Engineering Intern",
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8176398",
+      "verdict": "accept",
+      "reason": "Security engineering internship on Tanium's Cloud Cybersecurity team, building detective and preventive controls, DevOps security tooling and security monitoring dashboards.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|8181017|boards.greenhouse.io": {
+      "company": "Tanium",
+      "title": "Software Engineering Intern \u2013\u00a0Summer 2027",
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8181017",
+      "verdict": "accept",
+      "reason": "Software engineering internship at Tanium, a security company, building frontend or backend features for its endpoint security and security operations platform.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|8201099|boards.greenhouse.io": {
+      "company": "Appian",
+      "title": "AI Security Engineer",
+      "url": "https://job-boards.greenhouse.io/appian/jobs/8201099",
+      "verdict": "accept",
+      "reason": "Information security engineering building AI agents for an agentic SOC, integrating with SIEM/EDR/XDR and securing LLMs against prompt injection, which is cybersecurity work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
     "Greenhouse|8493906002|boards.greenhouse.io": {
       "company": "Recorded Future",
       "title": "Fraud Analyst",
       "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8493906002",
       "verdict": "accept",
       "reason": "Cyber threat intelligence analyst on Recorded Future's Threat Intelligence team, tracking threat actors, TTPs and indicators from Chinese-language sources at a security company.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Jibe|59212|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "2027 Graduate - Cybersecurity Engineer - Constrained Cyber Solutions",
+      "url": "https://careers.jhuapl.edu/jobs/59212",
+      "verdict": "accept",
+      "reason": "New-grad cybersecurity engineering at APL covering offensive security, vulnerability analysis, cryptography and building cyber capabilities that defend military and space systems.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Jibe|59772|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "2027 Internship - Cyber Security - Cyber Dominance",
+      "url": "https://careers.jhuapl.edu/jobs/59772",
+      "verdict": "accept",
+      "reason": "Cybersecurity internship building and evaluating cyber tools for DoD sponsors, including vulnerability identification, reverse engineering and system exploitation.",
       "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
@@ -243,6 +353,46 @@
       "verdict": "reject",
       "reason": "Forensic accounting on insurance claims and damages, not digital forensics.",
       "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|155554|ibqbjb.fa.ocs.oraclecloud.com": {
+      "company": "Honeywell",
+      "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern (US Person Required)",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155554",
+      "verdict": "accept",
+      "reason": "A combined IT, cyber engineering and data science internship whose duties include supporting cybersecurity initiatives by analyzing security protocols and recommending improvements.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|155555|ibqbjb.fa.ocs.oraclecloud.com": {
+      "company": "Honeywell",
+      "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155555",
+      "verdict": "accept",
+      "reason": "Pooled IT, cyber engineering and data science internship whose duties include analyzing security protocols and recommending cybersecurity improvements.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|2092|elhe.fa.us8.oraclecloud.com": {
+      "company": "Idaho National Laboratory",
+      "title": "Computer Security Research Intern - Summer 2027",
+      "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2092",
+      "verdict": "accept",
+      "reason": "Cyber R&D internship doing hardware reverse engineering to find and mitigate firmware and software vulnerabilities in embedded systems, which is offensive security research.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|2093|elhe.fa.us8.oraclecloud.com": {
+      "company": "Idaho National Laboratory",
+      "title": "Cyber Security Research Intern - Summer 2027",
+      "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2093",
+      "verdict": "accept",
+      "reason": "Cybersecurity research internship on the Cyber Operations and Incident Response team, writing code to analyze network traffic and protocols and developing attack and defense methods.",
+      "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
@@ -286,6 +436,36 @@
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
+    "Phenom|R116626|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "AI Security Engineer",
+      "url": "https://careers.mitre.org/us/en/job/R116626",
+      "verdict": "accept",
+      "reason": "AI security engineering: adversarial threat analysis of AI systems, AI red teaming, and defenses against adversarial ML using MITRE ATLAS.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Phenom|R117314|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "Internships in Cybersecurity and Information Security",
+      "url": "https://careers.mitre.org/us/en/job/R117314",
+      "verdict": "reject",
+      "reason": "Cybersecurity internship work, but the posting says it is not a specific position, only a candidate pool for various MITRE internships, so it is a general-interest placeholder.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Phenom|R117380|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "Embedded Security Intern - Electronics Prototype",
+      "url": "https://careers.mitre.org/us/en/job/R117380",
+      "verdict": "accept",
+      "reason": "Embedded systems security internship: hands-on security assessments of embedded devices, countermeasures for emerging threats, reverse engineering of firmware and hardware.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
     "SmartRecruiters|3743990016985836|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
       "title": "Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027",
@@ -303,6 +483,16 @@
       "verdict": "reject",
       "reason": "Nuclear chemistry research at the Seaborg Institute, no computer security work.",
       "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workable|C7FEA82CF5|apply.workable.com": {
+      "company": "Trail of Bits",
+      "title": "Security Engineer II, Application Security",
+      "url": "https://apply.workable.com/trailofbits/j/C7FEA82CF5/",
+      "verdict": "accept",
+      "reason": "Application security engineering at a security firm: code-level security assessments of client software, vulnerability discovery, threat modeling and building custom security tooling.",
+      "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"
     },
@@ -362,6 +552,16 @@
       "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Arlington-VA/Cyber-Host-Forensic-Analyst-II_JR101459",
       "verdict": "accept",
       "reason": "Digital forensics and incident response for cyber-attacks on government agencies: host imaging, malware analysis, intrusion timelines and forensic reporting.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR101957|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Cloud Infrastructure Systems Engineer I",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Cloud-Infrastructure-Systems-Engineer-I_JR101957",
+      "verdict": "accept",
+      "reason": "Cloud infrastructure engineering at a security company, integrating cloud-native apps on AWS with authentication, authorization and vulnerability scanning standards.",
       "by": "reader",
       "read": "2026-12-14",
       "seen": "2026-12-14"

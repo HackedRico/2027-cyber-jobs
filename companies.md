@@ -14,8 +14,8 @@ Employers with open roles on the board today.
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lockheed Martin | 7 |  | 1 |
 | Microsoft | 6 |  | 9 |
-| MITRE | 6 |  | 4 |
 | Lawrence Livermore National Laboratory | 6 |  |  |
+| MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
 | Idaho National Laboratory | 4 |  |  |
@@ -24,7 +24,6 @@ Employers with open roles on the board today.
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 29 |
-| CrowdStrike | 2 |  | 10 |
 | BAE Systems | 2 |  | 7 |
 | Citi | 1 | 1 | 1 |
 | Honeywell | 2 |  |  |
@@ -33,6 +32,7 @@ Employers with open roles on the board today.
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
+| CrowdStrike | 1 |  | 9 |
 | Nightwing | 1 |  | 9 |
 | SAIC |  | 1 | 5 |
 | Coinbase | 1 |  | 3 |
