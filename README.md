@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**100** internships · **25** new grad · **165** early career open · **31** added in the last 7 days · **118** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 14, 2026
+**100** internships · **25** new grad · **166** early career open · **32** added in the last 7 days · **119** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 14, 2026
 
 <!-- /STATS -->
 
@@ -478,6 +478,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Accenture Federal Services | 🆕 SAP GRC (Governance, Risk, &amp; Compliance) Consultant 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4736154006?gh_jid=4736154006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services SAP GRC (Governance, Risk, &amp; Compliance) Consultant"></a> | Kansas City, KS | Dec 14 |
 | Coinbase | 🆕 Security Engineer, Infrastructure<br><sub>Security Engineering</sub> | <a href="https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Security Engineer, Infrastructure"></a> | Remote (US) | Dec 12 |
 | Microsoft | 🆕 SoC Integration Engineer<br><sub>SOC &amp; Detection</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557135709"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft SoC Integration Engineer"></a> | <details><summary>**5 locations**</summary>Raleigh, NC<br>Austin, TX<br>Mountain View, CA<br>Hillsboro, OR<br>Redmond, WA</details> | Dec 12 |
 | Nightwing | 🆕 IT Infrastructure &amp; Integration Technician I 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/IT-Infrastructure---Integration-Technician-I_JR102332"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing IT Infrastructure &amp; Integration Technician I"></a> | VA543: 22270 Pacific Boulevard, Sterling, VA | Dec 12 |

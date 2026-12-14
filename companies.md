@@ -60,7 +60,7 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 5 |
+| Accenture Federal Services |  |  | 6 |
 | GDIT |  |  | 4 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
