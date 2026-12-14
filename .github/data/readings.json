@@ -1,9 +1,370 @@
 {
   "reader": {
-    "state": "off",
-    "read": 0,
+    "state": "on",
+    "read": 31,
     "unanswered": 0,
     "error": ""
   },
-  "postings": {}
+  "postings": {
+    "Amazon Jobs|10444035|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II, Amazon Stores Security Healthcare",
+      "url": "https://www.amazon.jobs/en/jobs/10444035/security-engineer-ii-amazon-stores-security-healthcare",
+      "verdict": "accept",
+      "reason": "Security engineering for Amazon's healthcare security operations: triaging security alerts and vulnerability reports, incident response, risk assessments and detection automation.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10464931|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II - AMZ27587.1",
+      "url": "https://www.amazon.jobs/en/jobs/10464931/security-engineer-ii-amz27587-1",
+      "verdict": "accept",
+      "reason": "AWS information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10606772|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II, Security Incident Response Team (SIRT)",
+      "url": "https://www.amazon.jobs/en/jobs/10606772/security-engineer-ii-security-incident-response-team-sirt",
+      "verdict": "accept",
+      "reason": "Information security incident response engineering: responding to security incidents, malware and intrusion analysis, forensics, and threat hunting on Amazon's SIRT.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Amazon Jobs|10628373|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II - AMZ10593754",
+      "url": "https://www.amazon.jobs/en/jobs/10628373/security-engineer-ii-amz10593754",
+      "verdict": "accept",
+      "reason": "AWS information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Ashby|6319cd03-3d5f-47b9-815b-0f8b0d184612|jobs.ashbyhq.com": {
+      "company": "Prophet Security",
+      "title": "Software Engineer, Backend Intern",
+      "url": "https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612",
+      "verdict": "accept",
+      "reason": "Backend software engineering internship at a security company building an automated SOC platform that ingests security alerts and integrates with SIEM, EDR/XDR and identity tools.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Ashby|a561fff8-aa38-4a5d-8b29-66c191f7328e|jobs.ashbyhq.com": {
+      "company": "Applied Intuition",
+      "title": "Cybersecurity Software Engineer - New Grad (2027)",
+      "url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e",
+      "verdict": "accept",
+      "reason": "New-grad cybersecurity engineer on a product security team doing security assessments, secure boot, HSM integration and cryptography for embedded vehicle platforms.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|1970393557130810|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Cybersecurity Threat Hunter - Linux Incident Response",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557130810",
+      "verdict": "accept",
+      "reason": "Cybersecurity threat hunting and incident response: investigating Linux, Windows and cloud systems for adversary compromise on Microsoft's Detection and Response Team.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|1970393557130935|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Security Engineer II",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557130935",
+      "verdict": "accept",
+      "reason": "Security engineer on Microsoft's 24/7 CDI Investigations team doing threat detection, incident response and detection logic work, which is SOC and detection cybersecurity.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|1970393557132567|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Incident Responder",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557132567",
+      "verdict": "accept",
+      "reason": "Cybersecurity incident response at Microsoft: containing and remediating active security incidents, including nation-state intrusions, and evicting threat actors from compromised assets.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|1970393557135709|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "SoC Integration Engineer",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557135709",
+      "verdict": "reject",
+      "reason": "System on a chip integration in Silicon Engineering, not a security operations center.",
+      "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|996478364978|lockheedmartin.eightfold.ai": {
+      "company": "Lockheed Martin",
+      "title": "Classified Cyber Security Intern- Grand Prairie, TX",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
+      "verdict": "accept",
+      "reason": "Cybersecurity internship supporting ISSO and RMF work on classified systems: vulnerability scanning, STIG hardening, continuous monitoring and assessment and authorization.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Eightfold|996478427702|lockheedmartin.eightfold.ai": {
+      "company": "Lockheed Martin",
+      "title": "Cyber Software Eng Asc - Level 1",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478427702",
+      "verdict": "accept",
+      "reason": "Cyber engineering role designing anti-tamper and cybersecurity protections for systems, with vulnerability assessment, OS hardening and pen-testing tool skills.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|5183044008|boards.greenhouse.io": {
+      "company": "Anthropic",
+      "title": "Anthropic Fellows Program, AI Safety & Security",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+      "verdict": "accept",
+      "reason": "A 4-month AI safety and security research fellowship covering alignment, adversarial robustness, AI control and offensive security research such as AI-driven exploit discovery and red teaming.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|5213881007|boards.greenhouse.io": {
+      "company": "Verkada",
+      "title": "Security Software Engineering Intern 2027",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
+      "verdict": "reject",
+      "reason": "A backend software engineering internship building distributed systems for Verkada's physical security products (cameras, access control), not cybersecurity or cloud engineering work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|5290880008|boards.greenhouse.io": {
+      "company": "Obsidian Security",
+      "title": "Software Engineer - AI Security Product",
+      "url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008",
+      "verdict": "accept",
+      "reason": "Software engineer at a security company building AI agent security products, threat modeling AI platforms and researching prompt injection and OAuth abuse.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|5838068004|boards.greenhouse.io": {
+      "company": "Two Six Technologies",
+      "title": "Junior Software Developer",
+      "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004",
+      "verdict": "accept",
+      "reason": "Software development role at a security company (Two Six), building secure cloud-based containerized services in Go for an enterprise classification application.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|6142957004|boards.greenhouse.io": {
+      "company": "Two Six Technologies",
+      "title": "Security Operations Intern",
+      "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6142957004",
+      "verdict": "reject",
+      "reason": "Physical, personnel and industrial security. The posting says it is not a cybersecurity role.",
+      "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|6324471003|www.praetorian.com": {
+      "company": "Praetorian",
+      "title": "Offensive Security Engineer",
+      "url": "https://www.praetorian.com/careers/?gh_jid=6324471003#job-opening",
+      "verdict": "accept",
+      "reason": "Offensive security engineer at a security company doing red team operations, penetration testing, exploit development and application and cloud security assessments for clients.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|7697137|www.pinterestcareers.com": {
+      "company": "Pinterest",
+      "title": "Machine Learning Engineer II, Responsible AI",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
+      "verdict": "reject",
+      "reason": "ML fairness engineering: mitigating bias in recommendation and generative models and building inclusive search features, with little AI safety and no security work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|8080512|instacart.careers": {
+      "company": "Instacart",
+      "title": "Detection Engineer II",
+      "url": "https://instacart.careers/job/?gh_jid=8080512",
+      "verdict": "accept",
+      "reason": "Detection engineering in Instacart's Security org: building threat detection logic, SOAR playbooks, threat hunting and cyber forensic investigations across cloud and endpoint.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|8088496|boards.greenhouse.io": {
+      "company": "Appian",
+      "title": "Information Security Engineer Intern",
+      "url": "https://job-boards.greenhouse.io/appian/jobs/8088496",
+      "verdict": "accept",
+      "reason": "Information security internship doing continuous control monitoring, security risk and vulnerability assessment, and compliance automation for Appian's cloud offerings.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Greenhouse|8493906002|boards.greenhouse.io": {
+      "company": "Recorded Future",
+      "title": "Fraud Analyst",
+      "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8493906002",
+      "verdict": "accept",
+      "reason": "Cyber threat intelligence analyst on Recorded Future's Threat Intelligence team, tracking threat actors, TTPs and indicators from Chinese-language sources at a security company.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Lever|ef725594-42dd-4f0d-ba8e-df8179dbc6cb|jobs.lever.co": {
+      "company": "Palantir",
+      "title": "Information Security Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+      "verdict": "accept",
+      "reason": "Information security engineering internship securing Palantir's systems and customer data, a hands-on security engineering role.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|13676|ebqb.fa.us2.oraclecloud.com": {
+      "company": "BDO",
+      "title": "Advisory Intern, Forensics, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)",
+      "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676",
+      "verdict": "reject",
+      "reason": "Forensic accounting on insurance claims and damages, not digital forensics.",
+      "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|2620017|eihu.fa.us8.oraclecloud.com": {
+      "company": "SAIC",
+      "title": "Cyber Engineer Associate",
+      "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620017",
+      "verdict": "accept",
+      "reason": "Junior cybersecurity engineering for DoW systems: implementing STIG/RMF controls, monitoring security events, incident response, vulnerability assessments and eMASS ATO work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|2620024|eihu.fa.us8.oraclecloud.com": {
+      "company": "SAIC",
+      "title": "Junior Lab Security Administrator",
+      "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620024",
+      "verdict": "reject",
+      "reason": "Physical lab security administration: opening and securing a lab, escorting visitors, keeping visitor forms and access logs, and tracking inventory. This is not cybersecurity work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Oracle|2620025|eihu.fa.us8.oraclecloud.com": {
+      "company": "SAIC",
+      "title": "Cybersecurity Analyst",
+      "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620025",
+      "verdict": "accept",
+      "reason": "ISSO role supporting RMF assessment and authorization, eMASS/Xacta package maintenance, vulnerability and compliance management \u2014 cybersecurity GRC work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Phenom|133623BR|jobs.baesystems.com": {
+      "company": "BAE Systems",
+      "title": "Cyber Security Software Developer Internship",
+      "url": "https://jobs.baesystems.com/global/en/job/133623BR",
+      "verdict": "accept",
+      "reason": "Software development internship on BAE's cyber defense GSOC, building detection, automation and AI-powered SOC tools for threat intel, malware analysis and endpoint detection teams.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "SmartRecruiters|3743990016985836|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016985836",
+      "verdict": "reject",
+      "reason": "Nuclear chemistry research at the Seaborg Institute, no computer security work.",
+      "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "SmartRecruiters|3743990017312816|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990017312816",
+      "verdict": "reject",
+      "reason": "Nuclear chemistry research at the Seaborg Institute, no computer security work.",
+      "by": "maintainer",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|01677525|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Junior Software Engineer  (SWE0)",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Junior-Software-Engineer_01677525",
+      "verdict": "accept",
+      "reason": "Junior software engineering (design, code, debug and test software systems) at Nightwing, a security company, so it counts as engineering at a security company.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR100412|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Vulnerability Researcher/ CNO Developer II (Onsite)",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/San-Antonio-TX/Vulnerability-Researcher-II_JR100412",
+      "verdict": "accept",
+      "reason": "Vulnerability research and CNO development: reverse engineering, finding and exploiting software vulnerabilities at a security company, which is offensive cybersecurity work.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR100581|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Cyber Network Defense Analyst II",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Cyber-Network-Defense-Analyst-II_JR100581",
+      "verdict": "accept",
+      "reason": "Cyber defense analyst on the DHS Hunt and Incident Response Team doing threat hunting, digital forensics, incident response and network alert analysis.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR101126|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Junior Software Developer",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Junior-Software-Developer_JR101126",
+      "verdict": "accept",
+      "reason": "Software developer building computer network operations (CNO) capabilities using reverse engineering tools at a security company: offensive cyber tool development.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR101325|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Junior CNO Developer (Onsite)",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Junior-CNO-Developer--Onsite-_JR101325",
+      "verdict": "accept",
+      "reason": "Junior developer building computer network operations (offensive cyber) tools using reverse engineering, exploitation mitigation and defense evasion skills at a security company.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    },
+    "Workday|JR101459|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "Cyber Host Forensic Analyst II",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/Arlington-VA/Cyber-Host-Forensic-Analyst-II_JR101459",
+      "verdict": "accept",
+      "reason": "Digital forensics and incident response for cyber-attacks on government agencies: host imaging, malware analysis, intrusion timelines and forensic reporting.",
+      "by": "reader",
+      "read": "2026-12-14",
+      "seen": "2026-12-14"
+    }
+  }
 }

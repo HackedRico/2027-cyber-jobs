@@ -225,7 +225,8 @@
     "clearance": false,
     "url": "https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d",
     "source": "Ashby",
-    "date_added": "2026-07-20"
+    "date_added": "2026-07-20",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -525,17 +526,6 @@
     "closed_date": "2026-11-08"
   },
   {
-    "company": "Pinterest",
-    "role": "Machine Learning Engineer II, Responsible AI",
-    "location": "San Francisco, CA; Remote (US)",
-    "type": "earlycareer",
-    "category": "AI Security & Safety",
-    "clearance": false,
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
-    "source": "Greenhouse",
-    "date_added": "2026-09-05"
-  },
-  {
     "company": "Two Six Technologies",
     "role": "Junior Software Developer",
     "location": "Aurora, CO; Herndon, VA",
@@ -543,17 +533,6 @@
     "category": "Engineering @ Security Co",
     "clearance": true,
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004",
-    "source": "Greenhouse",
-    "date_added": "2026-09-05"
-  },
-  {
-    "company": "Verkada",
-    "role": "Security Software Engineering Intern 2027",
-    "location": "San Mateo, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
     "source": "Greenhouse",
     "date_added": "2026-09-05"
   },
@@ -995,10 +974,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/Remote-Texas-USA/Associate-Security-Software-Engineer_R013786",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-09",
-    "missing_since": "2026-11-27"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "The Cigna Group",
@@ -1315,7 +1295,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2616945",
     "source": "Oracle",
-    "date_added": "2026-09-17"
+    "date_added": "2026-09-17",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Appian",
@@ -1346,7 +1327,7 @@
     "role": "Cloud Security Intern",
     "location": "Durham, NC",
     "type": "intern",
-    "category": "Cloud & Infra Security",
+    "category": "Security Engineering",
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/tanium/jobs/8176398",
     "source": "Greenhouse",
@@ -3027,7 +3008,8 @@
     "clearance": true,
     "url": "https://caci.wd1.myworkdayjobs.com/External/job/Springfield-VA-US/Cyber-Security-Intern---Summer-2027_333046",
     "source": "Workday",
-    "date_added": "2026-10-02"
+    "date_added": "2026-10-02",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CACI",
@@ -3127,7 +3109,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/verkada/jobs/4135277007",
     "source": "Greenhouse",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Accenture Federal Services",
@@ -6412,17 +6395,6 @@
     "closed_date": "2026-11-20"
   },
   {
-    "company": "Two Six Technologies",
-    "role": "Security Operations Intern",
-    "location": "Arlington, VA",
-    "type": "intern",
-    "category": "SOC & Detection",
-    "clearance": true,
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6142957004",
-    "source": "Greenhouse",
-    "date_added": "2026-11-03"
-  },
-  {
     "company": "American Express",
     "role": "Campus Undergraduate Summer Internship Program - 2027 Cybersecurity AI Engineer, Enterprise Technology Services- Phoenix, AZ",
     "location": "Phoenix, AZ",
@@ -6434,17 +6406,6 @@
     "date_added": "2026-11-03",
     "closed": true,
     "closed_date": "2026-11-14"
-  },
-  {
-    "company": "BDO",
-    "role": "Advisory Intern, Forensics, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)",
-    "location": "Chicago, IL; Dallas, TX; Grand Rapids, MI",
-    "type": "intern",
-    "category": "Forensics & IR",
-    "clearance": false,
-    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676",
-    "source": "Oracle",
-    "date_added": "2026-11-03"
   },
   {
     "company": "Walmart",
@@ -6542,7 +6503,8 @@
     "clearance": false,
     "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Cybersecurity-Intern---Summer-2027_R0138587",
     "source": "Workday",
-    "date_added": "2026-11-05"
+    "date_added": "2026-11-05",
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Federal Reserve System",
@@ -6752,10 +6714,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-11-14"
+    "closed": true,
+    "closed_date": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -8297,28 +8260,6 @@
     "closed_date": "2026-12-07"
   },
   {
-    "company": "Lawrence Livermore National Laboratory",
-    "role": "Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027",
-    "location": "Livermore, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://jobs.smartrecruiters.com/LLNL/3743990017312816",
-    "source": "SmartRecruiters",
-    "date_added": "2026-11-20"
-  },
-  {
-    "company": "Lawrence Livermore National Laboratory",
-    "role": "Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027",
-    "location": "Livermore, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://jobs.smartrecruiters.com/LLNL/3743990016985836",
-    "source": "SmartRecruiters",
-    "date_added": "2026-11-20"
-  },
-  {
     "company": "Southern Company",
     "role": "Infrastructure Security Analyst",
     "location": "Atlanta, GA; Birmingham, AL",
@@ -8406,17 +8347,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834",
     "source": "Amazon Jobs",
     "date_added": "2026-11-21"
-  },
-  {
-    "company": "Accenture Federal Services",
-    "role": "Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or Weekly Travel Required)",
-    "location": "St. Louis, MO",
-    "type": "earlycareer",
-    "category": "Cloud Engineering",
-    "clearance": true,
-    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006",
-    "source": "Greenhouse",
-    "date_added": "2026-11-23"
   },
   {
     "company": "SAIC",
@@ -9220,17 +9150,6 @@
     "date_added": "2026-12-12"
   },
   {
-    "company": "Microsoft",
-    "role": "SoC Integration Engineer",
-    "location": "Raleigh, NC; Austin, TX; Mountain View, CA; Hillsboro, OR; Redmond, WA",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557135709",
-    "source": "Eightfold",
-    "date_added": "2026-12-12"
-  },
-  {
     "company": "Accenture Federal Services",
     "role": "SAP GRC (Governance, Risk, & Compliance) Consultant",
     "location": "Kansas City, KS",
@@ -9239,6 +9158,116 @@
     "clearance": true,
     "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4736154006?gh_jid=4736154006",
     "source": "Greenhouse",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Recorded Future",
+    "role": "Fraud Analyst",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Threat Intelligence",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8493906002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "SAIC",
+    "role": "Cyber Engineer Associate",
+    "location": "Arlington, VA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620017",
+    "source": "Oracle",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "SAIC",
+    "role": "Cybersecurity Analyst",
+    "location": "Aberdeen Proving Ground, MD",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620025",
+    "source": "Oracle",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Classified Cyber Security Intern- Grand Prairie, TX",
+    "location": "Grand Prairie, TX",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
+    "source": "Eightfold",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Lockheed Martin",
+    "role": "Cyber Software Eng Asc - Level 1",
+    "location": "Grand Prairie, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478427702",
+    "source": "Eightfold",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Security Engineer II",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557130935",
+    "source": "Eightfold",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Incident Responder",
+    "location": "US",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557132567",
+    "source": "Eightfold",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Cybersecurity Threat Hunter - Linux Incident Response",
+    "location": "US",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557130810",
+    "source": "Eightfold",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "BAE Systems",
+    "role": "Cyber Security Software Developer Internship",
+    "location": "Falls Church, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://jobs.baesystems.com/global/en/job/133623BR",
+    "source": "Phenom",
+    "date_added": "2026-12-14"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II - AMZ10593754",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10628373/security-engineer-ii-amz10593754",
+    "source": "Amazon Jobs",
     "date_added": "2026-12-14"
   }
 ]

@@ -12,22 +12,21 @@ Employers with open roles on the board today.
 | ------- | ----------- | -------- | ------------ |
 | Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
-| Lawrence Livermore National Laboratory | 8 |  |  |
-| Microsoft | 6 |  | 7 |
+| Lockheed Martin | 7 |  | 1 |
+| Microsoft | 6 |  | 9 |
 | MITRE | 6 |  | 4 |
-| Lockheed Martin | 6 |  |  |
+| Lawrence Livermore National Laboratory | 6 |  |  |
 | Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
-| BDO | 2 | 2 |  |
 | Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
+| BDO | 1 | 2 |  |
 | Goldman Sachs | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 28 |
+| Amazon | 1 | 1 | 29 |
 | CrowdStrike | 2 |  | 10 |
-| Two Six Technologies | 2 |  | 3 |
+| BAE Systems | 2 |  | 7 |
 | Citi | 1 | 1 | 1 |
-| CACI | 2 |  |  |
 | Honeywell | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 2 |  |  |
@@ -35,24 +34,24 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | Nightwing | 1 |  | 9 |
-| BAE Systems | 1 |  | 7 |
+| SAIC |  | 1 | 5 |
 | Coinbase | 1 |  | 3 |
-| SAIC |  | 1 | 3 |
+| Two Six Technologies | 1 |  | 3 |
 | Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
 | HPE | 1 |  | 1 |
-| Pinterest | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
 | STR | 1 |  | 1 |
-| Verkada | 1 |  | 1 |
 | Adobe | 1 |  |  |
 | Applied Intuition |  | 1 |  |
+| CACI | 1 |  |  |
 | Figma | 1 |  |  |
 | ID.me |  | 1 |  |
 | KeyBank |  | 1 |  |
 | Oracle | 1 |  |  |
 | PayPal | 1 |  |  |
+| Pinterest | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
@@ -60,7 +59,7 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 6 |
+| Accenture Federal Services |  |  | 5 |
 | GDIT |  |  | 4 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
@@ -85,8 +84,8 @@ Employers with open roles on the board today.
 | Obsidian Security |  |  | 1 |
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
+| Recorded Future |  |  | 1 |
 | Roblox |  |  | 1 |
-| SailPoint |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
 | Snowflake |  |  | 1 |
@@ -94,6 +93,7 @@ Employers with open roles on the board today.
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
 | Trail of Bits |  |  | 1 |
+| Verkada |  |  | 1 |
 
 ## Every tracked board (396)
 
