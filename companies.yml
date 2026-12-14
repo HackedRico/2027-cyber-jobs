@@ -917,10 +917,6 @@ workday:
   instance: wd5
   board: ReliaQuest_Careers
   security_company: true
-- name: RTX
-  tenant: globalhr
-  instance: wd5
-  board: REC_RTX_Ext_Gateway
 - name: SailPoint
   tenant: sailpoint
   instance: wd1
@@ -1354,6 +1350,10 @@ phenom:
   host: careers.mitre.org
   lang: en_us
   country: us
+- name: RTX
+  host: careers.rtx.com
+  lang: en_global
+  country: global
 jibe:
 - name: Exelon
   host: jobs.exeloncorp.com
