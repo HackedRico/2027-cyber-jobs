@@ -14,7 +14,9 @@ A refused host is not a broken board. When a host answers a Cloudflare bot check
 skips it for the rest of the run, the run summary names it on the `Refused the scraper` line,
 and the Scraper health issue names it on its `boards-refused` line. The `companies.yml` entry
 is right, so there is nothing to repair or drop: leave the entry and let the next scrape ask
-again. Never probe past a bot check and never dress the scraper as a browser. On 2026-11-16,
+again. A `platform-refused:<platform>` line means the refusal has lasted days: keep each
+entry until [add-company](../add-company/SKILL.md) finds the employer a board that answers,
+and move it there. Never probe past a bot check and never dress the scraper as a browser. On 2026-11-16,
 110 of 113 Workday tenants refused one scrape and the health issue listed them as failed
 boards; a reader following this skill would have dropped them all.
 
