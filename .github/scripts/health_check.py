@@ -6,7 +6,8 @@
 Flags a scrape that has not succeeded in 30 hours, a writer workflow whose
 latest run in the last 3 days failed, was cancelled or timed out, boards that fail or fell to
 zero postings, hosts that refused the scraper (named once, since a refusal is
-not a broken board), and a board with no new row for 7 days while employers
+not a broken board), a platform whose refused boards have not answered for 3
+days, a board with no new row for 7 days while employers
 post student roles, a reader that answered no posting, and each posting the
 reader is unsure of. The issue body stores the current problem keys; the maintainer
 is mentioned only when that set changes, and the issue closes when it empties.
@@ -44,6 +45,9 @@ RECRUITING_MONTHS = range(8, 12)
 FAILED_MIN_ZERO_RUNS = 2
 # 110 Workday tenants refused one scrape; the issue names the first few hosts.
 REFUSED_HOSTS_SHOWN = 8
+# Six scrapes in a row; the 2026-11-16 throttling of wd12 cleared in two hours.
+REFUSAL_ALARM_DAYS = 3
+PLATFORM_RE = re.compile(r'\((\w+)/[^()]*\)$')
 
 ISSUE_TITLE = 'Scraper health'
 ISSUE_LABEL = 'scraper-health'
@@ -166,6 +170,34 @@ def reader_problems(readings):
     return problems
 
 
+def lasting_refusals(now, refused_boards, baseline):
+    """Return one problem per platform whose refused boards have not answered for days.
+
+    The boards-refused line stays the same while a refusal lasts, so it mentions
+    the maintainer once. From 2026-11-16 Workday refused 103 boards on every
+    scrape for a month under that one line while their rows closed.
+    """
+    silent_since = {}
+    for label in refused_boards:
+        platform = PLATFORM_RE.search(label)
+        entry = baseline.get(label)
+        try:
+            answered = date.fromisoformat(entry.get('last_answered'))
+        except (AttributeError, TypeError, ValueError):
+            continue
+        if platform and (now.date() - answered).days >= REFUSAL_ALARM_DAYS:
+            silent_since.setdefault(platform.group(1), []).append(answered)
+    return {
+        f'platform-refused:{platform}': (
+            f'{len(dates)} {platform} board(s) have refused the scraper for '
+            f'{REFUSAL_ALARM_DAYS} days or more, the longest silent since {min(dates)}. '
+            'A refusal this long is the platform turning automated clients away, and '
+            "these boards' rows close once they stay unanswered for `UNREACHABLE_DAYS` "
+            '(`scrape_jobs.py`). Move the employers that matter to a board that answers '
+            '(`.agents/skills/add-company`), or point contributors at the Add Job form.')
+        for platform, dates in sorted(silent_since.items())}
+
+
 def find_problems(now, writer_runs, last_success, health, baseline, listings,
                   previous=frozenset(), readings=None):
     """Return {problem key: markdown line} for the current state.
@@ -216,6 +248,7 @@ def find_problems(now, writer_runs, last_success, health, baseline, listings,
             + (f' and {more} more' if more > 0 else '')
             + '. Not a broken board; nothing in `companies.yml` to fix, and the next '
               'scrape asks again. Their rows stay as they are until the host answers.')
+    problems.update(lasting_refusals(now, refused_boards, baseline))
     for label in health.get('failed', []):
         if label in refused_boards:
             continue
