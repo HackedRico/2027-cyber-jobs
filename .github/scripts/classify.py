@@ -189,8 +189,9 @@ FUNCTION_REJECT = [
     'veterans transition', 'veteran transition', 'vet transition', 'veterans integration',
     # Bank model validation, which an 'AI risk' or 'AI governance' team name
     # read as AI security: Goldman Sachs 'Model Risk Management, AI Risk,
-    # Dallas, Analyst/Associate'.
-    'model risk',
+    # Dallas, Analyst/Associate'. The Hartford names both: 'Model & AI Risk
+    # Management Intern'.
+    'model risk', 'model and ai risk',
     # Sales, support and design roles that security-company 'analyst' and
     # 'developer' titles let in: Proofpoint 'Deals Desk Analyst II', Okta
     # 'Developer Support Associate (New Grad)', DigiCert 'Associate
@@ -424,7 +425,10 @@ CYBER_KEYWORDS = [
     # AI security & AI safety — model/LLM security, adversarial ML, and
     # safety/alignment work at AI labs.
     'ai security', 'ml security', 'llm security', 'model security',
-    'genai security', 'ai safety', 'ai risk', 'ai governance',
+    # 'AI governance' alone is policy and compliance over a company's AI use,
+    # not AI security: PPL 'AI Governance & Automation Intern', PwC 'AI
+    # Governance Experienced Associate'.
+    'genai security', 'ai safety', 'ai risk',
     'responsible ai', 'trustworthy ai', 'ai red team',
     'adversarial machine learning', 'adversarial ml', 'adversarial robustness',
     'ai alignment', 'alignment science', 'alignment research', 'safeguards',
@@ -452,7 +456,7 @@ SOC_CHIP_GUARD = r'^(?!.*\b(?:[cg]pus?|embedded|microarchitecture|design enginee
 SOC_PATTERN = (SOC_CHIP_GUARD + SOC_ASSURANCE_GUARD
                + r'\bsoc\b(?![\s,/-]+(?:asic|design|digital design|verification|rtl|'
                r'silicon|power|performance|hardware|hw|software|firmware|front[\s-]?end|'
-               r'validation))' + SOC_AUDIT_GUARD)
+               r'validation|architect(?:ure)?))' + SOC_AUDIT_GUARD)
 
 # Short acronyms need word boundaries ('soc' is inside 'associate').
 CYBER_REGEXES = [re.compile(p) for p in
@@ -562,6 +566,18 @@ SECURITY_TEAM_RE = re.compile(
     r'\b(?:identity|authentication|privacy|trust (?:and|&) safety|anti-?abuse|'
     r'fraud protection|compromise|network firewalls?|anti[- ]?tamper)\b')
 ENGINEERING_ROLE_RE = re.compile(r'\b(?:engineer|engineering|developer)\b')
+# 'Privacy' beside ads names ad measurement under privacy rules, not privacy
+# engineering: TikTok 'Frontend Software Engineer Intern - Ads Measurement
+# Signal and Privacy'. The 'privacy engineer' keyword still counts.
+ADS_RE = re.compile(r'\b(?:ads|advertising|ad ?tech)\b')
+
+
+def _names_security_team(t):
+    teams = set(SECURITY_TEAM_RE.findall(t))
+    if teams == {'privacy'} and ADS_RE.search(t):
+        return False
+    return bool(teams) and bool(ENGINEERING_ROLE_RE.search(t))
+
 
 # Critical infrastructure protection is ICS and OT security research at a lab
 # (MITRE 'Critical Infrastructure Protection Intern', Johns Hopkins APL '2027
@@ -630,6 +646,14 @@ CLOUD_PRODUCT_RE = re.compile(
 SOLUTIONS_ROLE_RE = re.compile(
     r'(?<!customer )\bsolutions?\s+(?:architect|engineer|consultant)s?\b')
 SALES_ENGINEER_RE = re.compile(r'\b(?:pre-?sales|sales)\s+engineers?\b')
+# A solutions title that names data engineering or a hardware or materials
+# discipline is that discipline's engineer, not presales: Entegris 'Materials
+# Solutions Engineer Intern', Astera Labs 'Signal Integrity Solutions Architect
+# Intern', West Bend 'Data Solution Engineer Intern', Midland States Bank
+# 'Associate Solutions Engineer Intern - Data Warehouse'.
+SOLUTIONS_DOMAIN_RE = re.compile(
+    r'\b(?:materials?|signal integrity|power integrity|hardware|mechanical|electrical|'
+    r'chemical|data)\s+solutions?\b|\bdata\s+warehous')
 TECH_ANCHOR_RE = re.compile(
     r'\b(?:cloud|software|saas|security|cyber\w*|it|network\w*|data|ai|aws|azure|'
     r'gcp|platform)\b')
@@ -1959,7 +1983,7 @@ def is_cloud_engineering_title(title):
 def is_solutions_title(title):
     """True for an early-career solutions architecture or presales title."""
     t = fold_title(title)
-    if NON_TECH_ROLE_RE.search(t):
+    if NON_TECH_ROLE_RE.search(t) or SOLUTIONS_DOMAIN_RE.search(t):
         return False
     if not (SOLUTIONS_ROLE_RE.search(t)
             or (SALES_ENGINEER_RE.search(t) and TECH_ANCHOR_RE.search(t))):
@@ -1974,7 +1998,7 @@ def is_cyber_title(title, security_company=False):
         return True
     if SECURITY_TOOL_RE.search(t):
         return True
-    if SECURITY_TEAM_RE.search(t) and ENGINEERING_ROLE_RE.search(t):
+    if _names_security_team(t):
         return True
     if CIP_RE.search(t) and CIP_ROLE_RE.search(t):
         return True
@@ -2058,7 +2082,7 @@ def is_security_title(title):
     if _has_cyber_keyword(t):
         return _has_second_cyber_term(t) or bool(FLAT_SECURITY_ROLE_RE.search(t))
     return bool(SECURITY_TOOL_RE.search(t)
-                or (SECURITY_TEAM_RE.search(t) and ENGINEERING_ROLE_RE.search(t))
+                or _names_security_team(t)
                 or (CIP_RE.search(t) and CIP_ROLE_RE.search(t)))
 
 
