@@ -73,8 +73,9 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
 - `reader.py` reads a posting with Claude and returns accept, reject or unsure with a
   one-line reason. `.github/data/readings.json` keeps each verdict by `posting_key`, so a
   posting is read once and a dry run or a test decides from stored data. A reject or an
-  unsure posting stays off the board. A posting the reader could not answer is deferred and
-  asked again on the next run. `health_check.py` raises each unsure posting and a reader
+  unsure posting stays off the board. A posting the reader could not answer joins on the
+  title rules, so a key with no credit never stops the board, and its row is read on a
+  later run. `health_check.py` raises each unsure posting and a reader
   that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
   with the secret unset, or in a dry run, the title rules and `overrides.yml` decide alone.
   `test_reader.py` covers it with a fake reader, so no suite calls Claude.

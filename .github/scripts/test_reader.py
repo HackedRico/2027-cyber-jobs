@@ -293,8 +293,11 @@ check('the next run adds nothing and reads nothing', (added, book.asked), ([], 3
 
 listings, seen, book = [], {}, readings({})
 added, _ = insert(listings, raw[1:2], book, seen)
-check('a posting the reader cannot answer waits off the board, unseen',
-      (added, seen, book.unanswered), ([], {}, 1))
+check('a posting the reader cannot answer joins on the title rules',
+      ([r['role'] for r in added], sorted(seen), book.unanswered),
+      (['Cybersecurity Intern'], ['gh-Acme-2'], 1))
+check('...and stays unread', book.postings, {})
+unread_listings, unread_book = listings, book
 
 added, _ = insert([], raw, readings())
 check('with the reader off the title rules decide alone', len(added), 3)
@@ -326,6 +329,14 @@ def read_stored(listings, raw, book, limit=10, flags=None):
                                   limit)
     return ([e['role'] for e in kept], [(e['role'], reason) for e, reason in dropped], unread)
 
+
+unread_book.reader.verdicts = {'Cybersecurity Intern': (REJECT, 'Not cyber.')}
+check('the run that posted it unread does not ask again and drop it',
+      (read_stored(unread_listings, raw[1:2], unread_book), len(unread_book.reader.asked)),
+      ((['Cybersecurity Intern'], [], 1), 1))
+check('the next run reads its row',
+      read_stored(unread_listings, raw[1:2], readings(unread_book.reader.verdicts)),
+      ([], [('Cybersecurity Intern', 'reader-reject')], 0))
 
 board = [stored('BDO', BDO, 1), stored('Acme', 'Cybersecurity Intern', 2),
          stored('Two Six', 'Security Operations Intern', 3)]

@@ -153,7 +153,8 @@ def reader_problems(readings):
         problems['reader-failing'] = (
             f"The reader answered none of {status['unanswered']} posting(s) on the last "
             f"scrape ({_code(status.get('error') or 'no error recorded')}). New postings "
-            'wait off the board until it answers. Check the `ANTHROPIC_API_KEY` secret.')
+            'join on the title rules alone until it answers. Check the '
+            '`ANTHROPIC_API_KEY` secret and its credit balance.')
     for key, entry in postings.items():
         if not isinstance(entry, dict):
             continue

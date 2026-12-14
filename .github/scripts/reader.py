@@ -225,25 +225,33 @@ class Readings:
         self.postings, self.overrides, self.today = dict(postings), overrides, today
         self.reader, self.clock = reader, clock
         self.deadline = clock() + READ_BUDGET_SECONDS
-        self.asked = self.read = self.unanswered = self.failures = 0
+        self.asked = self.read = self.failures = 0
+        self.unanswered_keys = set()
         self.error = ''
 
     @property
     def reader_on(self):
-        """Whether an unread posting waits for the reader instead of going on the board."""
+        """Whether this run has a reader to ask."""
         return self.reader is not None
+
+    @property
+    def unanswered(self):
+        """How many postings the reader was asked about this run and did not answer."""
+        return len(self.unanswered_keys)
 
     def settle(self, key, job, security_company, ask=True):
         """Return the `Reading` for a posting, or None while it is unread.
 
         A fresh read is made only when `ask` is true and the reader is on,
-        inside this run's time budget and not failing.
+        inside this run's time budget and not failing. A posting the reader
+        did not answer is not asked again this run, so a row that joined the
+        board unread is never announced and then dropped by one scrape.
         """
         reading = self.overrides.get(key) or self._stored(key, job)
-        if reading is None and ask and self.reader_on:
+        if reading is None and ask and self.reader_on and key not in self.unanswered_keys:
             reading = self._ask(job, security_company)
             if reading is None:
-                self.unanswered += 1
+                self.unanswered_keys.add(key)
         if reading is None:
             return None
         entry = self.postings.get(key) or {}

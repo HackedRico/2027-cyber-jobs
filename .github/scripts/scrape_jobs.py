@@ -3107,11 +3107,11 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
     A posting whose detail fetch failed and that no row holds is deferred:
     neither judged nor stamped seen, so the next run fetches it again.
 
-    With `readings`, a posting joins the board only on an accept. One the
-    reader or the maintainer rejects, or the reader is unsure of, stays off
-    and unseen, and so does one the reader could not answer this run, which
-    is asked again on the next. The title rules alone put Microsoft 'SoC
-    Integration Engineer', a chip role, on the board on 2026-12-12.
+    With `readings`, a posting the reader or the maintainer rejects, or the
+    reader is unsure of, stays off the board and unseen. One the reader could
+    not answer joins on the title rules, and `read_stored_listings` reads its
+    row on a later run. The title rules alone put Microsoft 'SoC Integration
+    Engineer', a chip role, on the board on 2026-12-12.
     """
     existing_urls = {normalize_url(e.get('url', '')) for e in listings if e.get('url')}
     # Secondary key catches the same role reposted per-location under distinct
@@ -3182,9 +3182,10 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             reading = readings.settle(posting_key(job.get('board', ''), url), job,
                                       sec_flags.get(jid, False))
             if reading is None and readings.reader_on:
-                print(f'  DEFERRED [reader] {label}')
-                continue
-            if reading is not None and reading.verdict != reader.ACCEPT:
+                # An API key with no credit left answers nothing for days, and
+                # the board must keep taking new rows through that.
+                print(f'  UNREAD [reader] {label}')
+            elif reading is not None and reading.verdict != reader.ACCEPT:
                 print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
                       f'{_oneline(reading.reason)}')
                 continue
