@@ -550,8 +550,9 @@ TECH_KEYWORDS = [
 # even when the title never says 'security': Microsoft 'Software Engineer II -
 # Compromise & Fraud Protection', Palantir 'Privacy & Civil Liberties Engineer
 # - New Grad'. The team word counts only beside an engineering noun, so fraud
-# call-centre reqs (JPMorgan 'Credit Card Fraud Specialist I') and content
-# moderators (Accenture 'Trust & Safety New Associate') stay out. A network
+# call-centre reqs (JPMorgan 'Credit Card Fraud Specialist I') stay out. Trust
+# and safety is content moderation and integrity, not security, so it names no
+# team here: TikTok 'Machine Learning Engineer Intern - Trust and Safety'. A network
 # firewall is a team's product as often as a role's tool: Amazon 'Software
 # Development Engineer, AWS Network Firewall' has no role noun after it for
 # SECURITY_TOOL_RE to read. A bare firewall is also a fire-rated wall and an
@@ -563,7 +564,7 @@ TECH_KEYWORDS = [
 # left out, since SAIC 'Program Protection Analyst' is as much OPSEC and
 # industrial security as cyber.
 SECURITY_TEAM_RE = re.compile(
-    r'\b(?:identity|authentication|privacy|trust (?:and|&) safety|anti-?abuse|'
+    r'\b(?:identity|authentication|privacy|anti-?abuse|'
     r'fraud protection|compromise|network firewalls?|anti[- ]?tamper)\b')
 ENGINEERING_ROLE_RE = re.compile(r'\b(?:engineer|engineering|developer)\b')
 # 'Privacy' beside ads names ad measurement under privacy rules, not privacy
@@ -2783,7 +2784,9 @@ def reclassify_listings(listings, sec_flags=None):
     live-posting pass in scrape_jobs.py cannot: Jumio 'Research Engineer -
     Machine Learning & Robotics' stayed a new-grad row after Jumio lost the
     flag. A company missing from the map, a board since removed, skips the
-    cyber-title gate, because the flag that admitted its rows is unknown.
+    cyber-title gate, because the flag that admitted its rows is unknown. A
+    Simplify row from such a company was admitted as a non-security company,
+    so it is judged under that flag.
 
     Community rows reflect a maintainer's judgment and are left alone entirely.
     Intern rows may derive from an ATS employment-type hint a title can't
@@ -2801,7 +2804,10 @@ def reclassify_listings(listings, sec_flags=None):
         if is_rejected_title(role):
             rejected.append((entry, 'rejected-title'))
             continue
-        if company in sec_flags and not is_cyber_title(role, sec_flags[company]):
+        flag = sec_flags.get(company)
+        if flag is None and entry.get('source') == 'Simplify':
+            flag = False
+        if flag is not None and not is_cyber_title(role, flag):
             rejected.append((entry, 'not-cyber'))
             continue
         if title_places_abroad(role):
