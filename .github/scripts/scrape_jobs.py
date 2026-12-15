@@ -2846,6 +2846,23 @@ def uncovered_simplify_jobs(raw_jobs):
             if job.get('board') != 'Simplify' or name(job) not in answered]
 
 
+def simplify_owner_flags(listings, owners):
+    """Map each stored Simplify row on a configured board to that board's flag.
+
+    `scrape_simplify` admitted the row under its board owner's flag, and the
+    row keeps the owner's name from that day, so a renamed entry leaves the
+    name out of `security_company_flags`.
+    """
+    flags = {}
+    for entry in listings:
+        if entry.get('source') != 'Simplify':
+            continue
+        owner = _board_owner(entry.get('url') or '', owners)
+        if owner:
+            flags[entry['company']] = owner[1]
+    return flags
+
+
 # ---------------------------------------------------------------------------
 # Persistence
 # ---------------------------------------------------------------------------
@@ -3516,7 +3533,8 @@ def main():
         print(f'Stripped control characters from {scrubbed} row(s)')
 
     # Let classifier improvements reach already-scraped listings (title-only).
-    listings, reclass_changes, rejected = reclassify_listings(listings, company_flags)
+    reclass_flags = {**simplify_owner_flags(listings, board_owners(config)), **company_flags}
+    listings, reclass_changes, rejected = reclassify_listings(listings, reclass_flags)
     for company, role, old, new in reclass_changes:
         print(f'  RECLASSIFY [{old} -> {new}] {_oneline(company)} — {_oneline(role)}')
     reclassified = len(reclass_changes)

@@ -458,6 +458,10 @@ CASES = [
     ('Site Reliability Engineer II', 'Chicago, IL', '', False, None),
     ('Credit Card Fraud Specialist I', 'Heathrow, FL', '', False, None),
     ('Trust & Safety New Associate', 'Austin, TX', '', False, None),
+    # Trust and safety is content moderation and integrity, not a security team.
+    ('Machine Learning Engineer Intern - Trust and Safety', 'San Jose, CA', '', False, None),
+    ('Software Engineer Intern - Trust and Safety Engineering', 'Seattle, WA', '', False, None),
+    ('Backend Software Engineer New Grad - Trust & Safety', 'San Jose, CA', '', False, None),
     ('Signal and Power Integrity Engineer - New College Grad 2026', 'Santa Clara, CA', '', False, None),
     ('Pre-Sales Solutions Engineer I - Video Security & Access Control', 'San Juan, PR', '', False, None),
     ('Cyber Security Architect/Engineer II', 'Minneapolis, MN', '', False, None),
@@ -1745,9 +1749,25 @@ FLAGGED = [
      'Ramstein AFB, Germany (International Assignment) **NO REMOTE WORK**', 'Workday',
      {'Parsons': False}, 'non-us-location'),
     ('ExtraHop', 'Support Engineer I - UK', 'Greenhouse', {}, 'non-us-location'),
+    # A Simplify row from a company with no board was admitted as a non-security
+    # company, so a rule change reaches it under that flag.
+    ('TikTok', 'Machine Learning Engineer Intern - Trust and Safety', 'Simplify', {},
+     'not-cyber'),
+    ('TikTok', 'Backend Software Engineer New Grad - Privacy and Security - Product',
+     'Simplify', {}, None),
+    ('Entrust', 'Firmware Engineer Co-op', 'Simplify', {'Entrust': True}, None),
+    ('Entrust', 'Firmware Engineer Co-op', 'Simplify', {}, 'not-cyber'),
 ]
+# A closed row's link is cleared with its board, so the flag that admitted it is unknown.
+_, _, rejected = s.reclassify_listings(
+    [{'company': 'Entrust', 'role': 'Firmware Engineer Co-op', 'type': 'intern',
+      'source': 'Simplify', 'url': '', 'closed': True}], {})
+if rejected:
+    failures += 1
+    print(f'FAIL reclassify_listings dropped a closed Simplify row: {rejected!r}')
 for company, title, source, flags, want in FLAGGED:
-    row = {'company': company, 'role': title, 'type': 'newgrad', 'source': source}
+    row = {'company': company, 'role': title, 'type': 'newgrad', 'source': source,
+           'url': 'https://example.com/1'}
     _, _, rejected = s.reclassify_listings([row], flags)
     got = rejected[0][1] if rejected else None
     if got != want:
