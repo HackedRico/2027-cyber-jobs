@@ -325,6 +325,27 @@ check('the refusal line counts the boards and names the first hosts',
       (got['boards-refused'].startswith('2 board(s) refused the scraper'),
        '`w7.wd5.myworkdayjobs.com` and 2 more.' in got['boards-refused'],
        'w8.' in got['boards-refused']), (True, True, False))
+# Workday refused 103 boards on every scrape from 2026-11-16, and the one
+# boards-refused line stayed on the issue for a month with no new mention.
+lasting = {'hosts': hosts, 'boards': ['Old (workday/old)', 'Older (workday/older)',
+                                      'Fresh (workday/fresh)', 'Unknown (workday/unknown)',
+                                      'Page (phenom/jobs.page.com)', 'W1']}
+lasting_base = {'Old (workday/old)': {'last_answered': '2026-09-24'},
+                'Older (workday/older)': {'last_answered': '2026-09-01'},
+                'Fresh (workday/fresh)': {'last_answered': '2026-09-25'},
+                'Page (phenom/jobs.page.com)': {'last_answered': '2026-09-20'},
+                'W1': {'last_answered': '2026-09-01'}}
+got = problems(health={'failed': list(lasting['boards']), 'refused': lasting},
+               baseline=lasting_base)
+check('a refusal that outlasts the alarm raises one problem per platform, apart from boards-refused',
+      sorted(got), ['boards-refused', 'platform-refused:phenom', 'platform-refused:workday'])
+check('the platform alarm counts only boards unanswered for the alarm window and names the oldest answer',
+      (got['platform-refused:workday'].startswith('2 workday board(s) have refused'),
+       '2026-09-01' in got['platform-refused:workday']), (True, True))
+check('a refusal younger than the alarm window raises no platform alarm',
+      sorted(problems(health={'failed': ['Fresh (workday/fresh)'],
+                               'refused': {'hosts': hosts, 'boards': ['Fresh (workday/fresh)']}},
+                      baseline=lasting_base)), ['boards-refused'])
 check('find_problems takes a health.json with a null refused field',
       sorted(problems(health={'failed': ['B'], 'refused': None}, baseline=BASE)), ['board-failed:B'])
 check('and one written before the field existed',

@@ -70,14 +70,23 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
   insert of new ones. `insert_new_listings` asks `reader.Readings` about each posting that
   would join the board, and `read_stored_listings` then reads up to `STORED_READS_PER_RUN`
   open rows that have no reading yet and drops the ones a reading rejects.
+  `scrape_simplify` reads SimplifyJobs' two public lists. A Simplify posting carries no
+  description, so it joins only for an employer none of its own boards answered for that run
+  (`uncovered_simplify_jobs`), the passes that judge or read stored rows match only
+  `own_jobs`, so `judge_job` never re-judges a Simplify row. A Simplify posting joins only
+  on an accept: the reader reads its title, an override on its apply link decides it, and
+  with the reader off none joins. A reading the employer's own board stored for the same req
+  outranks it: anything but an accept there holds the Simplify copy. A Simplify row closes when the feed drops it or stays
+  unreachable, and a feed file with no open rows fails the source.
 - `reader.py` reads a posting with Claude and returns accept, reject or unsure with a
   one-line reason. `.github/data/readings.json` keeps each verdict by `posting_key`, so a
   posting is read once and a dry run or a test decides from stored data. A reject or an
   unsure posting stays off the board. A posting the reader could not answer joins on the
   title rules, so a key with no credit never stops the board, and its row is read on a
-  later run. `health_check.py` raises each unsure posting and a reader
-  that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
-  with the secret unset, or in a dry run, the title rules and `overrides.yml` decide alone.
+  later run; a Simplify posting waits instead. `health_check.py` raises each unsure posting
+  outside Simplify and a reader that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
+  with the secret unset, or in a dry run, the title rules and `overrides.yml` decide alone,
+  and no Simplify posting joins, so a dry run cannot show what Simplify adds.
   `test_reader.py` covers it with a fake reader, so no suite calls Claude.
 - `check_links.py` is the daily link check. It visits the rows the scraper cannot retire,
   Community rows and rows with no req id in the URL, plus amazon.jobs rows, which answer a real

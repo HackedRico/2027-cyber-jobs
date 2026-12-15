@@ -23,6 +23,15 @@ scraper reads it.
    whether `<careers host>/api/jobs?keywords=cyber` returns JSON with `totalCount`. A company
    on none of these platforms cannot be scraped; tell the user to submit roles through the
    issue form instead.
+
+   **Workday is the last choice.** Cloudflare refuses most Workday tenants from GitHub's
+   runners, while Phenom, Eightfold, Jibe and the other platforms
+   above answer. When the careers site shows another platform in front of its
+   `myworkdayjobs.com` apply links, write the entry for that platform: RTX's
+   `careers.rtx.com` is a Phenom site over the same reqs as its Workday board. An employer
+   already tracked on Workday moves the same way, and its Workday entry goes in the same
+   commit so one req never shows up as two rows. An Eightfold `careerhub` link is the
+   employee portal; the external board is the link for outside candidates.
 2. **Decide `security_company`.** Set it to `true` only when security products or services
    are the company's main business, because it admits every engineering title from that
    board. A bank with a security team is not one; a pentest consultancy is.

@@ -11,7 +11,7 @@ import io
 import json
 import sys
 import tempfile
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -352,6 +352,62 @@ _, revived = insert(blanked, raw[:1], readings(VERDICTS))
 check('a rejected posting does not revive its closed row',
       (revived, blanked[0].get('closed')), ([], True))
 
+# Simplify carries a title and no description, and the title rules accepted
+# Samsung 'Memory Subsystem Intern - SoC Architecture' from it.
+SIMPLIFY_URL = 'https://acme.wd5.myworkdayjobs.com/External/job/Austin-TX/{}_R{}?utm_source=Simplify'
+
+
+def simplify(title, n):
+    return {'id': f'simplify_{n}', 'company': 'Acme', 'title': title, 'location': 'Austin, TX',
+            'url': SIMPLIFY_URL.format(title.replace(' ', '-'), n), 'board': 'Simplify'}
+
+
+postings = [simplify('Cybersecurity Intern', 1), simplify('Security Operations Intern', 2),
+            simplify('SOC Analyst Intern', 3)]
+book = readings(VERDICTS)
+added, _ = insert([], postings, book)
+check('a simplify posting is read on its title and joins only on an accept',
+      ([r['role'] for r in added], [t for t, _ in book.reader.asked]),
+      (['Cybersecurity Intern'],
+       ['Cybersecurity Intern', 'Security Operations Intern', 'SOC Analyst Intern']))
+added, _ = insert([], postings, readings())
+check('with the reader off no simplify posting joins', added, [])
+override_url = SIMPLIFY_URL.format('Cybersecurity-Intern', 1).replace('?utm_source=Simplify', '')
+added, _ = insert([], postings[:1], readings(VERDICTS, overrides=sj.override_index(
+    [(override_url, Reading(REJECT, 'Not security work.', 'maintainer'))])))
+check('an override on the apply link holds the simplify posting', added, [])
+on_board = [dict(stored('Acme', 'Cybersecurity Intern', 1), source='Simplify',
+                 url=postings[0]['url'])]
+_, dropped, _ = quiet(sj.read_stored_listings, on_board, [], readings(
+    overrides=sj.override_index(
+        [(override_url, Reading(REJECT, 'Not security work.', 'maintainer'))])), {}, 10)
+check('...and removes its row once it is on the board', [r['role'] for r, _ in dropped],
+      ['Cybersecurity Intern'])
+
+# SEL's tenant was read with its description and rejected, then refused, and a
+# read of the Simplify title alone could have accepted the same req.
+sel = simplify('Cybersecurity Intern', 4)
+own_key = sj.posting_key('Workday', sel['url'])
+book = readings(VERDICTS, stored_postings={own_key: {
+    'company': 'Acme', 'title': 'Cybersecurity Intern', 'url': sel['url'],
+    'verdict': REJECT, 'reason': 'Power system protection.', 'by': 'reader'}})
+added, _ = insert([], [sel], book)
+check('a reading from the employer\'s own board holds its simplify copy',
+      (added, book.asked), ([], 0))
+later = (datetime.strptime(TODAY, '%Y-%m-%d') + timedelta(days=30)).strftime('%Y-%m-%d')
+book.today = later
+insert([], [sel], book)
+with tempfile.TemporaryDirectory() as tmp:
+    book.save(Path(tmp) / 'readings.json')
+    kept = json.loads((Path(tmp) / 'readings.json').read_text())['postings']
+check('...and keeps that reading stored while the tenant stays refused', own_key in kept, True)
+book = readings({}, stored_postings={own_key: {
+    'company': 'Acme', 'title': 'Cybersecurity Intern', 'url': sel['url'],
+    'verdict': ACCEPT, 'reason': 'SOC work.', 'by': 'reader'}})
+added, _ = insert([], [sel], book)
+check('an accept from the own board posts the simplify copy without a title read',
+      ([r['role'] for r in added], book.asked), (['Cybersecurity Intern'], 0))
+
 
 # --- the pass over rows already on the board ----------------------------------------
 def read_stored(listings, raw, book, limit=10, flags=None):
@@ -427,6 +483,10 @@ with tempfile.TemporaryDirectory() as tmp:
     book.save(path)
     found = problems(json.loads(path.read_text()))
 check('only the unsure posting is raised for a decision', len(found), 1)
+check('an unsure simplify posting waits off the board without a health line',
+      problems({'postings': {sj.posting_key('Simplify', SIMPLIFY_URL.format('X', 9)): {
+          'company': 'Acme', 'title': 'X', 'url': 'https://x.example/9',
+          'verdict': UNSURE, 'reason': 'Title alone.', 'by': 'reader'}}}), {})
 line = next(iter(found.values()))
 check('...naming the posting, the reason and where to decide it',
       all(part in line for part in ('Two Six', 'Security Operations Intern',
