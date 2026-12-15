@@ -2804,9 +2804,7 @@ def reclassify_listings(listings, sec_flags=None):
         if is_rejected_title(role):
             rejected.append((entry, 'rejected-title'))
             continue
-        flag = sec_flags.get(company)
-        if flag is None and entry.get('source') == 'Simplify':
-            flag = False
+        flag = sec_flags.get(company, False if entry.get('source') == 'Simplify' else None)
         if flag is not None and not is_cyber_title(role, flag):
             rejected.append((entry, 'not-cyber'))
             continue
