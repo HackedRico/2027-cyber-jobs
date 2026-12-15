@@ -2786,8 +2786,9 @@ def reclassify_listings(listings, sec_flags=None):
     flag. A company missing from the map, a board since removed, skips the
     cyber-title gate, because the flag that admitted its rows is unknown. The
     scraper maps a Simplify row on a configured board to that board's flag, so
-    a Simplify row still missing was admitted as a non-security company and is
-    judged under that flag.
+    an open Simplify row still missing was admitted as a non-security company
+    and is judged under that flag. A closed row's link is cleared, so its board
+    is unknown and it skips the gate.
 
     Community rows reflect a maintainer's judgment and are left alone entirely.
     Intern rows may derive from an ATS employment-type hint a title can't
@@ -2805,7 +2806,8 @@ def reclassify_listings(listings, sec_flags=None):
         if is_rejected_title(role):
             rejected.append((entry, 'rejected-title'))
             continue
-        flag = sec_flags.get(company, False if entry.get('source') == 'Simplify' else None)
+        unlisted_flag = False if entry.get('source') == 'Simplify' and entry.get('url') else None
+        flag = sec_flags.get(company, unlisted_flag)
         if flag is not None and not is_cyber_title(role, flag):
             rejected.append((entry, 'not-cyber'))
             continue

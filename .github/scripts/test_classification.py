@@ -1758,8 +1758,16 @@ FLAGGED = [
     ('Entrust', 'Firmware Engineer Co-op', 'Simplify', {'Entrust': True}, None),
     ('Entrust', 'Firmware Engineer Co-op', 'Simplify', {}, 'not-cyber'),
 ]
+# A closed row's link is cleared with its board, so the flag that admitted it is unknown.
+_, _, rejected = s.reclassify_listings(
+    [{'company': 'Entrust', 'role': 'Firmware Engineer Co-op', 'type': 'intern',
+      'source': 'Simplify', 'url': '', 'closed': True}], {})
+if rejected:
+    failures += 1
+    print(f'FAIL reclassify_listings dropped a closed Simplify row: {rejected!r}')
 for company, title, source, flags, want in FLAGGED:
-    row = {'company': company, 'role': title, 'type': 'newgrad', 'source': source}
+    row = {'company': company, 'role': title, 'type': 'newgrad', 'source': source,
+           'url': 'https://example.com/1'}
     _, _, rejected = s.reclassify_listings([row], flags)
     got = rejected[0][1] if rejected else None
     if got != want:

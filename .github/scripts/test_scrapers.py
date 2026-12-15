@@ -4081,9 +4081,16 @@ def test_main_judges_a_simplify_row_under_its_renamed_owners_flag():
                  source='Simplify', type='intern'),
         _listing('TikTok', 'Machine Learning Engineer Intern - Trust and Safety',
                  'https://lifeattiktok.com/search/1', source='Simplify', type='intern'),
+        _listing('Entrust', 'Software Developer 1', '', source='Simplify', closed=True),
+        # companies.yml wins over the owner's flag: Acme's Greenhouse entry marks it.
+        _listing('Acme', 'Software Engineer Intern',
+                 'https://acme.wd1.myworkdayjobs.com/AcmeCareers/job/US/Intern_R2',
+                 source='Simplify', type='intern'),
     ]
     companies = ('workday:\n  - name: Entrust Corporation\n    tenant: entrust\n'
-                 '    instance: wd1\n    board: EntrustCareers\n    security_company: true\n')
+                 '    instance: wd1\n    board: EntrustCareers\n    security_company: true\n'
+                 '  - name: Acme\n    tenant: acme\n    instance: wd1\n    board: AcmeCareers\n'
+                 'greenhouse:\n  - name: Acme\n    slug: acme\n    security_company: true\n')
     out, _ = _run_main(companies, rows, ['--dry-run', '--board', 'simplify'])
     check('the re-check keeps a simplify row its renamed board owner admitted',
           dict(compare_runs.parse_log(out).dropped),
