@@ -2,15 +2,16 @@
 
 Employers whose job boards are scraped automatically (see [companies.yml](companies.yml)). 🛡️ marks pure-play security companies, where every engineering role is a security-industry job.
 
-**396 companies tracked.**
+**400 companies tracked.**
 
-## Hiring students now (84)
+## Hiring students now (108)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 4 | 13 | 4 |
+| Johns Hopkins APL | 3 | 13 | 4 |
+| TikTok | 4 | 6 |  |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lockheed Martin | 7 |  | 1 |
 | Microsoft | 6 |  | 9 |
@@ -21,35 +22,53 @@ Employers with open roles on the board today.
 | Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | BDO | 1 | 2 |  |
-| Goldman Sachs | 3 |  |  |
+| Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 29 |
 | BAE Systems | 2 |  | 7 |
+| Entrust | 2 |  | 2 |
 | Citi | 1 | 1 | 1 |
+| HPE | 2 |  | 1 |
+| ByteDance | 1 | 1 |  |
+| Goldman Sachs | 2 |  |  |
 | Honeywell | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 2 |  |  |
+| Samsung Research America | 2 |  |  |
 | Tanium | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
 | Nightwing | 1 |  | 9 |
 | SAIC |  | 1 | 5 |
+| GDIT | 1 |  | 4 |
 | Coinbase | 1 |  | 3 |
 | Two Six Technologies | 1 |  | 3 |
 | Anduril |  | 1 | 2 |
 | Appian | 1 |  | 2 |
 | Cisco | 1 |  | 2 |
-| HPE | 1 |  | 1 |
+| Proofpoint | 1 |  | 2 |
+| Peraton | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
 | STR | 1 |  | 1 |
 | Adobe | 1 |  |  |
 | Applied Intuition |  | 1 |  |
 | CACI | 1 |  |  |
+| Data Systems Analysts | 1 |  |  |
+| Emerson Electric | 1 |  |  |
 | Figma | 1 |  |  |
+| Genuine Parts Company | 1 |  |  |
 | ID.me |  | 1 |  |
+| Intuit | 1 |  |  |
 | KeyBank |  | 1 |  |
+| L3Harris Technologies | 1 |  |  |
+| M&amp;T Bank |  | 1 |  |
+| Meridian Partners | 1 |  |  |
+| National Laboratory of the Rockies | 1 |  |  |
+| Navy Federal | 1 |  |  |
+| Nintendo | 1 |  |  |
 | Oracle | 1 |  |  |
+| Palo Alto Networks | 1 |  |  |
 | PayPal | 1 |  |  |
 | Pinterest | 1 |  |  |
 | Prophet Security | 1 |  |  |
@@ -57,19 +76,22 @@ Employers with open roles on the board today.
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
 | Semgrep | 1 |  |  |
+| Shure | 1 |  |  |
+| Signet Jewelers | 1 |  |  |
+| Thales |  | 1 |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 5 |
-| GDIT |  |  | 4 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
+| At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
 | Everfox |  |  | 2 |
 | HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
-| Proofpoint |  |  | 2 |
 | Tenable |  |  | 2 |
+| Twitch |  |  | 2 |
 | Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |
 | Anthropic |  |  | 1 |
@@ -85,6 +107,7 @@ Employers with open roles on the board today.
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
 | Recorded Future |  |  | 1 |
+| ReliaQuest |  |  | 1 |
 | Roblox |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
@@ -94,8 +117,9 @@ Employers with open roles on the board today.
 | Stripe |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 | Verkada |  |  | 1 |
+| Wyetech |  |  | 1 |
 
-## Every tracked board (396)
+## Every tracked board (400)
 
 ### Ashby (71)
 
@@ -178,7 +202,7 @@ Employers with open roles on the board today.
 - Microsoft
 - Qualcomm
 
-### Greenhouse (142)
+### Greenhouse (146)
 
 - Abnormal AI 🛡️
 - Accenture Federal Services
@@ -193,6 +217,7 @@ Employers with open roles on the board today.
 - Appian
 - AppOmni 🛡️
 - Asana
+- At-Bay
 - Automox 🛡️
 - Axonius 🛡️
 - Beyond Identity 🛡️
@@ -229,6 +254,7 @@ Employers with open roles on the board today.
 - Discord
 - Dragos 🛡️
 - Dropbox
+- Dropzone AI 🛡️
 - Elastic
 - Endor Labs 🛡️
 - Epirus
@@ -274,6 +300,7 @@ Employers with open roles on the board today.
 - Orca Security 🛡️
 - Osano 🛡️
 - PagerDuty
+- Pindrop 🛡️
 - Ping Identity 🛡️
 - Pinterest
 - Praetorian 🛡️
@@ -313,6 +340,7 @@ Employers with open roles on the board today.
 - Transmit Security 🛡️
 - Twilio
 - Two Six Technologies 🛡️
+- Valimail 🛡️
 - Vannevar Labs
 - Vectra AI 🛡️
 - Veracode 🛡️
@@ -370,11 +398,12 @@ Employers with open roles on the board today.
 - SAIC
 - Southern Company
 
-### Phenom (3)
+### Phenom (4)
 
 - BAE Systems
 - Battelle
 - MITRE
+- RTX
 
 ### Pinpoint (2)
 
@@ -416,7 +445,7 @@ Employers with open roles on the board today.
 - Stellar Cyber 🛡️
 - Trail of Bits 🛡️
 
-### Workday (110)
+### Workday (109)
 
 - Adobe
 - Aerospace Corporation
@@ -502,7 +531,6 @@ Employers with open roles on the board today.
 - Red Hat
 - Regions Bank
 - ReliaQuest 🛡️
-- RTX
 - SailPoint 🛡️
 - Salesforce
 - Sierra Nevada Corporation

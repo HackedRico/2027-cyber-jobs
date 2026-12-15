@@ -211,11 +211,9 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-07-18",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://reliaquest.wd5.myworkdayjobs.com/en-US/ReliaQuest_Careers/job/Tampa-FL/Associate-Software-Engineer_R15047",
+    "source": "Simplify",
+    "date_added": "2026-07-18"
   },
   {
     "company": "TRM Labs",
@@ -695,19 +693,6 @@
     "date_added": "2026-09-05",
     "closed": true,
     "closed_date": "2026-12-04"
-  },
-  {
-    "company": "RTX",
-    "role": "Embedded Systems Security Engineer II (Onsite - Marlborough, MA) Secret cleararance required",
-    "location": "Marlborough, MA",
-    "type": "earlycareer",
-    "category": "Cloud & Infra Security",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-15"
   },
   {
     "company": "Sierra Nevada Corporation",
@@ -1235,19 +1220,6 @@
     "date_added": "2026-09-16",
     "closed": true,
     "closed_date": "2026-11-08"
-  },
-  {
-    "company": "The Home Depot",
-    "role": "Cybersecurity Engineer II | SIEM and EDR (Remote)",
-    "location": "Remote, GA",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-16",
-    "closed": true,
-    "closed_date": "2026-10-15"
   },
   {
     "company": "The Home Depot",
@@ -1817,19 +1789,6 @@
     "missing_since": "2026-12-14"
   },
   {
-    "company": "CrowdStrike",
-    "role": "Strategic Advisory Services, AI Security Consultant (Remote)",
-    "location": "Remote, TX; Remote (US)",
-    "type": "earlycareer",
-    "category": "AI Security & Safety",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-10-15"
-  },
-  {
     "company": "Draper",
     "role": "IS Security Officer 1",
     "location": "Cambridge, MA",
@@ -2092,10 +2051,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://jobs.baesystems.com/global/en/job/128460BR",
+    "url": "https://jobs.baesystems.com/global/en/job/133812BR",
     "source": "Phenom",
-    "date_added": "2026-09-28",
-    "missing_since": "2026-12-12"
+    "date_added": "2026-09-28"
   },
   {
     "company": "MITRE",
@@ -2545,17 +2503,6 @@
     "date_added": "2026-09-29",
     "closed": true,
     "closed_date": "2026-11-22"
-  },
-  {
-    "company": "Johns Hopkins APL",
-    "role": "2027 Internship \u2013 Wireless Communications Engineer \u2013 Wireless Cyber Capabilities",
-    "location": "Laurel, MD",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59865",
-    "source": "Jibe",
-    "date_added": "2026-09-29"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3405,19 +3352,6 @@
     "closed_date": "2026-11-13"
   },
   {
-    "company": "Fifth Third",
-    "role": "2027 IT Audit Intern",
-    "location": "Cincinnati, OH",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-15"
-  },
-  {
     "company": "Elevance Health",
     "role": "Information Security Co-Op Internship \u2013 2027",
     "location": "Indianapolis, IN; Atlanta, GA",
@@ -3450,10 +3384,11 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170698",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-12"
+    "closed": true,
+    "closed_date": "2026-12-15"
   },
   {
     "company": "Goldman Sachs",
@@ -3500,19 +3435,6 @@
     "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13972",
     "source": "Oracle",
     "date_added": "2026-10-03"
-  },
-  {
-    "company": "BDO",
-    "role": "Assurance Intern, Technology Risk Assurance - Summer 2027 (San Diego)",
-    "location": "San Diego, CA",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-15"
   },
   {
     "company": "BDO",
@@ -6286,11 +6208,9 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-11-02",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397",
+    "source": "Simplify",
+    "date_added": "2026-11-02"
   },
   {
     "company": "Federal Reserve System",
@@ -9247,5 +9167,489 @@
     "url": "https://www.amazon.jobs/en/jobs/10628373/security-engineer-ii-amz10593754",
     "source": "Amazon Jobs",
     "date_added": "2026-12-14"
+  },
+  {
+    "company": "At-Bay",
+    "role": "Cyber Analyst, Digital Forensics Incident Response",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5657977003",
+    "source": "Greenhouse",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "At-Bay",
+    "role": "Security Analyst, Managed Detection & Response",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5788012003",
+    "source": "Greenhouse",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "ByteDance",
+    "role": "Applied Research Intern - AI Safety Security - Global Tech Research Program",
+    "location": "San Jose, CA",
+    "type": "intern",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://jobs.bytedance.com/en/position/7645070235035044101/detail",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Palo Alto Networks",
+    "role": "Software Engineer Intern",
+    "location": "CA (US)",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Software Engineer Intern - Trust and Safety Engineering",
+    "location": "Seattle, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7662684280234232117",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Intern - Trust and Safety",
+    "location": "San Jose, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7662672554084059445",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Meridian Partners",
+    "role": "Cloud Software Engineer Co-op",
+    "location": "Cambridge, MA",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967614003",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Genuine Parts Company",
+    "role": "Cloud Developer Intern",
+    "location": "Birmingham, AL",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Shure",
+    "role": "Cloud Software Engineer Intern",
+    "location": "Niles, IL",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://careersus-shure.icims.com/jobs/4976/job?mobile=true&needsRedirect=false",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Security Workflow Engineer Intern",
+    "location": "Vienna, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Intuit",
+    "role": "Software Engineer Intern - Cybersecurity",
+    "location": "Mountain View, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Entrust",
+    "role": "Firmware Engineer Co-op",
+    "location": "Shakopee, MN",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Firmware-Engineering-Co-op_R004419",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "National Laboratory of the Rockies",
+    "role": "AI/ML for Cybersecurity Intern",
+    "location": "Golden, CO",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - AI Alignment",
+    "location": "Boston, MA; Seattle, WA; SF; Menlo Park, CA; NYC, NY",
+    "type": "intern",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://www.metacareers.com/jobs/2356892281747003",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - PAR Safety Evals and Red Teaming",
+    "location": "Menlo Park, CA; NYC, NY",
+    "type": "intern",
+    "category": "Offensive Security",
+    "clearance": false,
+    "url": "https://www.metacareers.com/jobs/1903232531024141",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist Intern - GenAI Safety",
+    "location": "SF; Menlo Park, CA",
+    "type": "intern",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://www.metacareers.com/jobs/993713283787464",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Peraton",
+    "role": "Cyber Research Intern",
+    "location": "West Lafayette, IN; Basking Ridge, Bernards, NJ; Silver Spring, MD; Bedford, NH",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Nintendo",
+    "role": "Software Engineer Intern - Platform Security",
+    "location": "Redmond, WA",
+    "type": "intern",
+    "category": "Cloud & Infra Security",
+    "clearance": false,
+    "url": "https://careers.nintendo.com/?gh_jid=4469778009",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Client Security & Data Foundation Machine Learning Engineer Intern",
+    "location": "San Jose, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7708750900450134325",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Signet Jewelers",
+    "role": "AWS Developer Intern",
+    "location": "Dallas, TX",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Data Systems Analysts",
+    "role": "Critical Infrastructure Protection Engineer Co-op",
+    "location": "Charlottesville, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Proofpoint",
+    "role": "Software Engineer Intern",
+    "location": "Pittsburgh, PA; Draper, UT",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "L3Harris Technologies",
+    "role": "Software/Cloud Engineer Intern",
+    "location": "Melbourne, FL",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Samsung Research America",
+    "role": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "location": "Mountain View, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Emerson Electric",
+    "role": "Cloud Software Engineer Intern",
+    "location": "Austin, TX",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Samsung Research America",
+    "role": "Software Engineer Intern - Knox Security",
+    "location": "Mountain View, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "GDIT",
+    "role": "Cloud Developer Intern",
+    "location": "Falls Church, VA",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "HPE",
+    "role": "Cloud Developer Intern",
+    "location": "Sunnyvale, CA",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+    "location": "San Jose, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7717552744619428101",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Backend Software Engineer New Grad - Trust & Safety",
+    "location": "San Jose, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7665994926887291189",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
+    "location": "San Jose, CA",
+    "type": "newgrad",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7663036952090347829",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Backend Software Engineer New Grad - Trust & Safety",
+    "location": "Seattle, WA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7664533229944178949",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Graduate - Trust and Safety",
+    "location": "Seattle, WA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7665994926854555909",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer New Grad - Trust and Safety",
+    "location": "San Jose, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7665991852209932597",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "TikTok",
+    "role": "Backend Software Engineer Graduate - Privacy and Security - Product",
+    "location": "San Jose, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7670387719826786565",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "ByteDance",
+    "role": "Multi-Cloud CDN Platform Engineer Graduate - CDN Platform",
+    "location": "Seattle, WA",
+    "type": "newgrad",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://jobs.bytedance.com/en/position/7670355132899526965/detail",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Thales",
+    "role": "Software DevSecOps Engineer Graduate",
+    "location": "Orlando, FL",
+    "type": "newgrad",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Orlando/Software-DevOps-Engineer---Grad_R0340353-2",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Twitch",
+    "role": "Software Development Engineer 1 - Security Platform",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Twitch",
+    "role": "Software Development Engineer 1 - Security Platform",
+    "location": "Seattle, WA; SF; Irvine, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Peraton",
+    "role": "Cloud Software Engineer 1",
+    "location": "Fort Meade, MD",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Wyetech",
+    "role": "Cloud Software Engineer 1",
+    "location": "Laurel, MD",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "M&T Bank",
+    "role": "Technology Development Program - Software Engineering - Identity & Risk Technology",
+    "location": "Buffalo, NY",
+    "type": "newgrad",
+    "category": "Identity & IAM",
+    "clearance": false,
+    "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Entrust",
+    "role": "Software Developer 1",
+    "location": "Shakopee, MN",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Entrust",
+    "role": "AI Software Developer 1",
+    "location": "Shakopee, MN",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
+    "source": "Simplify",
+    "date_added": "2026-12-15"
   }
 ]
