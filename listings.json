@@ -4675,34 +4675,12 @@
   },
   {
     "company": "Lawrence Livermore National Laboratory",
-    "role": "Power Systems Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
-    "location": "Livermore, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610436",
-    "source": "SmartRecruiters",
-    "date_added": "2026-10-16"
-  },
-  {
-    "company": "Lawrence Livermore National Laboratory",
     "role": "Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
     "location": "Livermore, CA",
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
     "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610426",
-    "source": "SmartRecruiters",
-    "date_added": "2026-10-16"
-  },
-  {
-    "company": "Lawrence Livermore National Laboratory",
-    "role": "Power Systems Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
-    "location": "Livermore, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610446",
     "source": "SmartRecruiters",
     "date_added": "2026-10-16"
   },
@@ -9213,28 +9191,6 @@
     "date_added": "2026-12-15"
   },
   {
-    "company": "TikTok",
-    "role": "Software Engineer Intern - Trust and Safety Engineering",
-    "location": "Seattle, WA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7662684280234232117",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
-    "company": "TikTok",
-    "role": "Machine Learning Engineer Intern - Trust and Safety",
-    "location": "San Jose, CA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7662672554084059445",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
     "company": "Meridian Partners",
     "role": "Cloud Software Engineer Co-op",
     "location": "Cambridge, MA",
@@ -9489,56 +9445,12 @@
   },
   {
     "company": "TikTok",
-    "role": "Backend Software Engineer New Grad - Trust & Safety",
-    "location": "San Jose, CA",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7665994926887291189",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
-    "company": "TikTok",
     "role": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
     "location": "San Jose, CA",
     "type": "newgrad",
     "category": "AI Security & Safety",
     "clearance": false,
     "url": "https://lifeattiktok.com/search/7663036952090347829",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
-    "company": "TikTok",
-    "role": "Backend Software Engineer New Grad - Trust & Safety",
-    "location": "Seattle, WA",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7664533229944178949",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
-    "company": "TikTok",
-    "role": "Machine Learning Engineer Graduate - Trust and Safety",
-    "location": "Seattle, WA",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7665994926854555909",
-    "source": "Simplify",
-    "date_added": "2026-12-15"
-  },
-  {
-    "company": "TikTok",
-    "role": "Machine Learning Engineer New Grad - Trust and Safety",
-    "location": "San Jose, CA",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://lifeattiktok.com/search/7665991852209932597",
     "source": "Simplify",
     "date_added": "2026-12-15"
   },
@@ -9595,7 +9507,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "twin": 1
   },
   {
     "company": "Peraton",
@@ -9650,6 +9563,17 @@
     "clearance": false,
     "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
     "source": "Simplify",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "Johns Hopkins APL",
+    "role": "2027 Internship \u2013 Wireless Communications Engineer \u2013 Wireless Cyber Capabilities",
+    "location": "Laurel, MD",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://careers.jhuapl.edu/jobs/59865",
+    "source": "Jibe",
     "date_added": "2026-12-15"
   }
 ]

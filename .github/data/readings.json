@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 71,
+    "read": 20,
     "unanswered": 0,
     "error": ""
   },
@@ -54,6 +54,16 @@
       "reason": "Security engineering internship building security controls, countermeasures, penetration tests and risk assessments to protect Amazon systems and customer data.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-15"
+    },
+    "Amazon Jobs|10568811|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II, Amazon Vulnerability Management - Container Domain",
+      "url": "https://www.amazon.jobs/en/jobs/10568811/security-engineer-ii-amazon-vulnerability-management-container-domain",
+      "verdict": "accept",
+      "reason": "Security engineering on AWS container vulnerability management: triaging container CVEs and exploits, assessing risk and automating remediation across ECS, EKS and SageMaker.",
+      "by": "reader",
+      "read": "2026-12-15",
       "seen": "2026-12-15"
     },
     "Amazon Jobs|10606772|www.amazon.jobs": {
@@ -326,6 +336,16 @@
       "read": "2026-12-14",
       "seen": "2026-12-15"
     },
+    "Greenhouse|8011095003|boards.greenhouse.io": {
+      "company": "ID.me",
+      "title": "Software Development Engineer II \u2013 Life Hub (Super App) (New Grad / Early Career)",
+      "url": "https://job-boards.greenhouse.io/idme/jobs/8011095003",
+      "verdict": "accept",
+      "reason": "Full-stack software engineering on ID.me's identity wallet app, an engineering role at a security (digital identity) company.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
     "Greenhouse|8080512|instacart.careers": {
       "company": "Instacart",
       "title": "Detection Engineer II",
@@ -374,6 +394,26 @@
       "reason": "Information security engineering building AI agents for an agentic SOC, integrating with SIEM/EDR/XDR and securing LLMs against prompt injection, which is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-15"
+    },
+    "Greenhouse|8214788|www.pinterestcareers.com": {
+      "company": "Pinterest",
+      "title": "Solutions Engineer Intern 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
+      "verdict": "accept",
+      "reason": "Early-career solutions engineering internship building integrations, tools and code and troubleshooting technical issues for Pinterest's advertisers and partners.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Greenhouse|8243737|www.rubrik.com": {
+      "company": "Rubrik",
+      "title": "Software Engineer - Product Platform Security",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737",
+      "verdict": "accept",
+      "reason": "Product security engineering on Rubrik's platform security team: building cryptography, access control and platform hardening, and doing security code and design reviews.",
+      "by": "reader",
+      "read": "2026-12-15",
       "seen": "2026-12-15"
     },
     "Greenhouse|8493906002|boards.greenhouse.io": {
@@ -450,9 +490,9 @@
       "company": "Johns Hopkins APL",
       "title": "2027 Internship \u2013 Wireless Communications Engineer \u2013 Wireless Cyber Capabilities",
       "url": "https://careers.jhuapl.edu/jobs/59865",
-      "verdict": "reject",
-      "reason": "Wireless communications engineering internship: SDR, DSP and RF machine learning to control the communications environment, i.e. signals/RF work, not protecting or attacking computer systems.",
-      "by": "reader",
+      "verdict": "accept",
+      "reason": "Wireless cyber access and defense on APL's Wireless Cyber Capabilities team, the same team as the accepted graduate role.",
+      "by": "maintainer",
       "read": "2026-12-15",
       "seen": "2026-12-15"
     },
@@ -462,6 +502,16 @@
       "url": "https://careers.jhuapl.edu/jobs/59919",
       "verdict": "accept",
       "reason": "Cyber researcher developing cyber defense tools and capabilities for DoD and intelligence sponsors, using threat intelligence and cybersecurity techniques.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Jibe|59922|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "2027 PhD Graduate \u2013 Wireless Communications Engineer \u2013 Wireless Cyber Capabilities",
+      "url": "https://careers.jhuapl.edu/jobs/59922",
+      "verdict": "accept",
+      "reason": "Wireless engineer on APL's Wireless Cyber Capabilities team using SDRs and cellular gear for wireless cyber access and wireless cybersecurity, alongside SIGINT; mainly offensive cyber work.",
       "by": "reader",
       "read": "2026-12-15",
       "seen": "2026-12-15"
@@ -482,6 +532,26 @@
       "url": "https://careers.jhuapl.edu/jobs/60022",
       "verdict": "accept",
       "reason": "Developer building tools to access, disrupt and exploit cyber-physical systems through their embedded software and network communications, i.e. offensive cyber and vulnerability research.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Jibe|60428|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "2027 Graduate - Analyst/Researcher - Cyber Capabilities Development",
+      "url": "https://careers.jhuapl.edu/jobs/60428",
+      "verdict": "accept",
+      "reason": "Analyst/researcher in APL's Cyber Warfare Systems Group doing targeting, adversary analysis and cyber-layer modeling to support offensive cyber operations, which is cyber intelligence work.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Jibe|60429|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "2027 Graduate - Engineer/Researcher - Cyber Capabilities Development",
+      "url": "https://careers.jhuapl.edu/jobs/60429",
+      "verdict": "accept",
+      "reason": "New-grad engineer/researcher in APL's Cyber Warfare Systems Group doing vulnerability research, penetration testing and offensive cyber capability development.",
       "by": "reader",
       "read": "2026-12-15",
       "seen": "2026-12-15"
@@ -656,12 +726,42 @@
       "read": "2026-12-15",
       "seen": "2026-12-15"
     },
+    "Phenom|76523|jobs.battelle.org": {
+      "company": "Battelle",
+      "title": "Junior Embedded Reverse Engineer/Vulnerability Researcher",
+      "url": "https://jobs.battelle.org/us/en/job/76523",
+      "verdict": "accept",
+      "reason": "Embedded vulnerability research on a cyber team: reverse engineering firmware, hardware hacking and finding vulnerabilities in devices, which is offensive security work.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Phenom|76524|jobs.battelle.org": {
+      "company": "Battelle",
+      "title": "Embedded Reverse Engineer/Vulnerability Researcher (Early Career)",
+      "url": "https://jobs.battelle.org/us/en/job/76524",
+      "verdict": "accept",
+      "reason": "Embedded vulnerability research on a cyber research team: hardware hacking, extracting and reverse engineering firmware, and finding vulnerabilities in embedded devices, which is offensive security wo",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
     "Phenom|R115645|careers.mitre.org": {
       "company": "MITRE",
       "title": "Associate Embedded Security Engineer",
       "url": "https://careers.mitre.org/us/en/job/R115645",
       "verdict": "accept",
       "reason": "Embedded systems security research: vulnerability research, reverse engineering of firmware, exploit proofs-of-concept and IoT penetration testing, which is offensive cybersecurity work.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Phenom|R116389|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "Associate Wireless Security Engineer",
+      "url": "https://careers.mitre.org/us/en/job/R116389",
+      "verdict": "accept",
+      "reason": "Wireless/5G security engineering: vulnerability research, security assessments, protocol reverse engineering and countermeasures for threats to wireless and embedded systems.",
       "by": "reader",
       "read": "2026-12-15",
       "seen": "2026-12-15"
@@ -694,6 +794,36 @@
       "reason": "Embedded systems security internship: hands-on security assessments of embedded devices, countermeasures for emerging threats, reverse engineering of firmware and hardware.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-15"
+    },
+    "Phenom|R117424|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "Associate Cloud Developer",
+      "url": "https://careers.mitre.org/us/en/job/R117424",
+      "verdict": "accept",
+      "reason": "Cloud engineering role: developing and deploying applications and managing AWS, Azure and Google Cloud environments with Infrastructure as Code in MITRE's Cloud and Infrastructure Engineering Center.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Phenom|R117733|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "AI Solutions Architect Intern",
+      "url": "https://careers.mitre.org/us/en/job/R117733",
+      "verdict": "accept",
+      "reason": "Solutions architecture internship: building prototypes, API integrations and secure AI workflows so MITRE mission teams can adopt approved AI tools and platforms.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "Phenom|R117737|careers.mitre.org": {
+      "company": "MITRE",
+      "title": "Cyber Operations Engineer Intern",
+      "url": "https://careers.mitre.org/us/en/job/R117737",
+      "verdict": "accept",
+      "reason": "Cybersecurity internship doing cyber operations: adversary emulation, detection engineering, threat hunting, malware analysis and digital forensics.",
+      "by": "reader",
+      "read": "2026-12-15",
       "seen": "2026-12-15"
     },
     "Simplify|https://aero.wd5.myworkdayjobs.com/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436|aero.wd5.myworkdayjobs.com": {
@@ -1176,6 +1306,66 @@
       "read": "2026-12-15",
       "seen": "2026-12-15"
     },
+    "SmartRecruiters|3743990016610101|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Cybersecurity Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610101",
+      "verdict": "accept",
+      "reason": "Graduate cybersecurity internship doing intrusion detection, malware analysis, reverse engineering, incident response and ICS/OT cybersecurity research at LLNL.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "SmartRecruiters|3743990016610216|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Critical Infrastructure Analysis Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610216",
+      "verdict": "accept",
+      "reason": "Graduate internship in LLNL's Cyber and Critical Infrastructure Summer Institute on critical infrastructure security, risk and threat modeling, and cybersecurity research.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "SmartRecruiters|3743990016610426|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610426",
+      "verdict": "accept",
+      "reason": "Internship in LLNL's Cyber and Critical Infrastructure Summer Institute supporting critical infrastructure security research, including cybersecurity, threat modeling and risk analysis.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "SmartRecruiters|3743990016610436|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Power Systems Graduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610436",
+      "verdict": "reject",
+      "reason": "Despite the cyber program name, the work is power systems research: grid modeling, simulation, DERs and optimization with PowerWorld/GridLAB-D tools, not cybersecurity.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "SmartRecruiters|3743990016610446|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Power Systems Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610446",
+      "verdict": "reject",
+      "reason": "Power systems engineering research internship (grid modeling, simulation, DER and grid optimization with PowerWorld/PSLF); 'Cyber' names the summer program, not the work.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
+    "SmartRecruiters|3743990016984696|jobs.smartrecruiters.com": {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990016984696",
+      "verdict": "accept",
+      "reason": "Cybersecurity research internship covering intrusion detection, malware analysis, reverse engineering, incident response and OT/ICS cybersecurity.",
+      "by": "reader",
+      "read": "2026-12-15",
+      "seen": "2026-12-15"
+    },
     "SmartRecruiters|3743990016985836|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
       "title": "Seaborg Institute Nuclear Science and Security Graduate Intern - Summer 2027",
@@ -1274,6 +1464,16 @@
       "reason": "Cloud infrastructure engineering at a security company, integrating cloud-native apps on AWS with authentication, authorization and vulnerability scanning standards.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-15"
+    },
+    "Workday|JR364911-1|salesforce.wd12.myworkdayjobs.com": {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Software Engineer (Security/Government)",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
+      "verdict": "accept",
+      "reason": "Software engineering intern on Salesforce's GovCloud Development Platform team, building cloud-native services and resilient infrastructure under high-compliance security requirements.",
+      "by": "reader",
+      "read": "2026-12-15",
       "seen": "2026-12-15"
     }
   }

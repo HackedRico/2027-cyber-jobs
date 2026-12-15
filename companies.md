@@ -10,17 +10,17 @@ Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 3 | 13 | 4 |
-| TikTok | 4 | 6 |  |
+| Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lockheed Martin | 7 |  | 1 |
 | Microsoft | 6 |  | 9 |
-| Lawrence Livermore National Laboratory | 6 |  |  |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
 | Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
+| Lawrence Livermore National Laboratory | 4 |  |  |
+| TikTok | 2 | 2 |  |
 | BDO | 1 | 2 |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
