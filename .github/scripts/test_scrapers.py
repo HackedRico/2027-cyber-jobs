@@ -789,6 +789,28 @@ def test_simplify_names_each_employer_as_companies_yml_does():
     check('simplify joins a row\'s locations', jobs[2]['location'], 'Redmond, WA; Remote in USA')
 
 
+
+def test_simplify_rows_keep_their_board_owners_flag_after_a_rename():
+    owners = sj.board_owners({'workday': [
+        {'name': 'Entrust Corporation', 'tenant': 'entrust', 'instance': 'wd1',
+         'board': 'EntrustCareers', 'security_company': True}]})
+    rows = [
+        {'company': 'Entrust', 'role': 'Firmware Engineer Co-op', 'type': 'intern',
+         'source': 'Simplify',
+         'url': 'https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/US/Firmware_R1'},
+        {'company': 'TikTok', 'role': 'Machine Learning Engineer Intern - Trust and Safety',
+         'type': 'intern', 'source': 'Simplify', 'url': 'https://lifeattiktok.com/search/1'},
+        {'company': 'Entrust', 'role': 'Firmware Engineer Co-op', 'type': 'intern',
+         'source': 'Workday', 'url': 'https://example.com/1'},
+    ]
+    flags = sj.simplify_owner_flags(rows, owners)
+    check('a simplify row on a renamed board keeps its owner\'s flag', flags, {'Entrust': True})
+    _, _, rejected = sj.reclassify_listings([dict(r) for r in rows[:2]],
+                                            {**flags, 'Entrust Corporation': True})
+    check('the re-check drops only the row admitted as a non-security company',
+          [(e['company'], why) for e, why in rejected], [('TikTok', 'not-cyber')])
+
+
 @responses.activate
 def test_simplify_fails_whole_when_one_file_fails():
     interns, new_grad = (url for url, _ in sj.SIMPLIFY_FEEDS)
@@ -4047,6 +4069,27 @@ def test_main_never_judges_a_row_by_its_simplify_copy():
           compare_runs.parse_log(out).dropped, {})
 
 
+
+@responses.activate
+def test_main_judges_a_simplify_row_under_its_renamed_owners_flag():
+    interns, new_grad = (feed for feed, _ in sj.SIMPLIFY_FEEDS)
+    responses.get(interns, json=[_simplify_row('a1', 'Beta', 'Barista', 'https://x.example/1')])
+    responses.get(new_grad, json=[_simplify_row('b1', 'Beta', 'Barista', 'https://x.example/2')])
+    rows = [
+        _listing('Entrust', 'Firmware Engineer Co-op',
+                 'https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/US/Firmware_R1',
+                 source='Simplify', type='intern'),
+        _listing('TikTok', 'Machine Learning Engineer Intern - Trust and Safety',
+                 'https://lifeattiktok.com/search/1', source='Simplify', type='intern'),
+    ]
+    companies = ('workday:\n  - name: Entrust Corporation\n    tenant: entrust\n'
+                 '    instance: wd1\n    board: EntrustCareers\n    security_company: true\n')
+    out, _ = _run_main(companies, rows, ['--dry-run', '--board', 'simplify'])
+    check('the re-check keeps a simplify row its renamed board owner admitted',
+          dict(compare_runs.parse_log(out).dropped),
+          {('TikTok — Machine Learning Engineer Intern - Trust and Safety', 'not-cyber'): 1})
+
+
 def _run_main(companies, listings, argv, seen=None):
     import contextlib
     import io
@@ -4604,6 +4647,8 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_retire_vanished_listings,
            test_retire_vanished_needs_the_whole_board_not_one_posting,
            test_simplify_names_each_employer_as_companies_yml_does,
+           test_simplify_rows_keep_their_board_owners_flag_after_a_rename,
+           test_main_judges_a_simplify_row_under_its_renamed_owners_flag,
            test_simplify_fails_whole_when_one_file_fails,
            test_simplify_fails_whole_when_one_file_empties,
            test_simplify_postings_yield_to_an_employer_that_answered_itself,

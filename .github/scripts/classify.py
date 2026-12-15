@@ -2784,9 +2784,10 @@ def reclassify_listings(listings, sec_flags=None):
     live-posting pass in scrape_jobs.py cannot: Jumio 'Research Engineer -
     Machine Learning & Robotics' stayed a new-grad row after Jumio lost the
     flag. A company missing from the map, a board since removed, skips the
-    cyber-title gate, because the flag that admitted its rows is unknown. A
-    Simplify row from such a company was admitted as a non-security company,
-    so it is judged under that flag.
+    cyber-title gate, because the flag that admitted its rows is unknown. The
+    scraper maps a Simplify row on a configured board to that board's flag, so
+    a Simplify row still missing was admitted as a non-security company and is
+    judged under that flag.
 
     Community rows reflect a maintainer's judgment and are left alone entirely.
     Intern rows may derive from an ATS employment-type hint a title can't
