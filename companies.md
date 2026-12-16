@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **400 companies tracked.**
 
-## Hiring students now (108)
+## Hiring students now (111)
 
 Employers with open roles on the board today.
 
@@ -24,7 +24,7 @@ Employers with open roles on the board today.
 | BDO | 1 | 2 |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 29 |
+| Amazon | 1 | 1 | 30 |
 | BAE Systems | 2 |  | 7 |
 | Entrust | 2 |  | 2 |
 | Citi | 1 | 1 | 1 |
@@ -49,6 +49,7 @@ Employers with open roles on the board today.
 | Cisco | 1 |  | 2 |
 | Proofpoint | 1 |  | 2 |
 | Peraton | 1 |  | 1 |
+| Roblox |  | 1 | 1 |
 | Sonatype | 1 |  | 1 |
 | STR | 1 |  | 1 |
 | Adobe | 1 |  |  |
@@ -61,6 +62,7 @@ Employers with open roles on the board today.
 | ID.me |  | 1 |  |
 | Intuit | 1 |  |  |
 | KeyBank |  | 1 |  |
+| KnowBe4 | 1 |  |  |
 | L3Harris Technologies | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
 | Meridian Partners | 1 |  |  |
@@ -78,10 +80,11 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
 | Signet Jewelers | 1 |  |  |
+| Tesla | 1 |  |  |
 | Thales |  | 1 |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 5 |
+| Accenture Federal Services |  |  | 6 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
@@ -101,6 +104,7 @@ Employers with open roles on the board today.
 | ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |
+| Huntress |  |  | 1 |
 | Instacart |  |  | 1 |
 | MongoDB |  |  | 1 |
 | Obsidian Security |  |  | 1 |
@@ -108,7 +112,6 @@ Employers with open roles on the board today.
 | Praetorian |  |  | 1 |
 | Recorded Future |  |  | 1 |
 | ReliaQuest |  |  | 1 |
-| Roblox |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
 | Snowflake |  |  | 1 |

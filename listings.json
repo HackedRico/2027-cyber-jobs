@@ -376,7 +376,8 @@
     "clearance": false,
     "url": "https://instacart.careers/job/?gh_jid=8080512",
     "source": "Greenhouse",
-    "date_added": "2026-07-22"
+    "date_added": "2026-07-22",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Chainalysis",
@@ -980,19 +981,6 @@
     "closed_date": "2026-10-18"
   },
   {
-    "company": "The Cigna Group",
-    "role": "Technology Development Program (TECDP) - Cyber Security Track - Start Date: July 12, 2027",
-    "location": "Bloomfield, CT; St. Louis, MO",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-09",
-    "closed": true,
-    "closed_date": "2026-10-16"
-  },
-  {
     "company": "Northrop Grumman",
     "role": "Level 2/3 Cyber Systems Engineer - AISR&T Contingent",
     "location": "San Diego, CA",
@@ -1560,19 +1548,6 @@
     "date_added": "2026-09-28",
     "closed": true,
     "closed_date": "2026-11-07"
-  },
-  {
-    "company": "Booz Allen Hamilton",
-    "role": "Cybersecurity Engineer, Junior",
-    "location": "El Segundo, CA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-10-16"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -3132,19 +3107,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "U.S. Bank",
-    "role": "Info Security Forensic Examiner II",
-    "location": "Cincinnati, OH; Minneapolis, MN",
-    "type": "earlycareer",
-    "category": "Forensics & IR",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-16"
-  },
-  {
     "company": "The Cigna Group",
     "role": "The Cigna Group's Technology Development Program  -  Infrastructure & Cloud Engineering Track Summer Internship",
     "location": "Bloomfield, CT",
@@ -3570,34 +3532,6 @@
     "date_added": "2026-10-03",
     "closed": true,
     "closed_date": "2026-10-19"
-  },
-  {
-    "company": "Amazon",
-    "role": "Associate Solutions Architect, AGS-Tech, Early Career - 2027",
-    "location": "Seattle, WA",
-    "type": "newgrad",
-    "category": "Solutions Architecture",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-10-03",
-    "last_url": "https://www.amazon.jobs/en/jobs/10558472/associate-solutions-architect-ags-tech-early-career-2027",
-    "closed": true,
-    "closed_date": "2026-10-16"
-  },
-  {
-    "company": "Amazon",
-    "role": "Solutions Architect Intern Cohort, AGS-Tech - 2027",
-    "location": "Seattle, WA",
-    "type": "intern",
-    "category": "Solutions Architecture",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-10-03",
-    "last_url": "https://www.amazon.jobs/en/jobs/10560679/solutions-architect-intern-cohort-ags-tech-2027",
-    "closed": true,
-    "closed_date": "2026-10-16"
   },
   {
     "company": "RTX",
@@ -6111,11 +6045,9 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
+    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
     "source": "Greenhouse",
-    "date_added": "2026-11-02",
-    "closed": true,
-    "closed_date": "2026-11-06"
+    "date_added": "2026-11-02"
   },
   {
     "company": "Guidehouse",
@@ -7199,7 +7131,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/appian/jobs/8312417",
     "source": "Greenhouse",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Coinbase",
@@ -7256,7 +7189,8 @@
     "clearance": false,
     "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6208024004?gh_jid=6208024004",
     "source": "Greenhouse",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "GuidePoint Security",
@@ -9552,7 +9486,8 @@
     "clearance": false,
     "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Entrust",
@@ -9575,5 +9510,60 @@
     "url": "https://careers.jhuapl.edu/jobs/59865",
     "source": "Jibe",
     "date_added": "2026-12-15"
+  },
+  {
+    "company": "Huntress",
+    "role": "Associate Triage Analyst",
+    "location": "United States of America",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/huntress/jobs/8224017003",
+    "source": "Greenhouse",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Roblox",
+    "role": "[2027] Security Software Engineer, Early Career",
+    "location": "San Mateo, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+    "source": "Greenhouse",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Accenture Federal Services",
+    "role": "Junior Cloud Administrator",
+    "location": "Hill AFB, UT",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006",
+    "source": "Greenhouse",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II - AMZ10563810",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10629902/security-engineer-ii-amz10563810",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Information Security - Spring 2027",
+    "location": "Bellevue, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.tesla.com/careers/search/job/281473",
+    "source": "Simplify",
+    "date_added": "2026-12-16"
   }
 ]
