@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "boards": 407,
-  "ok": 283,
-  "empty": 9,
+  "ok": 285,
+  "empty": 10,
   "failed": [
     "AT&T (workday/att)",
     "Abnormal AI (greenhouse/abnormalsecurity)",
@@ -22,14 +22,12 @@
     "Boeing (workday/boeing)",
     "Boeing (workday/boeing/INTERN)",
     "Booz Allen Hamilton (workday/bah)",
-    "Broadcom (workday/broadcom)",
     "CACI (workday/caci)",
     "CDW (workday/cdw)",
     "CVS Health (workday/cvshealth)",
     "Cardinal Health (workday/cardinalhealth)",
     "Cisco (workday/cisco)",
     "Citi (workday/citi)",
-    "Comcast (workday/comcast)",
     "Cribl (greenhouse/cribl)",
     "CrowdStrike (workday/crowdstrike)",
     "DXC Technology (workday/dxctechnology)",
@@ -96,7 +94,6 @@
     "SailPoint (workday/sailpoint)",
     "Secureframe (lever/secureframe)",
     "Sierra Nevada Corporation (workday/snc)",
-    "Software Engineering Institute (workday/cmu)",
     "State Street (workday/statestreet)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -120,7 +117,12 @@
     "Zoom (workday/zoom)",
     "xAI (greenhouse/xai)"
   ],
-  "regressed": [],
+  "regressed": [
+    {
+      "board": "ServiceNow (smartrecruiters/ServiceNow)",
+      "had": 1
+    }
+  ],
   "silent": 9,
   "refused": {
     "hosts": [
@@ -250,14 +252,12 @@
       "Boeing (workday/boeing)",
       "Boeing (workday/boeing/INTERN)",
       "Booz Allen Hamilton (workday/bah)",
-      "Broadcom (workday/broadcom)",
       "CACI (workday/caci)",
       "CDW (workday/cdw)",
       "CVS Health (workday/cvshealth)",
       "Cardinal Health (workday/cardinalhealth)",
       "Cisco (workday/cisco)",
       "Citi (workday/citi)",
-      "Comcast (workday/comcast)",
       "CrowdStrike (workday/crowdstrike)",
       "DXC Technology (workday/dxctechnology)",
       "Draper (workday/draper)",
@@ -322,7 +322,6 @@
       "ReliaQuest (workday/reliaquest)",
       "SailPoint (workday/sailpoint)",
       "Sierra Nevada Corporation (workday/snc)",
-      "Software Engineering Institute (workday/cmu)",
       "State Street (workday/statestreet)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",

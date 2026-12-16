@@ -3869,7 +3869,8 @@
     "clearance": false,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Malware-Analysis-Intern---Summer-2027_2025185-1",
     "source": "Workday",
-    "date_added": "2026-10-08"
+    "date_added": "2026-10-08",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Federal Reserve System",
@@ -6047,7 +6048,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
     "source": "Greenhouse",
-    "date_added": "2026-11-02"
+    "date_added": "2026-11-02",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Guidehouse",
@@ -6607,7 +6609,8 @@
     "clearance": true,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
     "source": "Eightfold",
-    "date_added": "2026-11-09"
+    "date_added": "2026-11-09",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Microsoft",
@@ -7260,7 +7263,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5454389008",
     "source": "Greenhouse",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Two Six Technologies",
@@ -8089,11 +8093,9 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21",
-    "closed": true,
-    "closed_date": "2026-12-14"
+    "date_added": "2026-11-21"
   },
   {
     "company": "ServiceNow",
@@ -8342,7 +8344,8 @@
     "clearance": true,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
     "source": "Eightfold",
-    "date_added": "2026-12-01"
+    "date_added": "2026-12-01",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Microsoft",
@@ -8686,7 +8689,8 @@
     "clearance": false,
     "url": "https://microsoft.eightfold.ai/careers/job/1970393557079276",
     "source": "Eightfold",
-    "date_added": "2026-12-08"
+    "date_added": "2026-12-08",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Johns Hopkins APL",
@@ -9276,7 +9280,8 @@
     "clearance": false,
     "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Data Systems Analysts",
@@ -9309,7 +9314,8 @@
     "clearance": false,
     "url": "https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Samsung Research America",
@@ -9498,7 +9504,8 @@
     "clearance": false,
     "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-16"
   },
   {
     "company": "Johns Hopkins APL",
@@ -9564,6 +9571,50 @@
     "clearance": false,
     "url": "https://www.tesla.com/careers/search/job/281473",
     "source": "Simplify",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "GuidePoint Security",
+    "role": "Associate IGA Engineer (Remote in the US)",
+    "location": "Remote (US)",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6296339004?gh_jid=6296339004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Accenture Federal Services",
+    "role": "Cybersecurity Incident Response Triage Analyst",
+    "location": "Arlington, VA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4704329006?gh_jid=4704329006",
+    "source": "Greenhouse",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Nightwing",
+    "role": "Software Developer Intern/Coop",
+    "location": "AL600: 600 Boulevard South, Huntsville, AL",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": true,
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+    "source": "Workday",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Cyber Security Threat Hunter - Incident Response",
+    "location": "US",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557138979",
+    "source": "Eightfold",
     "date_added": "2026-12-16"
   }
 ]

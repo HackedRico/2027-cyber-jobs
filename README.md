@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**119** internships · **31** new grad · **181** early career open · **76** added in the last 7 days · **116** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 16, 2026
+**120** internships · **31** new grad · **185** early career open · **80** added in the last 7 days · **118** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 16, 2026
 
 <!-- /STATS -->
 
@@ -74,6 +74,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Nightwing | 🆕 Software Developer Intern/Coop 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Software Developer Intern/Coop"></a> | AL600: 600 Boulevard South, Huntsville, AL | Dec 16 |
 | Tesla | 🆕 Software Engineer Intern - Information Security - Spring 2027<br><sub>Security Engineering</sub> | <a href="https://www.tesla.com/careers/search/job/281473"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tesla Software Engineer Intern - Information Security - Spring 2027"></a> | Bellevue, WA | Dec 16 |
 | ByteDance | 🆕 Applied Research Intern - AI Safety Security - Global Tech Research Program<br><sub>AI Security &amp; Safety</sub> | <a href="https://jobs.bytedance.com/en/position/7645070235035044101/detail"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ByteDance Applied Research Intern - AI Safety Security - Global Tech Research Program"></a> | San Jose, CA | Dec 15 |
 | Data Systems Analysts | 🆕 Critical Infrastructure Protection Engineer Co-op<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Data Systems Analysts Critical Infrastructure Protection Engineer Co-op"></a> | Charlottesville, VA | Dec 15 |
@@ -500,8 +501,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
 | Accenture Federal Services | 🆕 Junior Cloud Administrator 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Junior Cloud Administrator"></a> | Hill AFB, UT | Dec 16 |
+| ↳ | 🆕 Cybersecurity Incident Response Triage Analyst 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4704329006?gh_jid=4704329006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Accenture Federal Services Cybersecurity Incident Response Triage Analyst"></a> | Arlington, VA | Dec 16 |
 | Amazon | 🆕 Security Engineer II - AMZ10563810<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10629902/security-engineer-ii-amz10563810"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563810"></a> | Seattle, WA | Dec 16 |
+| GuidePoint Security | 🆕 Associate IGA Engineer (Remote in the US)<br><sub>Engineering @ Security Co</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6296339004?gh_jid=6296339004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Associate IGA Engineer (Remote in the US)"></a> | Remote (US) | Dec 16 |
 | Huntress | 🆕 Associate Triage Analyst<br><sub>SOC &amp; Detection</sub> | <a href="https://job-boards.greenhouse.io/huntress/jobs/8224017003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Huntress Associate Triage Analyst"></a> | United States of America | Dec 16 |
+| Microsoft | 🆕 Cyber Security Threat Hunter - Incident Response<br><sub>SOC &amp; Detection</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557138979"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Cyber Security Threat Hunter - Incident Response"></a> | US | Dec 16 |
 | At-Bay | 🆕 Cyber Analyst, Digital Forensics Incident Response<br><sub>SOC &amp; Detection</sub> | <a href="https://job-boards.greenhouse.io/atbayjobs/jobs/5657977003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: At-Bay Cyber Analyst, Digital Forensics Incident Response"></a> | Remote (US) | Dec 15 |
 | ↳ | 🆕 Security Analyst, Managed Detection &amp; Response<br><sub>SOC &amp; Detection</sub> | <a href="https://job-boards.greenhouse.io/atbayjobs/jobs/5788012003"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: At-Bay Security Analyst, Managed Detection &amp; Response"></a> | Remote (US) | Dec 15 |
 | Entrust | 🆕 Software Developer 1<br><sub>Engineering @ Security Co</sub> | <a href="https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Entrust Software Developer 1"></a> | Shakopee, MN | Dec 15 |
@@ -554,6 +558,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Amazon | Security Engineer II - AMZ10563762<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563762"></a> | Seattle, WA | Nov 25 |
 | Amazon | Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center"></a> | Austin, TX | Nov 24 |
 | Amazon | Security Engineer II - AMZ10563834<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10563834"></a> | Seattle, WA | Nov 21 |
+| Zscaler | Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Zscaler Software Development Engineer"></a> | Santa Clara, CA | Nov 21 |
 | Amazon | Security Engineer I, Stores Security- Healthcare Security<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer I, Stores Security- Healthcare Security"></a> | Seattle, WA | Nov 19 |
 | PNNL | Cyber Security Analyst 1 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.pnnl.gov/jobs/14408"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: PNNL Cyber Security Analyst 1"></a> | Richland, WA | Nov 19 |
 | Salt Security | Technical Support Engineer (1) EAST<br><sub>Engineering @ Security Co</sub> | <a href="https://salt.security/job-board?gh_jid=5301012007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salt Security Technical Support Engineer (1) EAST"></a> | EAST (US) | Nov 19 |
@@ -685,7 +690,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 222 closed in the last 60 days</summary>
+<details><summary>🔒 221 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -694,7 +699,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | SAIC | Cybersecurity Ops Analyst | Dec 14 |
 | SailPoint | Associate Security Software Engineer | Dec 14 |
 | STR | Associate Embedded Systems Emulation Engineer | Dec 14 |
-| Zscaler | Software Development Engineer | Dec 14 |
 | Amazon | Security Engineer I, Secure Third Party Tools (S3T) | Dec 13 |
 | Applied Intuition | Security Engineer (Purple Team) | Dec 13 |
 | Illumio | Software Engineer - Cloud Security | Dec 13 |

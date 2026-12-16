@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **400 companies tracked.**
 
-## Hiring students now (111)
+## Hiring students now (112)
 
 Employers with open roles on the board today.
 
@@ -13,7 +13,7 @@ Employers with open roles on the board today.
 | Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Lockheed Martin | 7 |  | 1 |
-| Microsoft | 6 |  | 9 |
+| Microsoft | 6 |  | 10 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
@@ -25,6 +25,7 @@ Employers with open roles on the board today.
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Amazon | 1 | 1 | 30 |
+| Nightwing | 2 |  | 9 |
 | BAE Systems | 2 |  | 7 |
 | Entrust | 2 |  | 2 |
 | Citi | 1 | 1 | 1 |
@@ -39,7 +40,6 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
-| Nightwing | 1 |  | 9 |
 | SAIC |  | 1 | 5 |
 | GDIT | 1 |  | 4 |
 | Coinbase | 1 |  | 3 |
@@ -84,8 +84,8 @@ Employers with open roles on the board today.
 | Thales |  | 1 |  |
 | TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 6 |
-| GuidePoint Security |  |  | 4 |
+| Accenture Federal Services |  |  | 7 |
+| GuidePoint Security |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
 | At-Bay |  |  | 2 |
@@ -121,6 +121,7 @@ Employers with open roles on the board today.
 | Trail of Bits |  |  | 1 |
 | Verkada |  |  | 1 |
 | Wyetech |  |  | 1 |
+| Zscaler |  |  | 1 |
 
 ## Every tracked board (400)
 
