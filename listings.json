@@ -142,19 +142,6 @@
   },
   {
     "company": "Palo Alto Networks",
-    "role": "Intern - Threat Intelligence (NATSEC)",
-    "location": "Reston, VA",
-    "type": "intern",
-    "category": "Threat Intelligence",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-07-12",
-    "closed": true,
-    "closed_date": "2026-10-17"
-  },
-  {
-    "company": "Palo Alto Networks",
     "role": "Intern - Software Engineer",
     "location": "CA (US)",
     "type": "intern",
@@ -222,10 +209,11 @@
     "type": "newgrad",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d",
+    "url": "",
     "source": "Ashby",
     "date_added": "2026-07-20",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-17"
   },
   {
     "company": "CrowdStrike",
@@ -876,19 +864,6 @@
     "closed_date": "2026-10-25"
   },
   {
-    "company": "Anduril",
-    "role": "2026 Junior Analyst, Threat Intelligence",
-    "location": "Costa Mesa, CA",
-    "type": "newgrad",
-    "category": "Threat Intelligence",
-    "clearance": true,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-09-09",
-    "closed": true,
-    "closed_date": "2026-10-17"
-  },
-  {
     "company": "Tanium",
     "role": "Technical Support Engineer (TSE) Intern",
     "location": "Addison, TX",
@@ -1223,19 +1198,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "Robinhood",
-    "role": "Security Risk Management Intern (Summer 2027)",
-    "location": "Menlo Park, CA",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-09-16",
-    "closed": true,
-    "closed_date": "2026-10-17"
-  },
-  {
     "company": "SAIC",
     "role": "Cyber Engineer Associate",
     "location": "Chantilly, VA",
@@ -1255,10 +1217,11 @@
     "type": "earlycareer",
     "category": "AppSec & ProdSec",
     "clearance": true,
-    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2616945",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-09-17",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-17"
   },
   {
     "company": "Appian",
@@ -2706,10 +2669,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://eset.wd3.myworkdayjobs.com/ESET_External/job/San-Diego/Sales-Engineer-I_JR-05896",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-01",
-    "missing_since": "2026-11-14"
+    "closed": true,
+    "closed_date": "2026-12-17"
   },
   {
     "company": "JPMorgan Chase",
@@ -2762,19 +2726,6 @@
     "date_added": "2026-10-01",
     "closed": true,
     "closed_date": "2026-12-04"
-  },
-  {
-    "company": "Parsons",
-    "role": "Associate Vulnerability Researcher Engineer",
-    "location": "Melbourne, FL",
-    "type": "earlycareer",
-    "category": "Offensive Security",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-01",
-    "closed": true,
-    "closed_date": "2026-10-17"
   },
   {
     "company": "Parsons",
@@ -2838,19 +2789,6 @@
     "date_added": "2026-10-01",
     "closed": true,
     "closed_date": "2026-12-04"
-  },
-  {
-    "company": "RTX",
-    "role": "Software Engineer, DevSecOps Co-Op (Summer/Fall 2027) (Hybrid)",
-    "location": "Aguadilla, PR",
-    "type": "intern",
-    "category": "AppSec & ProdSec",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-02",
-    "closed": true,
-    "closed_date": "2026-10-17"
   },
   {
     "company": "Fortra",
@@ -3023,10 +2961,11 @@
     "type": "earlycareer",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/4135277007",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-17"
   },
   {
     "company": "Accenture Federal Services",
@@ -3118,19 +3057,6 @@
     "date_added": "2026-10-03",
     "closed": true,
     "closed_date": "2026-10-18"
-  },
-  {
-    "company": "Walmart",
-    "role": "Summer 2027 Corporate Intern: Global IT Audit",
-    "location": "(USA) Maverick Building AR Bentonville Home",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-17"
   },
   {
     "company": "Software Engineering Institute",
@@ -3361,7 +3287,8 @@
     "clearance": false,
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170695",
     "source": "Oracle",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "missing_since": "2026-12-17"
   },
   {
     "company": "Goldman Sachs",
@@ -3734,19 +3661,6 @@
     "closed_date": "2026-10-31"
   },
   {
-    "company": "Northrop Grumman",
-    "role": "Cybersecurity Systems Engineer (Level 1/2)",
-    "location": "El Segundo, CA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-06",
-    "closed": true,
-    "closed_date": "2026-10-17"
-  },
-  {
     "company": "Microsoft",
     "role": "Security Analyst II",
     "location": "Redmond, WA",
@@ -3873,30 +3787,15 @@
     "missing_since": "2026-12-16"
   },
   {
-    "company": "Federal Reserve System",
-    "role": "AI Solutions Engineer - Associate",
-    "location": "Richmond, VA",
-    "type": "earlycareer",
-    "category": "Solutions Architecture",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-08",
-    "closed": true,
-    "closed_date": "2026-10-17"
-  },
-  {
     "company": "Lockheed Martin",
     "role": "Software Engineer (Cyber) - Intern",
     "location": "Hanover, MD",
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656",
     "source": "Eightfold",
-    "date_added": "2026-10-08",
-    "closed": true,
-    "closed_date": "2026-10-26"
+    "date_added": "2026-10-08"
   },
   {
     "company": "MITRE",
@@ -6510,7 +6409,8 @@
     "clearance": false,
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620",
     "source": "Oracle",
-    "date_added": "2026-11-07"
+    "date_added": "2026-11-07",
+    "missing_since": "2026-12-17"
   },
   {
     "company": "CACI",
@@ -7370,17 +7270,6 @@
     "date_added": "2026-11-16",
     "closed": true,
     "closed_date": "2026-12-13"
-  },
-  {
-    "company": "HUMAN Security",
-    "role": "Cyber Security Analyst  (PST)",
-    "location": "United States",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "https://jobs.ashbyhq.com/HUMAN/2ef78102-b19a-440b-8876-3bbc52c7f216",
-    "source": "Ashby",
-    "date_added": "2026-11-16"
   },
   {
     "company": "HUMAN Security",
@@ -8892,10 +8781,11 @@
     "type": "earlycareer",
     "category": "AI Security & Safety",
     "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557109488",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-12-11",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-17"
   },
   {
     "company": "Amazon",
@@ -8994,7 +8884,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620017",
     "source": "Oracle",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "missing_since": "2026-12-17"
   },
   {
     "company": "SAIC",
@@ -9616,5 +9507,49 @@
     "url": "https://microsoft.eightfold.ai/careers/job/1970393557138979",
     "source": "Eightfold",
     "date_added": "2026-12-16"
+  },
+  {
+    "company": "Accenture Federal Services",
+    "role": "Junior Cloud Infrastructure Engineer",
+    "location": "Colorado Springs, CO",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006",
+    "source": "Greenhouse",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Security Research: Internship Opportunities, SPEAR Team",
+    "location": "Redmond, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557114594",
+    "source": "Eightfold",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer I, RTA Security Engineering",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Red Arch Solutions",
+    "role": "Junior Cloud Software Engineer",
+    "location": "Laurel, MD",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+    "source": "Simplify",
+    "date_added": "2026-12-17"
   }
 ]

@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **400 companies tracked.**
 
-## Hiring students now (112)
+## Hiring students now (110)
 
 Employers with open roles on the board today.
 
@@ -12,8 +12,8 @@ Employers with open roles on the board today.
 | ------- | ----------- | -------- | ------------ |
 | Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
-| Lockheed Martin | 7 |  | 1 |
-| Microsoft | 6 |  | 10 |
+| Lockheed Martin | 8 |  | 1 |
+| Microsoft | 7 |  | 9 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Software Engineering Institute | 4 |  | 4 |
@@ -24,7 +24,7 @@ Employers with open roles on the board today.
 | BDO | 1 | 2 |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 30 |
+| Amazon | 1 | 1 | 31 |
 | Nightwing | 2 |  | 9 |
 | BAE Systems | 2 |  | 7 |
 | Entrust | 2 |  | 2 |
@@ -40,8 +40,8 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
-| SAIC |  | 1 | 5 |
 | GDIT | 1 |  | 4 |
+| SAIC |  | 1 | 4 |
 | Coinbase | 1 |  | 3 |
 | Two Six Technologies | 1 |  | 3 |
 | Anduril |  | 1 | 2 |
@@ -82,16 +82,14 @@ Employers with open roles on the board today.
 | Signet Jewelers | 1 |  |  |
 | Tesla | 1 |  |  |
 | Thales |  | 1 |  |
-| TRM Labs |  | 1 |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 7 |
+| Accenture Federal Services |  |  | 8 |
 | GuidePoint Security |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
 | Everfox |  |  | 2 |
-| HUMAN Security |  |  | 2 |
 | JPMorgan Chase |  |  | 2 |
 | Tenable |  |  | 2 |
 | Twitch |  |  | 2 |
@@ -101,9 +99,9 @@ Employers with open roles on the board today.
 | Avertium |  |  | 1 |
 | Chubb |  |  | 1 |
 | Coalition |  |  | 1 |
-| ESET |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |
+| HUMAN Security |  |  | 1 |
 | Huntress |  |  | 1 |
 | Instacart |  |  | 1 |
 | MongoDB |  |  | 1 |
@@ -111,6 +109,7 @@ Employers with open roles on the board today.
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
 | Recorded Future |  |  | 1 |
+| Red Arch Solutions |  |  | 1 |
 | ReliaQuest |  |  | 1 |
 | Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
@@ -119,7 +118,6 @@ Employers with open roles on the board today.
 | SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
 | Trail of Bits |  |  | 1 |
-| Verkada |  |  | 1 |
 | Wyetech |  |  | 1 |
 | Zscaler |  |  | 1 |
 
