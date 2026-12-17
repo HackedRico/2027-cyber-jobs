@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**122** internships · **30** new grad · **183** early career open · **80** added in the last 7 days · **119** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 17, 2026
+**124** internships · **31** new grad · **183** early career open · **83** added in the last 7 days · **119** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 17, 2026
 
 <!-- /STATS -->
 
@@ -75,6 +75,8 @@ Cybersecurity internships and co-ops for current students.
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
 | Microsoft | 🆕 Security Research: Internship Opportunities, SPEAR Team<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557114594"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Research: Internship Opportunities, SPEAR Team"></a> | Redmond, WA | Dec 17 |
+| NVIDIA | 🆕 PhD Research Intern - Agentic Cybersecurity<br><sub>Security Engineering</sub> | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: NVIDIA PhD Research Intern - Agentic Cybersecurity"></a> | <details><summary>**2 locations**</summary>Santa Clara, CA<br>United States</details> | Dec 17 |
+| Tesla | 🆕 Machine Learning Software Engineer Intern - Information Security<br><sub>Security Engineering</sub> | <a href="https://www.tesla.com/careers/search/job/293242"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tesla Machine Learning Software Engineer Intern - Information Security"></a> | Bellevue, WA | Dec 17 |
 | Nightwing | 🆕 Software Developer Intern/Coop 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Software Developer Intern/Coop"></a> | AL600: 600 Boulevard South, Huntsville, AL | Dec 16 |
 | Tesla | 🆕 Software Engineer Intern - Information Security - Spring 2027<br><sub>Security Engineering</sub> | <a href="https://www.tesla.com/careers/search/job/281473"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tesla Software Engineer Intern - Information Security - Spring 2027"></a> | Bellevue, WA | Dec 16 |
 | ByteDance | 🆕 Applied Research Intern - AI Safety Security - Global Tech Research Program<br><sub>AI Security &amp; Safety</sub> | <a href="https://jobs.bytedance.com/en/position/7645070235035044101/detail"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ByteDance Applied Research Intern - AI Safety Security - Global Tech Research Program"></a> | San Jose, CA | Dec 15 |
@@ -398,6 +400,7 @@ Full-time roles and rotational programs for students in their final year or just
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| TikTok | 🆕 Research Engineer Graduate - Privacy Innovation Lab<br><sub>Security Engineering</sub> | <a href="https://lifeattiktok.com/search/7720069798315804933"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: TikTok Research Engineer Graduate - Privacy Innovation Lab"></a> | San Jose, CA | Dec 17 |
 | Roblox | 🆕 \[2027\] Security Software Engineer, Early Career<br><sub>Security Engineering</sub> | <a href="https://careers.roblox.com/jobs/8431693?gh_jid=8431693"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Roblox [2027] Security Software Engineer, Early Career"></a> | San Mateo, CA | Dec 16 |
 | ByteDance | 🆕 Multi-Cloud CDN Platform Engineer Graduate - CDN Platform<br><sub>Cloud Engineering</sub> | <a href="https://jobs.bytedance.com/en/position/7670355132899526965/detail"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ByteDance Multi-Cloud CDN Platform Engineer Graduate - CDN Platform"></a> | Seattle, WA | Dec 15 |
 | M&amp;T Bank | 🆕 Technology Development Program - Software Engineering - Identity &amp; Risk Technology<br><sub>Identity &amp; IAM</sub> | <a href="https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: M&amp;T Bank Technology Development Program - Software Engineering - Identity &amp; Risk Technology"></a> | Buffalo, NY | Dec 15 |

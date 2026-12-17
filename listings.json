@@ -8163,7 +8163,8 @@
     "clearance": false,
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2502",
     "source": "Oracle",
-    "date_added": "2026-11-26"
+    "date_added": "2026-11-26",
+    "missing_since": "2026-12-17"
   },
   {
     "company": "Lockheed Martin",
@@ -9462,7 +9463,8 @@
     "clearance": false,
     "url": "https://www.tesla.com/careers/search/job/281473",
     "source": "Simplify",
-    "date_added": "2026-12-16"
+    "date_added": "2026-12-16",
+    "missing_since": "2026-12-17"
   },
   {
     "company": "GuidePoint Security",
@@ -9549,6 +9551,39 @@
     "category": "Cloud Engineering",
     "clearance": false,
     "url": "https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer",
+    "source": "Simplify",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Tesla",
+    "role": "Machine Learning Software Engineer Intern - Information Security",
+    "location": "Bellevue, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.tesla.com/careers/search/job/293242",
+    "source": "Simplify",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "PhD Research Intern - Agentic Cybersecurity",
+    "location": "Santa Clara, CA; United States",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+    "source": "Simplify",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "TikTok",
+    "role": "Research Engineer Graduate - Privacy Innovation Lab",
+    "location": "San Jose, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://lifeattiktok.com/search/7720069798315804933",
     "source": "Simplify",
     "date_added": "2026-12-17"
   }

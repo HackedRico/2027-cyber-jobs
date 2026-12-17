@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **400 companies tracked.**
 
-## Hiring students now (110)
+## Hiring students now (111)
 
 Employers with open roles on the board today.
 
@@ -16,11 +16,11 @@ Employers with open roles on the board today.
 | Microsoft | 7 |  | 9 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
+| TikTok | 2 | 3 |  |
 | Software Engineering Institute | 4 |  | 4 |
 | Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
-| TikTok | 2 | 2 |  |
 | BDO | 1 | 2 |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
@@ -37,6 +37,7 @@ Employers with open roles on the board today.
 | Salesforce | 2 |  |  |
 | Samsung Research America | 2 |  |  |
 | Tanium | 2 |  |  |
+| Tesla | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
@@ -69,6 +70,7 @@ Employers with open roles on the board today.
 | National Laboratory of the Rockies | 1 |  |  |
 | Navy Federal | 1 |  |  |
 | Nintendo | 1 |  |  |
+| NVIDIA | 1 |  |  |
 | Oracle | 1 |  |  |
 | Palo Alto Networks | 1 |  |  |
 | PayPal | 1 |  |  |
@@ -80,7 +82,6 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
 | Signet Jewelers | 1 |  |  |
-| Tesla | 1 |  |  |
 | Thales |  | 1 |  |
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 8 |

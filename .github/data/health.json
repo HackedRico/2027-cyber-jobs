@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "boards": 407,
-  "ok": 280,
+  "ok": 281,
   "empty": 10,
   "failed": [
     "AT&T (workday/att)",
@@ -115,19 +115,13 @@
     "Unisys (workday/unisys)",
     "Vanguard (workday/vanguard)",
     "Visa (workday/visa)",
-    "Walmart (workday/walmart)",
     "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
     "Xage Security (lever/xage-security)",
     "Zoom (workday/zoom)",
     "xAI (greenhouse/xai)"
   ],
-  "regressed": [
-    {
-      "board": "JPMorgan Chase (oracle/jpmc.fa.oraclecloud.com/CX_1001)",
-      "had": 6154
-    }
-  ],
+  "regressed": [],
   "silent": 9,
   "refused": {
     "hosts": [
@@ -347,7 +341,6 @@
       "Unisys (workday/unisys)",
       "Vanguard (workday/vanguard)",
       "Visa (workday/visa)",
-      "Walmart (workday/walmart)",
       "Wells Fargo (workday/wf)",
       "Workday (workday/workday)",
       "Zoom (workday/zoom)"

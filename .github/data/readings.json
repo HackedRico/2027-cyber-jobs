@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 25,
+    "read": 23,
     "unanswered": 0,
     "error": ""
   },
@@ -156,6 +156,56 @@
       "read": "2026-12-14",
       "seen": "2026-12-17"
     },
+    "Amazon Jobs|10608029|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II - AMZ10563834",
+      "url": "https://www.amazon.jobs/en/jobs/10608029/security-engineer-ii-amz10563834",
+      "verdict": "accept",
+      "reason": "Information security engineering at Amazon: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Amazon Jobs|10608212|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer I, Security Incident Response Team (SIRT)",
+      "url": "https://www.amazon.jobs/en/jobs/10608212/security-engineer-i-security-incident-response-team-sirt",
+      "verdict": "accept",
+      "reason": "Security incident response engineering at Amazon SIRT: responding to security incidents, malware and intrusion analysis, forensics and threat hunting on Amazon systems.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Amazon Jobs|10609577|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer I, Stores Security- Healthcare Security",
+      "url": "https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security",
+      "verdict": "accept",
+      "reason": "Security engineer protecting Amazon Healthcare's networks and infrastructure, covering threat models, vulnerability assessment, incident investigation and security monitoring automation.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Amazon Jobs|10612251|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II, Customer Logistics Security, Secruity Threat Operations and Intelligence Center",
+      "url": "https://www.amazon.jobs/en/jobs/10612251/security-engineer-ii-customer-logistics-security-secruity-threat-operations-and-intelligence-center",
+      "verdict": "accept",
+      "reason": "Security incident response engineer on Amazon's SIRT, responding to malware and intrusion events, doing forensics and threat analysis to protect logistics networks and data.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Amazon Jobs|10613010|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer II - AMZ10563762",
+      "url": "https://www.amazon.jobs/en/jobs/10613010/security-engineer-ii-amz10563762",
+      "verdict": "accept",
+      "reason": "Information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance at Amazon.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
     "Amazon Jobs|10628373|www.amazon.jobs": {
       "company": "Amazon",
       "title": "Security Engineer II - AMZ10593754",
@@ -246,6 +296,16 @@
       "read": "2026-12-17",
       "seen": "2026-12-17"
     },
+    "Ashby|8013747a-938c-41ef-9d5b-7b6188ae0b5c|jobs.ashbyhq.com": {
+      "company": "Illumio",
+      "title": "Security and Compliance Analyst Intern",
+      "url": "https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c",
+      "verdict": "accept",
+      "reason": "GRC compliance engineering internship at a security company: automating SOC 2, ISO 27001 and PCI DSS audit evidence, control mappings and risk management in Apptega.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
     "Ashby|8e64dc7f-e925-4361-86d5-b01ee518c987|jobs.ashbyhq.com": {
       "company": "Semgrep",
       "title": "Software Engineer Intern",
@@ -254,6 +314,26 @@
       "reason": "Software engineering internship at Semgrep, a code security company, building developer-focused application security tools; engineering at a security company.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-17"
+    },
+    "Ashby|95bc7491-9b2f-493c-9297-e9cb36a63b45|jobs.ashbyhq.com": {
+      "company": "Illumio",
+      "title": "Engineering Intern, Security Platforms",
+      "url": "https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45",
+      "verdict": "accept",
+      "reason": "Software engineering internship at security company Illumio, building breach-containment platform features: security integrations, threat analytics, network posture and audit events.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Ashby|a211377c-7db7-4c62-97ba-8176c5a61293|jobs.ashbyhq.com": {
+      "company": "Illumio",
+      "title": "Engineering Intern, Architecture Platform",
+      "url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
+      "verdict": "accept",
+      "reason": "Software engineering internship on the distributed systems, cloud and ML platform behind Illumio's breach containment product, at a security company.",
+      "by": "reader",
+      "read": "2026-12-17",
       "seen": "2026-12-17"
     },
     "Ashby|a561fff8-aa38-4a5d-8b29-66c191f7328e|jobs.ashbyhq.com": {
@@ -322,6 +402,36 @@
       "url": "https://microsoft.eightfold.ai/careers/job/1970393557026728",
       "verdict": "accept",
       "reason": "Endpoint threat research at Microsoft: investigating attacker TTPs, building detection logic and protections against cyber threats, including attacks on and using AI.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Eightfold|1970393557074642|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Security Research: PhD Internship Opportunities",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557074642",
+      "verdict": "accept",
+      "reason": "PhD security research internship doing malware analysis, threat and vulnerability analysis, threat intelligence and detection development for Microsoft's cloud threat protection.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Eightfold|1970393557075140|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Research Intern - Firmware Security",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557075140",
+      "verdict": "accept",
+      "reason": "Research internship applying LLMs to firmware security code review and static analysis, covering vulnerability discovery and secure firmware development: application/product security work.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Eightfold|1970393557076142|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557076142",
+      "verdict": "accept",
+      "reason": "Research internship on AI safety and alignment: building automated red-teaming systems and safety evaluations for frontier models, which falls under AI Security & Safety.",
       "by": "reader",
       "read": "2026-12-17",
       "seen": "2026-12-17"
@@ -584,6 +694,16 @@
       "reason": "Software engineer at a security company building AI agent security products, threat modeling AI platforms and researching prompt injection and OAuth abuse.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-17"
+    },
+    "Greenhouse|5301012007|salt.security": {
+      "company": "Salt Security",
+      "title": "Technical Support Engineer (1) EAST",
+      "url": "https://salt.security/job-board?gh_jid=5301012007",
+      "verdict": "accept",
+      "reason": "Technical support engineer at API security company Salt Security, troubleshooting deployments, alerts and fixes for its API security platform; engineering at a security company.",
+      "by": "reader",
+      "read": "2026-12-17",
       "seen": "2026-12-17"
     },
     "Greenhouse|5468272008|boards.greenhouse.io": {
@@ -886,6 +1006,16 @@
       "read": "2026-12-16",
       "seen": "2026-12-17"
     },
+    "Greenhouse|8415869|www.coinbase.com": {
+      "company": "Coinbase",
+      "title": "Security Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+      "verdict": "accept",
+      "reason": "Application security internship: AI-assisted vulnerability discovery, red teaming internal AI systems for prompt injection, and vulnerability triage and bug bounty automation.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
     "Greenhouse|8431693|careers.roblox.com": {
       "company": "Roblox",
       "title": "[2027] Security Software Engineer, Early Career",
@@ -914,6 +1044,16 @@
       "reason": "Software engineering internship building products at KnowBe4, a security company (security awareness and attack simulation platform).",
       "by": "reader",
       "read": "2026-12-16",
+      "seen": "2026-12-17"
+    },
+    "Jibe|14408|careers.pnnl.gov": {
+      "company": "PNNL",
+      "title": "Cyber Security Analyst 1",
+      "url": "https://careers.pnnl.gov/jobs/14408",
+      "verdict": "accept",
+      "reason": "Entry-level cyber GRC analyst work: analyzing security assessments, vulnerability reports and control evidence, risk records and cyber program reporting at PNNL, with CSOC exposure.",
+      "by": "reader",
+      "read": "2026-12-17",
       "seen": "2026-12-17"
     },
     "Jibe|59003|careers.jhuapl.edu": {
@@ -1102,6 +1242,16 @@
       "url": "https://careers.jhuapl.edu/jobs/60567",
       "verdict": "accept",
       "reason": "Cybersecurity engineering for critical infrastructure and ICS/OT, covering vulnerability research, reverse engineering, adversary emulation and cyber defense prototypes.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Jibe|60979|careers.jhuapl.edu": {
+      "company": "Johns Hopkins APL",
+      "title": "Associate Cyber-Physical Systems Engineer",
+      "url": "https://careers.jhuapl.edu/jobs/60979",
+      "verdict": "accept",
+      "reason": "Offensive cyber-physical work: analyzing drones, cameras, networking gear and mobile devices and exploiting software and communications vulnerabilities to degrade or deny their operation.",
       "by": "reader",
       "read": "2026-12-17",
       "seen": "2026-12-17"
@@ -1316,12 +1466,32 @@
       "read": "2026-12-16",
       "seen": "2026-12-17"
     },
+    "Oracle|24960|edel.fa.us2.oraclecloud.com": {
+      "company": "Fortinet",
+      "title": "Early Careers: Software Engineer",
+      "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960",
+      "verdict": "accept",
+      "reason": "Software engineering on FortiGate firewall features (packet processing, IPsec, kernel drivers) at Fortinet, a security company.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
     "Oracle|24969|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
       "title": "Early Careers: Embedded Software Engineer",
       "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969",
       "verdict": "accept",
       "reason": "Embedded software engineering at security company Fortinet: Linux kernel/driver work and WiFi security protocol implementation for secured enterprise wireless products.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Oracle|24983|edel.fa.us2.oraclecloud.com": {
+      "company": "Fortinet",
+      "title": "Early Careers: Software Developer Engineer",
+      "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983",
+      "verdict": "accept",
+      "reason": "Software development of networking features for FortiSwitch products at Fortinet, a security company, so it is an engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-17",
       "seen": "2026-12-17"
@@ -1382,6 +1552,36 @@
       "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38627",
       "verdict": "accept",
       "reason": "Entry-level IT audit role in internal audit testing IT controls and assessing IT risk, which is IT/technology audit work within GRC.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Phenom|129518BR|jobs.baesystems.com": {
+      "company": "BAE Systems",
+      "title": "ISSO/AFSO",
+      "url": "https://jobs.baesystems.com/global/en/job/129518BR",
+      "verdict": "accept",
+      "reason": "ISSO role supporting RMF compliance, ATO maintenance, security control assessment, and vulnerability scanning (ACAS, Nessus) for classified information systems.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Phenom|129880BR|jobs.baesystems.com": {
+      "company": "BAE Systems",
+      "title": "Cyber Security, Information Systems Security Officer (ISSO)",
+      "url": "https://jobs.baesystems.com/global/en/job/129880BR",
+      "verdict": "accept",
+      "reason": "ISSO role supporting RMF compliance, ATO approvals, security controls assessment and continuous monitoring of classified information systems \u2014 GRC cybersecurity work.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
+    "Phenom|131257BR|jobs.baesystems.com": {
+      "company": "BAE Systems",
+      "title": "Cyber Defense Full Stack Engineer",
+      "url": "https://jobs.baesystems.com/global/en/job/131257BR",
+      "verdict": "accept",
+      "reason": "Full stack developer in BAE's Office of the CISO, building automation and detection tools for the cyber defense team, including threat intel, malware analysis and endpoint detection.",
       "by": "reader",
       "read": "2026-12-17",
       "seen": "2026-12-17"
@@ -1906,6 +2106,16 @@
       "read": "2026-12-15",
       "seen": "2026-12-17"
     },
+    "Simplify|https://lifeattiktok.com/search/7720069798315804933|lifeattiktok.com": {
+      "company": "TikTok",
+      "title": "Research Engineer Graduate - Privacy Innovation Lab",
+      "url": "https://lifeattiktok.com/search/7720069798315804933",
+      "verdict": "accept",
+      "reason": "Graduate research engineer on TikTok's Privacy Innovation Lab, a privacy team building privacy-enhancing technology to protect user data, which the board counts as a security team.",
+      "by": "reader",
+      "read": "2026-12-17",
+      "seen": "2026-12-17"
+    },
     "Simplify|https://mtb.wd5.myworkdayjobs.com/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451|mtb.wd5.myworkdayjobs.com": {
       "company": "M&T Bank",
       "title": "Technology Development Program - Software Engineering - Identity & Risk Technology",
@@ -1924,6 +2134,16 @@
       "reason": "The title names an internship applying AI/ML to cybersecurity at a national lab, which is security research work; no description contradicts this.",
       "by": "reader",
       "read": "2026-12-15",
+      "seen": "2026-12-17"
+    },
+    "Simplify|https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797|nvidia.wd5.myworkdayjobs.com": {
+      "company": "NVIDIA",
+      "title": "PhD Research Intern - Agentic Cybersecurity",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+      "verdict": "accept",
+      "reason": "Research internship on agentic AI for cybersecurity at NVIDIA; the title explicitly names cybersecurity research work.",
+      "by": "reader",
+      "read": "2026-12-17",
       "seen": "2026-12-17"
     },
     "Simplify|https://paloaltonetworks.wd5.myworkdayjobs.com/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570|paloaltonetworks.wd5.myworkdayjobs.com": {
@@ -2034,6 +2254,16 @@
       "reason": "Software engineering internship on Tesla's Information Security team, which is cybersecurity work protecting the company's systems and data.",
       "by": "reader",
       "read": "2026-12-16",
+      "seen": "2026-12-17"
+    },
+    "Simplify|https://www.tesla.com/careers/search/job/293242|www.tesla.com": {
+      "company": "Tesla",
+      "title": "Machine Learning Software Engineer Intern - Information Security",
+      "url": "https://www.tesla.com/careers/search/job/293242",
+      "verdict": "accept",
+      "reason": "ML software engineering internship on Tesla's Information Security team, which is cybersecurity engineering work protecting company systems and data.",
+      "by": "reader",
+      "read": "2026-12-17",
       "seen": "2026-12-17"
     },
     "Simplify|https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1|wyetech.applytojob.com": {
