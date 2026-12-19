@@ -5489,10 +5489,12 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-10-26",
-    "dead_since": "2026-12-18"
+    "last_url": "https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team",
+    "closed": true,
+    "closed_date": "2026-12-19"
   },
   {
     "company": "Amazon",

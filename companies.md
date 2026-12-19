@@ -24,7 +24,7 @@ Employers with open roles on the board today.
 | BDO | 1 | 2 |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 31 |
+| Amazon | 1 | 1 | 30 |
 | Nightwing | 2 |  | 9 |
 | BAE Systems | 2 |  | 7 |
 | Entrust | 2 |  | 2 |
