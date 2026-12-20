@@ -787,6 +787,8 @@ workable:
 - name: Ordr
   slug: ordr-2
   security_company: true
+- name: ProArch
+  slug: proarch-3
 - name: ReversingLabs
   slug: reversinglabs
   security_company: true
