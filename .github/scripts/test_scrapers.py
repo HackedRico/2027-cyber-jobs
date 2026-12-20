@@ -2096,7 +2096,7 @@ def _ef_page(positions, count):
 def _ef_pos(pid, name, level=None, locations=('Orlando, FL, US',)):
     pos = {'id': pid, 'name': name, 'locations': ['Orlando, FL'],
            'standardizedLocations': list(locations),
-           'positionUrl': f'/careers/job/{pid}'}
+           'positionUrl': f'/careers/job/{pid}', 'atsJobId': f'R{pid}'}
     if level:
         pos['efcustomTextLevelofexperience'] = [level]
     return pos
@@ -2135,8 +2135,9 @@ def test_eightfold_paginates_backs_off_and_gates_levels():
           ['Cybersecurity Intern',
            'Cyber Systems Security Engineering Associate - Early Career',
            'Security Rep Sr - E3', 'Cyber Analyst I - Early Career'])
-    check('eightfold id, url and board', (jobs[0]['id'], jobs[0]['url'], jobs[0]['board']),
-          ('eightfold_acme_9', 'https://acme.eightfold.ai/careers/job/9', 'Eightfold'))
+    check('eightfold id, url, board and the ATS req it mirrors',
+          (jobs[0]['id'], jobs[0]['url'], jobs[0]['board'], jobs[0]['ats_req']),
+          ('eightfold_acme_9', 'https://acme.eightfold.ai/careers/job/9', 'Eightfold', 'R9'))
     check('eightfold joins standardized locations', jobs[1]['location'],
           'Colorado Springs, CO, US; Remote, US')
     detail_ids = [parse_qs(urlparse(c.request.url).query)['position_id'][0]
@@ -2215,6 +2216,7 @@ def test_phenom_paginates_and_fetches_details():
     intern = next(j for j in jobs if j['id'] == 'phenom_careers.acme.org_R900')
     check('phenom url uses the site locale path', intern['url'],
           'https://careers.acme.org/us/en/job/R900')
+    check('phenom keeps the ATS req it mirrors', intern['ats_req'], 'R900')
     check('phenom joins multi_location', intern['location'],
           'Bedford, Massachusetts, United States; McLean, Virginia, United States')
     check('phenom attaches the jobDetail description', intern.get('description'),
@@ -3898,6 +3900,33 @@ def test_insert_sees_a_community_row_for_the_same_workday_req():
           ('Community', []))
 
 
+def test_insert_sees_a_simplify_row_for_the_req_a_front_end_mirrors():
+    """NVIDIA's Eightfold site lists its Workday req JR2031797 under its own URL and
+    title, and went on the board beside the open Simplify row linking to Workday."""
+    simplify = _listing(
+        'NVIDIA', 'PhD Research Intern - Agentic Cybersecurity',
+        'https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/'
+        'PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797',
+        source='Simplify', location='Santa Clara, CA')
+    job = {'id': 'eightfold_nvidia_893399358704', 'company': 'NVIDIA', 'board': 'Eightfold',
+           'title': 'PhD Research Intern, Agentic Cybersecurity - Summer 2027',
+           'location': 'Santa Clara, CA, US', 'ats_req': 'JR2031797',
+           'url': 'https://nvidia.eightfold.ai/careers/job/893399358704'}
+    other = dict(job, id='eightfold_nvidia_1', ats_req='JR2031798',
+                 url='https://nvidia.eightfold.ai/careers/job/1')
+    # Req ids count only within one employer.
+    elsewhere = dict(job, id='eightfold_acme_2', company='Acme',
+                     url='https://acme.eightfold.ai/careers/job/2')
+    added, _ = sj.insert_new_listings([simplify], [job, other, elsewhere], {}, {}, '2026-12-19')
+    check('the mirrored req is held by the Simplify row; another req or employer is not',
+          [(r['company'], r['url']) for r in added],
+          [('NVIDIA', other['url']), ('Acme', elsewhere['url'])])
+    # The orphan retire closes a moved employer's Workday rows before the insert.
+    closed = dict(simplify, source='Workday', closed=True, closed_date='2026-12-19')
+    added, _ = sj.insert_new_listings([closed], [job], {}, {}, '2026-12-19')
+    check('a closed row does not hold the req', [r['url'] for r in added], [job['url']])
+
+
 def test_insert_keeps_only_rows_check_outputs_accepts():
     """Palo Alto Networks' Cleveland row failed check_outputs.py two runs running."""
     job = {'company': 'Palo Alto Networks', 'board': 'Workday', 'id': 'wd-cle',
@@ -4741,6 +4770,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_workday_posting_survives_a_non_dict_body,
            test_workday_fingerprint_survives_a_location_move,
            test_insert_sees_a_community_row_for_the_same_workday_req,
+           test_insert_sees_a_simplify_row_for_the_req_a_front_end_mirrors,
            test_reevaluate_keeps_a_row_behind_a_multi_location_placeholder,
            test_reevaluate_does_not_judge_a_fingerprinted_row_by_a_sibling,
            test_reevaluate_rejudges_a_row_past_the_workday_cap,
