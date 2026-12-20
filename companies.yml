@@ -501,6 +501,9 @@ lever:
 - name: Sysdig
   slug: sysdig
   security_company: true
+- name: Tevora
+  slug: tevora
+  security_company: true
 - name: Very Good Security
   slug: verygoodsecurity
   security_company: true
