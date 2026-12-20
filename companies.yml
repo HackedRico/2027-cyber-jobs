@@ -1245,6 +1245,21 @@ workday:
   instance: wd5
   board: Workday
 oracle:
+- name: Akamai Technologies
+  host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+- name: Emerson Electric
+  host: hdjq.fa.us2.oraclecloud.com
+  site: CX_1
+- name: Kroll
+  host: hcxs.fa.us2.oraclecloud.com
+  site: CX_1
+- name: Navy Federal
+  host: fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com
+  site: nfcu
+- name: Oceaneering
+  host: ebfr.fa.us2.oraclecloud.com
+  site: CX_3001
 - name: SAIC
   host: eihu.fa.us8.oraclecloud.com
   site: CX
