@@ -1,9 +1,4 @@
 greenhouse:
-- name: Abnormal AI
-  slug: abnormalsecurity
-  security_company: true
-  apply_hosts:
-  - abnormal.ai
 - name: Affirm
   slug: affirm
 - name: Air
@@ -110,10 +105,6 @@ greenhouse:
 - name: Corelight
   slug: corelight
   security_company: true
-- name: Cribl
-  slug: cribl
-  apply_hosts:
-  - cribl.io
 - name: Databricks
   slug: databricks
   apply_hosts:
@@ -387,8 +378,6 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.wiz.io
-- name: xAI
-  slug: xai
 - name: Yubico
   slug: yubico
   security_company: true
@@ -539,6 +528,11 @@ ashby:
 - name: 1Password
   slug: 1password
   security_company: true
+- name: Abnormal AI
+  slug: Abnormal.ai
+  security_company: true
+  apply_hosts:
+  - abnormal.ai
 - name: Airbyte
   slug: airbyte
 - name: Applied Intuition
@@ -558,6 +552,10 @@ ashby:
 - name: Credal
   slug: credal
   security_company: true
+- name: Cribl
+  slug: cribl
+  apply_hosts:
+  - cribl.io
 - name: Cyberhaven
   slug: cyberhaven
   security_company: true
