@@ -1562,6 +1562,7 @@ def scrape_eightfold(company, tenant, domain, security_company=False,
                     'location': '; '.join(dict.fromkeys(x for x in locations if x)),
                     'url': f'{root}/careers/job/{pid}',
                     'board': 'Eightfold',
+                    'ats_req': str(pos.get('atsJobId') or ''),
                 })
             start += len(positions)
             total = page.get('count')
@@ -1654,6 +1655,7 @@ def scrape_phenom(company, host, lang, country, security_company=False,
                     'location': '; '.join(dict.fromkeys(x for x in locations if x)),
                     'url': f'https://{host}/{locale_path}/job/{job_id}',
                     'board': 'Phenom',
+                    'ats_req': job_id,
                     '_seq': job.get('jobSeqNo', ''),
                 })
             offset += len(postings)
@@ -2388,6 +2390,13 @@ def _community_req(url):
     if not _host_of(url).endswith('.myworkdayjobs.com'):
         return None
     return _req_identity('Workday', normalize_url(url))
+
+
+def _workday_req(url):
+    if not _host_of(url).endswith('.myworkdayjobs.com'):
+        return None
+    fingerprint = job_fingerprint('', 'Workday', normalize_url(url))
+    return fingerprint and fingerprint[2]
 
 
 def posting_key(source, url):
@@ -3282,6 +3291,12 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
                     for e in listings if e.get('url')} - {None}
     community_reqs = {_community_req(e['url']) for e in listings
                       if e.get('url') and e.get('source') == 'Community'} - {None}
+    # An Eightfold or Phenom site fronts its employer's Workday reqs under its
+    # own URLs and titles, so only the req id ties its posting to a row that
+    # links to Workday: NVIDIA's Eightfold 'PhD Research Intern, Agentic
+    # Cybersecurity - Summer 2027' (JR2031797) went on beside its Simplify row.
+    workday_reqs = {(e.get('company', '').casefold(), _workday_req(e['url']))
+                    for e in listings if e.get('url')}
     # Rows a dead-link sweep blanked; a still-live posting revives them so a
     # 403/transient false positive self-heals instead of staying 🔒 forever.
     blanked = {listing_dedup_key(e.get('company', ''), e.get('role', ''),
@@ -3307,7 +3322,9 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
                 or (fingerprint and fingerprint in existing_fps)
                 or (community_reqs and url
                     and _req_identity(job.get('board', ''), normalize_url(url))
-                    in community_reqs))
+                    in community_reqs)
+                or (job.get('ats_req')
+                    and (job['company'].casefold(), job['ats_req']) in workday_reqs))
         on_board = held or key in existing_keys
         if jid in seen and on_board and key not in blanked:
             continue
