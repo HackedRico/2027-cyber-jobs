@@ -2,9 +2,9 @@
 
 Employers whose job boards are scraped automatically (see [companies.yml](companies.yml)). 🛡️ marks pure-play security companies, where every engineering role is a security-industry job.
 
-**400 companies tracked.**
+**419 companies tracked.**
 
-## Hiring students now (111)
+## Hiring students now (123)
 
 Employers with open roles on the board today.
 
@@ -12,100 +12,112 @@ Employers with open roles on the board today.
 | ------- | ----------- | -------- | ------------ |
 | Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
-| Lockheed Martin | 8 |  | 1 |
-| Microsoft | 7 |  | 9 |
+| Tevora | 8 |  |  |
+| Microsoft | 7 |  | 8 |
+| Navy Federal | 7 |  |  |
+| SpaceX |  | 6 | 38 |
+| Lockheed Martin | 6 |  | 1 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
+| Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
 | Software Engineering Institute | 4 |  | 4 |
-| Idaho National Laboratory | 4 |  |  |
+| HPE | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
+| Proofpoint | 3 |  | 2 |
+| Oceaneering | 3 |  | 1 |
 | BDO | 1 | 2 |  |
+| Honeywell | 3 |  |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
-| Amazon | 1 | 1 | 30 |
+| Tanium | 3 |  |  |
+| Amazon | 1 | 1 | 35 |
 | Nightwing | 2 |  | 9 |
-| BAE Systems | 2 |  | 7 |
-| Entrust | 2 |  | 2 |
-| Citi | 1 | 1 | 1 |
-| HPE | 2 |  | 1 |
+| Adobe | 2 |  |  |
 | ByteDance | 1 | 1 |  |
-| Goldman Sachs | 2 |  |  |
-| Honeywell | 2 |  |  |
+| Entrust | 2 |  |  |
+| NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Samsung Research America | 2 |  |  |
-| Tanium | 2 |  |  |
-| Tesla | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
+| RTX | 1 |  | 8 |
+| BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
-| SAIC |  | 1 | 4 |
+| Anduril |  | 1 | 3 |
 | Coinbase | 1 |  | 3 |
+| SAIC |  | 1 | 3 |
 | Two Six Technologies | 1 |  | 3 |
-| Anduril |  | 1 | 2 |
-| Appian | 1 |  | 2 |
-| Cisco | 1 |  | 2 |
-| Proofpoint | 1 |  | 2 |
+| CACI | 1 |  | 2 |
+| Roblox |  | 1 | 2 |
+| Appian | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
-| Roblox |  | 1 | 1 |
 | Sonatype | 1 |  | 1 |
 | STR | 1 |  | 1 |
-| Adobe | 1 |  |  |
+| Ambiq | 1 |  |  |
 | Applied Intuition |  | 1 |  |
-| CACI | 1 |  |  |
+| Blue Sky Innovators | 1 |  |  |
 | Data Systems Analysts | 1 |  |  |
 | Emerson Electric | 1 |  |  |
 | Figma | 1 |  |  |
+| General Matter | 1 |  |  |
 | Genuine Parts Company | 1 |  |  |
+| GoFundMe | 1 |  |  |
+| Goldman Sachs | 1 |  |  |
+| HeartFlow | 1 |  |  |
 | ID.me |  | 1 |  |
+| Immuta | 1 |  |  |
 | Intuit | 1 |  |  |
-| KeyBank |  | 1 |  |
-| KnowBe4 | 1 |  |  |
-| L3Harris Technologies | 1 |  |  |
+| Lila Sciences | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
 | Meridian Partners | 1 |  |  |
+| Minitab | 1 |  |  |
 | National Laboratory of the Rockies | 1 |  |  |
-| Navy Federal | 1 |  |  |
 | Nintendo | 1 |  |  |
-| NVIDIA | 1 |  |  |
 | Oracle | 1 |  |  |
 | Palo Alto Networks | 1 |  |  |
-| PayPal | 1 |  |  |
 | Pinterest | 1 |  |  |
+| ProArch | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
+| Schonfeld | 1 |  |  |
+| Secureframe |  | 1 |  |
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
-| Signet Jewelers | 1 |  |  |
+| State Street | 1 |  |  |
+| Tesla | 1 |  |  |
 | Thales |  | 1 |  |
+| The New York Times | 1 |  |  |
+| Wellmark | 1 |  |  |
 | Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 8 |
-| GuidePoint Security |  |  | 5 |
+| GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Brex |  |  | 3 |
+| Twitch |  |  | 3 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
 | Everfox |  |  | 2 |
-| JPMorgan Chase |  |  | 2 |
-| Tenable |  |  | 2 |
-| Twitch |  |  | 2 |
+| Keyfactor |  |  | 2 |
 | Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |
+| American Express |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
 | Chubb |  |  | 1 |
+| Citi |  |  | 1 |
 | Coalition |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Horizon3.ai |  |  | 1 |
 | HUMAN Security |  |  | 1 |
 | Huntress |  |  | 1 |
-| Instacart |  |  | 1 |
 | MongoDB |  |  | 1 |
+| Northwestern Medicine |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
@@ -116,17 +128,18 @@ Employers with open roles on the board today.
 | Scale AI |  |  | 1 |
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
-| SpyCloud |  |  | 1 |
 | Stripe |  |  | 1 |
+| Tenable |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 | Wyetech |  |  | 1 |
 | Zscaler |  |  | 1 |
 
-## Every tracked board (400)
+## Every tracked board (419)
 
-### Ashby (71)
+### Ashby (74)
 
 - 1Password 🛡️
+- Abnormal AI 🛡️
 - Airbyte
 - Applied Intuition
 - Arkose Labs 🛡️
@@ -138,6 +151,7 @@ Employers with open roles on the board today.
 - ConductorOne 🛡️
 - Contrast Security 🛡️
 - Credal 🛡️
+- Cribl
 - Cyberhaven 🛡️
 - Delinea 🛡️
 - Doppel 🛡️
@@ -177,6 +191,7 @@ Employers with open roles on the board today.
 - Safety CLI 🛡️
 - Sardine 🛡️
 - Saronic
+- Secureframe 🛡️
 - Semgrep 🛡️
 - Semperis 🛡️
 - SentiLink
@@ -198,16 +213,20 @@ Employers with open roles on the board today.
 - WorkOS 🛡️
 - Zapier
 
-### Eightfold (4)
+### Eightfold (9)
 
+- CACI
+- Citi
 - Lockheed Martin
 - Lumen
 - Microsoft
+- Morgan Stanley
+- NVIDIA
+- PayPal
 - Qualcomm
 
-### Greenhouse (146)
+### Greenhouse (156)
 
-- Abnormal AI 🛡️
 - Accenture Federal Services
 - Affirm
 - Air
@@ -229,6 +248,7 @@ Employers with open roles on the board today.
 - Bishop Fox 🛡️
 - Bitwarden 🛡️
 - Block
+- Blue Sky Innovators
 - Blumira 🛡️
 - Brex
 - Brinqa 🛡️
@@ -246,7 +266,6 @@ Employers with open roles on the board today.
 - Coinbase
 - ConsenSys
 - Corelight 🛡️
-- Cribl
 - Dashlane 🛡️
 - Databricks
 - Datadog
@@ -268,7 +287,9 @@ Employers with open roles on the board today.
 - Finite State 🛡️
 - Fireblocks 🛡️
 - Gemini
+- General Matter
 - GitLab
+- GoFundMe
 - Goodfire 🛡️
 - Grafana Labs
 - GreyNoise 🛡️
@@ -276,6 +297,7 @@ Employers with open roles on the board today.
 - Gusto
 - Halcyon 🛡️
 - HawkEye 360
+- HeartFlow
 - HiddenLayer 🛡️
 - Huntress 🛡️
 - HYPR 🛡️
@@ -288,12 +310,15 @@ Employers with open roles on the board today.
 - Keeper Security 🛡️
 - Keyfactor 🛡️
 - KnowBe4 🛡️
+- Lila Sciences
 - Lyft
 - Mercury
+- Minitab
 - MongoDB
 - Netcraft 🛡️
 - Netskope 🛡️
 - New Relic
+- Nintendo
 - Nozomi Networks 🛡️
 - Obsidian Security 🛡️
 - Okta 🛡️
@@ -313,17 +338,21 @@ Employers with open roles on the board today.
 - Ripple
 - Robinhood
 - Roblox
+- Rocket Lab Corporation
 - Rubrik
 - runZero 🛡️
 - SafeBreach 🛡️
 - Salt Security 🛡️
 - Samsara
+- Samsung Research America
 - Scale AI
+- Schonfeld
 - SecurityScorecard 🛡️
 - SentinelOne 🛡️
 - Shift5 🛡️
 - Socket 🛡️
 - SonicWall 🛡️
+- SpaceX
 - SpecterOps 🛡️
 - SpyCloud 🛡️
 - STR 🛡️
@@ -334,6 +363,7 @@ Employers with open roles on the board today.
 - Tailscale 🛡️
 - Tanium 🛡️
 - Tenable 🛡️
+- The New York Times
 - Tines 🛡️
 - Toast
 - Together AI
@@ -342,6 +372,7 @@ Employers with open roles on the board today.
 - Transcend 🛡️
 - Transmit Security 🛡️
 - Twilio
+- Twitch
 - Two Six Technologies 🛡️
 - Valimail 🛡️
 - Vannevar Labs
@@ -350,7 +381,6 @@ Employers with open roles on the board today.
 - Veriff 🛡️
 - Verkada
 - Wiz 🛡️
-- xAI
 - Yubico 🛡️
 - Zscaler 🛡️
 
@@ -361,7 +391,7 @@ Employers with open roles on the board today.
 - PNNL
 - State Farm
 
-### Lever (20)
+### Lever (19)
 
 - Anchorage Digital
 - Anomali 🛡️
@@ -375,38 +405,47 @@ Employers with open roles on the board today.
 - METR 🛡️
 - Palantir
 - Saviynt 🛡️
-- Secureframe 🛡️
 - Sonatype 🛡️
 - StackHawk 🛡️
 - Sysdig 🛡️
+- Tevora 🛡️
 - Twingate 🛡️
 - Very Good Security 🛡️
 - WatchGuard 🛡️
-- Xage Security 🛡️
 
-### Oracle (14)
+### Oracle (19)
 
+- Akamai Technologies
 - American Express
 - BDO
 - BNY
 - Chubb
 - Citizens
+- Emerson Electric
 - Fortinet 🛡️
 - Goldman Sachs
 - Grant Thornton
 - Honeywell
 - Idaho National Laboratory
 - JPMorgan Chase
+- Kroll
+- Navy Federal
+- Oceaneering
 - Oracle
 - SAIC
 - Southern Company
 
-### Phenom (4)
+### Phenom (9)
 
+- Adobe
 - BAE Systems
 - Battelle
+- Cisco
+- HPE
+- ICF
 - MITRE
 - RTX
+- State Street
 
 ### Pinpoint (2)
 
@@ -419,7 +458,7 @@ Employers with open roles on the board today.
 - Lansweeper
 - Wallarm 🛡️
 
-### SmartRecruiters (7)
+### SmartRecruiters (8)
 
 - Check Point 🛡️
 - Jscrambler 🛡️
@@ -428,8 +467,9 @@ Employers with open roles on the board today.
 - Sectigo 🛡️
 - Securiti 🛡️
 - ServiceNow
+- Wellmark
 
-### Workable (16)
+### Workable (17)
 
 - Action1 🛡️
 - Anvilogic 🛡️
@@ -443,14 +483,14 @@ Employers with open roles on the board today.
 - Metomic 🛡️
 - Mindgard 🛡️
 - Ordr 🛡️
+- ProArch
 - Proficio 🛡️
 - ReversingLabs 🛡️
 - Stellar Cyber 🛡️
 - Trail of Bits 🛡️
 
-### Workday (109)
+### Workday (99)
 
-- Adobe
 - Aerospace Corporation
 - AeroVironment
 - Allstate
@@ -467,12 +507,9 @@ Employers with open roles on the board today.
 - Boeing
 - Booz Allen Hamilton
 - Broadcom
-- CACI
 - Capital One
 - Cardinal Health
 - CDW
-- Cisco
-- Citi
 - Comcast
 - CrowdStrike 🛡️
 - CVS Health
@@ -495,9 +532,7 @@ Employers with open roles on the board today.
 - GDIT
 - Guidehouse
 - HP Inc
-- HPE
 - Humana
-- ICF
 - Intel
 - Jamf
 - Johnson & Johnson
@@ -509,7 +544,6 @@ Employers with open roles on the board today.
 - McKesson
 - Medtronic
 - Merck
-- Morgan Stanley
 - Motorola Solutions
 - National Laboratory of the Rockies
 - Nationwide
@@ -517,11 +551,9 @@ Employers with open roles on the board today.
 - Nike
 - Northern Trust
 - Northrop Grumman
-- NVIDIA
 - Optiv 🛡️
 - Palo Alto Networks 🛡️
 - Parsons
-- PayPal
 - Pfizer
 - PNC
 - Proofpoint 🛡️
@@ -538,7 +570,6 @@ Employers with open roles on the board today.
 - Salesforce
 - Sierra Nevada Corporation
 - Software Engineering Institute
-- State Street
 - Synchrony
 - T-Mobile
 - Target

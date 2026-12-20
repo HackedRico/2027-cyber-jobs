@@ -362,10 +362,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://instacart.careers/job/?gh_jid=8080512",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-07-22",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Chainalysis",
@@ -910,11 +911,9 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "",
+    "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
     "source": "Lever",
-    "date_added": "2026-09-09",
-    "closed": true,
-    "closed_date": "2026-10-31"
+    "date_added": "2026-09-09"
   },
   {
     "company": "Immuta",
@@ -941,19 +940,6 @@
     "date_added": "2026-09-09",
     "closed": true,
     "closed_date": "2026-12-14"
-  },
-  {
-    "company": "The Cigna Group",
-    "role": "The Cigna Group's Technology Development Program - Cybersecurity Track Summer Internship",
-    "location": "Bloomfield, CT; St. Louis, MO",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-09",
-    "closed": true,
-    "closed_date": "2026-10-18"
   },
   {
     "company": "Northrop Grumman",
@@ -1144,19 +1130,6 @@
     "date_added": "2026-09-16",
     "closed": true,
     "closed_date": "2026-11-12"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2027 Cyber Software Engineer\u00a0Intern - Cincinnati OH",
-    "location": "Cincinnati, OH",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-16",
-    "closed": true,
-    "closed_date": "2026-10-18"
   },
   {
     "company": "RTX",
@@ -1416,11 +1389,9 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-24",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://careers.rtx.com/global/en/job/01877893",
+    "source": "Phenom",
+    "date_added": "2026-09-24"
   },
   {
     "company": "RTX",
@@ -1811,11 +1782,9 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://careers.rtx.com/global/en/job/01872177",
+    "source": "Phenom",
+    "date_added": "2026-09-28"
   },
   {
     "company": "AeroVironment",
@@ -2477,19 +2446,6 @@
   },
   {
     "company": "Johns Hopkins APL",
-    "role": "2026 PhD Graduate \u2013 Wireless Communications Engineer \u2013 Wireless Cyber Capabilities",
-    "location": "Laurel, MD",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Jibe",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
-    "company": "Johns Hopkins APL",
     "role": "2027 Internship - Cybersecurity - Mission Engineering",
     "location": "Laurel, MD",
     "type": "intern",
@@ -2860,23 +2816,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://caci.wd1.myworkdayjobs.com/External/job/Springfield-VA-US/Cyber-Security-Intern---Summer-2027_333046",
-    "source": "Workday",
-    "date_added": "2026-10-02",
-    "missing_since": "2026-12-14"
-  },
-  {
-    "company": "CACI",
-    "role": "Network / Cybersecurity Intern - Summer 2027",
-    "location": "High Point, NC",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
     "url": "",
     "source": "Workday",
     "date_added": "2026-10-02",
     "closed": true,
-    "closed_date": "2026-10-19"
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Vanguard",
@@ -3046,19 +2990,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "The Cigna Group",
-    "role": "The Cigna Group's Technology Development Program  -  Infrastructure & Cloud Engineering Track Summer Internship",
-    "location": "Bloomfield, CT",
-    "type": "intern",
-    "category": "Cloud Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
     "company": "Software Engineering Institute",
     "role": "Associate Solutions Engineer",
     "location": "Pittsburgh, PA; Arlington, VA",
@@ -3078,9 +3009,12 @@
     "type": "earlycareer",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Junior-Solution-Architect_26993769",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-03"
+    "date_added": "2026-10-03",
+    "last_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Junior-Solution-Architect_26993769",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "DXC Technology",
@@ -3285,10 +3219,11 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170695",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Goldman Sachs",
@@ -3300,19 +3235,6 @@
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170724",
     "source": "Oracle",
     "date_added": "2026-10-03"
-  },
-  {
-    "company": "BDO",
-    "role": "Associate Systems Engineer (Hybrid Cloud)",
-    "location": "Grand Rapids, MI; Kalamazoo, MI",
-    "type": "earlycareer",
-    "category": "Cloud Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-18"
   },
   {
     "company": "BDO",
@@ -3412,19 +3334,6 @@
   },
   {
     "company": "Battelle",
-    "role": "Early Career Vulnerability Researcher",
-    "location": "CHANTILLY, VA; COLUMBUS, OH",
-    "type": "earlycareer",
-    "category": "Offensive Security",
-    "clearance": true,
-    "url": "",
-    "source": "Phenom",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
-    "company": "Battelle",
     "role": "Junior Embedded Reverse Engineer/Vulnerability Researcher",
     "location": "COLUMBUS, OH",
     "type": "earlycareer",
@@ -3446,19 +3355,6 @@
     "date_added": "2026-10-03",
     "closed": true,
     "closed_date": "2026-11-12"
-  },
-  {
-    "company": "State Farm",
-    "role": "Summer 2027 Intern - Security Analyst - Ent Sec",
-    "location": "Bloomington, IL",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Jibe",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-19"
   },
   {
     "company": "RTX",
@@ -3509,19 +3405,6 @@
     "source": "Workday",
     "date_added": "2026-10-05",
     "missing_since": "2026-12-14"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2026 Associate Cybersecurity Analyst - Pathways Program - Redondo Beach CA",
-    "location": "Redondo Beach, CA",
-    "type": "newgrad",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-05",
-    "closed": true,
-    "closed_date": "2026-10-19"
   },
   {
     "company": "Northrop Grumman",
@@ -3643,9 +3526,12 @@
     "type": "intern",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-Intern_1214950",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-06"
+    "date_added": "2026-10-06",
+    "last_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-Intern_1214950",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "CACI",
@@ -3704,10 +3590,11 @@
     "type": "intern",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Splunk-Solutions-Engineer--Intern----United-States_2028084",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-08",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "NVIDIA",
@@ -3736,19 +3623,6 @@
     "closed_date": "2026-11-08"
   },
   {
-    "company": "Proofpoint",
-    "role": "AI Engineer II",
-    "location": "TX (US); FL (US); NC (US); CO (US); OR (US); WA (US); IL (US); MI (US); GA (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-08",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
     "company": "Entrust",
     "role": "Firmware Engineering Co-op",
     "location": "Shakopee, MN",
@@ -3760,19 +3634,6 @@
     "date_added": "2026-10-08",
     "closed": true,
     "closed_date": "2026-12-04"
-  },
-  {
-    "company": "AeroVironment",
-    "role": "Embedded Cybersecurity Engineer II",
-    "location": "Moorpark, CA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-08",
-    "closed": true,
-    "closed_date": "2026-10-19"
   },
   {
     "company": "Software Engineering Institute",
@@ -3891,9 +3752,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Key-Technology---Services--Cyber-Information-Security-Track-Rotational-Analyst-Program---Cleveland_R-41389-1",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-08"
+    "date_added": "2026-10-08",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "MITRE",
@@ -3937,7 +3800,8 @@
     "clearance": false,
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
     "source": "Greenhouse",
-    "date_added": "2026-10-10"
+    "date_added": "2026-10-10",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "Leidos",
@@ -3959,11 +3823,9 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-10",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://careers.rtx.com/global/en/job/01881403",
+    "source": "Phenom",
+    "date_added": "2026-10-10"
   },
   {
     "company": "RTX",
@@ -4087,19 +3949,6 @@
     "closed_date": "2026-11-05"
   },
   {
-    "company": "USAA",
-    "role": "Technology Risk & Compliance Advisor III (Junior Level)",
-    "location": "Charlotte, NC - CENTS",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-10",
-    "closed": true,
-    "closed_date": "2026-10-20"
-  },
-  {
     "company": "BDO",
     "role": "Assurance Intern, Technology Risk Assurance - Summer 2027 (Atlanta)",
     "location": "Atlanta, GA",
@@ -4165,19 +4014,6 @@
     "closed_date": "2026-12-14"
   },
   {
-    "company": "GDIT",
-    "role": "2027 Summer Intern - Defense Agencies (Cybersecurity)",
-    "location": "Falls Church, VA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-12",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
     "company": "BDO",
     "role": "Assurance Associate, Technology Risk Assurance - Summer 2027 (Dallas)",
     "location": "Dallas, TX",
@@ -4241,19 +4077,6 @@
     "closed_date": "2026-10-31"
   },
   {
-    "company": "BlackRock",
-    "role": "Associate, Technology Audit",
-    "location": "New York, NY",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-13",
-    "closed": true,
-    "closed_date": "2026-10-19"
-  },
-  {
     "company": "Fannie Mae",
     "role": "Jr. Cloud Automation Engineer",
     "location": "Reston, VA",
@@ -4265,19 +4088,6 @@
     "date_added": "2026-10-13",
     "closed": true,
     "closed_date": "2026-10-23"
-  },
-  {
-    "company": "Grant Thornton",
-    "role": "Risk Cyber Internal Audit Experienced Associate",
-    "location": "New York, NY; Edison, NJ",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-13",
-    "closed": true,
-    "closed_date": "2026-10-20"
   },
   {
     "company": "Johns Hopkins APL",
@@ -4318,58 +4128,6 @@
   },
   {
     "company": "GuidePoint Security",
-    "role": "Associate Security Engineer - AD/Entra ID (Remote in the US)",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-10-14",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
-    "company": "Chainalysis",
-    "role": "Software Engineer II, Compliance Core",
-    "location": "NY (US)",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Ashby",
-    "date_added": "2026-10-14",
-    "closed": true,
-    "closed_date": "2026-10-18"
-  },
-  {
-    "company": "CACI",
-    "role": "Cyber Security Engineer, Jr.",
-    "location": "Florham Park, NJ",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-14",
-    "closed": true,
-    "closed_date": "2026-10-20"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2027 S/W Cybersecurity Intern \u2013 Annapolis MD",
-    "location": "Annapolis, MD",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-14",
-    "closed": true,
-    "closed_date": "2026-10-20"
-  },
-  {
-    "company": "GuidePoint Security",
     "role": "Cybersecurity Presales Intern - GPSU/Heartland (Tulsa)",
     "location": "Remote (US)",
     "type": "intern",
@@ -4401,11 +4159,9 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-15",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://nvidia.eightfold.ai/careers/job/893397683987",
+    "source": "Eightfold",
+    "date_added": "2026-10-15"
   },
   {
     "company": "Salesforce",
@@ -4419,19 +4175,6 @@
     "date_added": "2026-10-15",
     "closed": true,
     "closed_date": "2026-11-01"
-  },
-  {
-    "company": "HPE",
-    "role": "Graduate Cloud Developer",
-    "location": "San Jose, CA",
-    "type": "newgrad",
-    "category": "Cloud Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-15",
-    "closed": true,
-    "closed_date": "2026-10-19"
   },
   {
     "company": "Elevance Health",
@@ -4586,10 +4329,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-II_1214980",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-16",
-    "missing_since": "2026-11-15"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Together AI",
@@ -4728,9 +4472,12 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
+    "url": "",
     "source": "Greenhouse",
-    "date_added": "2026-10-17"
+    "date_added": "2026-10-17",
+    "last_url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Cisco",
@@ -4842,10 +4589,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799827",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-10-20",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Fortinet",
@@ -4889,9 +4637,10 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
-    "source": "Workday",
-    "date_added": "2026-10-21"
+    "url": "https://careers.adobe.com/us/en/job/R173001",
+    "source": "Phenom",
+    "date_added": "2026-10-21",
+    "last_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001"
   },
   {
     "company": "Federal Reserve System",
@@ -5365,9 +5114,12 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Full-Time-Analyst--Irving-2027-_26999831",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-24"
+    "date_added": "2026-10-24",
+    "last_url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Full-Time-Analyst--Irving-2027-_26999831",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Citi",
@@ -5376,9 +5128,12 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-10-24"
+    "date_added": "2026-10-24",
+    "last_url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "HPE",
@@ -5489,12 +5244,10 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "",
+    "url": "https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team",
     "source": "Amazon Jobs",
     "date_added": "2026-10-26",
-    "last_url": "https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team",
-    "closed": true,
-    "closed_date": "2026-12-19"
+    "last_url": "https://www.amazon.jobs/en/jobs/10588732/security-engineer-ii-aws-proactive-security-team"
   },
   {
     "company": "Amazon",
@@ -5519,7 +5272,8 @@
     "clearance": false,
     "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7",
     "source": "Lever",
-    "date_added": "2026-10-27"
+    "date_added": "2026-10-27",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "PwC",
@@ -5885,11 +5639,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-30",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "url": "https://careers.rtx.com/global/en/job/01885961",
+    "source": "Phenom",
+    "date_added": "2026-10-30"
   },
   {
     "company": "RTX",
@@ -5948,10 +5700,11 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-02",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Guidehouse",
@@ -5984,10 +5737,11 @@
     "type": "earlycareer",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Associate-Solutions-Engineer---United-States_2017853",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-02",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Motorola Solutions",
@@ -6207,10 +5961,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Cybersecurity-Intern---Summer-2027_R0138587",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-05",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Federal Reserve System",
@@ -6295,11 +6050,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016025",
     "source": "Oracle",
-    "date_added": "2026-11-06",
-    "closed": true,
-    "closed_date": "2026-11-25"
+    "date_added": "2026-11-06"
   },
   {
     "company": "Amazon",
@@ -6336,9 +6089,12 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://abnormal.ai/careers/jobs/8197230003?gh_jid=8197230003",
+    "url": "",
     "source": "Greenhouse",
-    "date_added": "2026-11-07"
+    "date_added": "2026-11-07",
+    "last_url": "https://abnormal.ai/careers/jobs/8197230003?gh_jid=8197230003",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Scale AI",
@@ -6410,10 +6166,9 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23620",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619",
     "source": "Oracle",
-    "date_added": "2026-11-07",
-    "missing_since": "2026-12-17"
+    "date_added": "2026-11-07"
   },
   {
     "company": "CACI",
@@ -6510,10 +6265,11 @@
     "type": "intern",
     "category": "AppSec & ProdSec",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Microsoft",
@@ -6611,7 +6367,8 @@
     "clearance": true,
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007",
     "source": "Greenhouse",
-    "date_added": "2026-11-11"
+    "date_added": "2026-11-11",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "Dragos",
@@ -6633,10 +6390,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Cloud-Engineer-II--Full-Time----United-States_2031378",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-11",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "SAIC",
@@ -7035,10 +6793,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8312417",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Coinbase",
@@ -7093,10 +6852,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6208024004?gh_jid=6208024004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "GuidePoint Security",
@@ -7164,10 +6924,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5454389008",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Two Six Technologies",
@@ -7178,7 +6939,8 @@
     "clearance": true,
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6208410004",
     "source": "Greenhouse",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "Accenture Federal Services",
@@ -7777,17 +7539,6 @@
     "closed_date": "2026-12-05"
   },
   {
-    "company": "JPMorgan Chase",
-    "role": "AWS Software Engineer II - Full Stack/Java/React",
-    "location": "Jersey City, NJ",
-    "type": "earlycareer",
-    "category": "Cloud Engineering",
-    "clearance": false,
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790526",
-    "source": "Oracle",
-    "date_added": "2026-11-17"
-  },
-  {
     "company": "Fortinet",
     "role": "Early Careers: Software Developer Engineer",
     "location": "Sunnyvale, CA",
@@ -7987,7 +7738,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
     "source": "Greenhouse",
-    "date_added": "2026-11-21"
+    "date_added": "2026-11-21",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "ServiceNow",
@@ -8166,8 +7918,7 @@
     "clearance": false,
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2502",
     "source": "Oracle",
-    "date_added": "2026-11-26",
-    "missing_since": "2026-12-17"
+    "date_added": "2026-11-26"
   },
   {
     "company": "Lockheed Martin",
@@ -8218,27 +7969,17 @@
     "date_added": "2026-12-01"
   },
   {
-    "company": "SpyCloud",
-    "role": "Support Engineer I",
-    "location": "Austin, TX",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "https://job-boards.greenhouse.io/spycloud/jobs/8220059003",
-    "source": "Greenhouse",
-    "date_added": "2026-12-01"
-  },
-  {
     "company": "Lockheed Martin",
     "role": "Information System Security Officer- Intern",
     "location": "Liverpool, NY",
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-12-01",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Microsoft",
@@ -8269,9 +8010,12 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://abnormal.ai/careers/jobs/8015189003?gh_jid=8015189003",
+    "url": "",
     "source": "Greenhouse",
-    "date_added": "2026-12-03"
+    "date_added": "2026-12-03",
+    "last_url": "https://abnormal.ai/careers/jobs/8015189003?gh_jid=8015189003",
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "SAIC",
@@ -8306,7 +8050,8 @@
     "clearance": false,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478013947",
     "source": "Eightfold",
-    "date_added": "2026-12-03"
+    "date_added": "2026-12-03",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "Amazon",
@@ -8339,7 +8084,8 @@
     "clearance": false,
     "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
     "source": "Lever",
-    "date_added": "2026-12-04"
+    "date_added": "2026-12-04",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "SAIC",
@@ -8433,17 +8179,6 @@
     "clearance": false,
     "url": "https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da",
     "source": "Ashby",
-    "date_added": "2026-12-04"
-  },
-  {
-    "company": "BAE Systems",
-    "role": "Forensic Analyst Intern",
-    "location": "San Diego, CA",
-    "type": "intern",
-    "category": "Forensics & IR",
-    "clearance": false,
-    "url": "https://jobs.baesystems.com/global/en/job/133532BR",
-    "source": "Phenom",
     "date_added": "2026-12-04"
   },
   {
@@ -8580,10 +8315,11 @@
     "type": "earlycareer",
     "category": "Threat Intelligence",
     "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557079276",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-12-08",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Johns Hopkins APL",
@@ -8886,10 +8622,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620017",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-14",
-    "missing_since": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "SAIC",
@@ -9173,10 +8910,11 @@
     "type": "intern",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Data Systems Analysts",
@@ -9207,10 +8945,11 @@
     "type": "intern",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Samsung Research America",
@@ -9265,7 +9004,8 @@
     "clearance": false,
     "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "TikTok",
@@ -9385,10 +9125,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Entrust",
@@ -9397,10 +9138,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-16"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "Johns Hopkins APL",
@@ -9422,7 +9164,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/huntress/jobs/8224017003",
     "source": "Greenhouse",
-    "date_added": "2026-12-16"
+    "date_added": "2026-12-16",
+    "missing_since": "2026-12-20"
   },
   {
     "company": "Roblox",
@@ -9464,10 +9207,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://www.tesla.com/careers/search/job/281473",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-16",
-    "missing_since": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-20"
   },
   {
     "company": "GuidePoint Security",
@@ -9589,5 +9333,1171 @@
     "url": "https://lifeattiktok.com/search/7720069798315804933",
     "source": "Simplify",
     "date_added": "2026-12-17"
+  },
+  {
+    "company": "Anduril",
+    "role": "Associate Systems Security Engineer, Program Protection",
+    "location": "Costa Mesa, CA",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Blue Sky Innovators",
+    "role": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+    "location": "Reston, VA",
+    "type": "intern",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "General Matter",
+    "role": "Summer 2027 Internship - Information Security Engineer",
+    "location": "Los Angeles, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "GoFundMe",
+    "role": "Infrastructure Security Intern (2027)",
+    "location": "San Francisco, CA",
+    "type": "intern",
+    "category": "Cloud & Infra Security",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "HeartFlow",
+    "role": "Information Security Analyst Intern (Summer 2027)",
+    "location": "San Francisco, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Lila Sciences",
+    "role": "Co-Op, IT/OT Security Analyst",
+    "location": "Cambridge, MA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Minitab",
+    "role": "Cybersecurity Intern (Summer 2027)",
+    "location": "State College, PA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/minitab/jobs/8200356003",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Roblox",
+    "role": "Software Engineer, Account Authentication",
+    "location": "San Mateo, CA",
+    "type": "earlycareer",
+    "category": "Identity & IAM",
+    "clearance": false,
+    "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Schonfeld",
+    "role": "2027 Cybersecurity Operations Intern",
+    "location": "New York, NY",
+    "type": "intern",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "AI Security Software Engineer (Starshield)",
+    "location": "Washington, DC",
+    "type": "earlycareer",
+    "category": "AI Security & Safety",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8880570002?gh_jid=8880570002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "AI Security Software Engineer (Starshield)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AI Security & Safety",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8880556002?gh_jid=8880556002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Embedded Security Engineer (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719857002?gh_jid=8719857002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Embedded Security Engineer (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719858002?gh_jid=8719858002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Embedded Security Engineer (Starlink)",
+    "location": "Bastrop, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719863002?gh_jid=8719863002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Security Software (Starshield)",
+    "location": "Washington, DC",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Security Software (Starshield)",
+    "location": "Hawthorne, CA",
+    "type": "newgrad",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+    "location": "Redmond, WA",
+    "type": "newgrad",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "newgrad",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+    "location": "Palo Alto, CA",
+    "type": "newgrad",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+    "location": "Bastrop, TX",
+    "type": "newgrad",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Product Security Engineer (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719856002?gh_jid=8719856002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Product Security Engineer (Starlink)",
+    "location": "Bastrop, TX",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719864002?gh_jid=8719864002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Product Security Engineer (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719859002?gh_jid=8719859002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Product Security Engineer (Starshield)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8738670002?gh_jid=8738670002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Product Security Engineer (Starshield)",
+    "location": "Washington, DC",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8738708002?gh_jid=8738708002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Analyst (Threat Detection)",
+    "location": "Palo Alto, CA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8959550002?gh_jid=8959550002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Analyst (Vulnerability Management)",
+    "location": "Starbase, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8973360002?gh_jid=8973360002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer",
+    "location": "Starbase, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8893742002?gh_jid=8893742002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8567571002?gh_jid=8567571002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer",
+    "location": "Bastrop, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8893743002?gh_jid=8893743002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Application Security)",
+    "location": "Palo Alto, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8972637002?gh_jid=8972637002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Blue Team)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8611050002?gh_jid=8611050002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Blue Team)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8611223002?gh_jid=8611223002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Detection Engineering)",
+    "location": "Palo Alto, CA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8959556002?gh_jid=8959556002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Detection Engineering)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8650242002?gh_jid=8650242002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Infrastructure)",
+    "location": "Bastrop, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8893745002?gh_jid=8893745002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (OT)",
+    "location": "Starbase, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8893744002?gh_jid=8893744002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (OT)",
+    "location": "Cape Canaveral, FL",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8854691002?gh_jid=8854691002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Platform Security)",
+    "location": "Palo Alto, CA",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8972642002?gh_jid=8972642002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Engineer (Vulnerability Management)",
+    "location": "Starbase, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8843974002?gh_jid=8843974002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719860002?gh_jid=8719860002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer (Starlink)",
+    "location": "Bastrop, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719865002?gh_jid=8719865002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719854002?gh_jid=8719854002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer (Starshield)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8795658002?gh_jid=8795658002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer (Starshield)",
+    "location": "Washington, DC",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8795665002?gh_jid=8795665002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Security Software Engineer - Top Secret Clearance",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8564158002?gh_jid=8564158002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Access Control and Secrets (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Access Control and Secrets (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8989833002?gh_jid=8989833002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Identity and Access (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969418002?gh_jid=8969418002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Identity and Access (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Infrastructure (Starlink)",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Software Security Engineer, Infrastructure (Starlink)",
+    "location": "Hawthorne, CA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969453002?gh_jid=8969453002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "SpaceX",
+    "role": "Splunk Engineer",
+    "location": "Redmond, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8846233002?gh_jid=8846233002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tanium",
+    "role": "AI Data Scientist Intern - Summer 2027",
+    "location": "Durham, NC; Emeryville, CA",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": true,
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "The New York Times",
+    "role": "Cybersecurity Intern",
+    "location": "New York, NY",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Twitch",
+    "role": "Software Dev Engineer I - Security Platform",
+    "location": "San Francisco, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Keyfactor",
+    "role": "Associate PKI Operations Engineer",
+    "location": "Cleveland, OH",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/keyfactorinc/jobs/6294567004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Keyfactor",
+    "role": "PKI Operations Engineer",
+    "location": "Cleveland, OH",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/keyfactorinc/jobs/6294549004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Enterprise Risk Management",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Healthcare",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - International Organization for Standardization (ISO)",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Payments",
+    "location": "Fairfax, VA; Irvine, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Solutions",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer 2027 - Threat",
+    "location": "Irvine, CA; Fairfax, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Tevora",
+    "role": "Cybersecurity Internship Summer2027 - Federal",
+    "location": "Fairfax, VA; Irvine, CA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d",
+    "source": "Lever",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Abnormal AI",
+    "role": "Software Engineer II, Attack Detection",
+    "location": "USA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://jobs.ashbyhq.com/Abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0",
+    "source": "Ashby",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Abnormal AI",
+    "role": "Software Engineer 2 - Development Infrastructure",
+    "location": "USA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://jobs.ashbyhq.com/Abnormal.ai/3028f557-6064-4796-9964-c93be403d2d4",
+    "source": "Ashby",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Abnormal AI",
+    "role": "L1 Technical Support Engineer, (Spanish Speaking)",
+    "location": "USA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://jobs.ashbyhq.com/Abnormal.ai/003f9587-43b8-44c8-945d-d21f2bdc5a6a",
+    "source": "Ashby",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Secureframe",
+    "role": "Software Engineer, New Grad",
+    "location": "New York, NY",
+    "type": "newgrad",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb",
+    "source": "Ashby",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Wellmark",
+    "role": "Cyber Security Internship",
+    "location": "Des Moines, IA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918178",
+    "source": "SmartRecruiters",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "ProArch",
+    "role": "Cybersecurity Intern - Security Consulting",
+    "location": "Atlanta, GA; Remote (US)",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://apply.workable.com/proarch-3/j/BD5ADDAFB9/",
+    "source": "Workable",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Product Security Engineer)",
+    "location": "Vienna, VA",
+    "type": "intern",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Product Security Engineer)",
+    "location": "Vienna, VA; United States",
+    "type": "intern",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32334",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Identity & Access Management)",
+    "location": "Vienna, VA; Pensacola, FL",
+    "type": "intern",
+    "category": "Identity & IAM",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32339",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Technical Risk Analyst - Security)",
+    "location": "Vienna, VA; Pensacola, FL; Winchester, VA",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32352",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)",
+    "location": "Vienna, VA; Pensacola, FL; Winchester, VA",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32360",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Summer Associate Internship (Information Security Analyst)",
+    "location": "Vienna, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32378",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Oceaneering",
+    "role": "IT/OT CyberSecurity Intern",
+    "location": "Houston, TX",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11623",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Oceaneering",
+    "role": "IT Security Architecture Intern",
+    "location": "Houston, TX",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11613",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Oceaneering",
+    "role": "CyberSecurity SOC Intern",
+    "location": "Houston, TX",
+    "type": "intern",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11594",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Oceaneering",
+    "role": "Information Security Specialist II",
+    "location": "Suitland, MD",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11438",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Honeywell",
+    "role": "Cybersecurity Data Engineering & AI/Analytics Intern",
+    "location": "Charlotte, NC",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Idaho National Laboratory",
+    "role": "Linux System & Cloud Administrator Intern- Spring 2027",
+    "location": "Idaho Falls, ID",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2450",
+    "source": "Oracle",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "CACI",
+    "role": "Cyber Engineering Intern - Summer 2027",
+    "location": "Aberdeen Proving Ground, MD",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://caci.eightfold.ai/careers/job/1443155223519",
+    "source": "Eightfold",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "CACI",
+    "role": "Information System Security Officer (ISSO)",
+    "location": "Annapolis Junction, MD",
+    "type": "earlycareer",
+    "category": "GRC & Risk",
+    "clearance": true,
+    "url": "https://caci.eightfold.ai/careers/job/1443154358043",
+    "source": "Eightfold",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "CACI",
+    "role": "DevSecOps Engineer",
+    "location": "King of Prussia, PA; Aurora, CO; Chantilly, VA",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": true,
+    "url": "https://caci.eightfold.ai/careers/job/1443154169830",
+    "source": "Eightfold",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Citi",
+    "role": "Application Security Penetration Engineer",
+    "location": "Irving, TX; Jacksonville, FL; Tampa, FL",
+    "type": "earlycareer",
+    "category": "Offensive Security",
+    "clearance": false,
+    "url": "https://citi.eightfold.ai/careers/job/859038414368",
+    "source": "Eightfold",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Adobe",
+    "role": "2027 Intern - Security Engineer",
+    "location": "Lehi, UT",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://careers.adobe.com/us/en/job/R173000",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "HPE",
+    "role": "Networking & Cybersecurity Intern",
+    "location": "Westford, Massachusetts, 01886",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://careers.hpe.com/us/en/job/1214057",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "HPE",
+    "role": "Cloud Engineer Intern",
+    "location": "Spring, Texas, 77389-1767; Andover, Massachusetts, 01810-5897; Bloomington, Minnesota, 55425-2640; Chippewa Falls, Wisconsin, 54729; Durham, North Carolina, 27709; Ft. Collins, Colorado, 80525; Roseville, California, 95747; San Jose, California, 95134; Sunnyvale, California, 94085-4022; Westford, Massachusetts, 01886",
+    "type": "intern",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://careers.hpe.com/us/en/job/1213629",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "HPE",
+    "role": "Firmware Engineering Security Intern",
+    "location": "Sunnyvale, California, 94089",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://careers.hpe.com/us/en/job/1214254",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "RTX",
+    "role": "Systems Security Engineer II (SSE) - Cyber",
+    "location": "woburn, MA; marlborough, MA; tewksbury, MA; portsmouth, RI",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01892135",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "RTX",
+    "role": "Battlespace Cybersecurity Engineer II",
+    "location": "cedar rapids, IA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01890071",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "RTX",
+    "role": "Systems Security Engineer II - Anti-Tamper /  Program Protection",
+    "location": "tucson, AZ",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01892210",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "RTX",
+    "role": "Cybersecurity Engineer II",
+    "location": "tewksbury, MA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01894249",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "RTX",
+    "role": "Systems Security Engineer II - P2 (Onsite-El Segundo, CA)",
+    "location": "el segundo, CA",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01895383",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "State Street",
+    "role": "AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)",
+    "location": "Austin, TX",
+    "type": "intern",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://careers.statestreet.com/global/en/job/R-801284",
+    "source": "Phenom",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II - AMZ27954.1",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10630304/security-engineer-ii-amz27954-1",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II - AMZ10593712",
+    "location": "Dallas, TX",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10631417/security-engineer-ii-amz10593712",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Amazon",
+    "role": "Security Engineer II, AWS Security Corporate Response",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10632628/security-engineer-ii-aws-security-corporate-response",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Amazon",
+    "role": "Data Engineer I, Veritas, Security Tools Foundation",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation",
+    "source": "Amazon Jobs",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Proofpoint",
+    "role": "AI Engineer Intern",
+    "location": "WA (US); CA (US); TX (US); FL (US); NYC, NY; IL (US)",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+    "source": "Simplify",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Proofpoint",
+    "role": "Software Engineer Intern",
+    "location": "Sunnyvale, CA",
+    "type": "intern",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+    "source": "Simplify",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Ambiq",
+    "role": "MCU Software Security Intern",
+    "location": "Austin, TX",
+    "type": "intern",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
+    "source": "Simplify",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "Northwestern Medicine",
+    "role": "Solutions Engineer Associate",
+    "location": "Chicago, IL",
+    "type": "earlycareer",
+    "category": "Solutions Architecture",
+    "clearance": false,
+    "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
+    "source": "Simplify",
+    "date_added": "2026-12-20"
   }
 ]
