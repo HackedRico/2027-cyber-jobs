@@ -178,6 +178,9 @@ _refused_lock = threading.Lock()
 # boards, and the issue sent its reader to repair each one. A refusal is not a
 # broken board: nothing in companies.yml is wrong, and the next run asks again.
 _refused_boards = {}
+# Hosts that took no connection this run, kept apart from refusals so their boards stay FAILED.
+# Four dead Jibe hosts retried per search term ran four scrapes past the step limit from 2026-12-18.
+_down_hosts = set()
 
 
 def _is_bot_check(resp):
@@ -188,6 +191,8 @@ def _is_bot_check(resp):
 
 def _host_refused(url):
     host = _host_of(url)
+    if host in _down_hosts:
+        return True
     if host not in _refused_hosts:
         return False
     _note_refused_board(host)
@@ -216,6 +221,18 @@ def _mark_refused(url, label, why):
             return
         _refused_hosts.add(host)
     print(f'  [{_oneline(label)}] {why}: {host} is skipped for the rest of this run')
+
+
+def _mark_down(url, label, error):
+    host = _host_of(url)
+    if not isinstance(error, requests.exceptions.ConnectTimeout) or not host:
+        return
+    with _refused_lock:
+        if host in _down_hosts:
+            return
+        _down_hosts.add(host)
+    print(f'  [{_oneline(label)}] no connection after retries: {host} is skipped '
+          'for the rest of this run')
 
 
 def _left_host(url, resp, label):
@@ -272,6 +289,7 @@ def fetch_json(url, *, method='GET', label='', **kwargs):
         except requests.RequestException as e:
             if last:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
+                _mark_down(url, label, e)
                 return None
             _sleep_backoff(attempt)
             continue
@@ -1440,6 +1458,7 @@ def _get_json_patiently(url, *, method='GET', label='', **kwargs):
         except requests.RequestException as e:
             if delay is None:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
+                _mark_down(url, label, e)
                 return None
             time.sleep(delay)
             continue

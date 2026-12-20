@@ -230,6 +230,8 @@ root. Beyond what the linter enforces:
   retries, puts the host in `scrape_jobs._refused_hosts`, and no request path asks it again
   that run. New request code checks `_host_refused` first and calls `_mark_refused` on a
   refusal. Never retry a bot check, and never dress the scraper as a browser to pass one.
+  A connect timeout that outlasts the retries puts the host in `_down_hosts`, which
+  `_host_refused` also skips, while its boards stay FAILED rather than refused.
 
 ## Commits
 
