@@ -1,9 +1,4 @@
 greenhouse:
-- name: Abnormal AI
-  slug: abnormalsecurity
-  security_company: true
-  apply_hosts:
-  - abnormal.ai
 - name: Affirm
   slug: affirm
 - name: Air
@@ -67,6 +62,8 @@ greenhouse:
   slug: block
   apply_hosts:
   - block.xyz
+- name: Blue Sky Innovators
+  slug: blueskyinnovators
 - name: Brex
   slug: brex
   apply_hosts:
@@ -110,10 +107,6 @@ greenhouse:
 - name: Corelight
   slug: corelight
   security_company: true
-- name: Cribl
-  slug: cribl
-  apply_hosts:
-  - cribl.io
 - name: Databricks
   slug: databricks
   apply_hosts:
@@ -171,8 +164,12 @@ greenhouse:
   - www.fireblocks.com
 - name: Gemini
   slug: gemini
+- name: General Matter
+  slug: generalmatter
 - name: GitLab
   slug: gitlab
+- name: GoFundMe
+  slug: gofundme
 - name: Goodfire
   slug: goodfire
   security_company: true
@@ -191,6 +188,8 @@ greenhouse:
   security_company: true
 - name: HawkEye 360
   slug: hawkeye360
+- name: HeartFlow
+  slug: heartflowinc
 - name: HiddenLayer
   slug: hiddenlayer
   security_company: true
@@ -207,10 +206,14 @@ greenhouse:
 - name: KnowBe4
   slug: knowbe4
   security_company: true
+- name: Lila Sciences
+  slug: lilasciences
 - name: Lyft
   slug: lyft
 - name: Mercury
   slug: mercury
+- name: Minitab
+  slug: minitab
 - name: MongoDB
   slug: mongodb
   apply_hosts:
@@ -222,6 +225,10 @@ greenhouse:
   - www.netskope.com
 - name: New Relic
   slug: newrelic
+- name: Nintendo
+  slug: nintendo
+  apply_hosts:
+  - careers.nintendo.com
 - name: Nozomi Networks
   slug: nozominetworks
   security_company: true
@@ -276,6 +283,8 @@ greenhouse:
   slug: roblox
   apply_hosts:
   - careers.roblox.com
+- name: Rocket Lab Corporation
+  slug: rocketlab
 - name: Rubrik
   slug: rubrik
   apply_hosts:
@@ -294,8 +303,12 @@ greenhouse:
   slug: samsara
   apply_hosts:
   - www.samsara.com
+- name: Samsung Research America
+  slug: samsungresearchamericainternship
 - name: Scale AI
   slug: scaleai
+- name: Schonfeld
+  slug: schonfeld
 - name: SecurityScorecard
   slug: securityscorecard
   security_company: true
@@ -310,6 +323,8 @@ greenhouse:
 - name: Socket
   slug: socket
   security_company: true
+- name: SpaceX
+  slug: spacex
 - name: SpecterOps
   slug: specterops
   security_company: true
@@ -340,6 +355,8 @@ greenhouse:
 - name: Tenable
   slug: tenableinc
   security_company: true
+- name: The New York Times
+  slug: thenewyorktimes
 - name: Tines
   slug: tines
   security_company: true
@@ -362,6 +379,8 @@ greenhouse:
   - www.transmitsecurity.com
 - name: Twilio
   slug: twilio
+- name: Twitch
+  slug: twitch
 - name: Two Six Technologies
   slug: twosixtechnologies
   security_company: true
@@ -387,8 +406,6 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.wiz.io
-- name: xAI
-  slug: xai
 - name: Yubico
   slug: yubico
   security_company: true
@@ -512,20 +529,17 @@ lever:
 - name: Sysdig
   slug: sysdig
   security_company: true
+- name: Tevora
+  slug: tevora
+  security_company: true
 - name: Very Good Security
   slug: verygoodsecurity
-  security_company: true
-- name: Secureframe
-  slug: secureframe
   security_company: true
 - name: Anomali
   slug: anomali
   security_company: true
 - name: Twingate
   slug: twingate
-  security_company: true
-- name: Xage Security
-  slug: xage-security
   security_company: true
 - name: WatchGuard
   slug: watchguard
@@ -539,6 +553,11 @@ ashby:
 - name: 1Password
   slug: 1password
   security_company: true
+- name: Abnormal AI
+  slug: Abnormal.ai
+  security_company: true
+  apply_hosts:
+  - abnormal.ai
 - name: Airbyte
   slug: airbyte
 - name: Applied Intuition
@@ -558,6 +577,10 @@ ashby:
 - name: Credal
   slug: credal
   security_company: true
+- name: Cribl
+  slug: cribl
+  apply_hosts:
+  - cribl.io
 - name: Cyberhaven
   slug: cyberhaven
   security_company: true
@@ -628,6 +651,9 @@ ashby:
   security_company: true
 - name: Saronic
   slug: saronic
+- name: Secureframe
+  slug: secureframe
+  security_company: true
 - name: Semgrep
   slug: semgrep
   security_company: true
@@ -745,6 +771,8 @@ smartrecruiters:
   slug: LLNL
 - name: ServiceNow
   slug: ServiceNow
+- name: Wellmark
+  slug: WellmarkInc
 workable:
 - name: Galois
   slug: galois
@@ -761,6 +789,8 @@ workable:
 - name: Ordr
   slug: ordr-2
   security_company: true
+- name: ProArch
+  slug: proarch-3
 - name: ReversingLabs
   slug: reversinglabs
   security_company: true
@@ -1247,6 +1277,21 @@ workday:
   instance: wd5
   board: Workday
 oracle:
+- name: Akamai Technologies
+  host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+- name: Emerson Electric
+  host: hdjq.fa.us2.oraclecloud.com
+  site: CX_1
+- name: Kroll
+  host: hcxs.fa.us2.oraclecloud.com
+  site: CX_1
+- name: Navy Federal
+  host: fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com
+  site: nfcu
+- name: Oceaneering
+  host: ebfr.fa.us2.oraclecloud.com
+  site: CX_3001
 - name: SAIC
   host: eihu.fa.us8.oraclecloud.com
   site: CX

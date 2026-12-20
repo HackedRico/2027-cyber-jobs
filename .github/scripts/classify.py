@@ -437,6 +437,10 @@ CYBER_KEYWORDS = [
 # 'SOC 1', 'SOC 2' and 'SOC Reporting' are audit reports, not a security
 # operations center: 'SOC 1 Analyst I', 'SOC 1 Audit Associate'.
 SOC_AUDIT_GUARD = r'(?![\s-]*[12]\b)(?!\s+reporting\b)'
+# The same reports spelled out: Tevora 'Cybersecurity Internship Summer 2027 -
+# Systems and Organizations Controls (SOC)' is SOC 2 audit work.
+SOC_CONTROLS_RE = r'\bsystems? and organi[sz]ations? controls?\b'
+SOC_CONTROLS_GUARD = r'^(?!.*' + SOC_CONTROLS_RE + r')'
 # 'SOC Services' beside audit 'Assurance' is the same report work: Grant
 # Thornton 'Strategic Assurance and SOC Services Associate'.
 SOC_ASSURANCE_GUARD = r'^(?!.*(?<!information )\bassurance\b.*\bsoc services\b).*'
@@ -453,7 +457,7 @@ SOC_ASSURANCE_GUARD = r'^(?!.*(?<!information )\bassurance\b.*\bsoc services\b).
 # coding, and simulation". Microsoft abbreviates the hardware: 'SoC HW
 # (Digital, Analog or PnP) Validation Engineer'.
 SOC_CHIP_GUARD = r'^(?!.*\b(?:[cg]pus?|embedded|microarchitecture|design engineer)\b)'
-SOC_PATTERN = (SOC_CHIP_GUARD + SOC_ASSURANCE_GUARD
+SOC_PATTERN = (SOC_CHIP_GUARD + SOC_CONTROLS_GUARD + SOC_ASSURANCE_GUARD
                + r'\bsoc\b(?![\s,/-]+(?:asic|design|digital design|verification|rtl|'
                r'silicon|power|performance|hardware|hw|software|firmware|front[\s-]?end|'
                r'validation|architect(?:ure)?))' + SOC_AUDIT_GUARD)
@@ -930,7 +934,7 @@ CATEGORY_RULES = [
                    # which names no GRC work by itself.
                    r'(?<!cybersecurity & )(?<!cybersecurity and )technology controls|'
                    r'assessor|\bit/ia\b|\ba&a\b|\ba and a (?:engineer|analyst|specialist)|'
-                   r'assessment and authorization'),
+                   r'assessment and authorization|' + SOC_CONTROLS_RE),
     ('Security Engineering', r'security|cyber|infosec|cryptograph|privacy'),
     # Last, and gated in infer_category, so a cloud or presales title with a
     # security word keeps its security category and a cloud presales title

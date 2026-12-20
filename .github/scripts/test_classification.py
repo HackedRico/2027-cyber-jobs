@@ -833,6 +833,8 @@ CASES = [
     ('SOC 1 Audit Associate', 'Austin, TX', '', False, None),
     ('SOC Reporting Intern', 'Austin, TX', '', False, None),
     ('SOC 2 Compliance Analyst I', 'Austin, TX', '', False, ('earlycareer', 'GRC & Risk')),
+    ('Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)',
+     'Irvine, CA; Fairfax, VA', '', True, ('intern', 'GRC & Risk')),
 
     # -- seniority words inside a level name or an org unit --
     ('Member of Technical Staff, Security - New Grad', 'San Francisco, CA', '', False, ('newgrad', 'Security Engineering')),
