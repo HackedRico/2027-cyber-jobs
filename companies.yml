@@ -814,10 +814,6 @@ pinpoint:
   security_company: true
 
 workday:
-- name: Adobe
-  tenant: adobe
-  instance: wd5
-  board: external_experienced
 - name: Arctic Wolf
   tenant: arcticwolf
   instance: wd1
@@ -827,18 +823,10 @@ workday:
   tenant: bah
   instance: wd1
   board: BAH_Jobs
-- name: CACI
-  tenant: caci
-  instance: wd1
-  board: External
 - name: Capital One
   tenant: capitalone
   instance: wd12
   board: Capital_One
-- name: Cisco
-  tenant: cisco
-  instance: wd5
-  board: Cisco_Careers
 - name: CrowdStrike
   tenant: crowdstrike
   instance: wd5
@@ -889,10 +877,6 @@ workday:
   tenant: ngc
   instance: wd1
   board: northrop_grumman_external_site
-- name: NVIDIA
-  tenant: nvidia
-  instance: wd5
-  board: NVIDIAExternalCareerSite
 - name: Optiv
   tenant: optiv
   instance: wd5
@@ -909,10 +893,6 @@ workday:
   tenant: parsons
   instance: wd5
   board: Search
-- name: PayPal
-  tenant: paypal
-  instance: wd1
-  board: jobs
 - name: Proofpoint
   tenant: proofpoint
   instance: wd5
@@ -1013,10 +993,6 @@ workday:
   tenant: pae
   instance: wd1
   board: Amentum_Careers
-- name: ICF
-  tenant: icf
-  instance: wd5
-  board: ICFExternal_Career_Site
 - name: Guidehouse
   tenant: guidehouse
   instance: wd1
@@ -1029,10 +1005,6 @@ workday:
   tenant: avav
   instance: wd1
   board: AVAV
-- name: Morgan Stanley
-  tenant: ms
-  instance: wd5
-  board: External
 - name: Wells Fargo
   tenant: wf
   instance: wd1
@@ -1049,10 +1021,6 @@ workday:
   tenant: blackrock
   instance: wd1
   board: BlackRock_Professional
-- name: State Street
-  tenant: statestreet
-  instance: wd1
-  board: Global
 - name: Northern Trust
   tenant: ntrs
   instance: wd1
@@ -1133,10 +1101,6 @@ workday:
   tenant: ghr
   instance: wd1
   board: Lateral-US
-- name: Citi
-  tenant: citi
-  instance: wd5
-  board: '2'
 - name: PwC
   tenant: pwc
   instance: wd3
@@ -1153,10 +1117,6 @@ workday:
   tenant: rb
   instance: wd5
   board: FRS
-- name: HPE
-  tenant: hpe
-  instance: wd5
-  board: Jobsathpe
 - name: Kyndryl
   tenant: kyndryl
   instance: wd5
@@ -1334,6 +1294,12 @@ oracle:
   host: eeho.fa.us2.oraclecloud.com
   site: CX_45001
 eightfold:
+- name: CACI
+  tenant: caci
+  domain: caci.com
+- name: Citi
+  tenant: citi
+  domain: citi.com
 - name: Lockheed Martin
   tenant: lockheedmartin
   domain: lockheedmartin.com
@@ -1345,10 +1311,23 @@ eightfold:
   domain: microsoft.com
   search_terms:
   - security
+- name: Morgan Stanley
+  tenant: morganstanley
+  domain: morganstanley.com
+- name: NVIDIA
+  tenant: nvidia
+  domain: nvidia.com
+- name: PayPal
+  tenant: paypal
+  domain: paypal.com
 - name: Qualcomm
   tenant: qualcomm
   domain: qualcomm.com
 phenom:
+- name: Adobe
+  host: careers.adobe.com
+  lang: en_us
+  country: us
 - name: BAE Systems
   host: jobs.baesystems.com
   lang: en_global
@@ -1357,12 +1336,28 @@ phenom:
   host: jobs.battelle.org
   lang: en_us
   country: us
+- name: Cisco
+  host: careers.cisco.com
+  lang: en_global
+  country: global
+- name: HPE
+  host: careers.hpe.com
+  lang: en_us
+  country: us
+- name: ICF
+  host: careers.icf.com
+  lang: en_us
+  country: us
 - name: MITRE
   host: careers.mitre.org
   lang: en_us
   country: us
 - name: RTX
   host: careers.rtx.com
+  lang: en_global
+  country: global
+- name: State Street
+  host: careers.statestreet.com
   lang: en_global
   country: global
 jibe:
