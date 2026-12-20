@@ -189,7 +189,7 @@ def _is_bot_check(resp):
     return resp.headers.get('cf-mitigated', '').lower() == 'challenge'
 
 
-def _host_refused(url):
+def _host_skipped(url):
     host = _host_of(url)
     if host in _down_hosts:
         return True
@@ -223,9 +223,9 @@ def _mark_refused(url, label, why):
     print(f'  [{_oneline(label)}] {why}: {host} is skipped for the rest of this run')
 
 
-def _mark_down(url, label, error):
+def _mark_down(url, label):
     host = _host_of(url)
-    if not isinstance(error, requests.exceptions.ConnectTimeout) or not host:
+    if not host:
         return
     with _refused_lock:
         if host in _down_hosts:
@@ -278,7 +278,7 @@ def fetch_json(url, *, method='GET', label='', **kwargs):
     check: it and a 429 that outlasts the retries put the host in
     `_refused_hosts`, and a request to a host in that set is not sent.
     """
-    if _host_refused(url):
+    if _host_skipped(url):
         return None
     kwargs.setdefault('timeout', REQUEST_TIMEOUT)
     kwargs['stream'] = True
@@ -289,7 +289,8 @@ def fetch_json(url, *, method='GET', label='', **kwargs):
         except requests.RequestException as e:
             if last:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
-                _mark_down(url, label, e)
+                if isinstance(e, requests.exceptions.ConnectTimeout):
+                    _mark_down(url, label)
                 return None
             _sleep_backoff(attempt)
             continue
@@ -1109,7 +1110,7 @@ def workday_posting(url):
     tenant, instance, board, path = m.groups()
     api = f'https://{tenant}.{instance}.myworkdayjobs.com/wday/cxs/{tenant}/{board}{path}'
     label = f'Workday detail {tenant}'
-    if _host_refused(api):
+    if _host_skipped(api):
         return None, None
     try:
         with _session().get(api, headers={'Accept': 'application/json'},
@@ -1448,7 +1449,7 @@ EIGHTFOLD_EXPERIENCED_LEVELS = {'experienced professional'}
 
 
 def _get_json_patiently(url, *, method='GET', label='', **kwargs):
-    if _host_refused(url):
+    if _host_skipped(url):
         return None
     kwargs.setdefault('timeout', REQUEST_TIMEOUT)
     kwargs['stream'] = True
@@ -1458,7 +1459,8 @@ def _get_json_patiently(url, *, method='GET', label='', **kwargs):
         except requests.RequestException as e:
             if delay is None:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
-                _mark_down(url, label, e)
+                if isinstance(e, requests.exceptions.ConnectTimeout):
+                    _mark_down(url, label)
                 return None
             time.sleep(delay)
             continue
@@ -1731,7 +1733,7 @@ def eightfold_posting_state(url):
     tenant, pid = m.groups()
     api = f'https://{tenant}.eightfold.ai/api/pcsx/position_details'
     label = f'Eightfold detail {tenant}'
-    if _host_refused(api):
+    if _host_skipped(api):
         return None
     status, raw = None, None
     for delay in (*RATE_LIMIT_DELAYS, None):
@@ -1778,7 +1780,7 @@ def phenom_posting_state(url):
     """
     if not (url or '').startswith('https://') or not _valid_host(_host_of(url)):
         return None
-    if _host_refused(url):
+    if _host_skipped(url):
         return None
     try:
         with _session().get(url, timeout=REQUEST_TIMEOUT, stream=True,
