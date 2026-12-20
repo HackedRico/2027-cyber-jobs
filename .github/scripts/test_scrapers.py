@@ -3921,6 +3921,10 @@ def test_insert_sees_a_simplify_row_for_the_req_a_front_end_mirrors():
     check('the mirrored req is held by the Simplify row; another req or employer is not',
           [(r['company'], r['url']) for r in added],
           [('NVIDIA', other['url']), ('Acme', elsewhere['url'])])
+    # The orphan retire closes a moved employer's Workday rows before the insert.
+    closed = dict(simplify, source='Workday', closed=True, closed_date='2026-12-19')
+    added, _ = sj.insert_new_listings([closed], [job], {}, {}, '2026-12-19')
+    check('a closed row does not hold the req', [r['url'] for r in added], [job['url']])
 
 
 def test_insert_keeps_only_rows_check_outputs_accepts():

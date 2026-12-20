@@ -3296,7 +3296,7 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
     # links to Workday: NVIDIA's Eightfold 'PhD Research Intern, Agentic
     # Cybersecurity - Summer 2027' (JR2031797) went on beside its Simplify row.
     workday_reqs = {(e.get('company', '').casefold(), _workday_req(e['url']))
-                    for e in listings if e.get('url')}
+                    for e in listings if e.get('url') and not e.get('closed')}
     # Rows a dead-link sweep blanked; a still-live posting revives them so a
     # 403/transient false positive self-heals instead of staying 🔒 forever.
     blanked = {listing_dedup_key(e.get('company', ''), e.get('role', ''),
