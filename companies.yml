@@ -62,6 +62,8 @@ greenhouse:
   slug: block
   apply_hosts:
   - block.xyz
+- name: Blue Sky Innovators
+  slug: blueskyinnovators
 - name: Brex
   slug: brex
   apply_hosts:
@@ -162,8 +164,12 @@ greenhouse:
   - www.fireblocks.com
 - name: Gemini
   slug: gemini
+- name: General Matter
+  slug: generalmatter
 - name: GitLab
   slug: gitlab
+- name: GoFundMe
+  slug: gofundme
 - name: Goodfire
   slug: goodfire
   security_company: true
@@ -182,6 +188,8 @@ greenhouse:
   security_company: true
 - name: HawkEye 360
   slug: hawkeye360
+- name: HeartFlow
+  slug: heartflowinc
 - name: HiddenLayer
   slug: hiddenlayer
   security_company: true
@@ -198,10 +206,14 @@ greenhouse:
 - name: KnowBe4
   slug: knowbe4
   security_company: true
+- name: Lila Sciences
+  slug: lilasciences
 - name: Lyft
   slug: lyft
 - name: Mercury
   slug: mercury
+- name: Minitab
+  slug: minitab
 - name: MongoDB
   slug: mongodb
   apply_hosts:
@@ -213,6 +225,10 @@ greenhouse:
   - www.netskope.com
 - name: New Relic
   slug: newrelic
+- name: Nintendo
+  slug: nintendo
+  apply_hosts:
+  - careers.nintendo.com
 - name: Nozomi Networks
   slug: nozominetworks
   security_company: true
@@ -267,6 +283,8 @@ greenhouse:
   slug: roblox
   apply_hosts:
   - careers.roblox.com
+- name: Rocket Lab Corporation
+  slug: rocketlab
 - name: Rubrik
   slug: rubrik
   apply_hosts:
@@ -285,8 +303,12 @@ greenhouse:
   slug: samsara
   apply_hosts:
   - www.samsara.com
+- name: Samsung Research America
+  slug: samsungresearchamericainternship
 - name: Scale AI
   slug: scaleai
+- name: Schonfeld
+  slug: schonfeld
 - name: SecurityScorecard
   slug: securityscorecard
   security_company: true
@@ -301,6 +323,8 @@ greenhouse:
 - name: Socket
   slug: socket
   security_company: true
+- name: SpaceX
+  slug: spacex
 - name: SpecterOps
   slug: specterops
   security_company: true
@@ -331,6 +355,8 @@ greenhouse:
 - name: Tenable
   slug: tenableinc
   security_company: true
+- name: The New York Times
+  slug: thenewyorktimes
 - name: Tines
   slug: tines
   security_company: true
@@ -353,6 +379,8 @@ greenhouse:
   - www.transmitsecurity.com
 - name: Twilio
   slug: twilio
+- name: Twitch
+  slug: twitch
 - name: Two Six Technologies
   slug: twosixtechnologies
   security_company: true
