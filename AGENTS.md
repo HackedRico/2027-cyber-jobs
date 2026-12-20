@@ -228,8 +228,10 @@ root. Beyond what the linter enforces:
   health check relies on the difference.
 - A board that refuses is skipped, not pressed. A bot check, or an HTTP 429 that outlasts the
   retries, puts the host in `scrape_jobs._refused_hosts`, and no request path asks it again
-  that run. New request code checks `_host_refused` first and calls `_mark_refused` on a
+  that run. New request code checks `_host_skipped` first and calls `_mark_refused` on a
   refusal. Never retry a bot check, and never dress the scraper as a browser to pass one.
+  A connect timeout that outlasts the retries puts the host in `_down_hosts`, which
+  `_host_skipped` also skips, while its boards stay FAILED rather than refused.
 
 ## Commits
 

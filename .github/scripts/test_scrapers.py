@@ -2465,6 +2465,41 @@ def test_jibe_retries_429_and_flags_a_cut_short_sweep():
 
 
 @responses.activate
+def test_a_host_that_takes_no_connection_is_asked_once_per_run():
+    """On 2026-12-18 four Jibe hosts stopped taking connections, and each of
+    their four terms was tried five times at a 20s connect timeout. The four
+    boards ran past the 25-minute step limit and lost four scrapes in a row."""
+    sj._down_hosts.clear()
+    sj._refused_boards.clear()
+    responses.get(JB_API, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
+    first = sj.run_board(sj.BoardTask('Acme (jibe/careers.acme.org)', sj.scrape_jibe,
+                                      ('Acme', 'careers.acme.org')))
+    check('a host that takes no connection fails the board, not as a refusal',
+          (first['status'], first['refused']), ('FAILED', False))
+    check('after the retries of one term, not of every term',
+          len(responses.calls), len(sj.RATE_LIMIT_DELAYS) + 1)
+    again = sj.run_board(sj.BoardTask('Acme interns (jibe/careers.acme.org)', sj.scrape_jibe,
+                                      ('Acme', 'careers.acme.org', ['intern'])))
+    check('a second board on that host sends nothing',
+          (again['status'], len(responses.calls)), ('FAILED', len(sj.RATE_LIMIT_DELAYS) + 1))
+    responses.reset()
+    gh = 'https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true'
+    responses.get(gh, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
+    check('fetch_json gives up on the host the same way',
+          (sj.fetch_json(gh), sj.fetch_json(gh), len(responses.calls)),
+          (None, None, sj.MAX_RETRIES))
+    responses.reset()
+    responses.get(gh, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
+    responses.get(gh, json={'jobs': []})
+    sj._down_hosts.clear()
+    check('a connect timeout that clears inside the retries leaves the host asked',
+          (sj.fetch_json(gh), sorted(sj._down_hosts)), ({'jobs': []}, []))
+    check('a host that is down is not a refusal', (sorted(sj._refused_hosts), sj._refused_boards),
+          ([], {}))
+    sj._down_hosts.clear()
+
+
+@responses.activate
 def test_jibe_caps_pages():
     size = sj.JIBE_PAGE_SIZE
     for page in range(1, sj.JIBE_MAX_PAGES + 2):
@@ -4723,6 +4758,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_jibe_paginates_maps_fields_and_keeps_the_crawl_delay,
            test_jibe_joins_the_qualifications,
            test_jibe_none_vs_empty, test_jibe_retries_429_and_flags_a_cut_short_sweep,
+           test_a_host_that_takes_no_connection_is_asked_once_per_run,
            test_jibe_caps_pages, test_jibe_plumbs_through_config_and_retirement,
            test_new_boards_validate_config_and_plumb_through,
            test_main_writes_run_events_with_inserted_row,
