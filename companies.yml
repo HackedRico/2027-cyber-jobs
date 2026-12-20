@@ -504,17 +504,11 @@ lever:
 - name: Very Good Security
   slug: verygoodsecurity
   security_company: true
-- name: Secureframe
-  slug: secureframe
-  security_company: true
 - name: Anomali
   slug: anomali
   security_company: true
 - name: Twingate
   slug: twingate
-  security_company: true
-- name: Xage Security
-  slug: xage-security
   security_company: true
 - name: WatchGuard
   slug: watchguard
@@ -626,6 +620,9 @@ ashby:
   security_company: true
 - name: Saronic
   slug: saronic
+- name: Secureframe
+  slug: secureframe
+  security_company: true
 - name: Semgrep
   slug: semgrep
   security_company: true
