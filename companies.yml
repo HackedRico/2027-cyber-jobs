@@ -771,6 +771,8 @@ smartrecruiters:
   slug: LLNL
 - name: ServiceNow
   slug: ServiceNow
+- name: Wellmark
+  slug: WellmarkInc
 workable:
 - name: Galois
   slug: galois
