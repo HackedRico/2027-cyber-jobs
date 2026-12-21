@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**153** internships · **36** new grad · **229** early career open · **166** added in the last 7 days · **176** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 20, 2026
+**153** internships · **36** new grad · **229** early career open · **166** added in the last 7 days · **176** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 21, 2026
 
 <!-- /STATS -->
 

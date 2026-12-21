@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "boards": 426,
-  "ok": 318,
+  "ok": 316,
   "empty": 12,
   "failed": [
     "AT&T (workday/att)",
     "AeroVironment (workday/avav)",
     "Aerospace Corporation (workday/aero)",
+    "Allstate (workday/allstate)",
     "Ally (workday/ally)",
-    "Arctic Wolf (workday/arcticwolf)",
+    "Amentum (workday/pae)",
     "Arete (workday/areteir)",
     "Argonne National Laboratory (workday/argonne)",
     "Autodesk (workday/autodesk)",
@@ -17,14 +18,11 @@
     "BlackRock (workday/blackrock)",
     "Boeing (workday/boeing)",
     "Boeing (workday/boeing/INTERN)",
-    "Booz Allen Hamilton (workday/bah)",
     "Broadcom (workday/broadcom)",
     "CDW (workday/cdw)",
     "CVS Health (workday/cvshealth)",
     "Cardinal Health (workday/cardinalhealth)",
-    "CrowdStrike (workday/crowdstrike)",
     "DXC Technology (workday/dxctechnology)",
-    "Draper (workday/draper)",
     "Duke Energy (workday/dukeenergy)",
     "ESET (workday/eset)",
     "Elevance Health (workday/elevancehealth)",
@@ -43,6 +41,7 @@
     "GDIT (workday/gdit)",
     "GDIT (workday/gdit/GDIT_EarlyTalent)",
     "Guidehouse (workday/guidehouse)",
+    "HP Inc (workday/hp)",
     "Humana (workday/humana)",
     "Intel (workday/intel)",
     "Jamf (workday/jamfsoftware)",
@@ -64,9 +63,9 @@
     "Northern Trust (workday/ntrs)",
     "Northrop Grumman (workday/ngc)",
     "Optiv (workday/optiv)",
+    "PNC (workday/pnc)",
     "PNNL (jibe/careers.pnnl.gov)",
     "Palo Alto Networks (workday/paloaltonetworks)",
-    "Parsons (workday/parsons)",
     "Pfizer (workday/pfizer)",
     "Proofpoint (workday/proofpoint)",
     "Protiviti (workday/roberthalf)",
@@ -74,6 +73,7 @@
     "PwC (workday/pwc)",
     "PwC (workday/pwc/US_Experienced_Careers)",
     "Qualys (workday/qualys)",
+    "RTX (phenom/careers.rtx.com)",
     "Rackspace (workday/rackspace)",
     "Rapid7 (workday/mymoose)",
     "Red Hat (workday/redhat)",
@@ -89,6 +89,7 @@
     "Target (workday/target)",
     "The Cigna Group (workday/cigna)",
     "The Hartford (workday/thehartford)",
+    "The Home Depot (workday/homedepot)",
     "Travelers (workday/travelers)",
     "Trellix (workday/trellix)",
     "Trend Micro (workday/trendmicro)",
@@ -98,35 +99,11 @@
     "Unisys (workday/unisys)",
     "Vanguard (workday/vanguard)",
     "Visa (workday/visa)",
+    "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
     "Zoom (workday/zoom)"
   ],
-  "regressed": [
-    {
-      "board": "StackHawk (lever/stackhawk)",
-      "had": 1
-    },
-    {
-      "board": "Character AI (ashby/character)",
-      "had": 10
-    },
-    {
-      "board": "Exelon (jibe/jobs.exeloncorp.com)",
-      "had": 8
-    },
-    {
-      "board": "Johns Hopkins APL (jibe/careers.jhuapl.edu)",
-      "had": 162
-    },
-    {
-      "board": "PNNL (jibe/careers.pnnl.gov)",
-      "had": 80
-    },
-    {
-      "board": "State Farm (jibe/jobs.statefarm.com)",
-      "had": 25
-    }
-  ],
+  "regressed": [],
   "silent": 9,
   "refused": {
     "hosts": [
@@ -145,6 +122,7 @@
       "boeing.wd1.myworkdayjobs.com",
       "broadcom.wd1.myworkdayjobs.com",
       "cardinalhealth.wd1.myworkdayjobs.com",
+      "careers.rtx.com",
       "cdw.wd5.myworkdayjobs.com",
       "cigna.wd5.myworkdayjobs.com",
       "cmu.wd115.myworkdayjobs.com",
@@ -231,8 +209,9 @@
       "AT&T (workday/att)",
       "AeroVironment (workday/avav)",
       "Aerospace Corporation (workday/aero)",
+      "Allstate (workday/allstate)",
       "Ally (workday/ally)",
-      "Arctic Wolf (workday/arcticwolf)",
+      "Amentum (workday/pae)",
       "Arete (workday/areteir)",
       "Argonne National Laboratory (workday/argonne)",
       "Autodesk (workday/autodesk)",
@@ -241,14 +220,11 @@
       "BlackRock (workday/blackrock)",
       "Boeing (workday/boeing)",
       "Boeing (workday/boeing/INTERN)",
-      "Booz Allen Hamilton (workday/bah)",
       "Broadcom (workday/broadcom)",
       "CDW (workday/cdw)",
       "CVS Health (workday/cvshealth)",
       "Cardinal Health (workday/cardinalhealth)",
-      "CrowdStrike (workday/crowdstrike)",
       "DXC Technology (workday/dxctechnology)",
-      "Draper (workday/draper)",
       "Duke Energy (workday/dukeenergy)",
       "ESET (workday/eset)",
       "Elevance Health (workday/elevancehealth)",
@@ -266,6 +242,7 @@
       "GDIT (workday/gdit)",
       "GDIT (workday/gdit/GDIT_EarlyTalent)",
       "Guidehouse (workday/guidehouse)",
+      "HP Inc (workday/hp)",
       "Humana (workday/humana)",
       "Intel (workday/intel)",
       "Jamf (workday/jamfsoftware)",
@@ -286,8 +263,8 @@
       "Northern Trust (workday/ntrs)",
       "Northrop Grumman (workday/ngc)",
       "Optiv (workday/optiv)",
+      "PNC (workday/pnc)",
       "Palo Alto Networks (workday/paloaltonetworks)",
-      "Parsons (workday/parsons)",
       "Pfizer (workday/pfizer)",
       "Proofpoint (workday/proofpoint)",
       "Protiviti (workday/roberthalf)",
@@ -295,6 +272,7 @@
       "PwC (workday/pwc)",
       "PwC (workday/pwc/US_Experienced_Careers)",
       "Qualys (workday/qualys)",
+      "RTX (phenom/careers.rtx.com)",
       "Rackspace (workday/rackspace)",
       "Rapid7 (workday/mymoose)",
       "Red Hat (workday/redhat)",
@@ -309,6 +287,7 @@
       "Target (workday/target)",
       "The Cigna Group (workday/cigna)",
       "The Hartford (workday/thehartford)",
+      "The Home Depot (workday/homedepot)",
       "Travelers (workday/travelers)",
       "Trellix (workday/trellix)",
       "Trend Micro (workday/trendmicro)",
@@ -318,6 +297,7 @@
       "Unisys (workday/unisys)",
       "Vanguard (workday/vanguard)",
       "Visa (workday/visa)",
+      "Wells Fargo (workday/wf)",
       "Workday (workday/workday)",
       "Zoom (workday/zoom)"
     ]
