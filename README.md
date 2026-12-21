@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**153** internships · **36** new grad · **229** early career open · **166** added in the last 7 days · **176** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 21, 2026
+**153** internships · **36** new grad · **228** early career open · **166** added in the last 7 days · **175** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 21, 2026
 
 <!-- /STATS -->
 
@@ -626,7 +626,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ↳ | GRC Engineer II<br><sub>GRC &amp; Risk</sub> | <a href="https://www.brex.com/careers/8980161002?gh_jid=8980161002"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Brex GRC Engineer II"></a> | Seattle, WA | Dec 11 |
 | ↳ | GRC Engineer II<br><sub>GRC &amp; Risk</sub> | <a href="https://www.brex.com/careers/8980162002?gh_jid=8980162002"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Brex GRC Engineer II"></a> | San Francisco, CA | Dec 11 |
 | Illumio | Member of Technical Staff II, Cloud Security<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.ashbyhq.com/illumio/2b0dc00c-aded-4a7c-a32c-b66b75c6cf6c"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Member of Technical Staff II, Cloud Security"></a> | Sunnyvale, California - HQ | Dec 11 |
-| STR | Associate RF Hardware Engineer 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: STR Associate RF Hardware Engineer"></a> | Woburn, MA | Dec 11 |
 | Amazon | Security Engineer II - AMZ10587298<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10623475/security-engineer-ii-amz10587298"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10587298"></a> | Seattle, WA | Dec 10 |
 | ↳ | Security Engineer II - AMZ10618343<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10624771/security-engineer-ii-amz10618343"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10618343"></a> | Seattle, WA | Dec 10 |
 | ↳ | Security Engineer II - AMZ10593776<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10624765/security-engineer-ii-amz10593776"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ10593776"></a> | Seattle, WA | Dec 10 |

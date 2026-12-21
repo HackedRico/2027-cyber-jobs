@@ -56,7 +56,6 @@ Employers with open roles on the board today.
 | Appian | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
 | Sonatype | 1 |  | 1 |
-| STR | 1 |  | 1 |
 | Ambiq | 1 |  |  |
 | Applied Intuition |  | 1 |  |
 | Blue Sky Innovators | 1 |  |  |
@@ -90,6 +89,7 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
 | State Street | 1 |  |  |
+| STR | 1 |  |  |
 | Tesla | 1 |  |  |
 | Thales |  | 1 |  |
 | The New York Times | 1 |  |  |

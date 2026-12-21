@@ -3655,7 +3655,8 @@
     "clearance": true,
     "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656",
     "source": "Eightfold",
-    "date_added": "2026-10-08"
+    "date_added": "2026-10-08",
+    "missing_since": "2026-12-21"
   },
   {
     "company": "MITRE",
@@ -5629,7 +5630,8 @@
     "clearance": false,
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Saipan-Northern-Mariana-Islands/Associate-Triage-Analyst_R14923-1",
     "source": "Workday",
-    "date_added": "2026-10-30"
+    "date_added": "2026-10-30",
+    "missing_since": "2026-12-21"
   },
   {
     "company": "RTX",
@@ -5777,7 +5779,8 @@
     "clearance": false,
     "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397",
     "source": "Simplify",
-    "date_added": "2026-11-02"
+    "date_added": "2026-11-02",
+    "missing_since": "2026-12-21"
   },
   {
     "company": "Federal Reserve System",
@@ -5927,7 +5930,8 @@
     "clearance": false,
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Colorado/Associate-Triage-Analyst_R14848-1",
     "source": "Workday",
-    "date_added": "2026-11-05"
+    "date_added": "2026-11-05",
+    "missing_since": "2026-12-21"
   },
   {
     "company": "Amazon",
@@ -8546,17 +8550,6 @@
     "clearance": true,
     "url": "https://www.amazon.jobs/en/jobs/10626264/security-engineer-hardware-us-adc-security",
     "source": "Amazon Jobs",
-    "date_added": "2026-12-11"
-  },
-  {
-    "company": "STR",
-    "role": "Associate RF Hardware Engineer",
-    "location": "Woburn, MA",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": true,
-    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006",
-    "source": "Greenhouse",
     "date_added": "2026-12-11"
   },
   {

@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 20,
+    "read": 7,
     "unanswered": 0,
     "error": ""
   },
@@ -282,6 +282,26 @@
       "url": "https://www.amazon.jobs/en/jobs/10624771/security-engineer-ii-amz10618343",
       "verdict": "accept",
       "reason": "Information security engineering: penetration testing, application and mobile app security reviews, threat modeling, security policy compliance, and responding to emerging threats.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
+    "Amazon Jobs|10626264|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Security Engineer - Hardware, US ADC Security",
+      "url": "https://www.amazon.jobs/en/jobs/10626264/security-engineer-hardware-us-adc-security",
+      "verdict": "accept",
+      "reason": "Information security engineering on Amazon Dedicated Cloud: security reviews and testing of hardware and infrastructure, building detection mechanisms and secure cloud test environments.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
+    "Amazon Jobs|10626268|www.amazon.jobs": {
+      "company": "Amazon",
+      "title": "Application Security Engineer, US ADC Security",
+      "url": "https://www.amazon.jobs/en/jobs/10626268/application-security-engineer-us-adc-security",
+      "verdict": "accept",
+      "reason": "Application security engineering: threat modeling, security code reviews, vulnerability remediation and security automation for a government AI cloud program.",
       "by": "reader",
       "read": "2026-12-21",
       "seen": "2026-12-21"
@@ -916,6 +936,26 @@
       "read": "2026-12-16",
       "seen": "2026-12-21"
     },
+    "Greenhouse|4735737006|boards.greenhouse.io": {
+      "company": "STR",
+      "title": "Associate RF Hardware Engineer",
+      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4735737006",
+      "verdict": "reject",
+      "reason": "RF hardware design, assembly and test for radar and electronic warfare systems is electrical hardware engineering, which the board excludes even at a security company.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
+    "Greenhouse|4736154006|boards.greenhouse.io": {
+      "company": "Accenture Federal Services",
+      "title": "SAP GRC (Governance, Risk, & Compliance) Consultant",
+      "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4736154006?gh_jid=4736154006",
+      "verdict": "accept",
+      "reason": "SAP GRC security work: designing user access controls, provisioning, role design and Segregation of Duties controls for SAP S/4HANA, i.e. application security and identity/access governance.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
     "Greenhouse|4736930006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
       "title": "Junior Cloud Infrastructure Engineer",
@@ -1476,6 +1516,16 @@
       "read": "2026-12-20",
       "seen": "2026-12-21"
     },
+    "Greenhouse|8402973|careers.roblox.com": {
+      "company": "Roblox",
+      "title": "Software Engineer, Identity and Access Management",
+      "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
+      "verdict": "accept",
+      "reason": "Software engineer on Roblox's IAM team building authentication, privileged access control and AI agent identity for production infrastructure, which is identity security work.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
     "Greenhouse|8415869|www.coinbase.com": {
       "company": "Coinbase",
       "title": "Security Engineer Intern",
@@ -1512,6 +1562,16 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8443438",
       "verdict": "accept",
       "reason": "Early-career presales solutions architect who designs scalable cloud and distributed systems on MongoDB Atlas for customers, which is the board's solutions architecture category.",
+      "by": "reader",
+      "read": "2026-12-21",
+      "seen": "2026-12-21"
+    },
+    "Greenhouse|8464961|www.coinbase.com": {
+      "company": "Coinbase",
+      "title": "Security Engineer, Infrastructure",
+      "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+      "verdict": "accept",
+      "reason": "Cloud security engineering at Coinbase: threat modeling GCP/AWS architectures, policy-as-code guardrails and automation for threat detection and incident containment.",
       "by": "reader",
       "read": "2026-12-21",
       "seen": "2026-12-21"
@@ -4014,6 +4074,16 @@
       "reason": "Offensive cyber vulnerability research internship: reverse engineering, exploit development and finding vulnerabilities in software at a security company.",
       "by": "reader",
       "read": "2026-12-20",
+      "seen": "2026-12-21"
+    },
+    "Workday|JR102332|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "IT Infrastructure & Integration Technician I",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/IT-Infrastructure---Integration-Technician-I_JR102332",
+      "verdict": "accept",
+      "reason": "IT infrastructure and network integration technician work (racks, cabling, system integration) at Nightwing, a security company; the 'infrastructure' title word counts there.",
+      "by": "reader",
+      "read": "2026-12-21",
       "seen": "2026-12-21"
     },
     "Workday|JR102348|nwis.wd12.myworkdayjobs.com": {
