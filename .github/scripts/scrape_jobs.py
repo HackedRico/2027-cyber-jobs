@@ -38,7 +38,6 @@ from classify import (
     _is_bare_remote,
     _is_foreign_part,
     classify_level,
-    evaluate_job,
     fold_title,
     is_cyber_title,
     is_rejected_title,
@@ -181,6 +180,8 @@ _refused_boards = {}
 # Hosts that took no connection this run, kept apart from refusals so their boards stay FAILED.
 # Four dead Jibe hosts retried per search term ran four scrapes past the step limit from 2026-12-18.
 _down_hosts = set()
+# Hosts that sent the patient loop any response this run, so a later connect timeout is a blip.
+_answered_hosts = set()
 
 
 def _is_bot_check(resp):
@@ -389,7 +390,9 @@ def check_container(data, key, label):
 #   id, company, title, location, url, board, description (optional),
 #   partial_sweep (optional: True when the board's feed was cut short),
 #   detail_failed (optional: True when a candidate's detail fetch failed, so
-#   its description is missing rather than empty)
+#   its description is missing rather than empty),
+#   detail_refused (optional: True when it failed because the host refuses this
+#   run, and not because the req may have closed)
 # Scrapers return None on an unrecoverable fetch failure and a (possibly empty)
 # list otherwise, so the run summary can tell breakage from an empty board.
 # ---------------------------------------------------------------------------
@@ -1316,6 +1319,7 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
                                                      label=f'{company} Workday')
         if location is None:
             job['detail_failed'] = True
+            job['detail_refused'] = _host_of(cxs_root) in _refused_hosts
         if needs_locations and location:
             job['location'] = location
         if description:
@@ -1456,18 +1460,23 @@ def _get_json_patiently(url, *, method='GET', label='', **kwargs):
     for delay in (*RATE_LIMIT_DELAYS, None):
         try:
             resp = _session().request(method, url, **kwargs)
-        except requests.RequestException as e:
-            # These delays outwait a rate limit. A host that takes no connection
-            # is not limiting us, and five tries cost four dead Jibe hosts 350
-            # seconds each, two thirds of the 2026-12-20 scrape.
-            took_no_connection = isinstance(e, requests.exceptions.ConnectTimeout)
-            if delay is None or took_no_connection:
+        except requests.exceptions.ConnectTimeout as e:
+            # These delays outwait a rate limit. A host that has taken no
+            # connection is not limiting us, and five tries cost four dead Jibe
+            # hosts 350 seconds each, two thirds of the 2026-12-20 scrape.
+            if delay is None or _host_of(url) not in _answered_hosts:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
-                if took_no_connection:
-                    _mark_down(url, label)
+                _mark_down(url, label)
                 return None
             time.sleep(delay)
             continue
+        except requests.RequestException as e:
+            if delay is None:
+                print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
+                return None
+            time.sleep(delay)
+            continue
+        _answered_hosts.add(_host_of(url))
         with resp:
             if _left_host(url, resp, label):
                 return None
@@ -2170,9 +2179,14 @@ SILENT_BOARD_RUNS = 4 * VANISHED_DAYS
 UNREACHABLE_DAYS = 14
 
 
+def _labelled_board(label):
+    name, _, rest = label.rpartition(' (')
+    return name, rest.split('/', 1)[0].rstrip(')').lower()
+
+
 def failed_board_companies(board_stats):
     """Return the companies with at least one FAILED or CRASHED board this run."""
-    return {b['label'].rpartition(' (')[0] for b in board_stats
+    return {_labelled_board(b['label'])[0] for b in board_stats
             if b['status'] in ('FAILED', 'CRASHED')}
 
 
@@ -2196,12 +2210,11 @@ def long_silent_boards(board_stats, history):
     """
     silent = {}
     for b in board_stats:
-        name, _, rest = b['label'].rpartition(' (')
-        ats = rest.split('/', 1)[0].rstrip(')').lower()
+        board = _labelled_board(b['label'])
         streak = _empty_runs(history.get(b['label'])
                              or history.get(_legacy_label(b['label'])) or {})
         quiet = b['count'] == 0 and streak >= SILENT_BOARD_RUNS
-        silent[(name, ats)] = silent.get((name, ats), True) and quiet
+        silent[board] = silent.get(board, True) and quiet
     return {key for key, is_silent in silent.items() if is_silent}
 
 
@@ -2219,20 +2232,15 @@ def unreachable_boards(board_stats, history, today):
     cutoff = datetime.strptime(today, '%Y-%m-%d').date() - timedelta(days=UNREACHABLE_DAYS)
     unreachable = {}
     for b in board_stats:
-        name, ats = _labelled_board(b['label'])
+        board = _labelled_board(b['label'])
         entry = history.get(b['label']) or history.get(_legacy_label(b['label'])) or {}
         try:
             last = datetime.strptime(entry.get('last_answered') or '', '%Y-%m-%d').date()
         except ValueError:
             last = None
         gone = b['status'] == 'FAILED' and last is not None and last <= cutoff
-        unreachable[(name, ats)] = unreachable.get((name, ats), True) and gone
+        unreachable[board] = unreachable.get(board, True) and gone
     return {key for key, is_gone in unreachable.items() if is_gone}
-
-
-def _labelled_board(label):
-    name, _, rest = label.rpartition(' (')
-    return name, rest.split('/', 1)[0].rstrip(')').lower()
 
 
 def stamp_last_checked(listings, history, today):
@@ -2250,14 +2258,14 @@ def stamp_last_checked(listings, history, today):
         answered[board] = max(answered.get(board, ''), entry.get('last_answered') or '')
     cutoff = (datetime.strptime(today, '%Y-%m-%d') - timedelta(days=VANISHED_DAYS)
               ).strftime('%Y-%m-%d')
+    quiet = {board: last for board, last in answered.items() if last and last <= cutoff}
     changed = 0
     for entry in listings:
-        last = answered.get(_board_of(entry), '')
-        quiet = bool(last) and last <= cutoff and not entry.get('closed')
-        if entry.get('last_checked') == (last if quiet else None):
+        stamp = None if entry.get('closed') else quiet.get(_board_of(entry))
+        if entry.get('last_checked') == stamp:
             continue
-        if quiet:
-            entry['last_checked'] = last
+        if stamp:
+            entry['last_checked'] = stamp
         else:
             del entry['last_checked']
         changed += 1
@@ -3333,9 +3341,10 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
     the repair pass folded carries the key of the row it folded into.
 
     A posting whose detail fetch failed and that no row holds is deferred:
-    neither judged nor stamped seen, so the next run fetches it again. An
-    internship is the exception. Its title settles its level and the
-    experience gate exempts it, so it joins when the reader accepts the title.
+    neither added nor stamped seen, so the next run fetches it again. An
+    internship behind a host that refused the fetch is the exception. Its title
+    settles its level and the experience gate exempts it, so it joins when the
+    reader accepts the title. Any other failure can mean the req has closed.
 
     With `readings`, a posting the reader or the maintainer rejects, or the
     reader is unsure of, stays off the board and unseen. One the reader could
@@ -3394,18 +3403,26 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
         # The scraper asks for a candidate's description because its title
         # alone cannot settle the experience gate, and a 429 or 5xx on that
         # request admitted a 6-year 'Security Engineer II' as early career.
-        # Left unjudged and unstamped, the posting is fetched again next run.
+        # Left off the board and unstamped, the posting is fetched again next run.
         # A held posting adds nothing either way, so it needs no deferral.
-        blocked = job.get('detail_failed') and not held
-        verdict = evaluate_job(
+        unread = job.get('detail_failed') and not held
+        verdict, reason = judge_job(
             job.get('title', ''), job.get('location', ''),
             job.get('description', ''), sec_flags.get(jid, False),
             job.get('intern_hint', False),
         )
-        if blocked and (readings is None or verdict is None or verdict[0] != 'intern'):
+        title_decides = (readings is not None and job.get('detail_refused')
+                         and verdict is not None and verdict[0] == 'intern')
+        if unread and not title_decides:
             _defer(job, deferred)
             continue
         if verdict is None:
+            # The one gate that reads an internship's description. Unrecorded,
+            # a tenant refused every other run would add the row on its title
+            # and drop it on its description, over and over.
+            if reason == 'facility-security' and readings is not None and url:
+                readings.reject_title(posting_key(job.get('board', ''), url), job,
+                                      'The description is physical or facility security work.')
             continue
         level, category = verdict
 
@@ -3419,7 +3436,7 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             from_simplify = job.get('board') == 'Simplify'
             own = _own_board_reading(readings, url) if from_simplify else None
             if own is not None:
-                # The employer's board gave the reader the description, so its
+                # The employer's board usually gave the reader the description, so its
                 # reading decides the Simplify copy, and a held copy keeps that
                 # reading stored past KEEP_DAYS while the tenant stays refused.
                 own['seen'] = readings.today
@@ -3430,21 +3447,21 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
                 reading = readings.settle(posting_key(job.get('board', ''), url), job,
                                           sec_flags.get(jid, False),
                                           ask=(reader.has_description(job) or from_simplify
-                                               or blocked))
-                if reading is None and blocked:
-                    _defer(job, deferred)
-                    continue
-                if reading is None and not from_simplify:
+                                               or unread))
+                if reading is None:
+                    if unread:
+                        _defer(job, deferred)
+                        continue
+                    if from_simplify:
+                        # A Simplify posting never gains a description, and the title
+                        # rules alone accepted Samsung 'Memory Subsystem Intern - SoC
+                        # Architecture', so it waits for a reading.
+                        print(f'  HELD [unread] {label}')
+                        continue
                     if readings.reader_on:
                         # An API key with no credit left answers nothing for days, and
                         # the board must keep taking new rows through that.
                         print(f'  UNREAD [reader] {label}')
-                elif reading is None:
-                    # A Simplify posting never gains a description, and the title
-                    # rules alone accepted Samsung 'Memory Subsystem Intern - SoC
-                    # Architecture', so it waits for a reading.
-                    print(f'  HELD [unread] {label}')
-                    continue
                 elif reading.verdict != reader.ACCEPT:
                     print(f'  HELD [{reading.by}-{reading.verdict}] {label}: '
                           f'{_oneline(reading.reason)}')

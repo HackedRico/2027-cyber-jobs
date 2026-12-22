@@ -162,9 +162,9 @@ def reader_problems(readings):
     for key, entry in postings.items():
         if not isinstance(entry, dict):
             continue
-        # A posting read on its title alone is often unsure and already waits
-        # off the board. A Simplify entry stored before `title_only` lacks it.
-        if key.startswith('Simplify|') or entry.get('title_only'):
+        # A Simplify posting is read on its title alone, so unsure is common
+        # there and the posting already waits off the board.
+        if key.startswith('Simplify|'):
             continue
         if entry.get('by') == 'reader' and entry.get('verdict') == 'unsure':
             posting = _code(f"{entry.get('company')}, {entry.get('title')}")
