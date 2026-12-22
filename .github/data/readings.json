@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 4,
+    "read": 7,
     "unanswered": 0,
     "error": ""
   },
@@ -596,6 +596,16 @@
       "read": "2026-12-20",
       "seen": "2026-12-22"
     },
+    "Eightfold|1443154173480|caci.eightfold.ai": {
+      "company": "CACI",
+      "title": "Information Systems Security Officer (ISSO)/Cyber Security Analyst",
+      "url": "https://caci.eightfold.ai/careers/job/1443154173480",
+      "verdict": "accept",
+      "reason": "ISSO/cyber security analyst supporting DoD RMF and ATO: managing eMASS artifacts, ACAS vulnerability monitoring, STIG compliance and vulnerability assessments for DoD systems.",
+      "by": "reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Eightfold|1443154358043|caci.eightfold.ai": {
       "company": "CACI",
       "title": "Information System Security Officer (ISSO)",
@@ -814,6 +824,16 @@
       "reason": "PhD research internship analyzing vulnerabilities and building hardware/software security and privacy protections for AI systems, which is cybersecurity research.",
       "by": "reader",
       "read": "2026-12-20",
+      "seen": "2026-12-22"
+    },
+    "Eightfold|996477642584|lockheedmartin.eightfold.ai": {
+      "company": "Lockheed Martin",
+      "title": "Cyber Software Engineer Intern - Summer 2027",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+      "verdict": "accept",
+      "reason": "Cyber software engineering internship at Lockheed Martin Space involving reverse engineering across x86/ARM, OS internals and security-focused software development.",
+      "by": "reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     },
     "Eightfold|996478009368|lockheedmartin.eightfold.ai": {
@@ -1466,6 +1486,16 @@
       "read": "2026-12-14",
       "seen": "2026-12-22"
     },
+    "Greenhouse|8207970|boards.greenhouse.io": {
+      "company": "Robinhood",
+      "title": "Security Risk Management Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+      "verdict": "accept",
+      "reason": "Information security risk management internship on Robinhood's Security Technical Risk team, building GRC automation and AI-based tooling for security risk assessments.",
+      "by": "reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Greenhouse|8214788|www.pinterestcareers.com": {
       "company": "Pinterest",
       "title": "Solutions Engineer Intern 2027 (USA)",
@@ -2114,6 +2144,16 @@
       "reason": "Software security engineering work building identity, authentication, authorization, key management, PKI and secrets infrastructure for Starlink systems.",
       "by": "reader",
       "read": "2026-12-20",
+      "seen": "2026-12-22"
+    },
+    "Greenhouse|8989888002|boards.greenhouse.io": {
+      "company": "Samsung Research America",
+      "title": "2027 Summer Intern, SoC Modeling",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+      "verdict": "reject",
+      "reason": "System-on-chip performance modeling and simulation for Samsung smartphone hardware architecture, which is chip architecture work, not security operations or cloud work.",
+      "by": "reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     },
     "Greenhouse|8994281002|boards.greenhouse.io": {
@@ -3656,6 +3696,16 @@
       "read": "2026-12-20",
       "seen": "2026-12-22"
     },
+    "Simplify|https://leidos.wd5.myworkdayjobs.com/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781|leidos.wd5.myworkdayjobs.com": {
+      "company": "Leidos",
+      "title": "AI/Automation Development Intern - Assessment & Authorization",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+      "verdict": "accept",
+      "reason": "Internship building AI and automation tooling for Leidos's Assessment & Authorization work, the DoD RMF process for accrediting information systems, which is cyber GRC.",
+      "by": "title-reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Simplify|https://lifeattiktok.com/search/7662672554084059445|lifeattiktok.com": {
       "company": "TikTok",
       "title": "Machine Learning Engineer Intern - Trust and Safety",
@@ -4086,6 +4136,16 @@
       "read": "2026-12-14",
       "seen": "2026-12-22"
     },
+    "Workday|JR003189|draper.wd5.myworkdayjobs.com": {
+      "company": "Draper",
+      "title": "Cyber Effects Engineering Intern (Summer 2027)",
+      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+      "verdict": "accept",
+      "reason": "The title names cyber effects engineering, which is offensive cyber capability development at Draper; there is no description, but the title is unambiguous cybersecurity work.",
+      "by": "title-reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Workday|JR100412|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "Vulnerability Researcher/ CNO Developer II (Onsite)",
@@ -4184,6 +4244,16 @@
       "reason": "Software developer intern on Nightwing's CODEX cyber offense and defense team doing low-level C/C++ work, device drivers and vulnerability research at a security company.",
       "by": "reader",
       "read": "2026-12-16",
+      "seen": "2026-12-22"
+    },
+    "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
+      "company": "Nightwing",
+      "title": "SOC Cyber Defense Analyst, Tier 1",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "verdict": "accept",
+      "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
+      "by": "reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     },
     "Workday|JR364911-1|salesforce.wd12.myworkdayjobs.com": {

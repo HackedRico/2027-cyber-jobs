@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (124)
+## Hiring students now (125)
 
 Employers with open roles on the board today.
 
@@ -14,9 +14,9 @@ Employers with open roles on the board today.
 | Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
 | Microsoft | 7 |  | 8 |
+| Lockheed Martin | 7 |  | 1 |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
-| Lockheed Martin | 6 |  | 1 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Idaho National Laboratory | 5 |  |  |
@@ -33,13 +33,14 @@ Employers with open roles on the board today.
 | Palantir | 2 | 1 |  |
 | Tanium | 3 |  |  |
 | Amazon | 1 | 1 | 35 |
-| Nightwing | 2 |  | 9 |
+| Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
 | Adobe | 2 |  |  |
 | ByteDance | 1 | 1 |  |
 | Entrust | 2 |  |  |
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
+| Robinhood | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Samsung Research America | 2 |  |  |
 | Trace3 | 2 |  |  |
@@ -48,11 +49,11 @@ Employers with open roles on the board today.
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
 | Anduril |  | 1 | 3 |
+| CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
 | Goldman Sachs | 1 |  | 3 |
 | SAIC |  | 1 | 3 |
 | Two Six Technologies | 1 |  | 3 |
-| CACI | 1 |  | 2 |
 | Roblox |  | 1 | 2 |
 | Appian | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
@@ -61,6 +62,7 @@ Employers with open roles on the board today.
 | Applied Intuition |  | 1 |  |
 | Blue Sky Innovators | 1 |  |  |
 | Data Systems Analysts | 1 |  |  |
+| Draper | 1 |  |  |
 | Emerson Electric | 1 |  |  |
 | Figma | 1 |  |  |
 | General Matter | 1 |  |  |
@@ -70,6 +72,7 @@ Employers with open roles on the board today.
 | ID.me |  | 1 |  |
 | Immuta | 1 |  |  |
 | Intuit | 1 |  |  |
+| Leidos | 1 |  |  |
 | Lila Sciences | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
 | Meridian Partners | 1 |  |  |
@@ -82,7 +85,6 @@ Employers with open roles on the board today.
 | Pinterest | 1 |  |  |
 | ProArch | 1 |  |  |
 | Prophet Security | 1 |  |  |
-| Robinhood | 1 |  |  |
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
 | Schonfeld | 1 |  |  |
@@ -114,7 +116,6 @@ Employers with open roles on the board today.
 | Citi |  |  | 1 |
 | Coalition |  |  | 1 |
 | ExtraHop |  |  | 1 |
-| Horizon3.ai |  |  | 1 |
 | HUMAN Security |  |  | 1 |
 | Huntress |  |  | 1 |
 | MongoDB |  |  | 1 |

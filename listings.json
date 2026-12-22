@@ -56,7 +56,8 @@
     "clearance": false,
     "url": "https://www.amazon.jobs/en/jobs/10444035/security-engineer-ii-amazon-stores-security-healthcare",
     "source": "Amazon Jobs",
-    "date_added": "2026-07-12"
+    "date_added": "2026-07-12",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Amazon",
@@ -2550,7 +2551,8 @@
     "clearance": false,
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21624",
     "source": "Oracle",
-    "date_added": "2026-09-30"
+    "date_added": "2026-09-30",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Tenable",
@@ -2955,8 +2957,7 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/ISSO-II_RQ228643-1",
     "source": "Workday",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-13",
-    "last_checked": "2026-12-13"
+    "missing_since": "2026-12-13"
   },
   {
     "company": "KBR",
@@ -6222,8 +6223,7 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-13",
-    "last_checked": "2026-12-13"
+    "missing_since": "2026-12-13"
   },
   {
     "company": "Northrop Grumman",
@@ -6433,11 +6433,9 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
     "source": "Eightfold",
-    "date_added": "2026-11-11",
-    "closed": true,
-    "closed_date": "2026-11-30"
+    "date_added": "2026-11-11"
   },
   {
     "company": "ServiceNow",
@@ -7125,8 +7123,7 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1",
     "source": "Workday",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-13",
-    "last_checked": "2026-12-13"
+    "missing_since": "2026-12-13"
   },
   {
     "company": "GDIT",
@@ -7139,8 +7136,7 @@
     "source": "Workday",
     "date_added": "2026-11-16",
     "twin": 1,
-    "missing_since": "2026-12-13",
-    "last_checked": "2026-12-13"
+    "missing_since": "2026-12-13"
   },
   {
     "company": "RTX",
@@ -7403,7 +7399,8 @@
     "clearance": false,
     "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38627",
     "source": "Oracle",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Microsoft",
@@ -8184,17 +8181,6 @@
     "clearance": true,
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314258007?gh_jid=5314258007",
     "source": "Greenhouse",
-    "date_added": "2026-12-04"
-  },
-  {
-    "company": "Horizon3.ai",
-    "role": "Backend Engineer II, Image Build & Release",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da",
-    "source": "Ashby",
     "date_added": "2026-12-04"
   },
   {
@@ -10612,6 +10598,61 @@
     "clearance": false,
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
     "source": "Workday",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Robinhood",
+    "role": "Security Risk Management Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+    "source": "Greenhouse",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Draper",
+    "role": "Cyber Effects Engineering Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+    "source": "Workday",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Nightwing",
+    "role": "SOC Cyber Defense Analyst, Tier 1",
+    "location": "RWA99: Remote, WA",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+    "source": "Workday",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "CACI",
+    "role": "Information Systems Security Officer (ISSO)/Cyber Security Analyst",
+    "location": "Alexandria, VA",
+    "type": "earlycareer",
+    "category": "Cloud & Infra Security",
+    "clearance": true,
+    "url": "https://caci.eightfold.ai/careers/job/1443154173480",
+    "source": "Eightfold",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Leidos",
+    "role": "AI/Automation Development Intern - Assessment & Authorization",
+    "location": "Remote (US)",
+    "type": "intern",
+    "category": "GRC & Risk",
+    "clearance": false,
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+    "source": "Simplify",
     "date_added": "2026-12-22"
   }
 ]
