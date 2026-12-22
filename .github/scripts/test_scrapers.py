@@ -23,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import check_links  # noqa: E402
 import check_outputs  # noqa: E402
 import check_slugs  # noqa: E402
+import classify  # noqa: E402
 import compare_runs  # noqa: E402
 import responses  # noqa: E402
 import scrape_jobs as sj  # noqa: E402
@@ -492,7 +493,7 @@ def test_amazon_description_includes_qualifications():
           body.index('BASIC QUALIFICATIONS') < body.index('PREFERRED QUALIFICATIONS'),
           True)
     check('amazon over-experienced req is now rejected',
-          sj.evaluate_job('Security Engineer II', 'Seattle, WA', body), None)
+          classify.evaluate_job('Security Engineer II', 'Seattle, WA', body), None)
     # A posting with only the two optional fields empty must still round-trip.
     check('amazon description with no qualification fields',
           sj._amazon_description({'description': 'Body only.'}), 'Body only.')
@@ -1166,6 +1167,30 @@ def test_unreachable_cap_stays_under_the_mass_close_limit():
           (sj.unreachable_cap(415, limit(415)), sj.unreachable_cap(415, limit(415) + 30)), (0, 0))
     check('under the limit, the pass never pushes a run over it', all(
         closed + sj.unreachable_cap(415, closed) <= limit(415) for closed in range(limit(415) + 1)), True)
+
+
+def test_rows_of_a_quiet_board_say_when_it_last_answered():
+    """21 Johns Hopkins APL rows stayed open from 2026-12-17 with no sign that
+    their site had stopped answering."""
+    history = {'APL (jibe/careers.apl.example)': {'last_answered': '2026-12-17'},
+               'Fresh (workday/fresh)': {'last_answered': '2026-12-19'},
+               'Dual (oracle/a.example.com/A)': {'last_answered': '2026-12-01'},
+               'Dual (oracle/b.example.com/B)': {'last_answered': '2026-12-21'},
+               'Legacy (lever/legacy)': {'count': 3}}
+    rows = [{'company': 'APL', 'source': 'Jibe', 'url': 'u1'},
+            {'company': 'Fresh', 'source': 'Workday', 'url': 'u2', 'last_checked': '2026-12-15'},
+            {'company': 'Dual', 'source': 'Oracle', 'url': 'u3'},
+            {'company': 'Legacy', 'source': 'Lever', 'url': 'u4'},
+            {'company': 'APL', 'source': 'Community', 'url': 'u5'},
+            {'company': 'APL', 'source': 'Jibe', 'url': '', 'closed': True,
+             'last_checked': '2026-12-17'}]
+    check('the quiet row gains a stamp, and the answered and closed rows lose theirs',
+          sj.stamp_last_checked(rows, history, '2026-12-20'), 3)
+    check('only the open row of the board three days quiet carries the date',
+          [r.get('last_checked') for r in rows], ['2026-12-17'] + [None] * 5)
+    check('a second pass changes nothing', sj.stamp_last_checked(rows, history, '2026-12-20'), 0)
+    check('two days quiet is not yet stamped',
+          sj.stamp_last_checked([dict(rows[0], last_checked='2026-12-17')], history, '2026-12-19'), 1)
 
 
 def test_unreachable_boards_and_their_rows():
@@ -1963,7 +1988,7 @@ def test_greenhouse_remote_keeps_a_remote_label():
     check('the office fallback for a non-remote label is unchanged',
           loc('Hybrid', 'Professional Services'), 'Professional Services')
     check('GPSU internship is accepted once its location stays Remote',
-          sj.evaluate_job('GPSU Cybersecurity Spring Internship',
+          classify.evaluate_job('GPSU Cybersecurity Spring Internship',
                           loc('Remote', 'GuidePoint University (GPSU)'), '', True),
           ('intern', 'Security Engineering'))
 
@@ -2041,9 +2066,9 @@ def test_pinpoint_reads_the_requirement_sections():
           (job['description'].count('<ul>'), 'years of penetration' in job['description'],
            'service' in job['description']), (2, True, False))
     check('the skills floor now reaches the experience gate',
-          sj.evaluate_job(job['title'], job['location'], job['description'], True), None)
+          classify.evaluate_job(job['title'], job['location'], job['description'], True), None)
     check('...where the intro alone let the req through',
-          sj.evaluate_job(job['title'], job['location'],
+          classify.evaluate_job(job['title'], job['location'],
                           '<p>Join our technical assurance practice.</p>', True)
           is not None, True)
 
@@ -2432,7 +2457,7 @@ def test_jibe_joins_the_qualifications():
           ('harden mission' in job['description'], 'vulnerability' in job['description'],
            '5+ years' in job['description']), (True, True, True))
     check('the qualifications floor reaches the experience gate',
-          sj.evaluate_job(job['title'], job['location'], job['description']), None)
+          classify.evaluate_job(job['title'], job['location'], job['description']), None)
 
 
 @responses.activate
@@ -2476,12 +2501,25 @@ def test_a_host_that_takes_no_connection_is_asked_once_per_run():
                                       ('Acme', 'careers.acme.org')))
     check('a host that takes no connection fails the board, not as a refusal',
           (first['status'], first['refused']), ('FAILED', False))
-    check('after the retries of one term, not of every term',
-          len(responses.calls), len(sj.RATE_LIMIT_DELAYS) + 1)
+    check('after one try, since the delays outwait a rate limit and not a dead host',
+          len(responses.calls), 1)
     again = sj.run_board(sj.BoardTask('Acme interns (jibe/careers.acme.org)', sj.scrape_jibe,
                                       ('Acme', 'careers.acme.org', ['intern'])))
     check('a second board on that host sends nothing',
-          (again['status'], len(responses.calls)), ('FAILED', len(sj.RATE_LIMIT_DELAYS) + 1))
+          (again['status'], len(responses.calls)), ('FAILED', 1))
+    responses.reset()
+    sj._down_hosts.clear()
+    responses.get(JB_API, body=sj.requests.exceptions.ReadTimeout('read timeout=20'))
+    sj._get_json_patiently(JB_API)
+    check('a host that connects and then stalls keeps every try, and is not down',
+          (len(responses.calls), sorted(sj._down_hosts)), (len(sj.RATE_LIMIT_DELAYS) + 1, []))
+    responses.reset()
+    responses.get(JB_API, json={'jobs': []})
+    responses.get(JB_API, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
+    responses.get(JB_API, json={'jobs': [1]})
+    check('a host that answered earlier in the run is tried again after one connect timeout',
+          (sj._get_json_patiently(JB_API), sj._get_json_patiently(JB_API), sorted(sj._down_hosts)),
+          ({'jobs': []}, {'jobs': [1]}, []))
     responses.reset()
     gh = 'https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true'
     responses.get(gh, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
@@ -2681,7 +2719,7 @@ def test_workable_reads_locations_and_description():
     check('a Workable req now passes the US filter, a UK one still fails',
           [sj.is_us_location(j['location']) for j in jobs[:4]], [True, True, True, False])
     check('the Trail of Bits entry-level req is accepted',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
                           True), ('earlycareer', 'AppSec & ProdSec'))
 
 
@@ -2707,9 +2745,9 @@ def test_lever_appends_lists_to_description():
           ('<li>' in job['description'], 'Typically 3\u20135 years' in job['description']),
           (False, True))
     check('the years in lists now reach the experience gate',
-          sj.evaluate_job(job['title'], job['location'], job['description'], True), None)
+          classify.evaluate_job(job['title'], job['location'], job['description'], True), None)
     check('...where the intro alone let the req through',
-          sj.evaluate_job(job['title'], job['location'], 'Immuta is hiring.', True),
+          classify.evaluate_job(job['title'], job['location'], 'Immuta is hiring.', True),
           ('earlycareer', 'Engineering @ Security Co'))
 
 
@@ -2762,7 +2800,7 @@ def test_smartrecruiters_fetches_descriptions_for_candidates():
     check('non-candidates and reqs past the cap carry no description',
           ['description' in j for j in jobs[1:]], [False, False])
     check('the posting years now reach the experience gate',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
                           True), None)
 
 
@@ -2792,7 +2830,7 @@ def test_oracle_and_smartrecruiters_use_the_security_flag():
     count, jobs = details(sj.scrape_oracle, 'Fortinet', host, 'CX_1', True)
     check('oracle at a security company fetches it', count, 1)
     check('...so the experience gate sees the years',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description'],
                           True), None)
     check('smartrecruiters at a general employer skips a generic intern title',
           details(sj.scrape_smartrecruiters, 'LLNL', 'KudelskiSecurityInc')[0], 0)
@@ -2845,7 +2883,7 @@ def test_workday_blank_list_location_fetches_detail():
     check('a blank list location takes the detail endpoint\'s site',
           jobs[0]['location'], 'US - FL, Melbourne')
     check('the detail site reaches the board as a US row',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'],
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'],
                           jobs[0].get('description', '')) is not None, True)
 
 
@@ -2880,7 +2918,7 @@ def test_workday_opt_in_term_hits_fetch_details():
           (detail.call_count, len([c for c in responses.calls if c.request.method == 'GET'])),
           (1, 1))
     check('the detail marks the opt-in hit new grad',
-          sj.evaluate_job(found['title'], found['location'], found['description'], True),
+          classify.evaluate_job(found['title'], found['location'], found['description'], True),
           ('newgrad', 'Engineering @ Security Co'))
     check('a flat title from a default term still skips the detail',
           'description' in by_path['Software-Engineer_JR-009999'], False)
@@ -2900,6 +2938,15 @@ def test_a_failed_workday_detail_defers_the_posting():
     check('the posting stays in the scrape, marked and without a description',
           [(j['title'], j.get('detail_failed'), 'description' in j) for j in jobs],
           [('Security Engineer II', True, False)])
+    check('a 503 is not a refusal', jobs[0]['detail_refused'], False)
+    responses.replace(responses.GET, detail, status=403, json={'errorCode': 'S22'})
+    check('nor is the 403 of a closed req',
+          [j['detail_refused'] for j in sj.scrape_workday('Acme', 't', 'wd5', 'B')], [False])
+    responses.replace(responses.GET, detail, status=403, headers={'cf-mitigated': 'challenge'})
+    check('a bot check is',
+          [j['detail_refused'] for j in sj.scrape_workday('Acme', 't', 'wd5', 'B')], [True])
+    sj._refused_hosts.clear()
+    responses.replace(responses.GET, detail, status=503)
     seen = {}
     added, _ = sj.insert_new_listings([], jobs, seen, {}, '2026-10-29')
     check('the posting is neither added nor stamped seen', (added, seen), ([], {}))
@@ -3047,7 +3094,7 @@ def test_oracle_and_smartrecruiters_read_leveled_titles_before_flat_ones():
     check('oracle spends its cap on the leveled titles, then the first flat one',
           asked, ['2', '4', '1'])
     check('...and the flat title it read reaches the board',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
           ('earlycareer', 'Security Engineering'))
     check('oracle with room reads every flat title listed in the US, never one abroad',
           read(sj.scrape_oracle, 'ORACLE_DETAIL_CAP', 30, 'Acme', host, 'CX_1')[0],
@@ -3083,7 +3130,7 @@ def test_eightfold_and_phenom_read_flat_security_titles():
           [parse_qs(urlparse(c.request.url).query)['position_id'][0]
            for c in responses.calls if c.request.url.startswith(EF_DETAIL)], ['1'])
     check('...and its description levels it',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
           ('earlycareer', 'Security Engineering'))
     jobs = sj.scrape_phenom('Acme', 'careers.acme.org', 'en_us', 'us')
     check('phenom reads the flat security title listed in the US only',
@@ -3091,7 +3138,7 @@ def test_eightfold_and_phenom_read_flat_security_titles():
                                       if c.request.url == PH_API)
            if body.get('ddoKey') == 'jobDetail'], ['R1'])
     check('...and its description levels it',
-          sj.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
+          classify.evaluate_job(jobs[0]['title'], jobs[0]['location'], jobs[0]['description']),
           ('earlycareer', 'Security Engineering'))
 
 
@@ -4794,6 +4841,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_a_refused_board_holds_its_count_until_the_host_answers,
            test_board_health_stamps_the_last_answer,
            test_unreachable_cap_stays_under_the_mass_close_limit,
+           test_rows_of_a_quiet_board_say_when_it_last_answered,
            test_unreachable_boards_and_their_rows,
            test_compare_runs_reports_retirements,
            test_compare_runs_counts_repeats_and_reads_every_event,
@@ -4838,6 +4886,8 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_check_links_stops_asking_a_host_that_refuses):
     # A host refused in one test must not stay refused in the next.
     sj._refused_hosts.clear()
+    sj._down_hosts.clear()
+    sj._answered_hosts.clear()
     sj._workday_terms.clear()
     fn()
 

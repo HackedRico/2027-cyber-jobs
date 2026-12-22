@@ -151,7 +151,7 @@ def apply_btn(url, label=''):
 
 
 def format_role(entry, today=None):
-    """Role cell: 🆕, the title, 🇺🇸, and the category underneath.
+    """Role cell: 🆕, the title, 🇺🇸, and the category and any last check underneath.
 
     The flag lives here rather than on the company cell because a ↳ row
     replaces the company cell, and the flag belongs to the row, not the group.
@@ -162,6 +162,8 @@ def format_role(entry, today=None):
     if entry.get('clearance'):
         role += ' 🇺🇸'
     category = escape_cell(entry.get('category', '') or 'Security Engineering')
+    if entry.get('last_checked'):
+        category += f' · last checked {format_date(entry["last_checked"])}'
     return f'{role}<br><sub>{category}</sub>'
 
 
