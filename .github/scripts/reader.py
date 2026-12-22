@@ -125,6 +125,11 @@ def charter(contributing):
     return '\n\n'.join(parts)
 
 
+def has_description(job):
+    """Whether a posting carries any description text."""
+    return bool((job.get('description') or '').strip())
+
+
 def posting_text(job, security_company):
     """Return the posting as the reader's user turn."""
     description = (job.get('description') or '').strip()
@@ -255,22 +260,33 @@ class Readings:
         inside this run's time budget and not failing. A posting the reader
         did not answer is not asked again this run, so a row that joined the
         board unread is never announced and then dropped by one scrape.
+
+        A reading made without a description is stored as `title_only` and
+        stands until the posting arrives with one, which is then read afresh.
         """
+        entry = self.postings.get(key) or {}
         reading = self.overrides.get(key) or self._stored(key, job)
-        if reading is None and ask and self.reader_on and key not in self.unanswered_keys:
+        described = has_description(job)
+        title_only = bool(entry.get('title_only'))
+        settled = key in self.overrides or (
+            reading is not None and not (title_only and described))
+        if not settled and ask and self.reader_on and key not in self.unanswered_keys:
             asked_before = self.asked
-            reading = self._ask(job, security_company)
-            if reading is None and self.asked > asked_before:
+            fresh = self._ask(job, security_company)
+            if fresh is not None:
+                reading, title_only = fresh, not described
+            elif self.asked > asked_before:
                 self.unanswered_keys.add(key)
         if reading is None:
             return None
-        entry = self.postings.get(key) or {}
         self.postings[key] = {
             'company': job.get('company', ''), 'title': _title(job), 'url': job.get('url', ''),
             'verdict': reading.verdict, 'reason': reading.reason, 'by': reading.by,
             'read': entry.get('read', self.today) if _same(entry, reading) else self.today,
             'seen': self.today,
         }
+        if reading.by == 'reader' and title_only:
+            self.postings[key]['title_only'] = True
         return reading
 
     def _stored(self, key, job):

@@ -23,7 +23,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 [🎒 Internships](#-internships--co-ops) · [🎓 New grad](#-new-grad--university-programs) · [🌱 Early career](#-early-career--entry-level) · [🏢 Who's hiring](./companies.md)
 
-**Key:** 🆕 added in the last 7 days · 🇺🇸 clearance or U.S. citizenship · 🔒 closed roles are folded under each table
+**Key:** 🆕 added in the last 7 days · 🇺🇸 clearance or U.S. citizenship · "last checked" means the employer's site has not answered since that day, so the role may have closed · 🔒 closed roles are folded under each table
 
 <details><summary><b>New to cyber recruiting? Start here</b></summary>
 

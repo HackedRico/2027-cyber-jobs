@@ -91,8 +91,10 @@ def format_row(r):
     # One field per line part, not a delimited line: titles carry '|' and ','
     # ("2027 | Americas | New York City Area | Internal Audit ...").
     flag = ' · 🇺🇸 clearance or citizenship' if r['clearance'] else ''
+    checked = f" · last checked {r['last_checked']}" if r.get('last_checked') else ''
     return (f"{r['company']}: {r['role']}\n"
-            f"  {r['type']} · {r['category']} · {r['location']} · added {r['date_added']}{flag}\n"
+            f"  {r['type']} · {r['category']} · {r['location']} · added {r['date_added']}"
+            f"{checked}{flag}\n"
             f"  {r['url']}")
 
 

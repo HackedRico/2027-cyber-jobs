@@ -91,6 +91,10 @@ check('select_rows keeps open rows and rows closed within 14 days', picked,
       ['Open role', 'Closed last week', 'Closed 14 days ago'])
 
 page = bs.page_row(RECENT)
+check('page_row carries the last check of an open row and drops it from a closed one',
+      [bs.page_row(row(last_checked='2026-09-20')).get('last_checked'),
+       bs.page_row(dict(RECENT, last_checked='2026-09-20')).get('last_checked'),
+       'last_checked' in bs.page_row(row())], ['2026-09-20', None, False])
 check('page_row flags a closed row', (page['closed'], page['url'], page['closed_date']),
       (True, '', '2026-09-20'))
 check('page_row keeps only the page fields',

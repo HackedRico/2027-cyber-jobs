@@ -1168,6 +1168,30 @@ def test_unreachable_cap_stays_under_the_mass_close_limit():
         closed + sj.unreachable_cap(415, closed) <= limit(415) for closed in range(limit(415) + 1)), True)
 
 
+def test_rows_of_a_quiet_board_say_when_it_last_answered():
+    """21 Johns Hopkins APL rows stayed open from 2026-12-17 with no sign that
+    their site had stopped answering."""
+    history = {'APL (jibe/careers.apl.example)': {'last_answered': '2026-12-17'},
+               'Fresh (workday/fresh)': {'last_answered': '2026-12-19'},
+               'Dual (oracle/a.example.com/A)': {'last_answered': '2026-12-01'},
+               'Dual (oracle/b.example.com/B)': {'last_answered': '2026-12-21'},
+               'Legacy (lever/legacy)': {'count': 3}}
+    rows = [{'company': 'APL', 'source': 'Jibe', 'url': 'u1'},
+            {'company': 'Fresh', 'source': 'Workday', 'url': 'u2', 'last_checked': '2026-12-15'},
+            {'company': 'Dual', 'source': 'Oracle', 'url': 'u3'},
+            {'company': 'Legacy', 'source': 'Lever', 'url': 'u4'},
+            {'company': 'APL', 'source': 'Community', 'url': 'u5'},
+            {'company': 'APL', 'source': 'Jibe', 'url': '', 'closed': True,
+             'last_checked': '2026-12-17'}]
+    check('the quiet row gains a stamp, and the answered and closed rows lose theirs',
+          sj.stamp_last_checked(rows, history, '2026-12-20'), 3)
+    check('only the open row of the board three days quiet carries the date',
+          [r.get('last_checked') for r in rows], ['2026-12-17'] + [None] * 5)
+    check('a second pass changes nothing', sj.stamp_last_checked(rows, history, '2026-12-20'), 0)
+    check('two days quiet is not yet stamped',
+          sj.stamp_last_checked([dict(rows[0], last_checked='2026-12-17')], history, '2026-12-19'), 1)
+
+
 def test_unreachable_boards_and_their_rows():
     """110 Workday tenants met the runners with a bot check from 2026-11-16, and
     their 169 open rows had no path to a refresh or a close."""
@@ -2476,12 +2500,18 @@ def test_a_host_that_takes_no_connection_is_asked_once_per_run():
                                       ('Acme', 'careers.acme.org')))
     check('a host that takes no connection fails the board, not as a refusal',
           (first['status'], first['refused']), ('FAILED', False))
-    check('after the retries of one term, not of every term',
-          len(responses.calls), len(sj.RATE_LIMIT_DELAYS) + 1)
+    check('after one try, since the delays outwait a rate limit and not a dead host',
+          len(responses.calls), 1)
     again = sj.run_board(sj.BoardTask('Acme interns (jibe/careers.acme.org)', sj.scrape_jibe,
                                       ('Acme', 'careers.acme.org', ['intern'])))
     check('a second board on that host sends nothing',
-          (again['status'], len(responses.calls)), ('FAILED', len(sj.RATE_LIMIT_DELAYS) + 1))
+          (again['status'], len(responses.calls)), ('FAILED', 1))
+    responses.reset()
+    sj._down_hosts.clear()
+    responses.get(JB_API, body=sj.requests.exceptions.ReadTimeout('read timeout=20'))
+    sj._get_json_patiently(JB_API)
+    check('a host that connects and then stalls keeps every try, and is not down',
+          (len(responses.calls), sorted(sj._down_hosts)), (len(sj.RATE_LIMIT_DELAYS) + 1, []))
     responses.reset()
     gh = 'https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true'
     responses.get(gh, body=sj.requests.exceptions.ConnectTimeout('connect timeout=20'))
@@ -4794,7 +4824,8 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_a_refused_board_holds_its_count_until_the_host_answers,
            test_board_health_stamps_the_last_answer,
            test_unreachable_cap_stays_under_the_mass_close_limit,
-           test_unreachable_boards_and_their_rows,
+           test_rows_of_a_quiet_board_say_when_it_last_answered,
+    test_unreachable_boards_and_their_rows,
            test_compare_runs_reports_retirements,
            test_compare_runs_counts_repeats_and_reads_every_event,
            test_compare_runs_reads_the_lines_main_prints,

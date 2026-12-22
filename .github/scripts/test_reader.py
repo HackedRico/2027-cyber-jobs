@@ -352,6 +352,43 @@ _, revived = insert(blanked, raw[:1], readings(VERDICTS))
 check('a rejected posting does not revive its closed row',
       (revived, blanked[0].get('closed')), ([], True))
 
+# Workday listed Draper 'Cyber Effects Engineering Intern (Summer 2027)' and then
+# met its detail request with a bot check, so the internship never joined.
+def blocked(title, n):
+    job = live('Draper', title, n, detail_failed=True)
+    del job['description']
+    return job
+
+
+BLOCKED = [blocked('Cybersecurity Intern', 1), blocked('Security Operations Intern', 2),
+           blocked('Cyber Analyst I', 3)]
+listings, seen, book, deferred = [], {}, readings(VERDICTS), []
+added, _ = quiet(sj.insert_new_listings, listings, BLOCKED, seen, {}, TODAY, deferred, book)
+check('a blocked internship joins on an accepted title, and no other level is asked about',
+      ([r['role'] for r in added], [t for t, _ in book.reader.asked],
+       [j['title'] for j in deferred]),
+      (['Cybersecurity Intern'], ['Cybersecurity Intern', 'Security Operations Intern'],
+       ['Cyber Analyst I']))
+for name, unread in (('the reader is off', readings()), ('it does not answer', readings({}))):
+    seen, deferred = {}, []
+    added, _ = quiet(sj.insert_new_listings, [], BLOCKED[:1], seen, {}, TODAY, deferred, unread)
+    check(f'a blocked internship waits when {name}', (added, seen, len(deferred)), ([], {}, 1))
+
+described = [live('Draper', 'Cybersecurity Intern', 1), live('Draper', 'Security Operations Intern', 2)]
+later = readings({'Cybersecurity Intern': (REJECT, 'Badge office work.'),
+                  'Security Operations Intern': (ACCEPT, 'SOC work.')}, book.postings)
+added, _ = insert(listings, described, later)
+kept, dropped, _ = quiet(sj.read_stored_listings, listings, described, later, {}, 10)
+check('once the description loads, both title-only readings are made again',
+      ([r['role'] for r in added], [r['role'] for r, _ in dropped], later.asked),
+      (['Security Operations Intern'], ['Cybersecurity Intern'], 2))
+insert([], described, later)
+check('...and only once', later.asked, 2)
+fallback = readings({}, book.postings)
+added, _ = insert([], described, fallback)
+check('a reader that is down leaves the title-only verdicts standing',
+      [r['role'] for r in added], ['Cybersecurity Intern'])
+
 # Simplify carries a title and no description, and the title rules accepted
 # Samsung 'Memory Subsystem Intern - SoC Architecture' from it.
 SIMPLIFY_URL = 'https://acme.wd5.myworkdayjobs.com/External/job/Austin-TX/{}_R{}?utm_source=Simplify'
@@ -486,6 +523,10 @@ check('only the unsure posting is raised for a decision', len(found), 1)
 check('an unsure simplify posting waits off the board without a health line',
       problems({'postings': {sj.posting_key('Simplify', SIMPLIFY_URL.format('X', 9)): {
           'company': 'Acme', 'title': 'X', 'url': 'https://x.example/9',
+          'verdict': UNSURE, 'reason': 'Title alone.', 'by': 'reader'}}}), {})
+check('an unsure made on a title alone waits for the description without a health line',
+      problems({'postings': {'k': {
+          'company': 'Acme', 'title': 'X', 'url': 'https://x.example/9', 'title_only': True,
           'verdict': UNSURE, 'reason': 'Title alone.', 'by': 'reader'}}}), {})
 line = next(iter(found.values()))
 check('...naming the posting, the reason and where to decide it',

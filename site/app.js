@@ -289,6 +289,9 @@
     const flag = row.clearance
       ? '<span class="tag tag-flag" title="Mentions a security clearance, public trust or U.S. citizenship"><span aria-hidden="true">🇺🇸</span> Clearance</span>'
       : '';
+    const checked = row.last_checked
+      ? `<span class="tag tag-stale" title="The employer's site has not answered since, so this role may have closed">Last checked ${esc(shortDate(row.last_checked))}</span>`
+      : '';
     const url = safeUrl(row.url);
     let action = '';
     if (row.closed) {
@@ -297,7 +300,7 @@
       action = `<a class="apply" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Apply<span class="sr-only">: ${label}</span>${ICON.arrow}</a>`;
     }
     return `<li class="${cls}" data-id="${esc(row.id)}">
-<div class="c-top"><span class="company">${hl(row.company, re)}</span><span class="cat">${hl(row.category, re)}</span>${flag}${isApplied ? APPLIED_TAG : ''}</div>
+<div class="c-top"><span class="company">${hl(row.company, re)}</span><span class="cat">${hl(row.category, re)}</span>${flag}${checked}${isApplied ? APPLIED_TAG : ''}</div>
 <div class="c-role"><span class="role">${hl(row.role, re)}</span></div>
 <div class="c-loc">${locationHtml(row.location)}</div>
 <div class="c-date"><time class="age${isNew ? ' is-new' : ''}" datetime="${esc(row.date_added)}" title="Added ${esc(row.date_added)}">${esc(ageText(row.age, row.date_added))}${isNew ? '<span class="sr-only">, new</span>' : ''}</time></div>

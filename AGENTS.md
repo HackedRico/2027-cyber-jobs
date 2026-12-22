@@ -62,7 +62,8 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
 - `scrape_jobs.py` owns one `scrape_<ats>` function per platform, persistence
   (`seen_jobs.json` is per-posting last-seen, `board_baseline.json` is per-board counts for the
   silent-board alarm), and `main()`, which stamps `twin` on later same-day twins (the number
-  the board page tells them apart by), then runs purge, renormalise, reclassify, the
+  the board page tells them apart by) and `last_checked` on open rows whose board has not
+  answered for `VANISHED_DAYS` (the date the README and the board page show), and runs purge, renormalise, reclassify, the
   stored-row re-evaluation, the location repair, the vanished-req retire, the orphan retire
   (a row whose company has no board for its source in `companies.yml`) and the unreachable
   retire (a board whose host has not answered for `UNREACHABLE_DAYS`, closed in batches under
@@ -83,8 +84,11 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
   posting is read once and a dry run or a test decides from stored data. A reject or an
   unsure posting stays off the board. A posting the reader could not answer joins on the
   title rules, so a key with no credit never stops the board, and its row is read on a
-  later run; a Simplify posting waits instead. `health_check.py` raises each unsure posting
-  outside Simplify and a reader that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
+  later run; a Simplify posting waits instead. A posting whose detail fetch failed is deferred
+  to the next run, except an internship, which joins when the reader accepts its title. A
+  reading made without a description is stored as `title_only` and is made again once the
+  description loads. `health_check.py` raises each unsure posting outside Simplify that was
+  read with its description, and a reader that answered nothing. The reader is on only when the scrape has `ANTHROPIC_API_KEY`;
   with the secret unset, or in a dry run, the title rules and `overrides.yml` decide alone,
   and no Simplify posting joins, so a dry run cannot show what Simplify adds.
   `test_reader.py` covers it with a fake reader, so no suite calls Claude.
@@ -230,8 +234,10 @@ root. Beyond what the linter enforces:
   retries, puts the host in `scrape_jobs._refused_hosts`, and no request path asks it again
   that run. New request code checks `_host_skipped` first and calls `_mark_refused` on a
   refusal. Never retry a bot check, and never dress the scraper as a browser to pass one.
-  A connect timeout that outlasts the retries puts the host in `_down_hosts`, which
-  `_host_skipped` also skips, while its boards stay FAILED rather than refused.
+  A connect timeout puts the host in `_down_hosts`, which `_host_skipped` also skips, while
+  its boards stay FAILED rather than refused. `_get_json_patiently` gives up on the first one,
+  and `fetch_json` on its last retry, since one blip on a shared API host would drop every
+  board behind it.
 
 ## Commits
 

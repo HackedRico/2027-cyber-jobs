@@ -231,7 +231,7 @@ def _mark_down(url, label):
         if host in _down_hosts:
             return
         _down_hosts.add(host)
-    print(f'  [{_oneline(label)}] no connection after retries: {host} is skipped '
+    print(f'  [{_oneline(label)}] no connection: {host} is skipped '
           'for the rest of this run')
 
 
@@ -1457,9 +1457,13 @@ def _get_json_patiently(url, *, method='GET', label='', **kwargs):
         try:
             resp = _session().request(method, url, **kwargs)
         except requests.RequestException as e:
-            if delay is None:
+            # These delays outwait a rate limit. A host that takes no connection
+            # is not limiting us, and five tries cost four dead Jibe hosts 350
+            # seconds each, two thirds of the 2026-12-20 scrape.
+            took_no_connection = isinstance(e, requests.exceptions.ConnectTimeout)
+            if delay is None or took_no_connection:
                 print(f'  [{_oneline(label)}] request error: {_oneline(e)}')
-                if isinstance(e, requests.exceptions.ConnectTimeout):
+                if took_no_connection:
                     _mark_down(url, label)
                 return None
             time.sleep(delay)
@@ -1920,10 +1924,6 @@ def scrape_jibe(company, host, extra_terms=None):
     return jobs
 
 
-def _has_description(job):
-    return bool((job.get('description') or '').strip())
-
-
 def _index_live_postings(raw_jobs, companies):
     by_fingerprint, by_url, by_key = {}, {}, {}
 
@@ -1931,7 +1931,7 @@ def _index_live_postings(raw_jobs, companies):
         held = index.get(key)
         # Eightfold and Workday list one req under several search terms, and
         # only some copies carry the detail body; keep the one that does.
-        if held is None or (not _has_description(held) and _has_description(job)):
+        if held is None or (not reader.has_description(held) and reader.has_description(job)):
             index[key] = job
 
     for job in raw_jobs:
@@ -2043,7 +2043,7 @@ def reevaluate_stored_listings(listings, raw_jobs, sec_flags, probe=None,
             job = _probed_posting(probe(url))
         if job is None:
             continue
-        described = _has_description(job)
+        described = reader.has_description(job)
         description = job.get('description', '') if described else ''
         was_intern = entry.get('type') == 'intern'
         verdict, reason = judge_job(
@@ -2219,8 +2219,7 @@ def unreachable_boards(board_stats, history, today):
     cutoff = datetime.strptime(today, '%Y-%m-%d').date() - timedelta(days=UNREACHABLE_DAYS)
     unreachable = {}
     for b in board_stats:
-        name, _, rest = b['label'].rpartition(' (')
-        ats = rest.split('/', 1)[0].rstrip(')').lower()
+        name, ats = _labelled_board(b['label'])
         entry = history.get(b['label']) or history.get(_legacy_label(b['label'])) or {}
         try:
             last = datetime.strptime(entry.get('last_answered') or '', '%Y-%m-%d').date()
@@ -2229,6 +2228,40 @@ def unreachable_boards(board_stats, history, today):
         gone = b['status'] == 'FAILED' and last is not None and last <= cutoff
         unreachable[(name, ats)] = unreachable.get((name, ats), True) and gone
     return {key for key, is_gone in unreachable.items() if is_gone}
+
+
+def _labelled_board(label):
+    name, _, rest = label.rpartition(' (')
+    return name, rest.split('/', 1)[0].rstrip(')').lower()
+
+
+def stamp_last_checked(listings, history, today):
+    """Stamp `last_checked` on each open row whose board has gone quiet.
+
+    The date is the last day any of the row's boards answered, read from the
+    baseline's `last_answered`, and the README and the board page show it. A
+    row gets it once that day is VANISHED_DAYS old, when a board that answers
+    would have retired a req it no longer lists, and loses it when the board
+    answers. Returns how many rows changed.
+    """
+    answered = {}
+    for label, entry in history.items():
+        board = _labelled_board(label)
+        answered[board] = max(answered.get(board, ''), entry.get('last_answered') or '')
+    cutoff = (datetime.strptime(today, '%Y-%m-%d') - timedelta(days=VANISHED_DAYS)
+              ).strftime('%Y-%m-%d')
+    changed = 0
+    for entry in listings:
+        last = answered.get(_board_of(entry), '')
+        quiet = bool(last) and last <= cutoff and not entry.get('closed')
+        if entry.get('last_checked') == (last if quiet else None):
+            continue
+        if quiet:
+            entry['last_checked'] = last
+        else:
+            del entry['last_checked']
+        changed += 1
+    return changed
 
 
 def _board_of(entry):
@@ -2476,7 +2509,8 @@ def read_stored_listings(listings, raw_jobs, readings, sec_flags, limit):
         if not job.get('url'):
             continue
         key = posting_key(job.get('board', ''), job['url'])
-        if key not in live or (not _has_description(live[key]) and _has_description(job)):
+        if key not in live or (reader.has_description(job)
+                               and not reader.has_description(live[key])):
             live[key] = job
     dropped, unread = [], 0
     for entry in listings:
@@ -2490,7 +2524,7 @@ def read_stored_listings(listings, raw_jobs, readings, sec_flags, limit):
             job or {'company': entry.get('company', ''), 'title': entry.get('role', ''),
                     'url': entry['url']},
             sec_flags.get(entry.get('company', ''), False),
-            ask=limit > 0 and job is not None and _has_description(job))
+            ask=limit > 0 and job is not None and reader.has_description(job))
         limit -= readings.asked - asked_before
         if reading is None:
             unread += 1
@@ -3272,6 +3306,12 @@ def scrape_boards(tasks, workers=SCRAPE_WORKERS):
         yield from pool.map(run_board, tasks)
 
 
+def _defer(job, deferred):
+    print(f'  DEFERRED [detail] {_oneline(job["company"])} — {_oneline(job["title"])}')
+    if deferred is not None:
+        deferred.append(job)
+
+
 def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=None,
                         readings=None):
     """Add each accepted posting that no row holds yet, and revive blanked rows.
@@ -3293,7 +3333,9 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
     the repair pass folded carries the key of the row it folded into.
 
     A posting whose detail fetch failed and that no row holds is deferred:
-    neither judged nor stamped seen, so the next run fetches it again.
+    neither judged nor stamped seen, so the next run fetches it again. An
+    internship is the exception. Its title settles its level and the
+    experience gate exempts it, so it joins when the reader accepts the title.
 
     With `readings`, a posting the reader or the maintainer rejects, or the
     reader is unsure of, stays off the board and unseen. One the reader could
@@ -3354,16 +3396,15 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
         # request admitted a 6-year 'Security Engineer II' as early career.
         # Left unjudged and unstamped, the posting is fetched again next run.
         # A held posting adds nothing either way, so it needs no deferral.
-        if job.get('detail_failed') and not held:
-            print(f'  DEFERRED [detail] {_oneline(job["company"])} — {_oneline(job["title"])}')
-            if deferred is not None:
-                deferred.append(job)
-            continue
+        blocked = job.get('detail_failed') and not held
         verdict = evaluate_job(
             job.get('title', ''), job.get('location', ''),
             job.get('description', ''), sec_flags.get(jid, False),
             job.get('intern_hint', False),
         )
+        if blocked and (readings is None or verdict is None or verdict[0] != 'intern'):
+            _defer(job, deferred)
+            continue
         if verdict is None:
             continue
         level, category = verdict
@@ -3375,8 +3416,6 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
         joins_board = not on_board or (key in blanked and not held and key not in open_keys)
         if readings is not None and joins_board:
             label = f'{_oneline(job["company"])} — {_oneline(job["title"])}'
-            # An unsure made on a title alone would hold the posting for good,
-            # since a stored reading is never asked again.
             from_simplify = job.get('board') == 'Simplify'
             own = _own_board_reading(readings, url) if from_simplify else None
             if own is not None:
@@ -3390,7 +3429,11 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
             else:
                 reading = readings.settle(posting_key(job.get('board', ''), url), job,
                                           sec_flags.get(jid, False),
-                                          ask=_has_description(job) or from_simplify)
+                                          ask=(reader.has_description(job) or from_simplify
+                                               or blocked))
+                if reading is None and blocked:
+                    _defer(job, deferred)
+                    continue
                 if reading is None and not from_simplify:
                     if readings.reader_on:
                         # An API key with no credit left answers nothing for days, and
@@ -3675,6 +3718,8 @@ def main():
     drops += unposted
     drop_counts.update(reason for _, reason in unposted)
 
+    stamped = stamp_last_checked(listings, load_board_baseline(), today)
+
     # Refresh last-seen for every still-live id, then expire the stale ones.
     for job in raw_jobs:
         if job['id'] in seen:
@@ -3688,7 +3733,7 @@ def main():
     pending = sum(1 for e in listings if e.get('missing_since'))
     changed = (added or reclassified or revived or purged or drops or refreshed
                or renormalized or scrubbed or repaired or folded or vanished or orphaned
-               or stale or renamed or pending)
+               or stale or renamed or pending or stamped)
     dropped_by = ', '.join(f'{n} {reason}' for reason, n in sorted(drop_counts.items()))
     # A detail endpoint that fails every run while the list endpoint answers
     # stops every new candidate and leaves its board 'ok', so the summary

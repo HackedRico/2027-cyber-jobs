@@ -699,6 +699,7 @@ select:hover { border-color: var(--ink); }
   white-space: nowrap;
 }
 .tag-flag { background: var(--flag-soft); color: var(--flag); }
+.tag-stale { border: 1px solid var(--line-2); color: var(--ink-3); }
 .tag-applied { background: var(--signal-soft); color: var(--signal-ink); }
 
 mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px; margin: 0 -1px; }

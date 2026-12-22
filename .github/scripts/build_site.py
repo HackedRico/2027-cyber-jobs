@@ -185,6 +185,8 @@ def page_row(entry, rid=None):
         out['closed'] = True
         out['url'] = ''
         out['closed_date'] = entry.get('closed_date', '')
+    elif entry.get('last_checked'):
+        out['last_checked'] = entry['last_checked']
     return out
 
 
@@ -311,6 +313,8 @@ investigation or U.S. citizenship
 - `url`: the apply link
 - `date_added`: the day the board first saw the posting, `YYYY-MM-DD`, which can trail \
 the employer's own posting date
+- `last_checked`: present when the employer's site has not answered the board for days; \
+the last day it did, so the role may have closed since
 - `closed`, `closed_date`: present when the role has closed; its `url` is then empty
 
 ## How to answer a request
