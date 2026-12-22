@@ -34,6 +34,7 @@ Employers with open roles on the board today.
 | Tanium | 3 |  |  |
 | Amazon | 1 | 1 | 35 |
 | Nightwing | 2 |  | 9 |
+| RTX | 2 |  | 8 |
 | Adobe | 2 |  |  |
 | ByteDance | 1 | 1 |  |
 | Entrust | 2 |  |  |
@@ -44,11 +45,11 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
-| RTX | 1 |  | 8 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
 | Anduril |  | 1 | 3 |
 | Coinbase | 1 |  | 3 |
+| Goldman Sachs | 1 |  | 3 |
 | SAIC |  | 1 | 3 |
 | Two Six Technologies | 1 |  | 3 |
 | CACI | 1 |  | 2 |
@@ -65,7 +66,6 @@ Employers with open roles on the board today.
 | General Matter | 1 |  |  |
 | Genuine Parts Company | 1 |  |  |
 | GoFundMe | 1 |  |  |
-| Goldman Sachs | 1 |  |  |
 | HeartFlow | 1 |  |  |
 | ID.me |  | 1 |  |
 | Immuta | 1 |  |  |
@@ -85,6 +85,7 @@ Employers with open roles on the board today.
 | Rubrik |  | 1 |  |
 | Saviynt | 1 |  |  |
 | Schonfeld | 1 |  |  |
+| Seagate Technology | 1 |  |  |
 | Secureframe |  | 1 |  |
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
@@ -102,7 +103,6 @@ Employers with open roles on the board today.
 | Twitch |  |  | 3 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
-| Everfox |  |  | 2 |
 | Keyfactor |  |  | 2 |
 | Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |

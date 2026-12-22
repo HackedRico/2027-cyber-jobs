@@ -1,9 +1,9 @@
 {
   "1Password (ashby/1password)": {
-    "count": 62,
+    "count": 61,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "AT&T (workday/att)": {
@@ -11,13 +11,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-11",
     "last_nonzero": "2026-12-11",
-    "zero_runs": 17
+    "zero_runs": 18
   },
   "Abnormal AI (ashby/Abnormal.ai)": {
     "count": 78,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Accenture Federal Services (greenhouse/accenturefederalservices)": {
@@ -25,20 +25,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Action1 (workable/action1)": {
     "count": 56,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Adobe (phenom/careers.adobe.com)": {
-    "count": 210,
+    "count": 214,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "AeroVironment (workday/avav)": {
@@ -46,27 +46,27 @@
     "empty_runs": 0,
     "last_answered": "2026-11-23",
     "last_nonzero": "2026-11-23",
-    "zero_runs": 51
+    "zero_runs": 52
   },
   "Aerospace Corporation (workday/aero)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-11-24",
     "last_nonzero": "2026-11-24",
-    "zero_runs": 49
+    "zero_runs": 50
   },
   "Affirm (greenhouse/affirm)": {
     "count": 217,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Aikido Security (recruitee/aikidosecurity)": {
     "count": 34,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Air (greenhouse/air)": {
@@ -74,20 +74,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Airbnb (greenhouse/airbnb)": {
     "count": 192,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Airbyte (ashby/airbyte)": {
     "count": 10,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Airtable (greenhouse/airtable)": {
@@ -95,13 +95,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Akamai Technologies (oracle/fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/CX_1)": {
-    "count": 272,
+    "count": 267,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Alloy (greenhouse/alloy)": {
@@ -109,27 +109,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Allstate (workday/allstate)": {
     "count": 24,
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "Ally (workday/ally)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Amazon (amazon.jobs)": {
-    "count": 379,
+    "count": 374,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Amentum (workday/pae)": {
@@ -137,20 +137,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "American Express (oracle/egug.fa.us2.oraclecloud.com/CX_1)": {
-    "count": 389,
+    "count": 370,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Anchorage Digital (lever/anchorage)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Anduril (greenhouse/andurilindustries)": {
@@ -158,13 +158,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Anomali (lever/anomali)": {
     "count": 2,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Anthropic (greenhouse/anthropic)": {
@@ -172,27 +172,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Anvilogic (workable/anvilogic-inc)": {
     "count": 6,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Apiiro (greenhouse/apiiro)": {
     "count": 4,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Apollo Research (lever/apolloresearch)": {
     "count": 8,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "AppOmni (greenhouse/appomni)": {
@@ -200,48 +200,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Appian (greenhouse/appian)": {
     "count": 161,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Applied Intuition (ashby/applied)": {
-    "count": 241,
+    "count": 242,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Arctic Wolf (workday/arcticwolf)": {
-    "count": 79,
+    "count": 77,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
-    "zero_runs": 1
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Arete (workday/areteir)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Argonne National Laboratory (workday/argonne)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Arkose Labs (ashby/arkoselabs)": {
     "count": 2,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Asana (greenhouse/asana)": {
@@ -249,34 +249,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "At-Bay (greenhouse/atbayjobs)": {
     "count": 22,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Autodesk (workday/autodesk)": {
     "count": 3,
     "empty_runs": 0,
     "last_answered": "2026-12-13",
     "last_nonzero": "2026-12-13",
-    "zero_runs": 14
+    "zero_runs": 15
   },
   "Automox (greenhouse/automox)": {
     "count": 2,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Avertium (lever/avertium)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Axonius (greenhouse/axonius)": {
@@ -284,27 +284,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "BAE Systems (phenom/jobs.baesystems.com)": {
-    "count": 458,
+    "count": 459,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "BDO (oracle/ebqb.fa.us2.oraclecloud.com/BDOEntryLevelCareers)": {
-    "count": 662,
+    "count": 661,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "BNY (oracle/eofe.fa.us2.oraclecloud.com/BNY-Careers)": {
-    "count": 1094,
+    "count": 1083,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Bank of America (workday/ghr)": {
@@ -312,13 +312,13 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Battelle (phenom/jobs.battelle.org)": {
-    "count": 61,
+    "count": 60,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Beyond Identity (greenhouse/beyondidentity)": {
@@ -326,55 +326,55 @@
     "empty_runs": 192,
     "last_answered": "2026-12-21",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "BeyondTrust (greenhouse/beyondtrust)": {
     "count": 32,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "BigID (greenhouse/bigid)": {
     "count": 14,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Bishop Fox (greenhouse/bishopfox)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Bitsight (workday/bitsight)": {
     "count": 38,
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 44
+    "zero_runs": 45
   },
   "Bitwarden (greenhouse/bitwarden)": {
     "count": 24,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "BlackRock (workday/blackrock)": {
     "count": 49,
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 42
+    "zero_runs": 43
   },
   "Blackpoint Cyber (ashby/Blackpoint Cyber)": {
     "count": 15,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Block (greenhouse/block)": {
@@ -382,20 +382,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Blue Sky Innovators (greenhouse/blueskyinnovators)": {
     "count": 64,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "BlueCat (lever/bluecatnetworks)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Blumira (greenhouse/blumira)": {
@@ -403,69 +403,69 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Boeing (workday/boeing)": {
     "count": 49,
     "empty_runs": 0,
     "last_answered": "2026-12-08",
     "last_nonzero": "2026-12-08",
-    "zero_runs": 21
+    "zero_runs": 22
   },
   "Boeing (workday/boeing/INTERN)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Booz Allen Hamilton (workday/bah)": {
     "count": 60,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
-    "zero_runs": 1
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Brex (greenhouse/brex)": {
     "count": 278,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Brinqa (greenhouse/brinqa)": {
     "count": 2,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Britive (greenhouse/britive)": {
     "count": 14,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Broadcom (workday/broadcom)": {
     "count": 43,
     "empty_runs": 0,
     "last_answered": "2026-12-16",
     "last_nonzero": "2026-12-16",
-    "zero_runs": 5
+    "zero_runs": 6
   },
   "Bugcrowd (greenhouse/bugcrowd)": {
     "count": 15,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "CACI (eightfold/caci)": {
-    "count": 490,
+    "count": 497,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "CDW (workday/cdw)": {
@@ -473,20 +473,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-17",
-    "zero_runs": 64
+    "zero_runs": 65
   },
   "CVS Health (workday/cvshealth)": {
     "count": 132,
     "empty_runs": 0,
     "last_answered": "2026-12-02",
     "last_nonzero": "2026-12-02",
-    "zero_runs": 33
+    "zero_runs": 34
   },
   "Capital One (workday/capitalone)": {
-    "count": 680,
+    "count": 673,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Cardinal Health (workday/cardinalhealth)": {
@@ -494,13 +494,13 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Cartesia (ashby/cartesia)": {
-    "count": 23,
+    "count": 22,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Cato Networks (greenhouse/catonetworks)": {
@@ -508,27 +508,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Censys (greenhouse/censys)": {
     "count": 19,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Center for AI Safety (greenhouse/centerforartificialintelligencesafetyinc)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Chainalysis (ashby/chainalysis-careers)": {
     "count": 52,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Chainguard (greenhouse/chainguard)": {
@@ -536,20 +536,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Character AI (ashby/character)": {
     "count": 0,
-    "empty_runs": 3,
-    "last_answered": "2026-12-21",
+    "empty_runs": 4,
+    "last_answered": "2026-12-22",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "Check Point (smartrecruiters/CheckPointSoftwareTechnologies)": {
     "count": 2,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Chime (greenhouse/chime)": {
@@ -557,34 +557,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Chubb (oracle/fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001)": {
-    "count": 755,
+    "count": 746,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Cisco (phenom/careers.cisco.com)": {
-    "count": 246,
+    "count": 248,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Citi (eightfold/citi)": {
-    "count": 203,
+    "count": 204,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Citizens (oracle/hcgn.fa.us2.oraclecloud.com/CX_5001)": {
-    "count": 508,
+    "count": 505,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Cloudflare (greenhouse/cloudflare)": {
@@ -592,13 +592,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Coalfire (lever/coalfire)": {
     "count": 13,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Coalition (greenhouse/coalition)": {
@@ -606,27 +606,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Cobalt (greenhouse/cobaltio)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Cockroach Labs (greenhouse/cockroachlabs)": {
     "count": 7,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Cohere (ashby/cohere)": {
-    "count": 138,
+    "count": 139,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Coinbase (greenhouse/coinbase)": {
@@ -634,20 +634,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Comcast (workday/comcast)": {
-    "count": 66,
+    "count": 56,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "ConductorOne (ashby/C1)": {
     "count": 18,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "ConsenSys (greenhouse/consensys)": {
@@ -655,13 +655,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Contrast Security (ashby/contrast-security)": {
     "count": 2,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Corelight (greenhouse/corelight)": {
@@ -669,20 +669,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Credal (ashby/credal)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Cribl (ashby/cribl)": {
     "count": 66,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "CrowdStrike (workday/crowdstrike)": {
@@ -690,13 +690,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 1
+    "zero_runs": 2
   },
   "Cyberhaven (ashby/cyberhaven)": {
-    "count": 29,
+    "count": 27,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "DXC Technology (workday/dxctechnology)": {
@@ -704,48 +704,48 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Dashlane (greenhouse/dashlane)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "DataGrail (greenhouse/datagrail)": {
     "count": 5,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Databricks (greenhouse/databricks)": {
     "count": 741,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Datadog (greenhouse/datadog)": {
     "count": 395,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Deepwatch (greenhouse/deepwatchinc)": {
     "count": 8,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Delinea (ashby/delinea)": {
-    "count": 77,
+    "count": 79,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Descope (greenhouse/descope)": {
@@ -753,48 +753,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "DigiCert (greenhouse/digicert)": {
     "count": 37,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Discord (greenhouse/discord)": {
     "count": 23,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Dispel (workable/dispel)": {
     "count": 5,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "DomainTools (workable/domain-tools)": {
     "count": 5,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Doppel (ashby/doppel)": {
     "count": 23,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Doppler (ashby/doppler)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Dragos (greenhouse/dragos)": {
@@ -802,20 +802,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Draper (workday/draper)": {
     "count": 46,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 1
+    "zero_runs": 2
   },
   "Drata (ashby/drata)": {
     "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Dropbox (greenhouse/dropbox)": {
@@ -823,48 +823,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Dropzone AI (greenhouse/dropzoneai)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Duke Energy (workday/dukeenergy)": {
     "count": 21,
     "empty_runs": 0,
     "last_answered": "2026-11-26",
     "last_nonzero": "2026-11-26",
-    "zero_runs": 46
+    "zero_runs": 47
   },
   "ESET (workday/eset)": {
     "count": 51,
     "empty_runs": 0,
     "last_answered": "2026-12-03",
     "last_nonzero": "2026-12-03",
-    "zero_runs": 32
+    "zero_runs": 33
   },
   "Elastic (greenhouse/elastic)": {
     "count": 321,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Elevance Health (workday/elevancehealth)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Emerson Electric (oracle/hdjq.fa.us2.oraclecloud.com/CX_1)": {
-    "count": 1305,
+    "count": 1294,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Endor Labs (greenhouse/endorlabs)": {
@@ -872,27 +872,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Entrust (workday/entrust)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Epirus (greenhouse/epirus)": {
     "count": 44,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Epoch AI (lever/epoch-ai)": {
     "count": 4,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Equinix (workday/equinix)": {
@@ -900,20 +900,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Escape (ashby/escape)": {
     "count": 8,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Ethyca (ashby/ethyca)": {
     "count": 9,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Everfox (workday/evergreenix)": {
@@ -921,13 +921,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-08",
     "last_nonzero": "2026-12-08",
-    "zero_runs": 21
+    "zero_runs": 22
   },
   "Evervault (ashby/evervault)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Exelon (jibe/jobs.exeloncorp.com)": {
@@ -935,34 +935,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-17",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "Expel (greenhouse/expel)": {
     "count": 3,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "ExtraHop (greenhouse/extrahopnetworks)": {
     "count": 23,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "F5 (workday/ffive)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 9
+    "zero_runs": 10
   },
   "FAR AI (ashby/far.ai)": {
     "count": 18,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Fannie Mae (workday/fanniemae)": {
@@ -970,69 +970,69 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Fastly (greenhouse/fastly)": {
     "count": 50,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Federal Reserve System (workday/rb)": {
     "count": 42,
     "empty_runs": 0,
     "last_answered": "2026-12-08",
     "last_nonzero": "2026-12-08",
-    "zero_runs": 22
+    "zero_runs": 23
   },
   "Fidelity Investments (workday/fmr)": {
     "count": 53,
     "empty_runs": 0,
     "last_answered": "2026-12-07",
     "last_nonzero": "2026-12-07",
-    "zero_runs": 24
+    "zero_runs": 25
   },
   "Fifth Third (workday/fifththird)": {
     "count": 60,
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 10
+    "zero_runs": 11
   },
   "Figma (greenhouse/figma)": {
     "count": 152,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Finite State (greenhouse/finitestate)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Fireblocks (greenhouse/fireblocks)": {
     "count": 37,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Fireworks AI (ashby/fireworks)": {
-    "count": 102,
+    "count": 99,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Flashpoint (ashby/flashpoint.io)": {
     "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Flexera (workday/flexerasoftware)": {
@@ -1040,13 +1040,13 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Footprint (ashby/footprint)": {
     "count": 16,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Forcepoint (workday/forcepoint)": {
@@ -1054,20 +1054,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-19",
-    "zero_runs": 59
+    "zero_runs": 60
   },
   "Fortanix (workable/fortanix)": {
     "count": 19,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Fortinet (oracle/edel.fa.us2.oraclecloud.com/CX_2001)": {
-    "count": 1164,
+    "count": 1158,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Freddie Mac (workday/freddiemac)": {
@@ -1075,62 +1075,62 @@
     "empty_runs": 0,
     "last_answered": "2026-11-22",
     "last_nonzero": "2026-11-22",
-    "zero_runs": 53
+    "zero_runs": 54
   },
   "GDIT (workday/gdit)": {
     "count": 40,
     "empty_runs": 0,
     "last_answered": "2026-12-10",
     "last_nonzero": "2026-12-10",
-    "zero_runs": 18
+    "zero_runs": 19
   },
   "GDIT (workday/gdit/GDIT_EarlyTalent)": {
     "count": 19,
     "empty_runs": 0,
     "last_answered": "2026-12-13",
     "last_nonzero": "2026-12-13",
-    "zero_runs": 14
+    "zero_runs": 15
   },
   "Galois (workable/galois)": {
     "count": 10,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Gemini (greenhouse/gemini)": {
     "count": 5,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "General Matter (greenhouse/generalmatter)": {
     "count": 148,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "GitLab (greenhouse/gitlab)": {
     "count": 231,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "GoFundMe (greenhouse/gofundme)": {
     "count": 33,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Goldman Sachs (oracle/hdpc.fa.us2.oraclecloud.com/LateralHiring)": {
-    "count": 911,
+    "count": 915,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Goodfire (greenhouse/goodfire)": {
@@ -1138,20 +1138,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Grafana Labs (greenhouse/grafanalabs)": {
     "count": 105,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Grant Thornton (oracle/ehzq.fa.us2.oraclecloud.com/CX_1)": {
-    "count": 154,
+    "count": 155,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "GreyNoise (greenhouse/greynoiseintelligence)": {
@@ -1159,48 +1159,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "GuidePoint Security (greenhouse/guidepointsecurity)": {
     "count": 101,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Guidehouse (workday/guidehouse)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-07",
     "last_nonzero": "2026-12-07",
-    "zero_runs": 24
+    "zero_runs": 25
   },
   "Gusto (greenhouse/gusto)": {
     "count": 83,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "HP Inc (workday/hp)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "HPE (phenom/careers.hpe.com)": {
-    "count": 426,
+    "count": 424,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "HUMAN Security (ashby/human)": {
-    "count": 10,
+    "count": 9,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "HYPR (greenhouse/hypr)": {
@@ -1208,20 +1208,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Hack The Box (workable/hack-the-box-ltd)": {
     "count": 36,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "HackerOne (ashby/hackerone)": {
     "count": 13,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Halcyon (greenhouse/halcyon)": {
@@ -1229,48 +1229,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "HawkEye 360 (greenhouse/hawkeye360)": {
     "count": 32,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "HeartFlow (greenhouse/heartflowinc)": {
     "count": 55,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "HiddenLayer (greenhouse/hiddenlayer)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Honeywell (oracle/ibqbjb.fa.ocs.oraclecloud.com/CX_1)": {
-    "count": 1212,
+    "count": 1205,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Horizon3.ai (ashby/horizon3ai)": {
-    "count": 186,
+    "count": 184,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Hoxhunt (ashby/hoxhunt)": {
-    "count": 16,
+    "count": 13,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Humana (workday/humana)": {
@@ -1278,20 +1278,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Huntress (greenhouse/huntress)": {
     "count": 52,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "ICF (phenom/careers.icf.com)": {
-    "count": 119,
+    "count": 117,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "ID.me (greenhouse/idme)": {
@@ -1299,41 +1299,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Idaho National Laboratory (oracle/elhe.fa.us8.oraclecloud.com/CX_1001)": {
-    "count": 60,
+    "count": 62,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Idaho National Laboratory (oracle/elhe.fa.us8.oraclecloud.com/CX_1002)": {
-    "count": 33,
+    "count": 34,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Illumio (ashby/illumio)": {
     "count": 95,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Immersive Labs (ashby/immersivelabs)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Immuta (lever/immuta)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Incode (greenhouse/incode)": {
@@ -1341,13 +1341,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Infisical (ashby/infisical)": {
     "count": 11,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Instacart (greenhouse/instacart)": {
@@ -1355,41 +1355,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Intel (workday/intel)": {
-    "count": 46,
+    "count": 27,
     "empty_runs": 0,
-    "last_answered": "2026-12-14",
-    "last_nonzero": "2026-12-14",
-    "zero_runs": 11
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Invicti (workable/invicti-security)": {
     "count": 6,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Ivanti (greenhouse/a3c41b8b71eff8c4)": {
     "count": 19,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "JFrog (greenhouse/jfrog)": {
     "count": 83,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "JPMorgan Chase (oracle/jpmc.fa.oraclecloud.com/CX_1001)": {
-    "count": 6199,
+    "count": 6236,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Jamf (workday/jamfsoftware)": {
@@ -1397,62 +1397,62 @@
     "empty_runs": 0,
     "last_answered": "2026-11-26",
     "last_nonzero": "2026-11-26",
-    "zero_runs": 46
+    "zero_runs": 47
   },
   "Johns Hopkins APL (jibe/careers.jhuapl.edu)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-12-17",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "Johnson & Johnson (workday/jj)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Jscrambler (smartrecruiters/jscrambler)": {
     "count": 0,
-    "empty_runs": 192,
-    "last_answered": "2026-12-21",
+    "empty_runs": 193,
+    "last_answered": "2026-12-22",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "Jumio (greenhouse/jumio)": {
     "count": 13,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "JupiterOne (workable/jupiterone)": {
     "count": 0,
     "empty_runs": 168,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-09-27",
-    "zero_runs": 168
+    "zero_runs": 169
   },
   "KBR (workday/kbr)": {
     "count": 131,
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 10
+    "zero_runs": 11
   },
   "Keeper Security (greenhouse/keepersecurity)": {
     "count": 57,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Ketch (lever/Ketch)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "KeyBank (workday/keybank)": {
@@ -1460,20 +1460,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Keyfactor (greenhouse/keyfactorinc)": {
     "count": 36,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Kindo (ashby/kindo)": {
     "count": 1,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "KnowBe4 (greenhouse/knowbe4)": {
@@ -1481,20 +1481,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Kroll (oracle/hcxs.fa.us2.oraclecloud.com/CX_1)": {
-    "count": 337,
+    "count": 345,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Kudelski Security (smartrecruiters/KudelskiSecurityInc)": {
     "count": 1,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Kyndryl (workday/kyndryl)": {
@@ -1502,27 +1502,27 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Kyndryl (workday/kyndryl/KyndrylProfessionalCareers)": {
     "count": 13,
     "empty_runs": 0,
     "last_answered": "2026-12-10",
     "last_nonzero": "2026-12-10",
-    "zero_runs": 18
+    "zero_runs": 19
   },
   "Lansweeper (recruitee/lansweeper)": {
     "count": 9,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Lawrence Livermore National Laboratory (smartrecruiters/LLNL)": {
-    "count": 197,
+    "count": 198,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Leidos (workday/leidos)": {
@@ -1530,27 +1530,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-12",
     "last_nonzero": "2026-12-12",
-    "zero_runs": 15
+    "zero_runs": 16
   },
   "Lila Sciences (greenhouse/lilasciences)": {
     "count": 93,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Lockheed Martin (eightfold/lockheedmartin)": {
-    "count": 179,
+    "count": 197,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Lumen (eightfold/lumen)": {
-    "count": 23,
+    "count": 25,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Lyft (greenhouse/lyft)": {
@@ -1558,41 +1558,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "METR (lever/metr)": {
     "count": 7,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "MITRE (phenom/careers.mitre.org)": {
-    "count": 297,
+    "count": 299,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Marqeta (ashby/marqeta-inc)": {
     "count": 24,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Mastercard (workday/mastercard)": {
-    "count": 40,
+    "count": 20,
     "empty_runs": 0,
-    "last_answered": "2026-12-14",
-    "last_nonzero": "2026-12-14",
-    "zero_runs": 11
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Material Security (ashby/materialsecurity)": {
     "count": 7,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "McKesson (workday/mckesson)": {
@@ -1600,20 +1600,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-04",
     "last_nonzero": "2026-12-04",
-    "zero_runs": 29
+    "zero_runs": 30
   },
   "Medtronic (workday/medtronic)": {
     "count": 110,
     "empty_runs": 0,
     "last_answered": "2026-11-24",
     "last_nonzero": "2026-11-24",
-    "zero_runs": 49
+    "zero_runs": 50
   },
   "Menlo Security (ashby/menlosecurity)": {
     "count": 22,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Merck (workday/msd)": {
@@ -1621,34 +1621,34 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-20",
-    "zero_runs": 57
+    "zero_runs": 58
   },
   "Mercury (greenhouse/mercury)": {
     "count": 61,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Metomic (workable/metomic)": {
     "count": 0,
     "empty_runs": 192,
     "last_answered": "2026-12-21",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "Microsoft (eightfold/microsoft)": {
-    "count": 783,
+    "count": 797,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Middesk (ashby/middesk)": {
     "count": 15,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Mindgard (workable/mindgard)": {
@@ -1656,20 +1656,20 @@
     "empty_runs": 192,
     "last_answered": "2026-12-21",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "Minitab (greenhouse/minitab)": {
     "count": 28,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Miro (ashby/miro)": {
     "count": 11,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "MongoDB (greenhouse/mongodb)": {
@@ -1677,13 +1677,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Morgan Stanley (eightfold/morganstanley)": {
-    "count": 282,
+    "count": 278,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Motorola Solutions (workday/motorolasolutions)": {
@@ -1691,20 +1691,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-17",
-    "zero_runs": 64
+    "zero_runs": 65
   },
   "NCC Group (pinpoint/nccgroup)": {
     "count": 66,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "NVIDIA (eightfold/nvidia)": {
-    "count": 421,
+    "count": 420,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "National Laboratory of the Rockies (workday/nrel)": {
@@ -1712,20 +1712,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-29",
     "last_nonzero": "2026-11-29",
-    "zero_runs": 39
+    "zero_runs": 40
   },
   "Nationwide (workday/nationwide)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Navy Federal (oracle/fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/nfcu)": {
-    "count": 128,
+    "count": 135,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Netcraft (greenhouse/netcraft)": {
@@ -1733,34 +1733,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Netskope (greenhouse/netskope)": {
     "count": 129,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "New Relic (greenhouse/newrelic)": {
     "count": 39,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Nightfall AI (ashby/nightfall-ai)": {
-    "count": 15,
+    "count": 14,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Nightwing (workday/nwis)": {
-    "count": 370,
+    "count": 368,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Nike (workday/nike)": {
@@ -1768,34 +1768,34 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Nintendo (greenhouse/nintendo)": {
     "count": 61,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Northern Trust (workday/ntrs)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Northrop Grumman (workday/ngc)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 11
+    "zero_runs": 12
   },
   "Notion (ashby/notion)": {
-    "count": 172,
+    "count": 176,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Nozomi Networks (greenhouse/nozominetworks)": {
@@ -1803,13 +1803,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Nudge Security (ashby/nudgesecurity)": {
     "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "OPSWAT (greenhouse/opswat)": {
@@ -1817,20 +1817,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Obsidian Security (greenhouse/obsidiansecurity)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Oceaneering (oracle/ebfr.fa.us2.oraclecloud.com/CX_3001)": {
-    "count": 280,
+    "count": 278,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Okta (greenhouse/okta)": {
@@ -1838,20 +1838,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "OneTrust (greenhouse/onetrust)": {
     "count": 117,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Opal Security (ashby/opal)": {
     "count": 10,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Opaque Systems (greenhouse/opaquesystems)": {
@@ -1859,13 +1859,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "OpenAI (ashby/openai)": {
-    "count": 902,
+    "count": 892,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Optiv (workday/optiv)": {
@@ -1873,20 +1873,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Optro (ashby/optro)": {
     "count": 25,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Oracle (oracle/eeho.fa.us2.oraclecloud.com/CX_45001)": {
-    "count": 3389,
+    "count": 3385,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Orca Security (greenhouse/orcasecurity)": {
@@ -1894,48 +1894,48 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Ordr (workable/ordr-2)": {
     "count": 3,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Osano (greenhouse/osano)": {
     "count": 13,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "PNC (workday/pnc)": {
     "count": 23,
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "PNNL (jibe/careers.pnnl.gov)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-12-17",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "PagerDuty (greenhouse/pagerduty)": {
     "count": 43,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Palantir (lever/palantir)": {
     "count": 246,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Palo Alto Networks (workday/paloaltonetworks)": {
@@ -1943,27 +1943,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-07",
     "last_nonzero": "2026-12-07",
-    "zero_runs": 23
+    "zero_runs": 24
   },
   "Parsons (workday/parsons)": {
     "count": 120,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 1
+    "zero_runs": 2
   },
   "PayPal (eightfold/paypal)": {
-    "count": 93,
+    "count": 94,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Persona (ashby/persona)": {
     "count": 9,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Pfizer (workday/pfizer)": {
@@ -1971,34 +1971,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-02",
     "last_nonzero": "2026-12-02",
-    "zero_runs": 34
+    "zero_runs": 35
   },
   "Pindrop (greenhouse/pindropsecurity)": {
     "count": 16,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Ping Identity (greenhouse/pingidentity)": {
     "count": 65,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Pinterest (greenhouse/pinterest)": {
     "count": 126,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Plaid (ashby/plaid)": {
-    "count": 129,
+    "count": 127,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Praetorian (greenhouse/praetorian)": {
@@ -2006,34 +2006,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "ProArch (workable/proarch-3)": {
     "count": 24,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Proficio (workable/proficio-inc)": {
     "count": 6,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Proofpoint (workday/proofpoint)": {
     "count": 40,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Prophet Security (ashby/prophet-security)": {
     "count": 8,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Protiviti (workday/roberthalf)": {
@@ -2041,41 +2041,41 @@
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 44
+    "zero_runs": 45
   },
   "Prove (greenhouse/prove)": {
     "count": 16,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Prudential (workday/pru)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "PwC (workday/pwc)": {
     "count": 0,
     "empty_runs": 2,
     "last_answered": "2026-12-11",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "PwC (workday/pwc/US_Experienced_Careers)": {
     "count": 74,
     "empty_runs": 0,
     "last_answered": "2026-12-11",
     "last_nonzero": "2026-12-11",
-    "zero_runs": 17
+    "zero_runs": 18
   },
   "Qualcomm (eightfold/qualcomm)": {
-    "count": 136,
+    "count": 134,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Qualys (workday/qualys)": {
@@ -2083,27 +2083,27 @@
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "RTX (phenom/careers.rtx.com)": {
-    "count": 435,
+    "count": 437,
     "empty_runs": 0,
-    "last_answered": "2026-12-20",
-    "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Rackspace (workday/rackspace)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Ramp (ashby/ramp)": {
-    "count": 183,
+    "count": 181,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Rapid7 (workday/mymoose)": {
@@ -2111,34 +2111,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 10
+    "zero_runs": 11
   },
   "Recorded Future (greenhouse/recordedfuture)": {
     "count": 58,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Red Hat (workday/redhat)": {
     "count": 109,
     "empty_runs": 0,
     "last_answered": "2026-12-08",
     "last_nonzero": "2026-12-08",
-    "zero_runs": 21
+    "zero_runs": 22
   },
   "Reddit (greenhouse/reddit)": {
     "count": 176,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Redis (ashby/redis)": {
     "count": 25,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Regions Bank (workday/regions)": {
@@ -2146,69 +2146,69 @@
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 10
+    "zero_runs": 11
   },
   "ReliaQuest (workday/reliaquest)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "ReversingLabs (workable/reversinglabs)": {
     "count": 10,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Ripple (greenhouse/ripple)": {
     "count": 99,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Robinhood (greenhouse/robinhood)": {
     "count": 214,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Roblox (greenhouse/roblox)": {
     "count": 257,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Rocket Lab Corporation (greenhouse/rocketlab)": {
     "count": 559,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Rubrik (greenhouse/rubrik)": {
     "count": 238,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "SAIC (oracle/eihu.fa.us8.oraclecloud.com/CX)": {
-    "count": 975,
+    "count": 987,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SANS Institute (pinpoint/sans)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "STR (greenhouse/systemstechnologyresearch)": {
@@ -2216,34 +2216,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "SafeBreach (greenhouse/safebreach)": {
     "count": 6,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Safety CLI (ashby/safety)": {
     "count": 0,
-    "empty_runs": 192,
-    "last_answered": "2026-12-21",
+    "empty_runs": 193,
+    "last_answered": "2026-12-22",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "SailPoint (workday/sailpoint)": {
     "count": 88,
     "empty_runs": 0,
     "last_answered": "2026-12-14",
     "last_nonzero": "2026-12-14",
-    "zero_runs": 10
+    "zero_runs": 11
   },
   "Salesforce (workday/salesforce)": {
-    "count": 638,
+    "count": 626,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Salt Security (greenhouse/saltsecurity)": {
@@ -2251,41 +2251,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Samsara (greenhouse/samsara)": {
     "count": 313,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Samsung Research America (greenhouse/samsungresearchamericainternship)": {
     "count": 18,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sardine (ashby/sardine)": {
     "count": 33,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Saronic (ashby/saronic)": {
-    "count": 324,
+    "count": 338,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Saviynt (lever/saviynt)": {
     "count": 34,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Scale AI (greenhouse/scaleai)": {
@@ -2293,34 +2293,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Schonfeld (greenhouse/schonfeld)": {
     "count": 64,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sectigo (smartrecruiters/Sectigo)": {
     "count": 15,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Secureframe (ashby/secureframe)": {
     "count": 12,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Securiti (smartrecruiters/Securiti)": {
     "count": 1,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SecurityScorecard (greenhouse/securityscorecard)": {
@@ -2328,27 +2328,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Semgrep (ashby/semgrep)": {
     "count": 16,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Semperis (ashby/semperis)": {
     "count": 19,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SentiLink (ashby/sentilink)": {
     "count": 53,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SentinelOne (greenhouse/sentinellabs)": {
@@ -2356,27 +2356,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sentra (ashby/sentra)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "ServiceNow (smartrecruiters/ServiceNow)": {
     "count": 0,
-    "empty_runs": 6,
-    "last_answered": "2026-12-21",
+    "empty_runs": 7,
+    "last_answered": "2026-12-22",
     "last_nonzero": "2026-12-16",
-    "zero_runs": 6
+    "zero_runs": 7
   },
   "Shield AI (ashby/shield)": {
-    "count": 727,
+    "count": 723,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Shift5 (greenhouse/shift5)": {
@@ -2384,41 +2384,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sierra Nevada Corporation (workday/snc)": {
     "count": 166,
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 42
+    "zero_runs": 43
   },
   "Sift (ashby/sift)": {
     "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 8159,
+    "count": 8200,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Skyflow (ashby/skyflow)": {
     "count": 16,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Snowflake (ashby/snowflake)": {
     "count": 399,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Socket (greenhouse/socket)": {
@@ -2426,27 +2426,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Socure (ashby/socure)": {
-    "count": 69,
+    "count": 67,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Software Engineering Institute (workday/cmu)": {
-    "count": 20,
+    "count": 23,
     "empty_runs": 0,
-    "last_answered": "2026-12-16",
-    "last_nonzero": "2026-12-16",
-    "zero_runs": 5
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
+    "zero_runs": 0
   },
   "Sonatype (lever/sonatype)": {
     "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SonicWall (greenhouse/sonicwall)": {
@@ -2454,20 +2454,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sophos (ashby/sophos)": {
-    "count": 107,
+    "count": 108,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Southern Company (oracle/emje.fa.us6.oraclecloud.com/SouthernCompanyJobs)": {
-    "count": 92,
+    "count": 94,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "SpaceX (greenhouse/spacex)": {
@@ -2475,41 +2475,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "SpecterOps (greenhouse/specterops)": {
     "count": 3,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "SpyCloud (greenhouse/spycloud)": {
     "count": 8,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "StackHawk (lever/stackhawk)": {
     "count": 0,
-    "empty_runs": 3,
-    "last_answered": "2026-12-21",
+    "empty_runs": 4,
+    "last_answered": "2026-12-22",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "State Farm (jibe/jobs.statefarm.com)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-12-17",
     "last_nonzero": "2026-12-17",
-    "zero_runs": 3
+    "zero_runs": 4
   },
   "State Street (phenom/careers.statestreet.com)": {
-    "count": 252,
+    "count": 253,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Stellar Cyber (workable/stellar-cyber)": {
@@ -2517,55 +2517,55 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Stripe (greenhouse/stripe)": {
     "count": 735,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sublime Security (ashby/sublime-security)": {
     "count": 0,
-    "empty_runs": 192,
-    "last_answered": "2026-12-21",
+    "empty_runs": 193,
+    "last_answered": "2026-12-22",
     "last_nonzero": null,
-    "zero_runs": 192
+    "zero_runs": 193
   },
   "Sumo Logic (greenhouse/sumologic)": {
     "count": 27,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Sweet Security (greenhouse/sweetsecurity)": {
     "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Synack (greenhouse/synack)": {
     "count": 8,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Synchrony (workday/synchronyfinancial)": {
     "count": 23,
     "empty_runs": 0,
     "last_answered": "2026-12-09",
     "last_nonzero": "2026-12-09",
-    "zero_runs": 19
+    "zero_runs": 20
   },
   "Sysdig (lever/sysdig)": {
     "count": 15,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "T-Mobile (workday/tmobile)": {
@@ -2573,20 +2573,20 @@
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 42
+    "zero_runs": 43
   },
   "TD Bank (workday/td)": {
     "count": 20,
     "empty_runs": 0,
     "last_answered": "2026-12-15",
     "last_nonzero": "2026-12-15",
-    "zero_runs": 8
+    "zero_runs": 9
   },
   "TRM Labs (ashby/trm-labs)": {
-    "count": 80,
+    "count": 82,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Tailscale (greenhouse/tailscale)": {
@@ -2594,34 +2594,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Tanium (greenhouse/tanium)": {
     "count": 66,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Target (workday/target)": {
     "count": 143,
     "empty_runs": 0,
     "last_answered": "2026-12-10",
     "last_nonzero": "2026-12-10",
-    "zero_runs": 18
+    "zero_runs": 19
   },
   "Teleport (ashby/goteleport)": {
     "count": 29,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Temporal Technologies (ashby/temporal)": {
-    "count": 103,
+    "count": 98,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Tenable (greenhouse/tenableinc)": {
@@ -2629,13 +2629,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Tevora (lever/tevora)": {
-    "count": 20,
+    "count": 21,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "The Cigna Group (workday/cigna)": {
@@ -2643,125 +2643,125 @@
     "empty_runs": 0,
     "last_answered": "2026-12-13",
     "last_nonzero": "2026-12-13",
-    "zero_runs": 13
+    "zero_runs": 14
   },
   "The Hartford (workday/thehartford)": {
     "count": 7,
     "empty_runs": 0,
     "last_answered": "2026-11-22",
     "last_nonzero": "2026-11-22",
-    "zero_runs": 53
+    "zero_runs": 54
   },
   "The Home Depot (workday/homedepot)": {
     "count": 26,
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "The New York Times (greenhouse/thenewyorktimes)": {
     "count": 123,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Tines (greenhouse/tines)": {
     "count": 32,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Toast (greenhouse/toast)": {
     "count": 314,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Together AI (greenhouse/togetherai)": {
     "count": 80,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Torq (greenhouse/torq)": {
     "count": 43,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Trace3 (greenhouse/trace3)": {
     "count": 99,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Trail of Bits (workable/trailofbits)": {
     "count": 3,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Transcend (greenhouse/transcendinc)": {
     "count": 2,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Transmit Security (greenhouse/transmitsecurity)": {
     "count": 12,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Travelers (workday/travelers)": {
     "count": 64,
     "empty_runs": 0,
     "last_answered": "2026-12-04",
     "last_nonzero": "2026-12-04",
-    "zero_runs": 29
+    "zero_runs": 30
   },
   "Trellix (workday/trellix)": {
     "count": 40,
     "empty_runs": 0,
     "last_answered": "2026-12-15",
     "last_nonzero": "2026-12-15",
-    "zero_runs": 7
+    "zero_runs": 8
   },
   "Trend Micro (workday/trendmicro)": {
     "count": 80,
     "empty_runs": 0,
     "last_answered": "2026-12-08",
     "last_nonzero": "2026-12-08",
-    "zero_runs": 21
+    "zero_runs": 22
   },
   "Truist (workday/truist)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Twilio (greenhouse/twilio)": {
     "count": 102,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Twingate (lever/twingate)": {
     "count": 3,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Twitch (greenhouse/twitch)": {
@@ -2769,41 +2769,41 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Two Six Technologies (greenhouse/twosixtechnologies)": {
     "count": 78,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "U.S. Bank (workday/usbank)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-17",
-    "zero_runs": 64
+    "zero_runs": 65
   },
   "USAA (workday/usaa)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Unisys (workday/unisys)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "UpGuard (ashby/upguard)": {
-    "count": 13,
+    "count": 14,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Valimail (greenhouse/valimail)": {
@@ -2811,27 +2811,27 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Vanguard (workday/vanguard)": {
     "count": 0,
     "empty_runs": 0,
     "last_answered": "2026-11-20",
     "last_nonzero": "2026-11-18",
-    "zero_runs": 61
+    "zero_runs": 62
   },
   "Vannevar Labs (greenhouse/vannevarlabs)": {
     "count": 34,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Vanta (ashby/vanta)": {
     "count": 39,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Vectra AI (greenhouse/vectranetworks)": {
@@ -2839,34 +2839,34 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Veracode (greenhouse/veracode)": {
     "count": 12,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Veriff (greenhouse/veriff)": {
     "count": 7,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Verkada (greenhouse/verkada)": {
     "count": 361,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Very Good Security (lever/verygoodsecurity)": {
     "count": 11,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Visa (workday/visa)": {
@@ -2874,41 +2874,41 @@
     "empty_runs": 0,
     "last_answered": "2026-11-27",
     "last_nonzero": "2026-11-27",
-    "zero_runs": 42
+    "zero_runs": 43
   },
   "Wallarm (recruitee/wallarm)": {
     "count": 0,
-    "empty_runs": 66,
-    "last_answered": "2026-12-21",
+    "empty_runs": 67,
+    "last_answered": "2026-12-22",
     "last_nonzero": "2026-11-16",
-    "zero_runs": 66
+    "zero_runs": 67
   },
   "Walmart (workday/walmart)": {
     "count": 200,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "WatchGuard (lever/watchguard)": {
     "count": 12,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Webflow (ashby/webflow)": {
-    "count": 19,
+    "count": 18,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Wellmark (smartrecruiters/WellmarkInc)": {
-    "count": 49,
+    "count": 48,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Wells Fargo (workday/wf)": {
@@ -2916,13 +2916,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-20",
     "last_nonzero": "2026-12-20",
-    "zero_runs": 2
+    "zero_runs": 3
   },
   "WitnessAI (ashby/witnessai)": {
     "count": 12,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Wiz (greenhouse/wizinc)": {
@@ -2930,13 +2930,13 @@
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "WorkOS (ashby/workos)": {
     "count": 27,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Workday (workday/workday)": {
@@ -2944,20 +2944,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-05",
     "last_nonzero": "2026-12-05",
-    "zero_runs": 27
+    "zero_runs": 28
   },
   "Yubico (greenhouse/yubico)": {
     "count": 24,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "Zapier (ashby/zapier)": {
     "count": 2,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
+    "last_answered": "2026-12-22",
+    "last_nonzero": "2026-12-22",
     "zero_runs": 0
   },
   "Zoom (workday/zoom)": {
@@ -2965,20 +2965,20 @@
     "empty_runs": 0,
     "last_answered": "2026-12-13",
     "last_nonzero": "2026-12-13",
-    "zero_runs": 14
+    "zero_runs": 15
   },
   "Zscaler (greenhouse/zscaler)": {
     "count": 334,
     "empty_runs": 0,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-12-21",
-    "zero_runs": 0
+    "zero_runs": 1
   },
   "runZero (greenhouse/runzero)": {
     "count": 0,
     "empty_runs": 145,
     "last_answered": "2026-12-21",
     "last_nonzero": "2026-10-06",
-    "zero_runs": 145
+    "zero_runs": 146
   }
 }

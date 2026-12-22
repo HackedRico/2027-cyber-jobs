@@ -188,7 +188,8 @@
     "clearance": true,
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510",
     "source": "Workday",
-    "date_added": "2026-07-17"
+    "date_added": "2026-07-17",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "ReliaQuest",
@@ -984,9 +985,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-09-11"
+    "date_added": "2026-09-11",
+    "closed": true,
+    "closed_date": "2026-12-22"
   },
   {
     "company": "Amazon",
@@ -3433,20 +3436,6 @@
   },
   {
     "company": "Amazon",
-    "role": "Security Engineer II",
-    "location": "Arlington, VA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-10-05",
-    "last_url": "https://www.amazon.jobs/en/jobs/10567109/security-engineer-ii",
-    "closed": true,
-    "closed_date": "2026-10-22"
-  },
-  {
-    "company": "Amazon",
     "role": "Security Engineer II, Amazon Vulnerability Management - Container Domain",
     "location": "Arlington, VA",
     "type": "earlycareer",
@@ -5386,7 +5375,8 @@
     "clearance": true,
     "url": "https://jobs.baesystems.com/global/en/job/131921BR",
     "source": "Phenom",
-    "date_added": "2026-10-27"
+    "date_added": "2026-10-27",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Johns Hopkins APL",
@@ -8307,9 +8297,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_VA_Herndon/HRIS-Analyst-II_JR501020-1",
+    "url": "",
     "source": "Workday",
-    "date_added": "2026-12-08"
+    "date_added": "2026-12-08",
+    "closed": true,
+    "closed_date": "2026-12-22"
   },
   {
     "company": "Microsoft",
@@ -8761,7 +8753,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967614003",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Genuine Parts Company",
@@ -10126,7 +10119,8 @@
     "clearance": false,
     "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918178",
     "source": "SmartRecruiters",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "ProArch",
@@ -10259,7 +10253,8 @@
     "clearance": true,
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200",
     "source": "Oracle",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "Idaho National Laboratory",
@@ -10402,7 +10397,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01894249",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -10513,5 +10509,60 @@
     "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
     "source": "Simplify",
     "date_added": "2026-12-20"
+  },
+  {
+    "company": "Goldman Sachs",
+    "role": "Engineering - Identity & Access Management Engineering - Software Engineer - Associate",
+    "location": "Dallas, TX",
+    "type": "earlycareer",
+    "category": "Identity & IAM",
+    "clearance": false,
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191617",
+    "source": "Oracle",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Goldman Sachs",
+    "role": "Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191633",
+    "source": "Oracle",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Goldman Sachs",
+    "role": "Engineering - Cloud Refstack - Software Engineer - Associate - Seattle",
+    "location": "Seattle, WA",
+    "type": "earlycareer",
+    "category": "Cloud Engineering",
+    "clearance": false,
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191632",
+    "source": "Oracle",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "RTX",
+    "role": "Cyber/Electromagnetic Warfare Research Engineer \u2013 Summer 2027 Graduate Intern (Onsite)",
+    "location": "cambridge, MA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://careers.rtx.com/global/en/job/01892619",
+    "source": "Phenom",
+    "date_added": "2026-12-22"
+  },
+  {
+    "company": "Seagate Technology",
+    "role": "Research Intern - ML and Security",
+    "location": "Shakopee, MN",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
+    "source": "Simplify",
+    "date_added": "2026-12-22"
   }
 ]
