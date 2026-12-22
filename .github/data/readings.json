@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 5,
+    "read": 4,
     "unanswered": 0,
     "error": ""
   },
@@ -456,6 +456,16 @@
       "read": "2026-12-17",
       "seen": "2026-12-22"
     },
+    "Ashby|62a6af96-74a6-4360-afa1-4eca99a17fc0|jobs.ashbyhq.com": {
+      "company": "Shield AI",
+      "title": "Security Administrator",
+      "url": "https://jobs.ashbyhq.com/shield/62a6af96-74a6-4360-afa1-4eca99a17fc0",
+      "verdict": "reject",
+      "reason": "The description is physical or facility security work.",
+      "by": "title-reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Ashby|6319cd03-3d5f-47b9-815b-0f8b0d184612|jobs.ashbyhq.com": {
       "company": "Prophet Security",
       "title": "Software Engineer, Backend Intern",
@@ -564,6 +574,16 @@
       "reason": "Software engineering at security company Illumio, building cloud security services that analyze multi-cloud network telemetry to give customers security insights and recommendations.",
       "by": "reader",
       "read": "2026-12-21",
+      "seen": "2026-12-22"
+    },
+    "Ashby|ff9ae248-7ac6-4e3f-b979-5a94955bed17|jobs.ashbyhq.com": {
+      "company": "Shield AI",
+      "title": "Security Administrator",
+      "url": "https://jobs.ashbyhq.com/shield/ff9ae248-7ac6-4e3f-b979-5a94955bed17",
+      "verdict": "reject",
+      "reason": "The description is physical or facility security work.",
+      "by": "title-reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     },
     "Eightfold|1443154169830|caci.eightfold.ai": {
@@ -944,7 +964,7 @@
       "reason": "RF hardware design, assembly and test for radar and electronic warfare systems is electrical hardware engineering, which the board excludes even at a security company.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|4736154006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -966,6 +986,16 @@
       "read": "2026-12-17",
       "seen": "2026-12-22"
     },
+    "Greenhouse|4737881006|boards.greenhouse.io": {
+      "company": "STR",
+      "title": "Cyber RF Hardware Engineer",
+      "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737881006",
+      "verdict": "reject",
+      "reason": "Although it sits in STR's Cyber Division, the work is RF/analog circuit design, PCB builds and lab characterization of hardware, which is electrical hardware engineering.",
+      "by": "reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
     "Greenhouse|4744402005|boards.greenhouse.io": {
       "company": "Scale AI",
       "title": "AI Safety Residency \u2014 Scale Labs Preparedness & Policy (SLPreP)",
@@ -974,7 +1004,7 @@
       "reason": "Technical AI safety research residency covering alignment red-teaming, AI control and monitoring, prompt-injection and misuse evaluations, which the board counts as AI security and safety.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|4760677005|www.coalitioninc.com": {
       "company": "Coalition",
@@ -1004,7 +1034,7 @@
       "reason": "A 4-month AI safety and security research fellowship covering alignment, adversarial robustness, AI control and offensive security research such as AI-driven exploit discovery and red teaming.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|5213881007|boards.greenhouse.io": {
       "company": "Verkada",
@@ -1054,7 +1084,7 @@
       "reason": "Software engineer at a security company building AI agent security products, threat modeling AI platforms and researching prompt injection and OAuth abuse.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|5301012007|salt.security": {
       "company": "Salt Security",
@@ -1154,7 +1184,7 @@
       "reason": "Physical, personnel and industrial security. The posting says it is not a cybersecurity role.",
       "by": "maintainer",
       "read": "2026-12-14",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|6208410004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1184,7 +1214,7 @@
       "reason": "Technical support engineering at NDR security vendor ExtraHop, troubleshooting network security appliances, deployments and integrations for customers.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|6231190004|boards.greenhouse.io": {
       "company": "GuidePoint Security",
@@ -1294,7 +1324,7 @@
       "reason": "ML fairness engineering: mitigating bias in recommendation and generative models and building inclusive search features, with little AI safety and no security work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|7986874003|boards.greenhouse.io": {
       "company": "Rocket Lab Corporation",
@@ -1304,7 +1334,7 @@
       "reason": "Intern on a physical, program and enterprise-risk security team that wants criminal justice or national security majors; this is facility and industrial security, not cybersecurity.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|7986954003|boards.greenhouse.io": {
       "company": "Rocket Lab Corporation",
@@ -1314,7 +1344,7 @@
       "reason": "Physical and program security internship on a team that runs physical security and enterprise risk, seeking criminal justice or national security majors; it is not cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|8011095003|boards.greenhouse.io": {
       "company": "ID.me",
@@ -1384,7 +1414,7 @@
       "reason": "Security engineering internship on Tanium's Cloud Cybersecurity team, building detective and preventive controls, DevOps security tooling and security monitoring dashboards.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|8176472|boards.greenhouse.io": {
       "company": "Tanium",
@@ -1454,7 +1484,7 @@
       "reason": "Customer technical support role on SpyCloud's Customer Support team, answering enterprise tickets by phone and email and escalating bugs; customer support is a business function, not engineering.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-21"
+      "seen": "2026-12-22"
     },
     "Greenhouse|8224017003|boards.greenhouse.io": {
       "company": "Huntress",
@@ -1479,7 +1509,7 @@
     "Greenhouse|8274792|boards.greenhouse.io": {
       "company": "Trace3",
       "title": "Security Intern",
-      "url": "https://job-boards.greenhouse.io/trace3/jobs/8274792",
+      "url": "https://job-boards.greenhouse.io/trace3/jobs/8274792?gh_jid=8274792",
       "verdict": "accept",
       "reason": "AI security consulting internship: assessments, control mapping, LLM guardrails and AI security architecture for enterprise clients in Trace3's security practice.",
       "by": "reader",
@@ -1489,7 +1519,7 @@
     "Greenhouse|8328124|boards.greenhouse.io": {
       "company": "Trace3",
       "title": "Solutions Architect Intern",
-      "url": "https://job-boards.greenhouse.io/trace3/jobs/8328124",
+      "url": "https://job-boards.greenhouse.io/trace3/jobs/8328124?gh_jid=8328124",
       "verdict": "accept",
       "reason": "Solutions architecture internship at an IT consultancy, designing customer solutions across security, networking, AI and datacenter, with demo lab work and technical scoping.",
       "by": "reader",
@@ -2084,6 +2114,16 @@
       "reason": "Software security engineering work building identity, authentication, authorization, key management, PKI and secrets infrastructure for Starlink systems.",
       "by": "reader",
       "read": "2026-12-20",
+      "seen": "2026-12-22"
+    },
+    "Greenhouse|8994281002|boards.greenhouse.io": {
+      "company": "SpaceX",
+      "title": "Security Engineer (Identity and Access Management)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002",
+      "verdict": "accept",
+      "reason": "Information security engineering for identity and access management: SSO/MFA integration, privileged access controls, access reviews and identity incident response.",
+      "by": "reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     },
     "Jibe|14408|careers.pnnl.gov": {
@@ -4164,6 +4204,26 @@
       "reason": "DevOps intern building and automating public cloud infrastructure (AWS, GovCloud, Kubernetes, Terraform) for Salesforce Hyperforce on a security and government team: cloud engineering.",
       "by": "reader",
       "read": "2026-12-21",
+      "seen": "2026-12-22"
+    },
+    "Workday|R15092|proofpoint.wd5.myworkdayjobs.com": {
+      "company": "Proofpoint",
+      "title": "AI Platform Engineer Intern - Enterprise AI Enablement",
+      "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
+      "verdict": "accept",
+      "reason": "This is an engineering internship building AI platform capabilities at Proofpoint, a security company, so it belongs under Engineering @ Security Co.",
+      "by": "title-reader",
+      "read": "2026-12-22",
+      "seen": "2026-12-22"
+    },
+    "Workday|R71344|motorolasolutions.wd5.myworkdayjobs.com": {
+      "company": "Motorola Solutions",
+      "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344",
+      "verdict": "accept",
+      "reason": "A cybersecurity summer internship at Motorola Solutions; the title plainly names cyber security work, and no description contradicts it.",
+      "by": "title-reader",
+      "read": "2026-12-22",
       "seen": "2026-12-22"
     }
   }

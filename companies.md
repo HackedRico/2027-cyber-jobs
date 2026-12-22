@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (123)
+## Hiring students now (124)
 
 Employers with open roles on the board today.
 
@@ -15,17 +15,17 @@ Employers with open roles on the board today.
 | Tevora | 8 |  |  |
 | Microsoft | 7 |  | 8 |
 | Navy Federal | 7 |  |  |
-| SpaceX |  | 6 | 38 |
+| SpaceX |  | 6 | 39 |
 | Lockheed Martin | 6 |  | 1 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
 | Software Engineering Institute | 4 |  | 4 |
+| Proofpoint | 4 |  | 2 |
 | HPE | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
-| Proofpoint | 3 |  | 2 |
 | Oceaneering | 3 |  | 1 |
 | BDO | 1 | 2 |  |
 | Honeywell | 3 |  |  |
@@ -74,6 +74,7 @@ Employers with open roles on the board today.
 | M&amp;T Bank |  | 1 |  |
 | Meridian Partners | 1 |  |  |
 | Minitab | 1 |  |  |
+| Motorola Solutions | 1 |  |  |
 | National Laboratory of the Rockies | 1 |  |  |
 | Nintendo | 1 |  |  |
 | Oracle | 1 |  |  |
