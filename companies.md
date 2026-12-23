@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (125)
+## Hiring students now (122)
 
 Employers with open roles on the board today.
 
@@ -14,9 +14,9 @@ Employers with open roles on the board today.
 | Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
 | Microsoft | 7 |  | 8 |
-| Lockheed Martin | 7 |  | 1 |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
+| Lockheed Martin | 6 |  | 1 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Idaho National Laboratory | 5 |  |  |
@@ -46,18 +46,16 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
-| BAE Systems | 1 |  | 7 |
+| BAE Systems | 1 |  | 8 |
 | GDIT | 1 |  | 4 |
-| Anduril |  | 1 | 3 |
 | CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
 | Goldman Sachs | 1 |  | 3 |
 | SAIC |  | 1 | 3 |
-| Two Six Technologies | 1 |  | 3 |
 | Roblox |  | 1 | 2 |
+| Two Six Technologies | 1 |  | 2 |
 | Appian | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
-| Sonatype | 1 |  | 1 |
 | Ambiq | 1 |  |  |
 | Applied Intuition |  | 1 |  |
 | Blue Sky Innovators | 1 |  |  |
@@ -69,6 +67,7 @@ Employers with open roles on the board today.
 | Genuine Parts Company | 1 |  |  |
 | GoFundMe | 1 |  |  |
 | HeartFlow | 1 |  |  |
+| Hewlett Packard Enterprise | 1 |  |  |
 | ID.me |  | 1 |  |
 | Immuta | 1 |  |  |
 | Intuit | 1 |  |  |
@@ -82,11 +81,9 @@ Employers with open roles on the board today.
 | Nintendo | 1 |  |  |
 | Oracle | 1 |  |  |
 | Palo Alto Networks | 1 |  |  |
-| Pinterest | 1 |  |  |
 | ProArch | 1 |  |  |
 | Prophet Security | 1 |  |  |
 | Rubrik |  | 1 |  |
-| Saviynt | 1 |  |  |
 | Schonfeld | 1 |  |  |
 | Seagate Technology | 1 |  |  |
 | Secureframe |  | 1 |  |
@@ -99,9 +96,10 @@ Employers with open roles on the board today.
 | The New York Times | 1 |  |  |
 | Wellmark | 1 |  |  |
 | Fortinet |  |  | 12 |
-| Accenture Federal Services |  |  | 8 |
+| Accenture Federal Services |  |  | 11 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
+| Anduril |  |  | 3 |
 | Brex |  |  | 3 |
 | Twitch |  |  | 3 |
 | At-Bay |  |  | 2 |
@@ -117,7 +115,6 @@ Employers with open roles on the board today.
 | Coalition |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | HUMAN Security |  |  | 1 |
-| Huntress |  |  | 1 |
 | MongoDB |  |  | 1 |
 | Northwestern Medicine |  |  | 1 |
 | Obsidian Security |  |  | 1 |
@@ -130,11 +127,11 @@ Employers with open roles on the board today.
 | Scale AI |  |  | 1 |
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
+| Sonatype |  |  | 1 |
 | Stripe |  |  | 1 |
 | Tenable |  |  | 1 |
 | Trail of Bits |  |  | 1 |
 | Wyetech |  |  | 1 |
-| Zscaler |  |  | 1 |
 
 ## Every tracked board (419)
 
