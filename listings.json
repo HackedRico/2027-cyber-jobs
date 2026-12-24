@@ -2053,7 +2053,8 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-24"
   },
   {
     "company": "Software Engineering Institute",
@@ -10459,7 +10460,8 @@
     "clearance": false,
     "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919",
     "source": "Simplify",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-24"
   },
   {
     "company": "Goldman Sachs",
