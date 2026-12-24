@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "boards": 426,
-  "ok": 312,
+  "ok": 310,
   "empty": 12,
   "failed": [
     "AT&T (workday/att)",
@@ -24,6 +24,7 @@
     "CDW (workday/cdw)",
     "CVS Health (workday/cvshealth)",
     "Cardinal Health (workday/cardinalhealth)",
+    "Comcast (workday/comcast)",
     "CrowdStrike (workday/crowdstrike)",
     "DXC Technology (workday/dxctechnology)",
     "Draper (workday/draper)",
@@ -48,6 +49,7 @@
     "HP Inc (workday/hp)",
     "Humana (workday/humana)",
     "Intel (workday/intel)",
+    "JPMorgan Chase (oracle/jpmc.fa.oraclecloud.com/CX_1001)",
     "Jamf (workday/jamfsoftware)",
     "Johns Hopkins APL (jibe/careers.jhuapl.edu)",
     "Johnson & Johnson (workday/jj)",
@@ -66,7 +68,6 @@
     "Nike (workday/nike)",
     "Northern Trust (workday/ntrs)",
     "Northrop Grumman (workday/ngc)",
-    "Optiv (workday/optiv)",
     "PNC (workday/pnc)",
     "PNNL (jibe/careers.pnnl.gov)",
     "Palo Alto Networks (workday/paloaltonetworks)",
@@ -86,6 +87,7 @@
     "ReliaQuest (workday/reliaquest)",
     "SailPoint (workday/sailpoint)",
     "Sierra Nevada Corporation (workday/snc)",
+    "Software Engineering Institute (workday/cmu)",
     "State Farm (jibe/jobs.statefarm.com)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -107,7 +109,12 @@
     "Workday (workday/workday)",
     "Zoom (workday/zoom)"
   ],
-  "regressed": [],
+  "regressed": [
+    {
+      "board": "JPMorgan Chase (oracle/jpmc.fa.oraclecloud.com/CX_1001)",
+      "had": 6319
+    }
+  ],
   "silent": 12,
   "refused": {
     "hosts": [
@@ -230,6 +237,7 @@
       "CDW (workday/cdw)",
       "CVS Health (workday/cvshealth)",
       "Cardinal Health (workday/cardinalhealth)",
+      "Comcast (workday/comcast)",
       "CrowdStrike (workday/crowdstrike)",
       "DXC Technology (workday/dxctechnology)",
       "Draper (workday/draper)",
@@ -270,7 +278,6 @@
       "Nike (workday/nike)",
       "Northern Trust (workday/ntrs)",
       "Northrop Grumman (workday/ngc)",
-      "Optiv (workday/optiv)",
       "PNC (workday/pnc)",
       "Palo Alto Networks (workday/paloaltonetworks)",
       "Parsons (workday/parsons)",
@@ -289,6 +296,7 @@
       "ReliaQuest (workday/reliaquest)",
       "SailPoint (workday/sailpoint)",
       "Sierra Nevada Corporation (workday/snc)",
+      "Software Engineering Institute (workday/cmu)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",
       "TD Bank (workday/td)",

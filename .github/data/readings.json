@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 6,
+    "read": 3,
     "unanswered": 0,
     "error": ""
   },
@@ -14,7 +14,7 @@
       "reason": "Security engineering for Amazon's healthcare security operations: triaging security alerts and vulnerability reports, incident response, risk assessments and detection automation.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10445980|www.amazon.jobs": {
       "company": "Amazon",
@@ -24,7 +24,7 @@
       "reason": "Information security engineering role covering penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10464931|www.amazon.jobs": {
       "company": "Amazon",
@@ -34,7 +34,7 @@
       "reason": "AWS information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10487669|www.amazon.jobs": {
       "company": "Amazon",
@@ -44,7 +44,7 @@
       "reason": "Information security engineering at AWS covering penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10552897|www.amazon.jobs": {
       "company": "Amazon",
@@ -54,7 +54,7 @@
       "reason": "Hands-on security engineering for AI systems: security reviews, threat modeling, penetration testing, security automation and incident response.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10557132|www.amazon.jobs": {
       "company": "Amazon",
@@ -64,7 +64,7 @@
       "reason": "New-grad security engineering at Amazon: building security controls and countermeasures, assessing risk, handling incidents and running penetration tests and vulnerability assessments.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10557133|www.amazon.jobs": {
       "company": "Amazon",
@@ -74,7 +74,7 @@
       "reason": "Security engineering internship building security controls, countermeasures, penetration tests and risk assessments to protect Amazon systems and customer data.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10564381|www.amazon.jobs": {
       "company": "Amazon",
@@ -84,7 +84,7 @@
       "reason": "Application security engineering for Amazon's Customer Service unit: threat modeling, secure design reviews, security fixes, automated guardrails and incident on-call.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10568447|www.amazon.jobs": {
       "company": "Amazon",
@@ -94,7 +94,7 @@
       "reason": "Application security engineering: security design reviews, threat modeling, penetration testing coordination and remediation guidance for AWS services.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10568811|www.amazon.jobs": {
       "company": "Amazon",
@@ -104,7 +104,7 @@
       "reason": "Security engineering on AWS container vulnerability management: triaging container CVEs and exploits, assessing risk and automating remediation across ECS, EKS and SageMaker.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10576159|www.amazon.jobs": {
       "company": "Amazon",
@@ -114,7 +114,7 @@
       "reason": "Security engineering at Amazon: building tools to detect and prevent security issues, threat modeling, secure code review and security testing for the platform.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10588732|www.amazon.jobs": {
       "company": "Amazon",
@@ -124,7 +124,7 @@
       "reason": "Application security engineering at AWS: security reviews, penetration testing, threat modeling and security tool development for cloud services.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10597112|www.amazon.jobs": {
       "company": "Amazon",
@@ -134,7 +134,7 @@
       "reason": "Software engineer on Twitch's Security Platform team building security telemetry pipelines, vulnerability scanning and security automation tooling.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10601784|www.amazon.jobs": {
       "company": "Amazon",
@@ -144,7 +144,7 @@
       "reason": "Information security engineering: penetration testing, application security reviews, threat modeling, vulnerability remediation and threat response for Amazon services.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10606772|www.amazon.jobs": {
       "company": "Amazon",
@@ -154,7 +154,7 @@
       "reason": "Information security incident response engineering: responding to security incidents, malware and intrusion analysis, forensics, and threat hunting on Amazon's SIRT.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10608029|www.amazon.jobs": {
       "company": "Amazon",
@@ -164,7 +164,7 @@
       "reason": "Information security engineering at Amazon: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10608212|www.amazon.jobs": {
       "company": "Amazon",
@@ -174,7 +174,7 @@
       "reason": "Security incident response engineering at Amazon SIRT: responding to security incidents, malware and intrusion analysis, forensics and threat hunting on Amazon systems.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10609577|www.amazon.jobs": {
       "company": "Amazon",
@@ -184,7 +184,7 @@
       "reason": "Security engineer protecting Amazon Healthcare's networks and infrastructure, covering threat models, vulnerability assessment, incident investigation and security monitoring automation.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10612251|www.amazon.jobs": {
       "company": "Amazon",
@@ -194,7 +194,7 @@
       "reason": "Security incident response engineer on Amazon's SIRT, responding to malware and intrusion events, doing forensics and threat analysis to protect logistics networks and data.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10613010|www.amazon.jobs": {
       "company": "Amazon",
@@ -204,7 +204,7 @@
       "reason": "Information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance at Amazon.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10614150|www.amazon.jobs": {
       "company": "Amazon",
@@ -214,7 +214,7 @@
       "reason": "Information security engineering work covering penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10618124|www.amazon.jobs": {
       "company": "Amazon",
@@ -224,7 +224,7 @@
       "reason": "Information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10618503|www.amazon.jobs": {
       "company": "Amazon",
@@ -234,7 +234,7 @@
       "reason": "Vulnerability management security engineering: assessing, triaging and remediating vulnerabilities and exploits across AWS classified systems and container infrastructure.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10620393|www.amazon.jobs": {
       "company": "Amazon",
@@ -244,7 +244,7 @@
       "reason": "Application security engineering at AWS: security reviews, threat modeling, secure architecture design and security tool development for AWS services.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10620419|www.amazon.jobs": {
       "company": "Amazon",
@@ -254,7 +254,7 @@
       "reason": "Information security engineering at AWS: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10623475|www.amazon.jobs": {
       "company": "Amazon",
@@ -264,7 +264,7 @@
       "reason": "Information security engineering at Amazon: penetration testing, application security reviews, threat modeling, vulnerability remediation and responding to emerging threats.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10624765|www.amazon.jobs": {
       "company": "Amazon",
@@ -274,7 +274,7 @@
       "reason": "Information security engineering at Amazon covering penetration testing, application security reviews, threat modeling, vulnerability remediation and threat response.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10624771|www.amazon.jobs": {
       "company": "Amazon",
@@ -284,7 +284,7 @@
       "reason": "Information security engineering: penetration testing, application and mobile app security reviews, threat modeling, security policy compliance, and responding to emerging threats.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10626264|www.amazon.jobs": {
       "company": "Amazon",
@@ -294,7 +294,7 @@
       "reason": "Information security engineering on Amazon Dedicated Cloud: security reviews and testing of hardware and infrastructure, building detection mechanisms and secure cloud test environments.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10626268|www.amazon.jobs": {
       "company": "Amazon",
@@ -304,7 +304,7 @@
       "reason": "Application security engineering: threat modeling, security code reviews, vulnerability remediation and security automation for a government AI cloud program.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10628373|www.amazon.jobs": {
       "company": "Amazon",
@@ -314,7 +314,7 @@
       "reason": "AWS information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10629902|www.amazon.jobs": {
       "company": "Amazon",
@@ -324,7 +324,7 @@
       "reason": "Information security engineering covering penetration testing, application security reviews, threat modeling and response to emerging threats for Amazon services.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10630304|www.amazon.jobs": {
       "company": "Amazon",
@@ -334,7 +334,7 @@
       "reason": "Information security engineering: penetration testing, application security reviews, threat monitoring and response, and security policy compliance for Amazon services.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10631417|www.amazon.jobs": {
       "company": "Amazon",
@@ -344,7 +344,7 @@
       "reason": "Information security engineering at Amazon: penetration testing, application security reviews, threat monitoring and response, and security policy compliance.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10631544|www.amazon.jobs": {
       "company": "Amazon",
@@ -354,7 +354,7 @@
       "reason": "Security engineering on Amazon's compliance assurance team: reviewing security controls, security testing and automating audit evidence collection (GRC/security work).",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10632128|www.amazon.jobs": {
       "company": "Amazon",
@@ -364,7 +364,7 @@
       "reason": "Data engineering inside Amazon Security, building the Veritas security data lake and pipelines that feed security reviews, threat detection, access control and incident response.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Amazon Jobs|10632628|www.amazon.jobs": {
       "company": "Amazon",
@@ -374,7 +374,7 @@
       "reason": "Incident response security engineering: investigating malware, phishing and credential compromise across Amazon corporate infrastructure, plus detection rules and response automation.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|003f9587-43b8-44c8-945d-d21f2bdc5a6a|jobs.ashbyhq.com": {
       "company": "Abnormal AI",
@@ -384,7 +384,7 @@
       "reason": "Technical support engineering at a security company: troubleshooting its email and SaaS security platform, investigating threats and false positives, and analyzing logs.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|09d4895b-6de4-4d22-bbc3-aa45f2b24260|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -394,7 +394,7 @@
       "reason": "Cyber threat research internship: analyzing adversary infrastructure, C2 network activity, threat intelligence and building ML-based detections at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|1ef345da-358f-44fd-af01-88ef76a4e6da|jobs.ashbyhq.com": {
       "company": "Horizon3.ai",
@@ -414,7 +414,7 @@
       "reason": "Software engineering on Snowflake's Trust & Platform Security team, building threat detection, DLP, ransomware detection and network security enforcement for customers.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|2b0dc00c-aded-4a7c-a32c-b66b75c6cf6c|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -424,7 +424,7 @@
       "reason": "Software engineering at security company Illumio, building cloud security microservices that process multi-cloud network telemetry into security insights and recommendations.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|2bcba5c3-c6e7-407c-92b2-73027594789e|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -434,7 +434,7 @@
       "reason": "SRE engineering internship at security company Illumio, managing public cloud infrastructure, Kubernetes, CI/CD and observability for its Zero Trust Segmentation platform.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|3028f557-6064-4796-9964-c93be403d2d4|jobs.ashbyhq.com": {
       "company": "Abnormal AI",
@@ -444,7 +444,7 @@
       "reason": "Software engineering role at security company Abnormal AI, building CI/CD, Docker and build/deploy infrastructure for the engineering org.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|4cee05ca-901d-4179-87d5-70e38395a289|jobs.ashbyhq.com": {
       "company": "HUMAN Security",
@@ -454,7 +454,7 @@
       "reason": "Security operations analyst at a bot-defense security company, analyzing customer web traffic to detect threats and cyber attacks and writing incident reports.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|62a6af96-74a6-4360-afa1-4eca99a17fc0|jobs.ashbyhq.com": {
       "company": "Shield AI",
@@ -464,7 +464,7 @@
       "reason": "The description is physical or facility security work.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|6319cd03-3d5f-47b9-815b-0f8b0d184612|jobs.ashbyhq.com": {
       "company": "Prophet Security",
@@ -474,7 +474,7 @@
       "reason": "Backend software engineering internship at a security company building an automated SOC platform that ingests security alerts and integrates with SIEM, EDR/XDR and identity tools.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|6c85c68b-214e-406e-9b08-663b4c1d493a|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -484,7 +484,7 @@
       "reason": "Software engineering at security company Illumio, building cloud security services that process multi-cloud network telemetry to give customers security recommendations.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|8013747a-938c-41ef-9d5b-7b6188ae0b5c|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -494,7 +494,7 @@
       "reason": "GRC compliance engineering internship at a security company: automating SOC 2, ISO 27001 and PCI DSS audit evidence, control mappings and risk management in Apptega.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|8338ecba-e2ed-4929-bafd-a5b425960be0|jobs.ashbyhq.com": {
       "company": "Abnormal AI",
@@ -504,7 +504,7 @@
       "reason": "Software engineering at email security company Abnormal AI, building attack detection services and AI agents that investigate suspicious activity and email threats.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|8e64dc7f-e925-4361-86d5-b01ee518c987|jobs.ashbyhq.com": {
       "company": "Semgrep",
@@ -514,7 +514,7 @@
       "reason": "Software engineering internship at Semgrep, a code security company, building developer-focused application security tools; engineering at a security company.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|95bc7491-9b2f-493c-9297-e9cb36a63b45|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -524,7 +524,7 @@
       "reason": "Software engineering internship at security company Illumio, building breach-containment platform features: security integrations, threat analytics, network posture and audit events.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|a211377c-7db7-4c62-97ba-8176c5a61293|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -534,7 +534,7 @@
       "reason": "Software engineering internship on the distributed systems, cloud and ML platform behind Illumio's breach containment product, at a security company.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|a561fff8-aa38-4a5d-8b29-66c191f7328e|jobs.ashbyhq.com": {
       "company": "Applied Intuition",
@@ -544,7 +544,7 @@
       "reason": "New-grad cybersecurity engineer on a product security team doing security assessments, secure boot, HSM integration and cryptography for embedded vehicle platforms.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|ab69f040-9b87-4420-9150-edc6e4f54cfb|jobs.ashbyhq.com": {
       "company": "Secureframe",
@@ -554,7 +554,7 @@
       "reason": "New-grad software engineering role building product features at Secureframe, a security compliance company, so it counts as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|f2330d9e-1c1d-493e-adb7-e7602efc789f|jobs.ashbyhq.com": {
       "company": "Socure",
@@ -564,7 +564,7 @@
       "reason": "Presales technical solutions consultant who matches clients to Socure's identity verification and fraud prevention products, an early-career solutions role at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|f2b92f0a-eb68-49f4-9b90-9980b688b204|jobs.ashbyhq.com": {
       "company": "Illumio",
@@ -574,7 +574,7 @@
       "reason": "Software engineering at security company Illumio, building cloud security services that analyze multi-cloud network telemetry to give customers security insights and recommendations.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Ashby|ff9ae248-7ac6-4e3f-b979-5a94955bed17|jobs.ashbyhq.com": {
       "company": "Shield AI",
@@ -584,7 +584,7 @@
       "reason": "The description is physical or facility security work.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1443154169830|caci.eightfold.ai": {
       "company": "CACI",
@@ -594,7 +594,7 @@
       "reason": "DevSecOps/infrastructure engineering on AWS with Kubernetes, IaC and CI/CD pipelines, requiring Security+ and involving STIG hardening and RMF, which is security engineering work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1443154173480|caci.eightfold.ai": {
       "company": "CACI",
@@ -604,7 +604,7 @@
       "reason": "ISSO/cyber security analyst supporting DoD RMF and ATO: managing eMASS artifacts, ACAS vulnerability monitoring, STIG compliance and vulnerability assessments for DoD systems.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1443154358043|caci.eightfold.ai": {
       "company": "CACI",
@@ -614,7 +614,7 @@
       "reason": "DoD ISSO role supporting RMF assessment and authorization, ATO packages, STIG assessments and ACAS/Nessus vulnerability scanning for classified information systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1443155223519|caci.eightfold.ai": {
       "company": "CACI",
@@ -624,7 +624,7 @@
       "reason": "Cyber engineering internship doing hardware/software/firmware reverse engineering, vulnerability assessments and exploitation analysis of commercial unmanned systems technology.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393556953139|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -634,7 +634,7 @@
       "reason": "Cloud network engineering on Microsoft Security's Authorization and Root of Trust team: designing, automating and operating secure network infrastructure for Azure secure datacenters.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393556988227|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -644,7 +644,7 @@
       "reason": "Offensive security engineering on Windows: penetration testing, vulnerability research, code audits, fuzzing and security mitigations for the OS.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557007527|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -654,7 +654,7 @@
       "reason": "Offensive security engineering on Windows online services: penetration testing, code audits, vulnerability research and building mitigations.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557022480|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -664,7 +664,7 @@
       "reason": "Research internship in Microsoft Research's Security Research Group covering software/systems security, confidential computing and building secure software and cloud services.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557026728|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -674,7 +674,7 @@
       "reason": "Endpoint threat research at Microsoft: investigating attacker TTPs, building detection logic and protections against cyber threats, including attacks on and using AI.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557074642|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -684,7 +684,7 @@
       "reason": "PhD security research internship doing malware analysis, threat and vulnerability analysis, threat intelligence and detection development for Microsoft's cloud threat protection.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557075140|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -694,7 +694,7 @@
       "reason": "Research internship applying LLMs to firmware security code review and static analysis, covering vulnerability discovery and secure firmware development: application/product security work.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557076142|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -704,7 +704,7 @@
       "reason": "Research internship on AI safety and alignment: building automated red-teaming systems and safety evaluations for frontier models, which falls under AI Security & Safety.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557113289|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -714,7 +714,7 @@
       "reason": "Hardware security research internship: AI-assisted security review and vulnerability discovery in RTL for a silicon root of trust, including side-channel and fault analysis.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557114581|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -724,7 +724,7 @@
       "reason": "Cryptography research internship on encrypted communications, post-quantum crypto, protocol analysis and formally verified cryptographic software, which is data and systems protection work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557114594|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -734,7 +734,7 @@
       "reason": "Security research internship at Microsoft's threat intelligence team: malware analysis, vulnerability analysis, adversary tracking, detection development and incident response.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557130810|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -744,7 +744,7 @@
       "reason": "Cybersecurity threat hunting and incident response: investigating Linux, Windows and cloud systems for adversary compromise on Microsoft's Detection and Response Team.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557130935|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -754,7 +754,7 @@
       "reason": "Security engineer on Microsoft's 24/7 CDI Investigations team doing threat detection, incident response and detection logic work, which is SOC and detection cybersecurity.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557132567|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -764,7 +764,7 @@
       "reason": "Cybersecurity incident response at Microsoft: containing and remediating active security incidents, including nation-state intrusions, and evicting threat actors from compromised assets.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|1970393557135709|microsoft.eightfold.ai": {
       "company": "Microsoft",
@@ -784,7 +784,7 @@
       "reason": "Cyber threat hunting and incident response on Microsoft DART: hunting adversary activity across customer telemetry, forensics, and turning findings into detections.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|446720740636|qualcomm.eightfold.ai": {
       "company": "Qualcomm",
@@ -794,7 +794,7 @@
       "reason": "Security engineering internship covering product security, secure systems, and cybersecurity: threat modeling, fuzzing, vulnerability research, secure boot, incident response and GRC.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|446720741668|qualcomm.eightfold.ai": {
       "company": "Qualcomm",
@@ -804,7 +804,7 @@
       "reason": "Summer 2027 cloud engineering internship on Qualcomm's IT Infrastructure & Cloud track, covering AWS/Azure/GCP, containers, DevOps automation and infrastructure.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|859038414368|citi.eightfold.ai": {
       "company": "Citi",
@@ -814,7 +814,7 @@
       "reason": "Application penetration testing on Citi's Offensive Security team: manual vulnerability assessment, exploit development and LLM security testing of web, mobile, API and AI applications.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|893397683987|nvidia.eightfold.ai": {
       "company": "NVIDIA",
@@ -824,7 +824,7 @@
       "reason": "PhD research internship analyzing vulnerabilities and building hardware/software security and privacy protections for AI systems, which is cybersecurity research.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996477642584|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -834,7 +834,7 @@
       "reason": "Cyber software engineering internship at Lockheed Martin Space involving reverse engineering across x86/ARM, OS internals and security-focused software development.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478009368|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -844,7 +844,7 @@
       "reason": "Cyber capability development internship: vulnerability analysis, reverse engineering, malware analysis and computer network operations tooling for DoD/IC.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478226301|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -854,7 +854,7 @@
       "reason": "Cyber/information systems intern work at a cleared facility: system administration, OS patching and network infrastructure, with Security+ preferred, supporting secured classified systems.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478364883|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -864,7 +864,7 @@
       "reason": "Cybersecurity internship supporting ISSO work on classified systems: RMF, A&A, vulnerability scanning, threat hunting, STIG hardening and continuous monitoring.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478364978|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -874,7 +874,7 @@
       "reason": "Cybersecurity internship supporting ISSO and RMF work on classified systems: vulnerability scanning, STIG hardening, continuous monitoring and assessment and authorization.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478427702|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -884,7 +884,7 @@
       "reason": "Cyber engineering role designing anti-tamper and cybersecurity protections for systems, with vulnerability assessment, OS hardening and pen-testing tool skills.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Eightfold|996478571656|lockheedmartin.eightfold.ai": {
       "company": "Lockheed Martin",
@@ -904,7 +904,7 @@
       "reason": "IT/OT security co-op doing OT asset discovery, vulnerability management, SIEM telemetry integration, alert triage and threat intelligence for lab automation environments.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4646344006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -914,7 +914,7 @@
       "reason": "DevSecOps engineering: building secure CI/CD pipelines, running EKS Kubernetes clusters, applying STIG hardening and automating cybersecurity tooling in AWS.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4687237006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -924,7 +924,7 @@
       "reason": "Cryptographic inventory discovery and remediation prioritization for federal clients (post-quantum crypto readiness), requiring appsec, pentest and vulnerability skills: cybersecurity work.",
       "by": "reader",
       "read": "2026-12-23",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4691258006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -934,7 +934,7 @@
       "reason": "Identity and access management engineering in a DoD environment: identity lifecycle, SSO/MFA, PAM controls and ICAM/Zero Trust compliance, which is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4695617006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -944,7 +944,7 @@
       "reason": "Cybersecurity vulnerability assessment work: running and analyzing vulnerability scans, RMF/eMASS/STIG documentation, and supporting ISSEs and ISSOs on federal systems.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4704329006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -954,7 +954,7 @@
       "reason": "Cyber incident response triage analyst on a CIRT team, triaging SIEM and security sensor alerts, investigating incidents and analyzing logs and malware indicators.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4718063006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -964,7 +964,7 @@
       "reason": "ISSO role doing RMF/ATO packages, continuous monitoring, STIG compliance, vulnerability assessment and incident handling for DoD cloud systems, which is cyber GRC work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4726405006|boards.greenhouse.io": {
       "company": "STR",
@@ -974,7 +974,7 @@
       "reason": "Engineering co-op at a security company: building a 5G O-RAN test bed with Linux networking, open-source software integration and Python/shell automation.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4735726006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -984,7 +984,7 @@
       "reason": "Cloud administration of GovCloud AWS/Azure infrastructure, covering provisioning, IAM, monitoring, incident triage, STIG compliance and vulnerability remediation, is cloud engineering.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4735737006|boards.greenhouse.io": {
       "company": "STR",
@@ -994,7 +994,7 @@
       "reason": "RF hardware design, assembly and test for radar and electronic warfare systems is electrical hardware engineering, which the board excludes even at a security company.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4736154006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -1004,7 +1004,7 @@
       "reason": "SAP GRC security work: designing user access controls, provisioning, role design and Segregation of Duties controls for SAP S/4HANA, i.e. application security and identity/access governance.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4736930006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -1014,7 +1014,7 @@
       "reason": "Cloud infrastructure engineering: building and running AWS/Azure environments with Terraform/CloudFormation, containers, patching and STIG hardening for secure government cloud.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4737881006|boards.greenhouse.io": {
       "company": "STR",
@@ -1024,7 +1024,7 @@
       "reason": "Although it sits in STR's Cyber Division, the work is RF/analog circuit design, PCB builds and lab characterization of hardware, which is electrical hardware engineering.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4738354006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -1034,7 +1034,7 @@
       "reason": "Digital forensics engineering: examining computers, mobile devices and cloud environments, analyzing malware artifacts and reconstructing cyber incidents, so it belongs under Forensics & IR.",
       "by": "reader",
       "read": "2026-12-23",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4738358006|boards.greenhouse.io": {
       "company": "Accenture Federal Services",
@@ -1044,7 +1044,7 @@
       "reason": "Cyber incident response engineering: investigating and containing ransomware, malware and APT intrusions, using EDR, XDR and SIEM tools and threat hunting on a Cyber Defense team.",
       "by": "reader",
       "read": "2026-12-23",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4744402005|boards.greenhouse.io": {
       "company": "Scale AI",
@@ -1054,7 +1054,7 @@
       "reason": "Technical AI safety research residency covering alignment red-teaming, AI control and monitoring, prompt-injection and misuse evaluations, which the board counts as AI security and safety.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4760677005|www.coalitioninc.com": {
       "company": "Coalition",
@@ -1064,7 +1064,7 @@
       "reason": "Cyber incident response and digital forensics work: investigating ransomware, BEC and malware, analyzing EDR telemetry and logs, and running a digital forensics evidence lab.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|4765079005|boards.greenhouse.io": {
       "company": "The New York Times",
@@ -1074,7 +1074,7 @@
       "reason": "Cybersecurity internship on a threat management team doing Tier 1 SOC alert triage, investigating indicators of compromise, threat intelligence research and detection work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5183044008|boards.greenhouse.io": {
       "company": "Anthropic",
@@ -1084,7 +1084,7 @@
       "reason": "A 4-month AI safety and security research fellowship covering alignment, adversarial robustness, AI control and offensive security research such as AI-driven exploit discovery and red teaming.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5213881007|boards.greenhouse.io": {
       "company": "Verkada",
@@ -1094,7 +1094,7 @@
       "reason": "A backend software engineering internship building distributed systems for Verkada's physical security products (cameras, access control), not cybersecurity or cloud engineering work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5236276007|boards.greenhouse.io": {
       "company": "Anduril",
@@ -1104,7 +1104,7 @@
       "reason": "ISSO work on space systems: ACAS/Tenable vulnerability scanning, STIG validation, Splunk SIEM monitoring, access control and RMF/JSIG compliance evidence, which is cybersecurity GRC work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5270839007|boards.greenhouse.io": {
       "company": "Anduril",
@@ -1134,7 +1134,7 @@
       "reason": "Software engineer at a security company building AI agent security products, threat modeling AI platforms and researching prompt injection and OAuth abuse.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5301012007|salt.security": {
       "company": "Salt Security",
@@ -1144,7 +1144,7 @@
       "reason": "Technical support engineer at API security company Salt Security, troubleshooting deployments, alerts and fixes for its API security platform; engineering at a security company.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5314258007|boards.greenhouse.io": {
       "company": "Anduril",
@@ -1154,7 +1154,7 @@
       "reason": "ISSO work on classified networks: RMF lifecycle, tailoring NIST 800-53 controls, continuous monitoring and POA&Ms to fix system vulnerabilities, which is cybersecurity GRC.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5330155007|boards.greenhouse.io": {
       "company": "Anduril",
@@ -1164,7 +1164,7 @@
       "reason": "Anti-tamper and program protection security engineering: securing embedded hardware, firmware and software against reverse engineering, with secure boot, crypto and vulnerability assessments.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5448019008|boards.greenhouse.io": {
       "company": "General Matter",
@@ -1174,7 +1174,7 @@
       "reason": "Offensive security internship: penetration testing, code audits, embedded/ICS reverse engineering and cloud/IAM attack work on a uranium enrichment company's products and infrastructure.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5468272008|boards.greenhouse.io": {
       "company": "Tenable",
@@ -1184,7 +1184,7 @@
       "reason": "AI security engineer on Tenable's information security team, designing security controls, threat modeling and assessments for AI/ML systems and LLMs.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5509134008|boards.greenhouse.io": {
       "company": "Blue Sky Innovators",
@@ -1194,7 +1194,7 @@
       "reason": "DevSecOps and cybersecurity internship deploying log collection and services for SIEM and SOAR stacks with IaC, building dashboards and analyzing logs for security alerts.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5657977003|boards.greenhouse.io": {
       "company": "At-Bay",
@@ -1204,7 +1204,7 @@
       "reason": "Digital forensics and incident response analyst work: collecting and analyzing digital evidence, finding indicators of compromise, ransomware and BEC investigations, and recovery.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5788012003|boards.greenhouse.io": {
       "company": "At-Bay",
@@ -1214,7 +1214,7 @@
       "reason": "First-line MDR security monitoring role: tuning EDR/SIEM tools, triaging indicators of compromise and escalating incidents for customer environments.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|5838068004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1224,7 +1224,7 @@
       "reason": "Software development role at a security company (Two Six), building secure cloud-based containerized services in Go for an enterprise classification application.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6142957004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1234,7 +1234,7 @@
       "reason": "Physical, personnel and industrial security. The posting says it is not a cybersecurity role.",
       "by": "maintainer",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6208410004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1254,7 +1254,7 @@
       "reason": "Vulnerability management engineering at a security company: building ServiceNow Vulnerability Response workflows and integrating scanners like Qualys, Tenable and CrowdStrike.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6215921004|boards.greenhouse.io": {
       "company": "ExtraHop",
@@ -1264,7 +1264,7 @@
       "reason": "Technical support engineering at NDR security vendor ExtraHop, troubleshooting network security appliances, deployments and integrations for customers.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6231190004|boards.greenhouse.io": {
       "company": "GuidePoint Security",
@@ -1274,7 +1274,7 @@
       "reason": "Network security engineering at a security company: designing, configuring and managing Fortinet firewalls, VPNs and SD-WAN to protect client networks.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6236518004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1284,7 +1284,7 @@
       "reason": "Systems software engineering internship (C/Python, Linux kernel modules, drivers, networking) at Two Six Technologies, a security company, so it qualifies as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6238015004|boards.greenhouse.io": {
       "company": "Figma",
@@ -1294,7 +1294,7 @@
       "reason": "Security engineering internship doing security assessments, code audits, vulnerability mitigation, incident investigation and threat-intel-driven detection for Figma's product.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6240523004|boards.greenhouse.io": {
       "company": "Two Six Technologies",
@@ -1304,7 +1304,7 @@
       "reason": "ISSO work on classified information systems: RMF/ATO packages in eMASS, STIG checklists, POA&M tracking, security log review, audits and continuous monitoring, which is GRC and cyber compliance.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6240609004|boards.greenhouse.io": {
       "company": "GuidePoint Security",
@@ -1314,7 +1314,7 @@
       "reason": "Digital forensics and incident response consulting at a security company: host forensics, network traffic analysis, malware triage, log review and threat hunting.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6279609004|boards.greenhouse.io": {
       "company": "HeartFlow",
@@ -1324,7 +1324,7 @@
       "reason": "Information security internship doing SIEM alert triage, phishing analysis, vulnerability management and identity access reviews protecting a medtech company's systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6294549004|boards.greenhouse.io": {
       "company": "Keyfactor",
@@ -1334,7 +1334,7 @@
       "reason": "PKI root operations at a security company: root and CSR signing, CRLs, certificate lifecycle, HSM operations and controls protecting cryptographic material.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6294567004|boards.greenhouse.io": {
       "company": "Keyfactor",
@@ -1344,7 +1344,7 @@
       "reason": "PKI operations engineer at a security company, doing root signing, CRL generation, certificate lifecycle work and Luna HSM handling of cryptographic key material.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|6296339004|boards.greenhouse.io": {
       "company": "GuidePoint Security",
@@ -1354,7 +1354,17 @@
       "reason": "Identity governance and administration engineering, implementing SailPoint and Saviynt IGA solutions for clients at a security company, which is identity and access security work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
+    },
+    "Greenhouse|6298663004|boards.greenhouse.io": {
+      "company": "ExtraHop",
+      "title": "Security Analyst I | Security Operations",
+      "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6298663004",
+      "verdict": "accept",
+      "reason": "Entry-level SOC analyst at a security company: alert triage, incident response and log analysis across SIEM, NDR and EDR, working alongside AI triage agents.",
+      "by": "reader",
+      "read": "2026-12-24",
+      "seen": "2026-12-24"
     },
     "Greenhouse|6324471003|www.praetorian.com": {
       "company": "Praetorian",
@@ -1364,7 +1374,7 @@
       "reason": "Offensive security engineer at a security company doing red team operations, penetration testing, exploit development and application and cloud security assessments for clients.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|7697137|www.pinterestcareers.com": {
       "company": "Pinterest",
@@ -1374,7 +1384,7 @@
       "reason": "ML fairness engineering: mitigating bias in recommendation and generative models and building inclusive search features, with little AI safety and no security work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|7986874003|boards.greenhouse.io": {
       "company": "Rocket Lab Corporation",
@@ -1404,7 +1414,7 @@
       "reason": "Full-stack software engineering on ID.me's identity wallet app, an engineering role at a security (digital identity) company.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8040751003|boards.greenhouse.io": {
       "company": "Affirm",
@@ -1414,7 +1424,7 @@
       "reason": "Software engineer in Information Security building customer identity and authentication services (MFA, login, authorization) with Okta, Auth0 and ForgeRock, i.e. CIAM work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8080512|instacart.careers": {
       "company": "Instacart",
@@ -1434,7 +1444,7 @@
       "reason": "Information security internship doing continuous control monitoring, security risk and vulnerability assessment, and compliance automation for Appian's cloud offerings.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8089353|stripe.com": {
       "company": "Stripe",
@@ -1444,7 +1454,7 @@
       "reason": "Software engineering on Stripe's Vulnerability Management team: finding, triaging and driving remediation of vulnerabilities in Stripe's systems, which is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8171696|boards.greenhouse.io": {
       "company": "Schonfeld",
@@ -1454,7 +1464,7 @@
       "reason": "Cybersecurity operations internship at a hedge fund covering incident response, threat monitoring and hunting, detection rules, vulnerability management and SOAR automation.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8176398|boards.greenhouse.io": {
       "company": "Tanium",
@@ -1464,7 +1474,7 @@
       "reason": "Security engineering internship on Tanium's Cloud Cybersecurity team, building detective and preventive controls, DevOps security tooling and security monitoring dashboards.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8176472|boards.greenhouse.io": {
       "company": "Tanium",
@@ -1474,7 +1484,7 @@
       "reason": "Data scientist intern at security company Tanium building ML models for anomaly detection and threat identification on endpoint data for security operations.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8177619|www.coinbase.com": {
       "company": "Coinbase",
@@ -1484,7 +1494,7 @@
       "reason": "Engineers Coinbase's cyber threat intelligence platform (Vertex Synapse) within Security Operations, feeding indicators into detections and blocklists.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8181017|boards.greenhouse.io": {
       "company": "Tanium",
@@ -1494,7 +1504,7 @@
       "reason": "Software engineering internship at Tanium, a security company, building frontend or backend features for its endpoint security and security operations platform.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8200356003|boards.greenhouse.io": {
       "company": "Minitab",
@@ -1504,7 +1514,7 @@
       "reason": "Cybersecurity GRC internship supporting the ISO 27001 program, vendor cyber risk assessments, access reviews and NIST/ISO security policies.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8201099|boards.greenhouse.io": {
       "company": "Appian",
@@ -1514,7 +1524,7 @@
       "reason": "Information security engineering building AI agents for an agentic SOC, integrating with SIEM/EDR/XDR and securing LLMs against prompt injection, which is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8207970|boards.greenhouse.io": {
       "company": "Robinhood",
@@ -1524,7 +1534,7 @@
       "reason": "Information security risk management internship on Robinhood's Security Technical Risk team, building GRC automation and AI-based tooling for security risk assessments.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8214788|www.pinterestcareers.com": {
       "company": "Pinterest",
@@ -1544,7 +1554,7 @@
       "reason": "Customer technical support role on SpyCloud's Customer Support team, answering enterprise tickets by phone and email and escalating bugs; customer support is a business function, not engineering.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8224017003|boards.greenhouse.io": {
       "company": "Huntress",
@@ -1564,7 +1574,7 @@
       "reason": "Product security engineering on Rubrik's platform security team: building cryptography, access control and platform hardening, and doing security code and design reviews.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8274792|boards.greenhouse.io": {
       "company": "Trace3",
@@ -1574,7 +1584,7 @@
       "reason": "AI security consulting internship: assessments, control mapping, LLM guardrails and AI security architecture for enterprise clients in Trace3's security practice.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8328124|boards.greenhouse.io": {
       "company": "Trace3",
@@ -1584,7 +1594,7 @@
       "reason": "Solutions architecture internship at an IT consultancy, designing customer solutions across security, networking, AI and datacenter, with demo lab work and technical scoping.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8380612|boards.greenhouse.io": {
       "company": "GoFundMe",
@@ -1594,7 +1604,7 @@
       "reason": "Security engineering internship on an infrastructure security team: cloud configuration review, SOC alert triage and detections, and application security code and scanner review.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8383312|boards.greenhouse.io": {
       "company": "Robinhood",
@@ -1604,7 +1614,7 @@
       "reason": "Corporate security internship managing endpoint security, Okta identity and GCP infrastructure, building security agents and automating GRC audit evidence.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8402973|careers.roblox.com": {
       "company": "Roblox",
@@ -1614,7 +1624,7 @@
       "reason": "Software engineer on Roblox's IAM team building authentication, privileged access control and AI agent identity for production infrastructure, which is identity security work.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8415869|www.coinbase.com": {
       "company": "Coinbase",
@@ -1624,7 +1634,7 @@
       "reason": "Application security internship: AI-assisted vulnerability discovery, red teaming internal AI systems for prompt injection, and vulnerability triage and bug bounty automation.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8431693|careers.roblox.com": {
       "company": "Roblox",
@@ -1634,7 +1644,7 @@
       "reason": "Early-career security software engineer on Roblox's Information Security team, building systems that protect the Roblox stack and addressing security risks.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8439388|www.coinbase.com": {
       "company": "Coinbase",
@@ -1644,7 +1654,7 @@
       "reason": "Security operations engineer doing alert triage, threat hunting, incident response with SIEM/EDR and SOAR automation on Coinbase's Security Operations team.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8443438|www.mongodb.com": {
       "company": "MongoDB",
@@ -1654,7 +1664,7 @@
       "reason": "Early-career presales solutions architect who designs scalable cloud and distributed systems on MongoDB Atlas for customers, which is the board's solutions architecture category.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8464961|www.coinbase.com": {
       "company": "Coinbase",
@@ -1664,7 +1674,7 @@
       "reason": "Cloud security engineering at Coinbase: threat modeling GCP/AWS architectures, policy-as-code guardrails and automation for threat detection and incident containment.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8469704|careers.roblox.com": {
       "company": "Roblox",
@@ -1674,7 +1684,7 @@
       "reason": "Software engineering on Roblox's Account Authentication team, building authentication, authorization and risk-based security controls that keep accounts free from compromise.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8493906002|boards.greenhouse.io": {
       "company": "Recorded Future",
@@ -1684,7 +1694,7 @@
       "reason": "Cyber threat intelligence analyst on Recorded Future's Threat Intelligence team, tracking threat actors, TTPs and indicators from Chinese-language sources at a security company.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8564158002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1694,7 +1704,7 @@
       "reason": "Security software engineering on SpaceX special programs: application, network and OS security, applied crypto, secure boot, SAST/DAST, threat modeling, and incident response.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8567571002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1704,7 +1714,7 @@
       "reason": "Information security engineering at SpaceX: building identity, MFA, PKI, WAF and cloud security controls that protect enterprise systems, networks and data.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8611050002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1714,7 +1724,7 @@
       "reason": "Blue team security engineer building detection engineering and SOC automation tooling to detect and respond to threat actors in SpaceX's environment.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8611223002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1724,7 +1734,7 @@
       "reason": "Blue team security engineer building detection engineering tooling, SIEM data pipelines and automation for the SOC, and investigating threat actors.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8650242002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1734,7 +1744,7 @@
       "reason": "Detection engineering on SpaceX's security operations blue team: building detections and automation for the SOC and investigating suspicious activity on its networks.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8696143002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1744,7 +1754,7 @@
       "reason": "Software security engineering for Starlink: building security features, applied cryptography, secure boot, network/OS security, vulnerability research and incident response.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8696156002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1754,7 +1764,7 @@
       "reason": "New-grad software security engineer building secure boot, cryptography, network and OS security, and vulnerability research for Starlink systems is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8696158002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1764,7 +1774,7 @@
       "reason": "Software security engineering for Starlink: building secure systems, applied cryptography, secure boot, network and OS security, and vulnerability research across satellites and ground systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719854002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1774,7 +1784,7 @@
       "reason": "Security software engineering for Starlink: building cryptographic services, secure boot, network and OS security features, and improving the security posture of the satellite and ground systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719856002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1784,7 +1794,7 @@
       "reason": "Product security engineering for Starlink: building cryptographic services, secure boot, network and OS security features, and vulnerability research for satellites, routers and gateways.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719857002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1794,7 +1804,7 @@
       "reason": "Embedded/product security engineering for Starlink devices: applied cryptography, secure boot, network and OS security, vulnerability research and building security features into systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719858002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1804,7 +1814,7 @@
       "reason": "Embedded/product security engineering for Starlink: applied cryptography, secure boot, network and OS security, and security features for routers, dishes and satellites.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719859002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1814,7 +1824,7 @@
       "reason": "Product security engineering for Starlink: building cryptographic services, secure boot, network and OS security features, and vulnerability work for routers, dishes and satellites.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719860002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1824,7 +1834,7 @@
       "reason": "Security software engineering for Starlink: building cryptographic services, secure boot, network and OS security features, plus vulnerability research and incident response.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719863002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1834,7 +1844,7 @@
       "reason": "Embedded/product security engineering for Starlink devices: applied cryptography, secure boot, network and OS security, vulnerability research and incident response.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719864002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1844,7 +1854,7 @@
       "reason": "Product security engineering for Starlink: building cryptographic services, secure boot, network and OS security features, and vulnerability research for satellites, routers and gateways.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8719865002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1854,7 +1864,7 @@
       "reason": "Security software engineering for Starlink: building cryptographic services, secure boot, network and OS security features, and improving the security posture of devices and infrastructure.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8724316002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1864,7 +1874,7 @@
       "reason": "Software security engineering for Starlink: building security features, secure boot, applied cryptography, network/OS security, incident response and vulnerability research.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8738670002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1874,7 +1884,7 @@
       "reason": "Product security engineering for Starshield: building cryptographic services, secure boot, network and OS security features, and vulnerability and incident response work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8738708002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1884,7 +1894,7 @@
       "reason": "Product security engineering for Starshield: building cryptographic services, secure boot, network and OS security features, and vulnerability research for satellite systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8795658002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1894,7 +1904,7 @@
       "reason": "Security software engineering for Starshield: building cryptographic services, secure boot, network/OS security features, incident response and vulnerability research.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8795665002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1904,7 +1914,7 @@
       "reason": "Security software engineering for Starshield: cryptographic services, secure boot, network and OS security, vulnerability research and incident response across satellite and ground systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8802882002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1914,7 +1924,7 @@
       "reason": "New-grad security software engineer building cryptographic services, secure boot, network and OS security, and incident response for Starshield systems is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8802897002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1924,7 +1934,7 @@
       "reason": "New-grad security software engineering for Starshield: building cryptographic services, secure boot, network and OS security features, incident response and vulnerability research.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8843974002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1934,7 +1944,7 @@
       "reason": "Information security vulnerability management engineering: app security testing, code review, bug bounty triage, purple/red team exercises and threat hunting.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8846233002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1944,7 +1954,7 @@
       "reason": "Splunk engineer running the enterprise Splunk and Splunk Enterprise Security platform, writing SPL for Infosec dashboards and alerts and closing SOC detection gaps.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8854691002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1954,7 +1964,7 @@
       "reason": "OT network security engineering in SpaceX Information Security: securing ICS/OT networks, segmentation, access control, monitoring and incident response, plus security software.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8880556002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1964,7 +1974,7 @@
       "reason": "Security software engineering that builds AI agents to find and fix vulnerabilities, run detections and investigations, and defend Starshield networks and systems: cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8880570002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1974,7 +1984,7 @@
       "reason": "Software engineer on Starshield's AI security team building AI agents that find and fix vulnerabilities, run detections and investigations, and defend networks and systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8893742002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1984,7 +1994,7 @@
       "reason": "Information Security engineering at SpaceX: building identity/authentication services, MFA, WAFs, cloud security policy and monitoring to protect enterprise systems and data.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8893743002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -1994,7 +2004,7 @@
       "reason": "Information security engineering at SpaceX: building identity and authentication services, MFA, WAFs, PKI, and cloud security controls to protect enterprise systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8893744002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2004,7 +2014,7 @@
       "reason": "OT network security engineering in SpaceX Information Security: segmentation, access control, monitoring and detection on ICS/OT networks, plus security software development.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8893745002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2014,7 +2024,7 @@
       "reason": "Information Security role building, hardening and operating on-prem Kubernetes clusters for security services, covering RBAC, secrets and threat-driven risk reduction.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8919280002|boards.greenhouse.io": {
       "company": "KnowBe4",
@@ -2034,7 +2044,7 @@
       "reason": "Software engineer on Twitch's Security Platform team building security telemetry pipelines, security automation, vulnerability remediation and privacy tooling, which is security engineering.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8959550002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2044,7 +2054,7 @@
       "reason": "SOC threat detection and incident response analyst role: triaging security detections, investigating incidents, and building detections with SIEMs to protect SpaceX information systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8959556002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2054,7 +2064,7 @@
       "reason": "Detection engineering on SpaceX's security operations Blue Team: building SOC detections, automation and log pipelines, and investigating threat actors.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8969418002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2064,7 +2074,7 @@
       "reason": "Software security engineering on Starlink's identity and access systems: authentication, authorization, PKI, key management and secrets infrastructure.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8969430002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2074,7 +2084,7 @@
       "reason": "Software security engineering for Starlink identity and access: building authentication, authorization, key management, PKI and secrets infrastructure.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8969453002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2084,7 +2094,7 @@
       "reason": "Software security engineering for Starlink infrastructure: Kubernetes and container security, supply-chain security, identity and network controls, and Linux hardening.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8969471002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2094,7 +2104,7 @@
       "reason": "Software security engineering for Starlink infrastructure: Kubernetes and container security, workload isolation, identity and network controls, and supply-chain security.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8972637002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2104,7 +2114,7 @@
       "reason": "Application security engineer in SpaceX Information Security, pentesting web apps, APIs and AI features, threat modeling and driving vulnerability fixes.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8972642002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2114,7 +2124,7 @@
       "reason": "Information security platform engineering: building identity, MFA, PKI and cloud security guardrails and secure configuration baselines for SpaceX systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8973360002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2124,7 +2134,7 @@
       "reason": "Vulnerability management analyst work: scanning, triaging bug bounty reports, and tracking remediation across applications, infrastructure and cloud environments.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8978901002|www.brex.com": {
       "company": "Brex",
@@ -2134,7 +2144,7 @@
       "reason": "Security GRC engineering: automating security controls, building integrations between security tools and GRC platforms, and supporting SOC 2, PCI DSS, ISO 27001 and third-party risk audits.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8980161002|www.brex.com": {
       "company": "Brex",
@@ -2144,7 +2154,7 @@
       "reason": "Security GRC engineering: automating security controls, integrating security tools with GRC platforms, and supporting SOC 2, PCI DSS and ISO 27001 audits and third-party risk.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8980162002|www.brex.com": {
       "company": "Brex",
@@ -2154,7 +2164,7 @@
       "reason": "Security GRC engineering: automating security controls, integrating security tools with GRC platforms, and supporting SOC 2, PCI DSS and ISO 27001 audits and third-party risk.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8989833002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2164,7 +2174,7 @@
       "reason": "Software security engineering on Starlink identity, authentication, access control, PKI and secrets management, which is identity and application security work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8989836002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2174,7 +2184,7 @@
       "reason": "Software security engineering work building identity, authentication, authorization, key management, PKI and secrets infrastructure for Starlink systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Greenhouse|8989888002|boards.greenhouse.io": {
       "company": "Samsung Research America",
@@ -2184,7 +2194,17 @@
       "reason": "System-on-chip performance modeling and simulation for Samsung smartphone hardware architecture, which is chip architecture work, not security operations or cloud work.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
+    },
+    "Greenhouse|8993554002|boards.greenhouse.io": {
+      "company": "Samsung Research America",
+      "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+      "verdict": "accept",
+      "reason": "Security research internship on Samsung Knox: Android systems security, vulnerability discovery, malware analysis, fuzzing and securing on-device AI.",
+      "by": "reader",
+      "read": "2026-12-24",
+      "seen": "2026-12-24"
     },
     "Greenhouse|8994281002|boards.greenhouse.io": {
       "company": "SpaceX",
@@ -2194,7 +2214,7 @@
       "reason": "Information security engineering for identity and access management: SSO/MFA integration, privileged access controls, access reviews and identity incident response.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|14408|careers.pnnl.gov": {
       "company": "PNNL",
@@ -2204,7 +2224,7 @@
       "reason": "Entry-level cyber GRC analyst work: analyzing security assessments, vulnerability reports and control evidence, risk records and cyber program reporting at PNNL, with CSOC exposure.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59003|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2214,7 +2234,7 @@
       "reason": "Offensive cyber development: reverse engineering software, firmware and hardware of target systems for vulnerabilities and building exploitation capabilities.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59212|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2224,7 +2244,7 @@
       "reason": "New-grad cybersecurity engineering at APL covering offensive security, vulnerability analysis, cryptography and building cyber capabilities that defend military and space systems.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59353|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2234,7 +2254,7 @@
       "reason": "New-grad cyber engineer role that designs military platforms and spacecraft to resist cyberattacks, working with cyber requirements, RMF, ATT&CK and network analysis tools.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59414|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2244,7 +2264,7 @@
       "reason": "Cyber engineer developing cybersecurity tools and cyber capabilities for defense and intelligence sponsors, drawing on threat intelligence and software development.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59495|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2254,7 +2274,7 @@
       "reason": "Offensive security role: reverse engineering embedded systems, vulnerability research and exploit development to build offensive cyber capabilities.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59759|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2264,7 +2284,7 @@
       "reason": "Cybersecurity engineering internship researching and building cyber resilience, security assessment and AI/ML cyber tools for military systems and platforms.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59772|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2274,7 +2294,7 @@
       "reason": "Cybersecurity internship building and evaluating cyber tools for DoD sponsors, including vulnerability identification, reverse engineering and system exploitation.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59797|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2284,7 +2304,7 @@
       "reason": "New-grad reverse engineering and vulnerability research role developing offensive cyber capabilities against software, firmware and embedded systems, which is offensive security work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59842|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2294,7 +2314,7 @@
       "reason": "Engineer on APL's Wireless Cyber Capabilities team using SDRs and cellular equipment for wireless cyber access and wireless cybersecurity, alongside SIGINT, which is offensive and defensive network wo",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59865|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2304,7 +2324,7 @@
       "reason": "Wireless cyber access and defense on APL's Wireless Cyber Capabilities team, the same team as the accepted graduate role.",
       "by": "maintainer",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59919|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2314,7 +2334,7 @@
       "reason": "Cyber researcher developing cyber defense tools and capabilities for DoD and intelligence sponsors, using threat intelligence and cybersecurity techniques.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59922|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2324,7 +2344,7 @@
       "reason": "Wireless engineer on APL's Wireless Cyber Capabilities team using SDRs and cellular gear for wireless cyber access and wireless cybersecurity, alongside SIGINT; mainly offensive cyber work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59926|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2334,7 +2354,7 @@
       "reason": "Vulnerability research and exploit development against embedded systems using reverse engineering tools, building offensive cyber capabilities: offensive security work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|59969|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2344,7 +2364,7 @@
       "reason": "Software and firmware reverse engineering for cyber analysis with Ghidra and IDA, plus building AI workflows that speed up that offensive security work.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60022|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2354,7 +2374,7 @@
       "reason": "Developer building tools to access, disrupt and exploit cyber-physical systems through their embedded software and network communications, i.e. offensive cyber and vulnerability research.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60384|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2364,7 +2384,7 @@
       "reason": "Cybersecurity engineering for critical infrastructure and ICS/OT: vulnerability research, reverse engineering, adversary emulation and cyber defense prototyping.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60428|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2374,7 +2394,7 @@
       "reason": "Analyst/researcher in APL's Cyber Warfare Systems Group doing targeting, adversary analysis and cyber-layer modeling to support offensive cyber operations, which is cyber intelligence work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60429|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2384,7 +2404,7 @@
       "reason": "New-grad engineer/researcher in APL's Cyber Warfare Systems Group doing vulnerability research, penetration testing and offensive cyber capability development.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60567|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2394,7 +2414,7 @@
       "reason": "Cybersecurity engineering for critical infrastructure and ICS/OT, covering vulnerability research, reverse engineering, adversary emulation and cyber defense prototypes.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Jibe|60979|careers.jhuapl.edu": {
       "company": "Johns Hopkins APL",
@@ -2404,7 +2424,7 @@
       "reason": "Offensive cyber-physical work: analyzing drones, cameras, networking gear and mobile devices and exploiting software and communications vulnerabilities to degrade or deny their operation.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|00951e07-ea57-44c0-93f3-76956c469ad3|jobs.lever.co": {
       "company": "Sonatype",
@@ -2414,7 +2434,7 @@
       "reason": "Presales sales engineer at Sonatype, a security company, demonstrating software supply chain security, SCA and vulnerability management tooling to AppSec and DevSecOps teams.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|09846827-b931-4a9f-bd64-c3bb8860187b|jobs.lever.co": {
       "company": "Palantir",
@@ -2424,7 +2444,7 @@
       "reason": "Software engineering intern on Palantir's privacy team, building data protection, security and governance primitives and audit tools into its data platforms.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|166fd7e3-98d4-4538-b47c-42deb19995e8|jobs.lever.co": {
       "company": "Avertium",
@@ -2434,7 +2454,7 @@
       "reason": "SOC-style cybersecurity analyst role monitoring SIEM alerts, handling security incidents and vulnerabilities for clients at a managed security (MXDR) provider.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|183188c3-c043-4f91-b3f0-30ec4961f4c7|jobs.lever.co": {
       "company": "Saviynt",
@@ -2454,7 +2474,7 @@
       "reason": "Cybersecurity consulting internship doing federal compliance assessments (FISMA, FedRAMP, CMMC), GRC program work and assisting penetration tests at a security firm.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|3c4cb235-6138-4a50-add2-666a5216427e|jobs.lever.co": {
       "company": "Immuta",
@@ -2464,7 +2484,7 @@
       "reason": "SRE/platform engineering internship building deployment, monitoring and AWS cloud infrastructure tooling at Immuta, a data authorization security company.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|4e3b7ae3-cb18-4c76-815c-0014e3c7598c|jobs.lever.co": {
       "company": "Tevora",
@@ -2474,7 +2494,7 @@
       "reason": "Cybersecurity consulting internship at a security company performing SOC 2 / System and Organization Controls assessments, security compliance and supporting pen testing \u2014 GRC work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|5acd8859-ba7f-4996-9503-13a231376758|jobs.lever.co": {
       "company": "Tevora",
@@ -2484,7 +2504,7 @@
       "reason": "Cybersecurity consulting internship in Tevora's Threat practice, where interns take part in network and web application penetration tests and report the findings to clients.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|648630ae-0dce-4b80-af2b-911c2c8f159c|jobs.lever.co": {
       "company": "Tevora",
@@ -2494,7 +2514,7 @@
       "reason": "Cybersecurity consulting internship in GRC: assessing client security posture against ISO 27001 and building information security management systems at a security firm.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|7b1010a9-9379-459a-89f8-222af2fe7721|jobs.lever.co": {
       "company": "Tevora",
@@ -2504,7 +2524,7 @@
       "reason": "Cybersecurity consulting internship doing PCI DSS and PA-DSS technical control assessments, plus helping with penetration testing at a security firm. This is GRC and security assessment work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|95e0d2b0-437a-4096-a5c6-0f247f426c90|jobs.lever.co": {
       "company": "Palantir",
@@ -2514,7 +2534,7 @@
       "reason": "New-grad software engineer on Palantir's privacy engineering team, building privacy, data protection, data governance and security controls into its data platforms.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0|jobs.lever.co": {
       "company": "Tevora",
@@ -2524,7 +2544,7 @@
       "reason": "Cybersecurity consulting internship doing HIPAA/HITRUST security control assessments for healthcare clients, plus support on penetration testing, at a security firm.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|ef725594-42dd-4f0d-ba8e-df8179dbc6cb|jobs.lever.co": {
       "company": "Palantir",
@@ -2534,7 +2554,7 @@
       "reason": "Information security engineering internship securing Palantir's systems and customer data, a hands-on security engineering role.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|facb1a9a-67b3-42ca-90f1-65d934d9b68d|jobs.lever.co": {
       "company": "Tevora",
@@ -2544,7 +2564,7 @@
       "reason": "Cybersecurity consulting internship at a security firm: helping implement enterprise security solutions, supporting penetration testing and working with compliance frameworks like PCI-DSS.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Lever|fb3b174b-07ac-410d-9c44-53c70793635c|jobs.lever.co": {
       "company": "Tevora",
@@ -2554,7 +2574,7 @@
       "reason": "Cybersecurity consulting internship at a security firm doing information security risk, vendor risk and governance assessments (GRC), plus exposure to penetration testing.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|11438|ebfr.fa.us2.oraclecloud.com": {
       "company": "Oceaneering",
@@ -2564,7 +2584,7 @@
       "reason": "RMF-based security authorization and compliance work: authoring ATO documentation, assessing security controls, STIG/SCAP compliance on federal systems (GRC & Risk).",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|11594|ebfr.fa.us2.oraclecloud.com": {
       "company": "Oceaneering",
@@ -2574,7 +2594,7 @@
       "reason": "Cybersecurity SOC internship focused on security operations and incident detection and response, seeking cybersecurity and information security students.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|11613|ebfr.fa.us2.oraclecloud.com": {
       "company": "Oceaneering",
@@ -2584,7 +2604,7 @@
       "reason": "IT security architecture internship that needs cybersecurity coursework and Security+, covering identity, vulnerabilities, encryption and security controls in system design.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|11623|ebfr.fa.us2.oraclecloud.com": {
       "company": "Oceaneering",
@@ -2594,7 +2614,7 @@
       "reason": "Cybersecurity internship covering IT/OT security: penetration testing, firewalls, SIEM, IDPS and vulnerability research for an offshore energy services firm.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|13676|ebqb.fa.us2.oraclecloud.com": {
       "company": "BDO",
@@ -2614,7 +2634,7 @@
       "reason": "Technology risk assurance internship doing IS audit work: testing application and automated controls and SOX IT controls in client systems, which is IT audit / GRC.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|14934|ebqb.fa.us2.oraclecloud.com": {
       "company": "BDO",
@@ -2624,7 +2644,7 @@
       "reason": "Technology risk assurance role doing IT general controls audits, testing user access, logical access security and change management controls: IT audit/GRC work.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|14978|ebqb.fa.us2.oraclecloud.com": {
       "company": "BDO",
@@ -2634,7 +2654,7 @@
       "reason": "Technology risk assurance role performing IT general controls audits, including user access, logical access security and change management testing, which is IT audit/GRC work.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|155554|ibqbjb.fa.ocs.oraclecloud.com": {
       "company": "Honeywell",
@@ -2644,7 +2664,7 @@
       "reason": "A combined IT, cyber engineering and data science internship whose duties include supporting cybersecurity initiatives by analyzing security protocols and recommending improvements.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|155555|ibqbjb.fa.ocs.oraclecloud.com": {
       "company": "Honeywell",
@@ -2654,7 +2674,7 @@
       "reason": "Pooled IT, cyber engineering and data science internship whose duties include analyzing security protocols and recommending cybersecurity improvements.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|156200|ibqbjb.fa.ocs.oraclecloud.com": {
       "company": "Honeywell",
@@ -2664,7 +2684,7 @@
       "reason": "Internship in Honeywell's Cybersecurity organization building a cyber risk data warehouse from security tool data (vulnerability, identity, threat intel) to monitor and govern cyber risk.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|170695|hdpc.fa.us2.oraclecloud.com": {
       "company": "Goldman Sachs",
@@ -2684,7 +2704,7 @@
       "reason": "Technology audit summer analyst role in Goldman Sachs internal audit, auditing IT systems and controls, which the board counts as IT audit (GRC) work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|191617|hdpc.fa.us2.oraclecloud.com": {
       "company": "Goldman Sachs",
@@ -2694,7 +2714,7 @@
       "reason": "Software engineering on Goldman Sachs' Identity & Access Management team, building secure authentication, authorization and identity platforms on AWS.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|191632|hdpc.fa.us2.oraclecloud.com": {
       "company": "Goldman Sachs",
@@ -2704,7 +2724,7 @@
       "reason": "Cloud platform engineering: building AWS CDK/CloudFormation reference patterns so firm teams can deploy to public cloud securely, with security and compliance enforced in the platform.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|191633|hdpc.fa.us2.oraclecloud.com": {
       "company": "Goldman Sachs",
@@ -2714,7 +2734,7 @@
       "reason": "The title names a cloud migration engineer on Goldman Sachs' Cloud Solutions engineering team, which is cloud engineering work; the description is empty, so the title decides.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2092|elhe.fa.us8.oraclecloud.com": {
       "company": "Idaho National Laboratory",
@@ -2724,7 +2744,7 @@
       "reason": "Cyber R&D internship doing hardware reverse engineering to find and mitigate firmware and software vulnerabilities in embedded systems, which is offensive security research.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2093|elhe.fa.us8.oraclecloud.com": {
       "company": "Idaho National Laboratory",
@@ -2734,7 +2754,17 @@
       "reason": "Cybersecurity research internship on the Cyber Operations and Incident Response team, writing code to analyze network traffic and protocols and developing attack and defense methods.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
+    },
+    "Oracle|21015642|hcxs.fa.us2.oraclecloud.com": {
+      "company": "Kroll",
+      "title": "Associate, Incident Response",
+      "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015642",
+      "verdict": "accept",
+      "reason": "Cyber incident response associate in Kroll's Cyber & Data Resilience practice doing DFIR, computer forensics and investigating and remediating cyber breaches for clients.",
+      "by": "reader",
+      "read": "2026-12-24",
+      "seen": "2026-12-24"
     },
     "Oracle|210790526|jpmc.fa.oraclecloud.com": {
       "company": "JPMorgan Chase",
@@ -2764,7 +2794,7 @@
       "reason": "Engineering role at security company Fortinet: scripting IQC tests, applying firmware and OS updates, and running failure analysis on its network security appliances.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|22906|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2774,7 +2804,7 @@
       "reason": "DevOps engineering at Fortinet, a security company, building secure cloud infrastructure and CI/CD on AWS/Azure/GCP for the FortiAppSec product.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|23619|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2784,7 +2814,7 @@
       "reason": "Early-career software engineering at Fortinet, a security company, building the cloud infrastructure, automation and backend services behind its FortiSIEM/FortiSOC cloud product.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|23622|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2794,7 +2824,7 @@
       "reason": "Software test automation in Python/Ruby for ASIC drivers and networking software at Fortinet, a security company. This is software QA engineering, not chip design verification.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2450|elhe.fa.us8.oraclecloud.com": {
       "company": "Idaho National Laboratory",
@@ -2804,7 +2834,7 @@
       "reason": "Cloud and Linux administration internship supporting cloud environments, containerized platforms, automation and application migrations to the cloud.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24668|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2814,7 +2844,7 @@
       "reason": "Early-career software development of FortiGate/FortiSwitch switch-controller features at Fortinet, a security company, so it is engineering at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24747|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2824,7 +2854,7 @@
       "reason": "Software QA engineering at security company Fortinet, testing and scripting the burn-in and NPI test programs for FortiGate devices, which counts as an engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24771|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2834,7 +2864,7 @@
       "reason": "New-grad AI automation engineer at Fortinet, a security company, building LLM pipelines, data ingestion and workflow automation, so it counts as an engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24851|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2844,7 +2874,7 @@
       "reason": "Software QA engineering at Fortinet, a security company, validating new FortiGate firewall appliances, firmware and firewall features through test automation.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24852|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2854,7 +2884,7 @@
       "reason": "Embedded software development of networking features for Fortinet's FortiSwitch line, a software engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-22"
+      "seen": "2026-12-24"
     },
     "Oracle|24960|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2864,7 +2894,7 @@
       "reason": "Software engineering on FortiGate firewall features (packet processing, IPsec, kernel drivers) at Fortinet, a security company.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24969|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2874,7 +2904,7 @@
       "reason": "Embedded software engineering at security company Fortinet: Linux kernel/driver work and WiFi security protocol implementation for secured enterprise wireless products.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|24983|edel.fa.us2.oraclecloud.com": {
       "company": "Fortinet",
@@ -2884,7 +2914,7 @@
       "reason": "Software development of networking features for FortiSwitch products at Fortinet, a security company, so it is an engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2500|elhe.fa.us8.oraclecloud.com": {
       "company": "Idaho National Laboratory",
@@ -2894,7 +2924,7 @@
       "reason": "Cyber-informed engineering internship building examples of engineered controls that bound cyberattack consequences in energy infrastructure, mapped to MITRE ATT&CK and D3FEND.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2502|elhe.fa.us8.oraclecloud.com": {
       "company": "Idaho National Laboratory",
@@ -2904,7 +2934,7 @@
       "reason": "Internship on a lab cybersecurity awareness team: running phishing simulation drills, planning an incident response tabletop exercise, and automating security training tracking.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|26016025|egug.fa.us2.oraclecloud.com": {
       "company": "American Express",
@@ -2914,7 +2944,7 @@
       "reason": "Information Security role supporting payment cryptographic key lifecycle operations, HSMs, PKI and key management platforms under PCI DSS controls; this is cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2617995|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -2924,7 +2954,7 @@
       "reason": "PKI engineering: designing and maintaining certificate authorities, HSMs and certificate lifecycle for secure communications, plus customer support for PKI security software.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2619663|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -2934,7 +2964,7 @@
       "reason": "Entry-level cybersecurity assessor role: assessing NIST 800-53 security controls, RMF continuous monitoring and vulnerability documentation for federal information systems (GRC).",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2619768|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -2944,7 +2974,7 @@
       "reason": "Entry-level Azure cloud administration: Entra ID user and access management, provisioning VMs and network security groups, monitoring and backups for NRC.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2620017|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -2964,7 +2994,7 @@
       "reason": "Physical lab security administration: opening and securing a lab, escorting visitors, keeping visitor forms and access logs, and tracking inventory. This is not cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|2620025|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -2974,7 +3004,7 @@
       "reason": "ISSO role supporting RMF assessment and authorization, eMASS/Xacta package maintenance, vulnerability and compliance management \u2014 cybersecurity GRC work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32334|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -2984,7 +3014,7 @@
       "reason": "Product security engineering internship doing application security testing (DAST, API security, AI-assisted vulnerability discovery) and security governance reporting.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32339|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -2994,7 +3024,7 @@
       "reason": "IAM internship supporting access certifications, identity lifecycle, privileged access management and access governance \u2014 identity security work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32352|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -3004,7 +3034,7 @@
       "reason": "Security GRC internship: risk and control self-assessments, controls testing and risk mapping for the security organization against NIST, ISO 27001 and FFIEC frameworks.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32360|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -3014,7 +3044,7 @@
       "reason": "GRC internship in Navy Federal's Security Governance and Risk division, testing security controls and regulatory compliance against frameworks such as NIST, ISO 27001 and FFIEC.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32378|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -3024,7 +3054,7 @@
       "reason": "Information security analyst internship focused on application security, using SAST and SCA tools to identify vulnerabilities in code and open-source dependencies.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|32619|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Navy Federal",
@@ -3034,7 +3064,7 @@
       "reason": "Product security engineering internship at Navy Federal that involves cybersecurity work such as vulnerability management, security tools and technology risk.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|353333|eeho.fa.us2.oraclecloud.com": {
       "company": "Oracle",
@@ -3044,7 +3074,7 @@
       "reason": "Early-career customer-facing cloud solution engineer in Oracle's Cloud LAUNCH new-grad program, building solutions on Oracle cloud (OCI) services for customers.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Oracle|38627|fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com": {
       "company": "Chubb",
@@ -3054,7 +3084,7 @@
       "reason": "Entry-level IT audit role in internal audit testing IT controls and assessing IT risk, which is IT/technology audit work within GRC.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01872177|careers.rtx.com": {
       "company": "RTX",
@@ -3064,7 +3094,7 @@
       "reason": "Cyber research internship defending and pen-testing computer systems and networks and reverse engineering software and malware, which is offensive and defensive cybersecurity work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01877893|careers.rtx.com": {
       "company": "RTX",
@@ -3074,7 +3104,7 @@
       "reason": "Systems security engineering on embedded defense systems: cybersecurity, software assurance, anti-tamper and attack threat modeling to protect computer systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01881403|careers.rtx.com": {
       "company": "RTX",
@@ -3084,7 +3114,7 @@
       "reason": "Systems security cyber engineer doing RMF documentation, STIG checklists, ACAS vulnerability scans and A&A controls testing for DoD ATOs on defense software systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01885961|careers.rtx.com": {
       "company": "RTX",
@@ -3094,7 +3124,7 @@
       "reason": "Software engineering on cybersecurity systems for a defense R&D team, using cyber tools and controls, with red/blue teaming, network penetration and reverse engineering preferred.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01890071|careers.rtx.com": {
       "company": "RTX",
@@ -3104,7 +3134,7 @@
       "reason": "Cybersecurity research engineering securing embedded and cyber-physical systems, with threat analysis, reverse engineering and vulnerability analysis of aerospace platforms.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01892135|careers.rtx.com": {
       "company": "RTX",
@@ -3114,7 +3144,7 @@
       "reason": "Cybersecurity engineering on defense systems: STIG/Nessus secure configuration validation, patching, IA posture reports and RMF controls testing for ATO.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01892210|careers.rtx.com": {
       "company": "RTX",
@@ -3124,7 +3154,7 @@
       "reason": "Systems security engineering on defense products: anti-tamper, cybersecurity, software assurance, embedded security and attack threat modeling, which is security engineering work.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01892619|careers.rtx.com": {
       "company": "RTX",
@@ -3134,7 +3164,7 @@
       "reason": "Graduate research internship in offensive and defensive cyberspace operations: reverse engineering software, firmware and malware, and analyzing system and network vulnerabilities.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01894249|careers.rtx.com": {
       "company": "RTX",
@@ -3144,7 +3174,7 @@
       "reason": "Cybersecurity engineering for air defense software: security architecture and requirements, vulnerability assessments, RMF/A&A, STIG compliance and cyber audits.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|01895383|careers.rtx.com": {
       "company": "RTX",
@@ -3154,7 +3184,7 @@
       "reason": "Systems security engineering at Raytheon: applying cybersecurity, software assurance and attack threat modeling to protect embedded defense systems under program protection.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|1213040|careers.hpe.com": {
       "company": "HPE",
@@ -3164,7 +3194,7 @@
       "reason": "Despite the solution consultant title, the work is remote post-sales technical support troubleshooting HPE compute and storage hardware and software, not security, cloud engineering or presales.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|1213629|careers.hpe.com": {
       "company": "HPE",
@@ -3174,7 +3204,7 @@
       "reason": "Cloud engineering internship designing, deploying, automating and troubleshooting cloud infrastructure, platforms and services for HPE's cloud offerings.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|1214057|careers.hpe.com": {
       "company": "HPE",
@@ -3184,7 +3214,7 @@
       "reason": "Internship in HPE Networking's SASE & Security org working on network security, Zero Trust, firewalls, IAM and cloud-delivered security testing and solutions.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|1214074|careers.hpe.com": {
       "company": "HPE",
@@ -3194,7 +3224,7 @@
       "reason": "Cloud developer internship building and operating backend distributed services and cloud-based solutions for HPE's Cloud Services portfolio, which counts as cloud engineering.",
       "by": "reader",
       "read": "2026-12-23",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|1214254|careers.hpe.com": {
       "company": "HPE",
@@ -3204,7 +3234,7 @@
       "reason": "Firmware/product security internship building key signing infrastructure, TPM 2.0 security features, hardware root of trust and post-quantum signatures, which is product security engineering.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|129518BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3214,7 +3244,7 @@
       "reason": "ISSO role supporting RMF compliance, ATO maintenance, security control assessment, and vulnerability scanning (ACAS, Nessus) for classified information systems.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|129880BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3224,7 +3254,7 @@
       "reason": "ISSO role supporting RMF compliance, ATO approvals, security controls assessment and continuous monitoring of classified information systems \u2014 GRC cybersecurity work.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|131257BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3234,7 +3264,7 @@
       "reason": "Full stack developer in BAE's Office of the CISO, building automation and detection tools for the cyber defense team, including threat intel, malware analysis and endpoint detection.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|131921BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3244,7 +3274,7 @@
       "reason": "ISSO role doing RMF documentation, ATO support, security control assessment, continuous monitoring and vulnerability scanning with Splunk/Nessus on classified information systems.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|132321BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3254,7 +3284,7 @@
       "reason": "ISSO-support cyber analyst role: RMF documentation, IS security audits, POA&M remediation, security testing and cyber incident response for classified information systems.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|133532BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3264,7 +3294,7 @@
       "reason": "Fingerprint comparison and latent print casework support for the DHS biometric center, which is crime-lab forensic science, not digital forensics or cybersecurity.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|133562BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3274,7 +3304,7 @@
       "reason": "Information assurance and cybersecurity work: supporting RMF compliance, maintaining ATOs, assessing and auditing security controls and STIG compliance on defense information systems.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|133623BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3284,7 +3314,7 @@
       "reason": "Software development internship on BAE's cyber defense GSOC, building detection, automation and AI-powered SOC tools for threat intel, malware analysis and endpoint detection teams.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|133812BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3294,7 +3324,7 @@
       "reason": "ISSE role doing cybersecurity engineering for DoD programs: RMF and A&A documentation, STIGs, vulnerability assessments and incident response support toward system ATOs.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|134345BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3304,7 +3334,7 @@
       "reason": "Entry-level information assurance work in a classified environment: processing secure file transfers, access requests and IA administrative tasks under ISSOs, with Security+ required.",
       "by": "reader",
       "read": "2026-12-23",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|76523|jobs.battelle.org": {
       "company": "Battelle",
@@ -3314,7 +3344,7 @@
       "reason": "Embedded vulnerability research on a cyber team: reverse engineering firmware, hardware hacking and finding vulnerabilities in devices, which is offensive security work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|76524|jobs.battelle.org": {
       "company": "Battelle",
@@ -3324,7 +3354,7 @@
       "reason": "Embedded vulnerability research on a cyber research team: hardware hacking, extracting and reverse engineering firmware, and finding vulnerabilities in embedded devices, which is offensive security wo",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R-801284|careers.statestreet.com": {
       "company": "State Street",
@@ -3334,7 +3364,7 @@
       "reason": "Cybersecurity internship securing an enterprise AI agent: IAM entitlements, data protection, AI threat modeling, prompt-injection red-team testing and incident response playbooks.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R-802324|careers.statestreet.com": {
       "company": "State Street",
@@ -3344,7 +3374,7 @@
       "reason": "AI risk governance internship in enterprise and model risk management: policy, AI use-case inventory and regulatory analysis over the firm's AI use, not securing computer systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R115645|careers.mitre.org": {
       "company": "MITRE",
@@ -3354,7 +3384,7 @@
       "reason": "Embedded systems security research: vulnerability research, reverse engineering of firmware, exploit proofs-of-concept and IoT penetration testing, which is offensive cybersecurity work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R116389|careers.mitre.org": {
       "company": "MITRE",
@@ -3364,7 +3394,7 @@
       "reason": "Wireless/5G security engineering: vulnerability research, security assessments, protocol reverse engineering and countermeasures for threats to wireless and embedded systems.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R116626|careers.mitre.org": {
       "company": "MITRE",
@@ -3374,7 +3404,7 @@
       "reason": "AI security engineering: adversarial threat analysis of AI systems, AI red teaming, and defenses against adversarial ML using MITRE ATLAS.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117314|careers.mitre.org": {
       "company": "MITRE",
@@ -3384,7 +3414,7 @@
       "reason": "Cybersecurity internship work, but the posting says it is not a specific position, only a candidate pool for various MITRE internships, so it is a general-interest placeholder.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117380|careers.mitre.org": {
       "company": "MITRE",
@@ -3394,7 +3424,7 @@
       "reason": "Embedded systems security internship: hands-on security assessments of embedded devices, countermeasures for emerging threats, reverse engineering of firmware and hardware.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117424|careers.mitre.org": {
       "company": "MITRE",
@@ -3404,7 +3434,7 @@
       "reason": "Cloud engineering role: developing and deploying applications and managing AWS, Azure and Google Cloud environments with Infrastructure as Code in MITRE's Cloud and Infrastructure Engineering Center.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117733|careers.mitre.org": {
       "company": "MITRE",
@@ -3414,7 +3444,7 @@
       "reason": "Solutions architecture internship: building prototypes, API integrations and secure AI workflows so MITRE mission teams can adopt approved AI tools and platforms.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117737|careers.mitre.org": {
       "company": "MITRE",
@@ -3424,7 +3454,7 @@
       "reason": "Cybersecurity internship doing cyber operations: adversary emulation, detection engineering, threat hunting, malware analysis and digital forensics.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117833|careers.mitre.org": {
       "company": "MITRE",
@@ -3434,7 +3464,7 @@
       "reason": "Internship in MITRE's Trustworthy & Secure AI department, which secures AI-enabled systems, does AI red teaming and builds secure AI solutions: AI security and safety work.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R117877|careers.mitre.org": {
       "company": "MITRE",
@@ -3444,7 +3474,7 @@
       "reason": "OT/ICS cybersecurity internship: securing industrial control systems, threat detection, adversary emulation with Caldera for OT, and incident response support for critical infrastructure.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R173000|careers.adobe.com": {
       "company": "Adobe",
@@ -3454,7 +3484,7 @@
       "reason": "Security engineering internship on Adobe's Cyber Operations team: building tooling and analytics for vulnerability management, endpoint security and threat detection data.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Phenom|R173001|careers.adobe.com": {
       "company": "Adobe",
@@ -3464,7 +3494,7 @@
       "reason": "Security engineering internship in Adobe's Vulnerability Operation Center, triaging and assessing application security vulnerabilities and driving remediation with product teams.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Recruitee|incident-responder-dfir|aikidosecurity.recruitee.com": {
       "company": "Aikido Security",
@@ -3474,7 +3504,7 @@
       "reason": "Customer-facing digital forensics and incident response at a security company: investigating breached cloud environments, CI/CD pipelines and dependencies, and automating detections.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://aero.wd5.myworkdayjobs.com/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436|aero.wd5.myworkdayjobs.com": {
       "company": "Aerospace Corporation",
@@ -3484,7 +3514,7 @@
       "reason": "A computer science/data engineering internship in a data platforms department; \"Cyber\" names only the parent division, and nothing indicates security or cloud engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/ambiqmicroinc/jobs/4469944009|boards.greenhouse.io": {
       "company": "Ambiq",
@@ -3494,7 +3524,7 @@
       "reason": "Security internship on microcontroller software, likely firmware and product security work such as secure boot and crypto, which is software security at a chip company.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/dsa-coop/jobs/5498454008|boards.greenhouse.io": {
       "company": "Data Systems Analysts",
@@ -3504,7 +3534,7 @@
       "reason": "Critical infrastructure protection engineering co-op at a defense IT contractor, which the board counts as cybersecurity work protecting control and network systems.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/morsecorpcoop/jobs/7967614003|boards.greenhouse.io": {
       "company": "Meridian Partners",
@@ -3514,7 +3544,7 @@
       "reason": "There is no description, but the title names a cloud software engineering co-op, which fits the board's cloud engineering category at any employer.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002|boards.greenhouse.io": {
       "company": "Samsung Research America",
@@ -3524,7 +3554,7 @@
       "reason": "ML research engineering internship focused on AI agent security, i.e. protecting AI agent software systems, which is AI security work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002|boards.greenhouse.io": {
       "company": "Samsung Research America",
@@ -3534,7 +3564,7 @@
       "reason": "Software engineering internship on Samsung's Knox Security team, which builds the Knox mobile device security platform, so this is security engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/snorkelai/jobs/6275128004|boards.greenhouse.io": {
       "company": "Snorkel AI",
@@ -3544,7 +3574,7 @@
       "reason": "Red-team research intern at an AI data company with no description; it could be adversarial AI safety testing or evaluation-quality work on open benchmarks.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/twitch/jobs/8931343002|boards.greenhouse.io": {
       "company": "Twitch",
@@ -3554,7 +3584,7 @@
       "reason": "A software development engineer on Twitch's Security Platform team, building security infrastructure, which is security engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://boards.greenhouse.io/twitch/jobs/8931345002|boards.greenhouse.io": {
       "company": "Twitch",
@@ -3564,7 +3594,7 @@
       "reason": "Software development engineer on Twitch's Security Platform team, building security tooling and infrastructure; the title clearly names security engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false|careers-peraton.icims.com": {
       "company": "Peraton",
@@ -3574,7 +3604,7 @@
       "reason": "Cloud software engineering at Peraton in Fort Meade; the title puts cloud before an engineer role, which counts as cloud engineering at any employer, though no description was given.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false|careers-peraton.icims.com": {
       "company": "Peraton",
@@ -3584,7 +3614,7 @@
       "reason": "Cyber research internship at Peraton, a defense IT contractor; the title names cybersecurity research work, so it belongs even without a description.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://careers.nintendo.com?gh_jid=4469778009|careers.nintendo.com": {
       "company": "Nintendo",
@@ -3594,7 +3624,7 @@
       "reason": "Software engineering internship on Nintendo's platform security team, which protects its console and software platform, so this is cybersecurity engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://careersus-shure.icims.com/jobs/4976/job?mobile=true&needsRedirect=false|careersus-shure.icims.com": {
       "company": "Shure",
@@ -3604,7 +3634,7 @@
       "reason": "The title is a cloud software engineering internship, which falls under cloud engineering at any employer. No description contradicts it.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://entrust.wd1.myworkdayjobs.com/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397|entrust.wd1.myworkdayjobs.com": {
       "company": "Entrust",
@@ -3624,7 +3654,7 @@
       "reason": "A firmware engineering co-op at Entrust, a security company, which counts as an engineering role at a security company even though no description was given.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://entrust.wd1.myworkdayjobs.com/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509|entrust.wd1.myworkdayjobs.com": {
       "company": "Entrust",
@@ -3654,7 +3684,7 @@
       "reason": "An engineering internship on security workflows at a credit union, most likely automating cybersecurity operations; the security engineer title counts with no description to say otherwise.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://gdit.wd5.myworkdayjobs.com/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3|gdit.wd5.myworkdayjobs.com": {
       "company": "GDIT",
@@ -3664,7 +3694,7 @@
       "reason": "A cloud developer internship at GDIT, a government IT contractor, counts as cloud engineering under the board's rules, even though the posting has no description.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://genpt.wd1.myworkdayjobs.com/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133|genpt.wd1.myworkdayjobs.com": {
       "company": "Genuine Parts Company",
@@ -3674,7 +3704,7 @@
       "reason": "Cloud developer internship; 'cloud' leading a developer role counts as cloud engineering at any employer, and no SaaS suite or non-technical function is named.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995|hdjq.fa.us2.oraclecloud.com": {
       "company": "Emerson Electric",
@@ -3684,7 +3714,7 @@
       "reason": "Cloud software engineering internship; the title puts cloud in front of an engineer role, which the board counts as cloud engineering at any employer, though there is no description to confirm.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://hpe.wd5.myworkdayjobs.com/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074|hpe.wd5.myworkdayjobs.com": {
       "company": "Hewlett Packard Enterprise",
@@ -3694,7 +3724,7 @@
       "reason": "Cloud developer internship at HPE; with no description, the title names cloud engineering work, which the board accepts at any employer.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://i3-corps.jibeapply.com/jobs/5588?icims=1|i3-corps.jibeapply.com": {
       "company": "Integration Innovation (i3)",
@@ -3704,7 +3734,7 @@
       "reason": "Embedded reverse engineering at a defense contractor could be vulnerability research or plain hardware analysis, and there is no description to tell which.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://jobs.bytedance.com/en/position/7645070235035044101/detail|jobs.bytedance.com": {
       "company": "ByteDance",
@@ -3714,7 +3744,7 @@
       "reason": "Applied research internship on ByteDance's AI safety and security team, which is AI security and safety work the board covers.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://jobs.bytedance.com/en/position/7670355132899526965/detail|jobs.bytedance.com": {
       "company": "ByteDance",
@@ -3724,7 +3754,7 @@
       "reason": "A graduate platform engineering role building ByteDance's multi-cloud CDN platform, which is cloud infrastructure engineering.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616|jobs.intuit.com": {
       "company": "Intuit",
@@ -3734,7 +3764,7 @@
       "reason": "Software engineering internship on a cybersecurity team at Intuit; the title clearly names cyber work, though no description was given.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300?ats=successfactors|jobs.l3harris.com": {
       "company": "L3Harris Technologies",
@@ -3754,7 +3784,7 @@
       "reason": "An early-career solutions engineering role, which the board counts at any employer; there is no description, and the title names no non-technical, data or hardware function.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://leidos.wd5.myworkdayjobs.com/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781|leidos.wd5.myworkdayjobs.com": {
       "company": "Leidos",
@@ -3764,7 +3794,7 @@
       "reason": "Internship building AI and automation tooling for Leidos's Assessment & Authorization work, the DoD RMF process for accrediting information systems, which is cyber GRC.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://lifeattiktok.com/search/7662672554084059445|lifeattiktok.com": {
       "company": "TikTok",
@@ -3794,7 +3824,7 @@
       "reason": "New-grad backend software engineering on TikTok's AI Safety team; the charter counts AI safety as security work, and no description contradicts the title.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://lifeattiktok.com/search/7664533229944178949|lifeattiktok.com": {
       "company": "TikTok",
@@ -3844,7 +3874,7 @@
       "reason": "A new-grad backend software engineering role on TikTok's Privacy and Security product team, building privacy and security protections for user data and systems.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://lifeattiktok.com/search/7708750900450134325|lifeattiktok.com": {
       "company": "TikTok",
@@ -3854,7 +3884,7 @@
       "reason": "ML engineering internship on TikTok's Client Security team, which works on client and device security such as anti-abuse and risk control, a security engineering role.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://lifeattiktok.com/search/7717552744619428101|lifeattiktok.com": {
       "company": "TikTok",
@@ -3864,7 +3894,7 @@
       "reason": "Machine learning engineering internship on TikTok's Privacy and Security team; the title names a security team, so this is security engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://lifeattiktok.com/search/7720069798315804933|lifeattiktok.com": {
       "company": "TikTok",
@@ -3874,7 +3904,7 @@
       "reason": "Graduate research engineer on TikTok's Privacy Innovation Lab, a privacy team building privacy-enhancing technology to protect user data, which the board counts as a security team.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://mtb.wd5.myworkdayjobs.com/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451|mtb.wd5.myworkdayjobs.com": {
       "company": "M&T Bank",
@@ -3884,7 +3914,7 @@
       "reason": "Software engineering in a bank's development program on the Identity & Risk Technology team, which the board treats as an engineering role on an identity security team.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://nrel.wd5.myworkdayjobs.com/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563|nrel.wd5.myworkdayjobs.com": {
       "company": "National Laboratory of the Rockies",
@@ -3894,7 +3924,7 @@
       "reason": "The title names an internship applying AI/ML to cybersecurity at a national lab, which is security research work; no description contradicts this.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797|nvidia.wd5.myworkdayjobs.com": {
       "company": "NVIDIA",
@@ -3904,7 +3934,7 @@
       "reason": "Research internship on agentic AI for cybersecurity at NVIDIA; the title explicitly names cybersecurity research work.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://paloaltonetworks.wd5.myworkdayjobs.com/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570|paloaltonetworks.wd5.myworkdayjobs.com": {
       "company": "Palo Alto Networks",
@@ -3914,7 +3944,7 @@
       "reason": "Software engineering internship at Palo Alto Networks, a security company, so it counts as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://proofpoint.wd5.myworkdayjobs.com/job/California/AI-Engineer-Intern-Role_R15172-1|proofpoint.wd5.myworkdayjobs.com": {
       "company": "Proofpoint",
@@ -3924,7 +3954,7 @@
       "reason": "An AI engineering internship at Proofpoint, a security company, so it counts as an engineering role at a security company even though no description was given.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://proofpoint.wd5.myworkdayjobs.com/job/Draper-UT/Software-Engineer-Intern_R15093|proofpoint.wd5.myworkdayjobs.com": {
       "company": "Proofpoint",
@@ -3934,7 +3964,7 @@
       "reason": "A software engineering internship at Proofpoint, which the board marks as a security company, so it counts as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://proofpoint.wd5.myworkdayjobs.com/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1|proofpoint.wd5.myworkdayjobs.com": {
       "company": "Proofpoint",
@@ -3944,7 +3974,7 @@
       "reason": "Software engineering internship at Proofpoint, an email and data security company, which counts as an engineering role at a security company.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer|redarchsolutions.applytojob.com": {
       "company": "Red Arch Solutions",
@@ -3954,7 +3984,7 @@
       "reason": "Title names cloud software engineering at a Laurel, MD contractor, with cloud leading the engineer role; no description contradicts this, so it reads as cloud engineering.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://reliaquest.wd5.myworkdayjobs.com/job/Tampa-FL/Associate-Software-Engineer_R15047|reliaquest.wd5.myworkdayjobs.com": {
       "company": "ReliaQuest",
@@ -3964,7 +3994,7 @@
       "reason": "Software engineering role at ReliaQuest, a security company (security operations platform), so the title qualifies as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800?ats=successfactors|seagatecareers.com": {
       "company": "Seagate Technology",
@@ -3974,7 +4004,7 @@
       "reason": "Research internship in ML and security at a data storage company, most plausibly research on securing data and systems; no description was given to confirm the scope.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://selinc.wd1.myworkdayjobs.com/job/Washington---Pullman/Engineering-Intern_2025-18137|selinc.wd1.myworkdayjobs.com": {
       "company": "Schweitzer Engineering Laboratories",
@@ -3984,7 +4014,7 @@
       "reason": "At SEL, protection systems means power-grid protective relays, so this forensics internship is most likely post-fault analysis of relay operations, which is electrical engineering, not cybersecurity.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://signetjewelers.wd1.myworkdayjobs.com/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1|signetjewelers.wd1.myworkdayjobs.com": {
       "company": "Signet Jewelers",
@@ -4004,7 +4034,7 @@
       "reason": "DevSecOps engineering role, security integrated into the software development pipeline, which the charter lists as security work; no description contradicts the title.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://www.metacareers.com/jobs/1903232531024141|www.metacareers.com": {
       "company": "Meta",
@@ -4014,7 +4044,7 @@
       "reason": "Research internship in AI safety evaluations and red teaming of Meta's models, which the board counts as AI security and safety work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://www.metacareers.com/jobs/2356892281747003|www.metacareers.com": {
       "company": "Meta",
@@ -4024,7 +4054,7 @@
       "reason": "Research scientist internship in AI alignment, which the board counts as AI security and safety work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://www.metacareers.com/jobs/993713283787464|www.metacareers.com": {
       "company": "Meta",
@@ -4034,7 +4064,7 @@
       "reason": "Research internship on Meta's GenAI Safety team, which is AI safety work that the board counts under AI Security & Safety.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://www.tesla.com/careers/search/job/281473|www.tesla.com": {
       "company": "Tesla",
@@ -4054,7 +4084,7 @@
       "reason": "ML software engineering internship on Tesla's Information Security team, which is cybersecurity engineering work protecting company systems and data.",
       "by": "reader",
       "read": "2026-12-17",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Simplify|https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1|wyetech.applytojob.com": {
       "company": "Wyetech",
@@ -4064,7 +4094,7 @@
       "reason": "There is no description, but the title names a cloud software engineering role at a Laurel, MD contractor, which counts as cloud engineering at any employer.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016610101|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4074,7 +4104,7 @@
       "reason": "Graduate cybersecurity internship doing intrusion detection, malware analysis, reverse engineering, incident response and ICS/OT cybersecurity research at LLNL.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016610216|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4084,7 +4114,7 @@
       "reason": "Graduate internship in LLNL's Cyber and Critical Infrastructure Summer Institute on critical infrastructure security, risk and threat modeling, and cybersecurity research.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016610426|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4094,7 +4124,7 @@
       "reason": "Internship in LLNL's Cyber and Critical Infrastructure Summer Institute supporting critical infrastructure security research, including cybersecurity, threat modeling and risk analysis.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016610436|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4104,7 +4134,7 @@
       "reason": "Despite the cyber program name, the work is power systems research: grid modeling, simulation, DERs and optimization with PowerWorld/GridLAB-D tools, not cybersecurity.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016610446|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4114,7 +4144,7 @@
       "reason": "Power systems engineering research internship (grid modeling, simulation, DER and grid optimization with PowerWorld/PSLF); 'Cyber' names the summer program, not the work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016984696|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4124,7 +4154,7 @@
       "reason": "Cybersecurity research internship covering intrusion detection, malware analysis, reverse engineering, incident response and OT/ICS cybersecurity.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990016985836|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4134,7 +4164,7 @@
       "reason": "Nuclear chemistry research at the Seaborg Institute, no computer security work.",
       "by": "maintainer",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|3743990017312816|jobs.smartrecruiters.com": {
       "company": "Lawrence Livermore National Laboratory",
@@ -4144,7 +4174,7 @@
       "reason": "Nuclear chemistry research at the Seaborg Institute, no computer security work.",
       "by": "maintainer",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|744000148918178|jobs.smartrecruiters.com": {
       "company": "Wellmark",
@@ -4154,7 +4184,7 @@
       "reason": "Cybersecurity internship working in the Security Operations Center: scanning and monitoring infrastructure, configuring DLP and email security tools, and supporting threat intelligence.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "SmartRecruiters|744000166789739|jobs.smartrecruiters.com": {
       "company": "Wellmark",
@@ -4164,7 +4194,7 @@
       "reason": "Despite the cloud engineer title, the work is workplace technology support: AV and meeting-room equipment, collaboration platforms like Teams Rooms and Zoom, and endpoint management.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workable|BD5ADDAFB9|apply.workable.com": {
       "company": "ProArch",
@@ -4174,7 +4204,7 @@
       "reason": "Cybersecurity internship on a security consulting team supporting penetration testing, red team engagements and defensive work such as SIEM/XDR reviews and remediation.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workable|C7FEA82CF5|apply.workable.com": {
       "company": "Trail of Bits",
@@ -4184,7 +4214,7 @@
       "reason": "Application security engineering at a security firm: code-level security assessments of client software, vulnerability discovery, threat modeling and building custom security tooling.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|01677525|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4194,7 +4224,7 @@
       "reason": "Junior software engineering (design, code, debug and test software systems) at Nightwing, a security company, so it counts as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR003189|draper.wd5.myworkdayjobs.com": {
       "company": "Draper",
@@ -4204,7 +4234,7 @@
       "reason": "The title names cyber effects engineering, which is offensive cyber capability development at Draper; there is no description, but the title is unambiguous cybersecurity work.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR100412|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4214,7 +4244,7 @@
       "reason": "Vulnerability research and CNO development: reverse engineering, finding and exploiting software vulnerabilities at a security company, which is offensive cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR100581|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4224,7 +4254,7 @@
       "reason": "Cyber defense analyst on the DHS Hunt and Incident Response Team doing threat hunting, digital forensics, incident response and network alert analysis.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR101126|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4234,7 +4264,7 @@
       "reason": "Software developer building computer network operations (CNO) capabilities using reverse engineering tools at a security company: offensive cyber tool development.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR101325|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4244,7 +4274,7 @@
       "reason": "Junior developer building computer network operations (offensive cyber) tools using reverse engineering, exploitation mitigation and defense evasion skills at a security company.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR101459|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4254,7 +4284,7 @@
       "reason": "Digital forensics and incident response for cyber-attacks on government agencies: host imaging, malware analysis, intrusion timelines and forensic reporting.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR101957|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4264,7 +4294,7 @@
       "reason": "Cloud infrastructure engineering at a security company, integrating cloud-native apps on AWS with authentication, authorization and vulnerability scanning standards.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR102201|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4274,7 +4304,7 @@
       "reason": "Entry-level computational engineer writing numerical models and physics simulation code at Nightwing, a security company, so it fits as engineering at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR102271|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4284,7 +4314,7 @@
       "reason": "Offensive cyber vulnerability research internship: reverse engineering, exploit development and finding vulnerabilities in software at a security company.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR102332|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4294,7 +4324,7 @@
       "reason": "IT infrastructure and network integration technician work (racks, cabling, system integration) at Nightwing, a security company; the 'infrastructure' title word counts there.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR102348|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4304,7 +4334,7 @@
       "reason": "Software developer intern on Nightwing's CODEX cyber offense and defense team doing low-level C/C++ work, device drivers and vulnerability research at a security company.",
       "by": "reader",
       "read": "2026-12-16",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
@@ -4314,7 +4344,7 @@
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR364911-1|salesforce.wd12.myworkdayjobs.com": {
       "company": "Salesforce",
@@ -4324,7 +4354,7 @@
       "reason": "Software engineering intern on Salesforce's GovCloud Development Platform team, building cloud-native services and resilient infrastructure under high-compliance security requirements.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|JR364927-2|salesforce.wd12.myworkdayjobs.com": {
       "company": "Salesforce",
@@ -4334,7 +4364,7 @@
       "reason": "DevOps intern building and automating public cloud infrastructure (AWS, GovCloud, Kubernetes, Terraform) for Salesforce Hyperforce on a security and government team: cloud engineering.",
       "by": "reader",
       "read": "2026-12-21",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|R15092|proofpoint.wd5.myworkdayjobs.com": {
       "company": "Proofpoint",
@@ -4344,7 +4374,7 @@
       "reason": "This is an engineering internship building AI platform capabilities at Proofpoint, a security company, so it belongs under Engineering @ Security Co.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     },
     "Workday|R71344|motorolasolutions.wd5.myworkdayjobs.com": {
       "company": "Motorola Solutions",
@@ -4354,7 +4384,7 @@
       "reason": "A cybersecurity summer internship at Motorola Solutions; the title plainly names cyber security work, and no description contradicts it.",
       "by": "title-reader",
       "read": "2026-12-22",
-      "seen": "2026-12-23"
+      "seen": "2026-12-24"
     }
   }
 }

@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (122)
+## Hiring students now (123)
 
 Employers with open roles on the board today.
 
@@ -16,9 +16,9 @@ Employers with open roles on the board today.
 | Microsoft | 7 |  | 8 |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
-| Lockheed Martin | 6 |  | 1 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
+| Lockheed Martin | 5 |  | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
 | Software Engineering Institute | 4 |  | 4 |
@@ -31,18 +31,17 @@ Employers with open roles on the board today.
 | Honeywell | 3 |  |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
+| Samsung Research America | 3 |  |  |
 | Tanium | 3 |  |  |
 | Amazon | 1 | 1 | 35 |
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
 | Adobe | 2 |  |  |
 | ByteDance | 1 | 1 |  |
-| Entrust | 2 |  |  |
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Robinhood | 2 |  |  |
 | Salesforce | 2 |  |  |
-| Samsung Research America | 2 |  |  |
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
@@ -62,6 +61,7 @@ Employers with open roles on the board today.
 | Data Systems Analysts | 1 |  |  |
 | Draper | 1 |  |  |
 | Emerson Electric | 1 |  |  |
+| Entrust | 1 |  |  |
 | Figma | 1 |  |  |
 | General Matter | 1 |  |  |
 | Genuine Parts Company | 1 |  |  |
@@ -104,6 +104,7 @@ Employers with open roles on the board today.
 | Twitch |  |  | 3 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
+| ExtraHop |  |  | 2 |
 | Keyfactor |  |  | 2 |
 | Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |
@@ -113,8 +114,8 @@ Employers with open roles on the board today.
 | Chubb |  |  | 1 |
 | Citi |  |  | 1 |
 | Coalition |  |  | 1 |
-| ExtraHop |  |  | 1 |
 | HUMAN Security |  |  | 1 |
+| Kroll |  |  | 1 |
 | MongoDB |  |  | 1 |
 | Northwestern Medicine |  |  | 1 |
 | Obsidian Security |  |  | 1 |
