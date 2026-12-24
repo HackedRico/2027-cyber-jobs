@@ -1,12 +1,11 @@
 {
   "date": "2026-12-24",
   "boards": 426,
-  "ok": 310,
+  "ok": 313,
   "empty": 12,
   "failed": [
     "AT&T (workday/att)",
     "AeroVironment (workday/avav)",
-    "Aerospace Corporation (workday/aero)",
     "Allstate (workday/allstate)",
     "Ally (workday/ally)",
     "Amentum (workday/pae)",
@@ -25,7 +24,6 @@
     "CVS Health (workday/cvshealth)",
     "Cardinal Health (workday/cardinalhealth)",
     "Comcast (workday/comcast)",
-    "CrowdStrike (workday/crowdstrike)",
     "DXC Technology (workday/dxctechnology)",
     "Draper (workday/draper)",
     "Duke Energy (workday/dukeenergy)",
@@ -68,6 +66,7 @@
     "Nike (workday/nike)",
     "Northern Trust (workday/ntrs)",
     "Northrop Grumman (workday/ngc)",
+    "Optiv (workday/optiv)",
     "PNC (workday/pnc)",
     "PNNL (jibe/careers.pnnl.gov)",
     "Palo Alto Networks (workday/paloaltonetworks)",
@@ -87,7 +86,6 @@
     "ReliaQuest (workday/reliaquest)",
     "SailPoint (workday/sailpoint)",
     "Sierra Nevada Corporation (workday/snc)",
-    "Software Engineering Institute (workday/cmu)",
     "State Farm (jibe/jobs.statefarm.com)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -102,19 +100,13 @@
     "Truist (workday/truist)",
     "U.S. Bank (workday/usbank)",
     "USAA (workday/usaa)",
-    "Unisys (workday/unisys)",
     "Vanguard (workday/vanguard)",
     "Visa (workday/visa)",
     "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
     "Zoom (workday/zoom)"
   ],
-  "regressed": [
-    {
-      "board": "JPMorgan Chase (oracle/jpmc.fa.oraclecloud.com/CX_1001)",
-      "had": 6319
-    }
-  ],
+  "regressed": [],
   "silent": 12,
   "refused": {
     "hosts": [
@@ -219,7 +211,6 @@
     "boards": [
       "AT&T (workday/att)",
       "AeroVironment (workday/avav)",
-      "Aerospace Corporation (workday/aero)",
       "Allstate (workday/allstate)",
       "Ally (workday/ally)",
       "Amentum (workday/pae)",
@@ -238,7 +229,6 @@
       "CVS Health (workday/cvshealth)",
       "Cardinal Health (workday/cardinalhealth)",
       "Comcast (workday/comcast)",
-      "CrowdStrike (workday/crowdstrike)",
       "DXC Technology (workday/dxctechnology)",
       "Draper (workday/draper)",
       "Duke Energy (workday/dukeenergy)",
@@ -278,6 +268,7 @@
       "Nike (workday/nike)",
       "Northern Trust (workday/ntrs)",
       "Northrop Grumman (workday/ngc)",
+      "Optiv (workday/optiv)",
       "PNC (workday/pnc)",
       "Palo Alto Networks (workday/paloaltonetworks)",
       "Parsons (workday/parsons)",
@@ -296,7 +287,6 @@
       "ReliaQuest (workday/reliaquest)",
       "SailPoint (workday/sailpoint)",
       "Sierra Nevada Corporation (workday/snc)",
-      "Software Engineering Institute (workday/cmu)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",
       "TD Bank (workday/td)",
@@ -310,7 +300,6 @@
       "Truist (workday/truist)",
       "U.S. Bank (workday/usbank)",
       "USAA (workday/usaa)",
-      "Unisys (workday/unisys)",
       "Vanguard (workday/vanguard)",
       "Visa (workday/visa)",
       "Wells Fargo (workday/wf)",

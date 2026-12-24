@@ -1093,8 +1093,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575",
     "source": "Workday",
     "date_added": "2026-09-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -1343,8 +1342,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Virtualization--Remote-_R30160",
     "source": "Workday",
     "date_added": "2026-09-24",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "RTX",
@@ -1393,8 +1391,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "GuidePoint Security",
@@ -2056,8 +2053,7 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29",
-    "missing_since": "2026-12-23"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Software Engineering Institute",
@@ -4236,8 +4232,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220",
     "source": "Workday",
     "date_added": "2026-10-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -4249,8 +4244,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote-_R29479",
     "source": "Workday",
     "date_added": "2026-10-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "National Laboratory of the Rockies",
@@ -5991,7 +5985,8 @@
     "clearance": false,
     "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016025",
     "source": "Oracle",
-    "date_added": "2026-11-06"
+    "date_added": "2026-11-06",
+    "missing_since": "2026-12-24"
   },
   {
     "company": "Amazon",
@@ -6132,8 +6127,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Data-Center-Capacity-Engineer-II---Remote-_R30720",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CrowdStrike",
@@ -6145,8 +6139,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Bend-OR/Engineer-II--Systems-Integration_R30851-1",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "GDIT",
@@ -6254,11 +6247,9 @@
     "type": "intern",
     "category": "SOC & Detection",
     "clearance": true,
-    "url": "",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
     "source": "Workday",
-    "date_added": "2026-11-10",
-    "closed": true,
-    "closed_date": "2026-12-08"
+    "date_added": "2026-11-10"
   },
   {
     "company": "Honeywell",
@@ -6461,8 +6452,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sr-Engineer-II---SDET--NG-SIEM--Hybrid-_R29401",
     "source": "Workday",
     "date_added": "2026-11-12",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Idaho National Laboratory",
@@ -6484,11 +6474,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "",
+    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14747",
     "source": "Oracle",
-    "date_added": "2026-11-12",
-    "closed": true,
-    "closed_date": "2026-11-20"
+    "date_added": "2026-11-12"
   },
   {
     "company": "Lockheed Martin",
@@ -6602,8 +6590,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Front-End-Engineer-II--Remote-_R30597",
     "source": "Workday",
     "date_added": "2026-11-13",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Boeing",
@@ -6704,8 +6691,7 @@
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718",
     "source": "Workday",
     "date_added": "2026-11-14",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-21"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Affirm",
@@ -7849,7 +7835,8 @@
     "clearance": false,
     "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2500",
     "source": "Oracle",
-    "date_added": "2026-11-26"
+    "date_added": "2026-11-26",
+    "missing_since": "2026-12-24"
   },
   {
     "company": "Idaho National Laboratory",
@@ -10693,7 +10680,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6298663004",
     "source": "Greenhouse",
-    "date_added": "2026-12-24"
+    "date_added": "2026-12-24",
+    "missing_since": "2026-12-24"
   },
   {
     "company": "Kroll",

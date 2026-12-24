@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (123)
+## Hiring students now (124)
 
 Employers with open roles on the board today.
 
@@ -26,8 +26,8 @@ Employers with open roles on the board today.
 | HPE | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
+| BDO | 1 | 2 | 1 |
 | Oceaneering | 3 |  | 1 |
-| BDO | 1 | 2 |  |
 | Honeywell | 3 |  |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
@@ -55,6 +55,7 @@ Employers with open roles on the board today.
 | Two Six Technologies | 1 |  | 2 |
 | Appian | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
+| Aerospace Corporation | 1 |  |  |
 | Ambiq | 1 |  |  |
 | Applied Intuition |  | 1 |  |
 | Blue Sky Innovators | 1 |  |  |

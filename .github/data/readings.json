@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 3,
+    "read": 2,
     "unanswered": 0,
     "error": ""
   },
@@ -2636,6 +2636,16 @@
       "read": "2026-12-15",
       "seen": "2026-12-24"
     },
+    "Oracle|14747|ebqb.fa.us2.oraclecloud.com": {
+      "company": "BDO",
+      "title": "Experienced Associate, Cyber",
+      "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14747",
+      "verdict": "accept",
+      "reason": "Cyber GRC consulting: assessing client IT controls and security against PCI, NIST, ISO and SOX IT frameworks, identifying risks and recommending remediation.",
+      "by": "reader",
+      "read": "2026-12-24",
+      "seen": "2026-12-24"
+    },
     "Oracle|14934|ebqb.fa.us2.oraclecloud.com": {
       "company": "BDO",
       "title": "Assurance Associate, Technology Risk Assurance - Summer 2027 (Boston)",
@@ -4364,6 +4374,16 @@
       "reason": "DevOps intern building and automating public cloud infrastructure (AWS, GovCloud, Kubernetes, Terraform) for Salesforce Hyperforce on a security and government team: cloud engineering.",
       "by": "reader",
       "read": "2026-12-21",
+      "seen": "2026-12-24"
+    },
+    "Workday|R017106|aero.wd5.myworkdayjobs.com": {
+      "company": "Aerospace Corporation",
+      "title": "2027 Defensive Cyber Operations Grad Intern",
+      "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
+      "verdict": "accept",
+      "reason": "Defensive cyber operations internship at Aerospace Corporation; the title clearly names cybersecurity defense work even without a description.",
+      "by": "title-reader",
+      "read": "2026-12-24",
       "seen": "2026-12-24"
     },
     "Workday|R15092|proofpoint.wd5.myworkdayjobs.com": {
