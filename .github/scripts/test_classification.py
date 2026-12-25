@@ -440,6 +440,66 @@ CASES = [
     ('Dev Sec Engineering - Early Career', 'Herndon, VA, US', '', False, ('earlycareer', 'Security Engineering')),
     ('Software Engineer II - CIAM', 'San Francisco, CA', '', False, ('earlycareer', 'Identity & IAM')),
     ('Information Technology/Assurance (IT/IA) Specialist I', 'USA CA Los Angeles', '', False, ('earlycareer', 'GRC & Risk')),
+    # Security products named without 'security' or 'cyber' (Simplify, 2026-12-22).
+    ('Software Engineer for Crypto & Cross Domain Solutions Intern', 'Scottsdale, AZ', '', False, ('intern', 'Security Engineering')),
+    ('Research Intern - Crypto Agility for Hardware Root of Trust', 'Redmond, WA', '', False, ('intern', 'Security Engineering')),
+    ('Secure Software Intern', 'Woburn, MA', '', False, ('intern', 'Security Engineering')),
+    ('Research Intern - Self-Improving & Secure AI Agents', 'Redmond, WA', '', False, ('intern', 'Security Engineering')),
+    # The same words around other work.
+    ('Software Engineer Intern - Crypto Payments', 'New York, NY', '', False, None),
+    ('Software Engineering Intern - Secure Communications', 'Marlborough, MA', '', False, None),
+    ('Workplace Security Analyst Trainee (9910) - Department of Public Health - EXEMPT', 'San Francisco, CA', '', False, None),
+    ('Recruiting Intern, Cross Domain Solutions', 'Scottsdale, AZ', '', False, None),
+    ('Finance Intern - Secure AI', 'Austin, TX', '', False, None),
+    ('Campus Security Intern, Secure Software', 'Austin, TX', '', False, None),
+    ('Junior Scrum Master, Secure Software Engineering', 'Austin, TX', '', False, None),
+    ('Associate Pricing Analyst, Cross Domain Solutions', 'Austin, TX', '', False, None),
+    ('Technical Writer Intern - Secure Software Development', 'Austin, TX', '', False, None),
+    # New boards on 2026-12-24: Astera Labs' is mechanical work, Astranis' plans satellite links.
+    ('Platform Solutions Engineer Intern (MechE)', 'Cary, NC', '', False, None),
+    ('Network Planning Sales Engineer Intern (Winter 2027)', 'San Francisco, CA', '', False, None),
+    ('Sales Engineer I, Cross Domain Solutions', 'Austin, TX', '', False, None),
+    # AI governance is out of the charter, so it earns no AI title's two-year floor.
+    ('AI Implementation Specialist - AI Governance, Gateways, Platform Control', 'Dallas, TX',
+     '2+ years in a customer-facing technical role at an enterprise SaaS vendor.', True, None),
+    ('AI Security & AI Governance Engineer', 'Dallas, TX',
+     '2+ years of experience in security engineering.', False,
+     ('earlycareer', 'AI Security & Safety')),
+    # CesiumAstro's is a facility security office under a bare 'Security' title.
+    ('Security Analyst II', 'Austin, TX', 'Support visit requests, badge administration and '
+     'facility access. 2 years of experience.', False, None),
+    # 'SoC' is a chip, 'SOC' an operations center (Samsung, live on 2026-12-22).
+    ('2027 Summer Intern, SoC Modeling', 'Mountain View, CA', '', False, None),
+    ('SoC Design Engineer Intern', 'Austin, TX', '', True, None),
+    ('SoC Verification Engineer Intern', 'Austin, TX', '', True, None),
+    ('SoC Security Engineer Intern', 'Austin, TX', '', False, ('intern', 'Security Engineering')),
+    ('SoC Analyst Intern', 'Austin, TX', '', False, ('intern', 'SOC & Detection')),
+    ('SOC Threat Emulation Engineer I', 'Austin, TX', '', False,
+     ('earlycareer', 'SOC & Detection')),
+    # A secure product takes a software builder or a title a research intern opens.
+    ('Market Research Intern, Secure Software', 'Austin, TX', '', False, None),
+    ('HVAC Engineer I - Secure AI Data Center', 'Austin, TX', '', False, None),
+    ('RTL Engineer Intern - Root of Trust', 'Austin, TX', '', False, None),
+    ('Digital Workplace Security Analyst I', 'Austin, TX', '', False,
+     ('earlycareer', 'Security Engineering')),
+    # Security companies' own research internships, read on 2026-12-24.
+    ('Summer Research Intern', 'Arlington, VA', '', True, ('intern', 'Engineering @ Security Co')),
+    ('Summer Research Intern', 'Arlington, VA', '', False, None),
+    ('Research Intern, Adversarial Intelligence', 'Chicago, IL', '', True,
+     ('intern', 'Engineering @ Security Co')),
+    ('UX Research Intern', 'Austin, TX', '', True, None),
+    ('Summer 2027 Internship - Member of Technical Staff - Agent Systems', 'Palo Alto, CA', '',
+     True, ('intern', 'Engineering @ Security Co')),
+    ('Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst',
+     'New York, NY', '', False, ('newgrad', 'Security Engineering')),
+    ('Senior Associate - 2027 Cybersecurity Analyst', 'New York, NY', '', False, None),
+    ('CNO Analyst / Programmer Level 0', 'Hanover, MD', '', False,
+     ('earlycareer', 'Offensive Security')),
+    ('SOC Analyst I - HW Security', 'Austin, TX', '', False, ('earlycareer', 'SOC & Detection')),
+    ('Hardware Intern - Architecture, AI HW & SoC (USA)', 'Austin, TX', '', False, None),
+    ('SoC Emulation & Prototyping Engineer Intern', 'Austin, TX', '', False, None),
+    ('Software Engineer Intern - SoC Level Validation Engineer', 'Cupertino, CA', '', False, None),
+    ('Software Development Engineer Intern - SoC HAL', 'Austin, TX', '', False, None),
     ('Systems Engineer II - Anti-Tamper / Program Protection-P2 (Onsite-Tucson, AZ)', 'Tucson, AZ', '', False, ('earlycareer', 'Security Engineering')),
     ('Critical Infrastructure Protection Intern', 'McLean, VA', '', False, ('intern', 'Security Engineering')),
     ('2027 PhD Graduate – Engineer or Scientist - Critical Infrastructure Protection', 'Laurel, Maryland', '', False, ('newgrad', 'Security Engineering')),
@@ -871,6 +931,17 @@ print(f'\n{len(CASES) - failures}/{len(CASES)} passed')
 
 # Location normalization checks
 NORM = [
+    # Boards added on 2026-12-24 that lost their state, and so the page's state filter.
+    ('Bellevue, WA; San Jose Office (First St)', 'Bellevue, WA; San Jose, CA'),
+    ('Hybrid - Denver', 'Denver, CO'),
+    ('Hybrid - Portland, OR', 'Hybrid - Portland, OR'),
+    ('Onsite Columbia, MD', 'Columbia, MD'),
+    ('Hybrid Remote', 'Hybrid Remote'),
+    ('South San Francisco', 'South San Francisco, CA'),
+    ('Washington DC, San Francisco, New York',
+     'Washington, DC; San Francisco, CA; New York, NY'),
+    ('Albany, New York', 'Albany, NY'),
+    ('New York City, New York', 'New York City, NY'),
     # A US city with no state named keeps a US marker: Palo Alto Networks
     # 'Cleveland, United States of America' was stored as 'Cleveland', which
     # check_outputs.py read as not US, and that one row failed two scrape runs.
@@ -1401,6 +1472,13 @@ for desc, want in EXP:
 # required_years: the experience floor, read off real postings that were on the
 # board with 3-6 yoe (issue #11). Each case is trimmed from the live req.
 FLOOR = [
+    # GRVTY 'Forensic Analyst 2': "Doctoral" was no degree, so its 2 years were the floor.
+    ('Doctoral degree with 2 years of relevant experience. Master\u2019s degree with 3 years of '
+     'relevant experience. Bachelor\u2019s Degree with 5 years of relevant experience.', 3),
+    # GRVTY 'Information Systems Security Officer Level 1': the waiver after the
+    # nine years reached back over the five.
+    ("Bachelor's degree in a technical discipline and five (5) years of ISSO experience or nine "
+     "(9) years' experience in lieu of degree.", 5),
     # Amazon splits quals into BASIC/PREFERRED. Every basic bullet binds, so
     # the floor is the largest of them — not the smallest, and not the
     # preferred one, which is what let this req on the board as "earlycareer".
