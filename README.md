@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**180** internships · **37** new grad · **262** early career open · **187** added in the last 7 days · **196** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 25, 2026
+**184** internships · **41** new grad · **262** early career open · **189** added in the last 7 days · **197** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 25, 2026
 
 <!-- /STATS -->
 
@@ -92,6 +92,8 @@ Cybersecurity internships and co-ops for current students.
 | Langan | 🆕 Intern/Co-op - Cyber Security (Spring &amp; Summer 2027)<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Langan Intern/Co-op - Cyber Security (Spring &amp; Summer 2027)"></a> | Parsippany, NJ | Dec 25 |
 | Legend Biotech | 🆕 Security Operations Center (SOC) Intern<br><sub>SOC &amp; Detection</sub> | <a href="https://job-boards.greenhouse.io/legendcareers/jobs/4762587005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Legend Biotech Security Operations Center (SOC) Intern"></a> | Somerset, NJ | Dec 25 |
 | LinkedIn | 🆕 Information Security Engineering Intern (Detection &amp; Response), Summer 2027<br><sub>SOC &amp; Detection</sub> | <a href="https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: LinkedIn Information Security Engineering Intern (Detection &amp; Response), Summer 2027"></a> | Sunnyvale, CA | Dec 25 |
+| Microsoft | 🆕 Research Intern - Self-Improving &amp; Secure AI Agents - Microsoft Research<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557075136"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Self-Improving &amp; Secure AI Agents - Microsoft Research"></a> | Redmond, WA | Dec 25 |
+| ↳ | 🆕 Research Intern - Crypto Agility for Hardware Root of Trust<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557113294"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Crypto Agility for Hardware Root of Trust"></a> | Redmond, WA | Dec 25 |
 | New York ISO | 🆕 Co-Op – IT – Technical Security<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/nyisocoops/jobs/5236035007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: New York ISO Co-Op – IT – Technical Security"></a> | Rensselaer, NY | Dec 25 |
 | Octaura | 🆕 Intern, Security Engineering<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/octaura/jobs/4960463007"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Octaura Intern, Security Engineering"></a> | NY (US) | Dec 25 |
 | REGENT | 🆕 Cybersecurity &amp; IT Operations Intern (Summer)<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/REGENT/dfdbb28f-f289-45b9-a2e5-158d81b93524"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: REGENT Cybersecurity &amp; IT Operations Intern (Summer)"></a> | North Kingstown, RI | Dec 25 |
@@ -223,6 +225,7 @@ Cybersecurity internships and co-ops for current students.
 | Intel | AI Solution Architect - Graduate Intern<br><sub>Solutions Architecture · last checked Dec 22</sub> | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect---Graduate-Intern_JR0287524"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Intel AI Solution Architect - Graduate Intern"></a> | Santa Clara, CA | Oct 5 |
 | ↳ | AI Solution Architect Graduate Intern<br><sub>Solutions Architecture · last checked Dec 22</sub> | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect-Graduate-Intern_JR0287530"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Intel AI Solution Architect Graduate Intern"></a> | Santa Clara, CA | Oct 5 |
 | BDO | Assurance Intern, Technology Risk Assurance - Summer 2027 (San Jose)<br><sub>GRC &amp; Risk</sub> | <a href="https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13972"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BDO Assurance Intern, Technology Risk Assurance - Summer 2027 (San Jose)"></a> | San Jose, CA | Oct 3 |
+| Federal Reserve System | Summer 2027 Intern-Cybersecurity and Information Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Federal Reserve System Summer 2027 Intern-Cybersecurity and Information Security"></a> | Chicago, IL | Oct 3 |
 | Goldman Sachs | 2027 \| Americas \| Dallas Metro Area \| Internal Audit, Technology Audit \| Summer Analyst<br><sub>GRC &amp; Risk</sub> | <a href="https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170724"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Goldman Sachs 2027 &#124; Americas &#124; Dallas Metro Area &#124; Internal Audit, Technology Audit &#124; Summer Analyst"></a> | Dallas, TX | Oct 3 |
 | Qualcomm | IT Infrastructure &amp; Cloud Engineering Internship – Summer 2027<br><sub>Cloud Engineering</sub> | <a href="https://qualcomm.eightfold.ai/careers/job/446720741668"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Qualcomm IT Infrastructure &amp; Cloud Engineering Internship – Summer 2027"></a> | San Diego, CA | Oct 3 |
 | Microsoft | Research Intern - Security Research Group, Microsoft Research Redmond<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557022480"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Security Research Group, Microsoft Research Redmond"></a> | Redmond, WA | Oct 2 |
@@ -253,13 +256,14 @@ Cybersecurity internships and co-ops for current students.
 | Semgrep | Software Engineer Intern, Cloud Platform<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Semgrep Software Engineer Intern, Cloud Platform"></a> | San Francisco, CA | Sep 8 |
 | Palantir | Information Security Engineer, Internship 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Palantir Information Security Engineer, Internship"></a> | New York, NY | Sep 5 |
 | Prophet Security | Software Engineer, Backend Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/prophet-security/6319cd03-3d5f-47b9-815b-0f8b0d184612"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Prophet Security Software Engineer, Backend Intern"></a> | Palo Alto, CA | Sep 5 |
+| Vanguard | College to Corporate IT Internship - Risk &amp; Security - Analyst (NC)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard College to Corporate IT Internship - Risk &amp; Security - Analyst (NC)"></a> | Charlotte, NC | Sep 5 |
 | Appian | Information Security Engineer Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/appian/jobs/8088496"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Appian Information Security Engineer Intern"></a> | McLean, VA | Jul 27 |
 
 <!-- TABLE_END intern -->
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 186 closed in the last 60 days</summary>
+<details><summary>🔒 184 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -321,8 +325,7 @@ Cybersecurity internships and co-ops for current students.
 | Elevance Health | Internal IT Audit Intern - Summer 2027 | Dec 4 |
 | Entrust | Firmware Engineering Co-op | Dec 4 |
 | ↳ | Software Engineering Co-op | Dec 4 |
-| Federal Reserve System | Summer 2027 Intern-Cybersecurity and Information Security | Dec 4 |
-| ↳ | Summer 2027 Intern-Cloud Engineering | Dec 4 |
+| Federal Reserve System | Summer 2027 Intern-Cloud Engineering | Dec 4 |
 | ↳ | 2027 Summer Internship Program - Supervision &amp; Regulation (Cybersecurity) | Dec 4 |
 | ↳ | 2027 Summer Internship Program - Information Security Intern | Dec 4 |
 | HP Inc | Software Product Security Engineer Intern | Dec 4 |
@@ -344,7 +347,6 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | Sales Engineer - Intern | Dec 4 |
 | Vanguard | College to Corporate IT Internship - Risk &amp; Security - Engineer | Dec 4 |
 | ↳ | College to Corporate IT Internship - Risk &amp; Security - Analyst (PA) | Dec 4 |
-| ↳ | College to Corporate IT Internship - Risk &amp; Security - Analyst (NC) | Dec 4 |
 | ↳ | College to Corporate IT Internship-Risk &amp; Security Engineer (PA) | Dec 4 |
 | ↳ | College to Corporate IT Internship-Risk &amp; Security-Engineer (NC) | Dec 4 |
 | Grant Thornton | Cybersecurity and Privacy Intern - Summer 2027 | Nov 30 |
@@ -499,6 +501,10 @@ Full-time roles and rotational programs for students in their final year or just
 | ↳ | 2027 PhD Graduate – Vulnerability Researcher – Offensive Cyber Capabilities 🇺🇸<br><sub>Offensive Security · last checked Dec 17</sub> | <a href="https://careers.jhuapl.edu/jobs/59926"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 PhD Graduate – Vulnerability Researcher – Offensive Cyber Capabilities"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Graduate - Reverse Engineer - Systems Exploitation 🇺🇸<br><sub>Offensive Security · last checked Dec 17</sub> | <a href="https://careers.jhuapl.edu/jobs/59797"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Graduate - Reverse Engineer - Systems Exploitation"></a> | Laurel, MD | Sep 29 |
 | ↳ | 2027 Graduate - Cyber Engineer - Capabilities Development 🇺🇸<br><sub>Security Engineering · last checked Dec 17</sub> | <a href="https://careers.jhuapl.edu/jobs/59414"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Graduate - Cyber Engineer - Capabilities Development"></a> | Laurel, MD | Sep 29 |
+| Vanguard | Technology Leadership Program - Risk &amp; Security (Engineering) (NC)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard Technology Leadership Program - Risk &amp; Security (Engineering) (NC)"></a> | Charlotte, NC | Sep 28 |
+| ↳ | Technology Leadership Program - Risk &amp; Security (Engineering) (PA)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard Technology Leadership Program - Risk &amp; Security (Engineering) (PA)"></a> | Malvern, PA | Sep 28 |
+| ↳ | Technology Leadership Program - Risk &amp; Security (Analyst) (PA)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard Technology Leadership Program - Risk &amp; Security (Analyst) (PA)"></a> | Malvern, PA | Sep 28 |
+| ↳ | Technology Leadership Program - Risk &amp; Security (Analyst) (NC)<br><sub>GRC &amp; Risk</sub> | <a href="https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Vanguard Technology Leadership Program - Risk &amp; Security (Analyst) (NC)"></a> | Charlotte, NC | Sep 28 |
 | Amazon | Security Engineer – 2027 (US)<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10557132/security-engineer-2027-us"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer – 2027 (US)"></a> | Seattle, WA | Sep 23 |
 | Applied Intuition | Cybersecurity Software Engineer - New Grad (December 2027)<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Applied Intuition Cybersecurity Software Engineer - New Grad (December 2027)"></a> | Sunnyvale, CA | Sep 5 |
 
@@ -506,7 +512,7 @@ Full-time roles and rotational programs for students in their final year or just
 
 <!-- CLOSED_START newgrad -->
 
-<details><summary>🔒 42 closed in the last 60 days</summary>
+<details><summary>🔒 38 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -525,12 +531,8 @@ Full-time roles and rotational programs for students in their final year or just
 | Northrop Grumman | 2026 Associate Cyber Systems Engineer - Boulder CO (AHT) | Dec 4 |
 | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026 | Dec 4 |
 | Palo Alto Networks | Software Engineer | Dec 4 |
-| Vanguard | Technology Leadership Program - Risk &amp; Security (Engineering) (NC) | Dec 4 |
-| ↳ | Technology Leadership Program - Risk &amp; Security (Engineering) (PA) | Dec 4 |
-| ↳ | Technology Leadership Program, Risk and Security Engineer (TX) | Dec 4 |
+| Vanguard | Technology Leadership Program, Risk and Security Engineer (TX) | Dec 4 |
 | ↳ | Technology Leadership Program, Risk and Security Analyst (TX) | Dec 4 |
-| ↳ | Technology Leadership Program - Risk &amp; Security (Analyst) (PA) | Dec 4 |
-| ↳ | Technology Leadership Program - Risk &amp; Security (Analyst) (NC) | Dec 4 |
 | Deloitte | Consultative Offerings - Analyst - Cyber | Nov 30 |
 | Grant Thornton | Cybersecurity and Privacy Associate - Summer 2027 | Nov 28 |
 | MITRE | Cyber New Professionals Program | Nov 24 |

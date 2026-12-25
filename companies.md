@@ -4,23 +4,24 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (162)
+## Hiring students now (164)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
 | Johns Hopkins APL | 4 | 13 | 4 |
+| Microsoft | 8 |  | 8 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
-| Microsoft | 6 |  | 8 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Lockheed Martin | 5 |  | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
+| Vanguard | 1 | 4 |  |
 | Software Engineering Institute | 4 |  | 4 |
 | Proofpoint | 4 |  | 2 |
 | HPE | 4 |  |  |
@@ -73,6 +74,7 @@ Employers with open roles on the board today.
 | Emerson Electric | 1 |  |  |
 | Entrust | 1 |  |  |
 | EP Wealth Advisors | 1 |  |  |
+| Federal Reserve System | 1 |  |  |
 | Figma | 1 |  |  |
 | General Dynamics Mission Systems | 1 |  |  |
 | General Matter | 1 |  |  |

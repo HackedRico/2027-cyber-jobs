@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 63,
+    "read": 9,
     "unanswered": 0,
     "error": ""
   },
@@ -836,6 +836,16 @@
       "read": "2026-12-17",
       "seen": "2026-12-25"
     },
+    "Eightfold|1970393557075136|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557075136",
+      "verdict": "accept",
+      "reason": "Research internship on AI agent security, covering sandboxing, least-privilege permissions, and defenses against prompt injection and agent attacks (charter's example title).",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
     "Eightfold|1970393557075140|microsoft.eightfold.ai": {
       "company": "Microsoft",
       "title": "Research Intern - Firmware Security",
@@ -864,6 +874,16 @@
       "reason": "Hardware security research internship: AI-assisted security review and vulnerability discovery in RTL for a silicon root of trust, including side-channel and fault analysis.",
       "by": "reader",
       "read": "2026-12-20",
+      "seen": "2026-12-25"
+    },
+    "Eightfold|1970393557113294|microsoft.eightfold.ai": {
+      "company": "Microsoft",
+      "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+      "url": "https://microsoft.eightfold.ai/careers/job/1970393557113294",
+      "verdict": "accept",
+      "reason": "Research internship on post-quantum, crypto-agile hardware root of trust, including side-channel resistance: hardware security research that the charter names as in.",
+      "by": "reader",
+      "read": "2026-12-25",
       "seen": "2026-12-25"
     },
     "Eightfold|1970393557114581|microsoft.eightfold.ai": {
@@ -4886,6 +4906,66 @@
       "read": "2026-12-14",
       "seen": "2026-12-25"
     },
+    "Workday|180075-1|vanguard.wd5.myworkdayjobs.com": {
+      "company": "Vanguard",
+      "title": "Technology Leadership Program - Risk & Security (Engineering) (PA)",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1",
+      "verdict": "accept",
+      "reason": "New-grad rotational security engineering program covering secure software development, DevSecOps, IAM and vulnerability remediation to protect Vanguard's systems.",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
+    "Workday|181451|vanguard.wd5.myworkdayjobs.com": {
+      "company": "Vanguard",
+      "title": "Technology Leadership Program - Risk & Security (Engineering) (NC)",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451",
+      "verdict": "accept",
+      "reason": "New-grad rotational program in security engineering: building secure applications, DevSecOps, IAM and vulnerability remediation to protect Vanguard's systems from cyber threats.",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
+    "Workday|181758|vanguard.wd5.myworkdayjobs.com": {
+      "company": "Vanguard",
+      "title": "Technology Leadership Program - Risk & Security (Analyst) (PA)",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758",
+      "verdict": "accept",
+      "reason": "New-grad rotational program across cybersecurity operations, threat intelligence, IT risk management and identity & access management teams, analyzing threats and vulnerabilities.",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
+    "Workday|181760|vanguard.wd5.myworkdayjobs.com": {
+      "company": "Vanguard",
+      "title": "Technology Leadership Program - Risk & Security (Analyst) (NC)",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760",
+      "verdict": "accept",
+      "reason": "New-grad rotational program across cybersecurity operations, threat intelligence, risk management and identity and access management teams, analyzing threats and strengthening controls.",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
+    "Workday|181764|vanguard.wd5.myworkdayjobs.com": {
+      "company": "Vanguard",
+      "title": "College to Corporate IT Internship - Risk & Security - Analyst  (NC)",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764",
+      "verdict": "accept",
+      "reason": "An IT internship on Vanguard's Risk & Security track, which is information security and IT risk work; the IT qualifier rules out the tradable-security sense.",
+      "by": "title-reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
+    "Workday|2025291-1|cmu.wd115.myworkdayjobs.com": {
+      "company": "Software Engineering Institute",
+      "title": "Cyber Range Development Intern",
+      "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1",
+      "verdict": "accept",
+      "reason": "Internship in CERT's cyber mission readiness team, building virtual cyber range labs and developing and testing hands-on cybersecurity training exercise scenarios.",
+      "by": "reader",
+      "read": "2026-12-25",
+      "seen": "2026-12-25"
+    },
     "Workday|JR003189|draper.wd5.myworkdayjobs.com": {
       "company": "Draper",
       "title": "Cyber Effects Engineering Intern (Summer 2027)",
@@ -5024,6 +5104,16 @@
       "reason": "DevOps intern building and automating public cloud infrastructure (AWS, GovCloud, Kubernetes, Terraform) for Salesforce Hyperforce on a security and government team: cloud engineering.",
       "by": "reader",
       "read": "2026-12-21",
+      "seen": "2026-12-25"
+    },
+    "Workday|R-0000033612-1|rb.wd5.myworkdayjobs.com": {
+      "company": "Federal Reserve System",
+      "title": "Summer 2027 Intern-Cybersecurity and Information Security",
+      "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1",
+      "verdict": "accept",
+      "reason": "A cybersecurity and information security internship at the Federal Reserve; the title clearly names infosec work, with no other sense of the word.",
+      "by": "title-reader",
+      "read": "2026-12-25",
       "seen": "2026-12-25"
     },
     "Workday|R017106|aero.wd5.myworkdayjobs.com": {

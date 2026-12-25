@@ -720,11 +720,9 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764",
     "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-05"
   },
   {
     "company": "The Home Depot",
@@ -1728,11 +1726,9 @@
     "type": "newgrad",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1741,11 +1737,9 @@
     "type": "newgrad",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1780,11 +1774,9 @@
     "type": "newgrad",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1793,11 +1785,9 @@
     "type": "newgrad",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Microsoft",
@@ -2013,7 +2003,8 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-25"
   },
   {
     "company": "Software Engineering Institute",
@@ -2969,11 +2960,9 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1",
     "source": "Workday",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-10-03"
   },
   {
     "company": "Federal Reserve System",
@@ -11365,6 +11354,28 @@
     "clearance": false,
     "url": "https://tapengineering.applytojob.com/apply/0O2AeCZSpf/CNO-Analyst-Programmer-Level-0",
     "source": "Simplify",
+    "date_added": "2026-12-25"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
+    "location": "Redmond, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557075136",
+    "source": "Eightfold",
+    "date_added": "2026-12-25"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Research Intern - Crypto Agility for Hardware Root of Trust",
+    "location": "Redmond, WA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://microsoft.eightfold.ai/careers/job/1970393557113294",
+    "source": "Eightfold",
     "date_added": "2026-12-25"
   }
 ]
