@@ -315,7 +315,7 @@
     "zero_runs": 0
   },
   "Astera Labs (greenhouse/asteraearlycareer2027)": {
-    "count": 65,
+    "count": 66,
     "empty_runs": 0,
     "last_answered": "2026-12-25",
     "last_nonzero": "2026-12-25",
@@ -616,11 +616,11 @@
     "zero_runs": 0
   },
   "Cardinal Health (workday/cardinalhealth)": {
-    "count": 0,
+    "count": 19,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 74
+    "last_answered": "2026-12-25",
+    "last_nonzero": "2026-12-25",
+    "zero_runs": 0
   },
   "Cartesia (ashby/cartesia)": {
     "count": 22,
@@ -1071,11 +1071,11 @@
     "zero_runs": 0
   },
   "Elevance Health (workday/elevancehealth)": {
-    "count": 0,
+    "count": 21,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 74
+    "last_answered": "2026-12-25",
+    "last_nonzero": "2026-12-25",
+    "zero_runs": 0
   },
   "Emerson Collective (lever/emersoncollective)": {
     "count": 29,
@@ -1099,11 +1099,11 @@
     "zero_runs": 0
   },
   "Entrust (workday/entrust)": {
-    "count": 0,
+    "count": 25,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 74
+    "last_answered": "2026-12-25",
+    "last_nonzero": "2026-12-25",
+    "zero_runs": 0
   },
   "Epirus (greenhouse/epirus)": {
     "count": 44,
@@ -1414,11 +1414,11 @@
     "zero_runs": 0
   },
   "Guidehouse (workday/guidehouse)": {
-    "count": 20,
+    "count": 35,
     "empty_runs": 0,
-    "last_answered": "2026-12-07",
-    "last_nonzero": "2026-12-07",
-    "zero_runs": 32
+    "last_answered": "2026-12-25",
+    "last_nonzero": "2026-12-25",
+    "zero_runs": 0
   },
   "Gusto (greenhouse/gusto)": {
     "count": 87,
@@ -2604,7 +2604,7 @@
     "zero_runs": 0
   },
   "Roblox (greenhouse/roblox)": {
-    "count": 255,
+    "count": 254,
     "empty_runs": 0,
     "last_answered": "2026-12-25",
     "last_nonzero": "2026-12-25",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 8345,
+    "count": 8485,
     "empty_runs": 0,
     "last_answered": "2026-12-25",
     "last_nonzero": "2026-12-25",
@@ -2926,7 +2926,7 @@
     "zero_runs": 0
   },
   "Sophos (ashby/sophos)": {
-    "count": 105,
+    "count": 104,
     "empty_runs": 0,
     "last_answered": "2026-12-25",
     "last_nonzero": "2026-12-25",

@@ -10945,7 +10945,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4512087009",
     "source": "Greenhouse",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "twin": 1
   },
   {
     "company": "Octaura",
@@ -11022,7 +11023,8 @@
     "clearance": true,
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
     "source": "Greenhouse",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "twin": 1
   },
   {
     "company": "Varda Space",
