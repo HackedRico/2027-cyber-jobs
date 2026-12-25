@@ -1,4 +1,8 @@
 greenhouse:
+- name: 10a Labs
+  slug: 10alabs
+- name: '540'
+  slug: '540'
 - name: Affirm
   slug: affirm
 - name: Air
@@ -14,6 +18,11 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.alloy.com
+- name: Ambiq
+  slug: ambiqmicroinc
+- name: Andesite
+  slug: andesite
+  security_company: true
 - name: Anduril
   slug: andurilindustries
 - name: Anthropic
@@ -26,12 +35,24 @@ greenhouse:
 - name: AppOmni
   slug: appomni
   security_company: true
+- name: ArmorCode
+  slug: armorcode
+  security_company: true
 - name: Asana
   slug: asana
   apply_hosts:
   - www.asana.com
+- name: Astera Labs
+  slug: asteraearlycareer2027
+- name: Astranis
+  slug: astranis
 - name: At-Bay
   slug: atbayjobs
+- name: Axiad
+  slug: axiad
+  security_company: true
+- name: Axon
+  slug: axon
 - name: Axonius
   slug: axonius
   security_company: true
@@ -58,12 +79,19 @@ greenhouse:
   security_company: true
   apply_hosts:
   - bitwarden.com
+- name: Black Duck
+  slug: blackduck
+  security_company: true
 - name: Block
   slug: block
   apply_hosts:
   - block.xyz
 - name: Blue Sky Innovators
   slug: blueskyinnovators
+- name: Bot Auto
+  slug: botauto
+- name: Braze
+  slug: braze
 - name: Brex
   slug: brex
   apply_hosts:
@@ -102,10 +130,18 @@ greenhouse:
   slug: coinbase
   apply_hosts:
   - www.coinbase.com
+- name: Commvault
+  slug: commvault
 - name: ConsenSys
   slug: consensys
 - name: Corelight
   slug: corelight
+  security_company: true
+- name: Cymulate
+  slug: cymulate
+  security_company: true
+- name: Cyware
+  slug: cyware
   security_company: true
 - name: Databricks
   slug: databricks
@@ -123,6 +159,8 @@ greenhouse:
 - name: Descope
   slug: descope
   security_company: true
+- name: Dev Technology Group
+  slug: devtechnology
 - name: Discord
   slug: discord
 - name: Dragos
@@ -135,6 +173,10 @@ greenhouse:
 - name: Dropzone AI
   slug: dropzoneai
   security_company: true
+- name: Echodyne
+  slug: echodynecorp
+- name: Echodyne
+  slug: echodyneinternships
 - name: Elastic
   slug: elastic
   apply_hosts:
@@ -162,6 +204,8 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.fireblocks.com
+- name: Freedom Technology Solutions Group
+  slug: freedomconsulting
 - name: Gemini
   slug: gemini
 - name: General Matter
@@ -178,6 +222,8 @@ greenhouse:
 - name: GreyNoise
   slug: greynoiseintelligence
   security_company: true
+- name: GRVTY
+  slug: grvty
 - name: GuidePoint Security
   slug: guidepointsecurity
   security_company: true
@@ -196,20 +242,36 @@ greenhouse:
 - name: Huntress
   slug: huntress
   security_company: true
+- name: ID.me
+  slug: idmeuniversityrecruiting
+  security_company: true
 - name: Instacart
   slug: instacart
   apply_hosts:
   - instacart.careers
+- name: Island
+  slug: island
+  security_company: true
 - name: Keeper Security
   slug: keepersecurity
   security_company: true
 - name: KnowBe4
   slug: knowbe4
   security_company: true
+- name: Koddi
+  slug: koddi
+- name: Langan
+  slug: langanengineeringandenvironmentalservicesllc
+- name: Legend Biotech
+  slug: legendcareers
+- name: Lightmatter
+  slug: lightmatter
 - name: Lila Sciences
   slug: lilasciences
 - name: Lyft
   slug: lyft
+- name: Mach Industries
+  slug: machindustries
 - name: Mercury
   slug: mercury
 - name: Minitab
@@ -218,6 +280,8 @@ greenhouse:
   slug: mongodb
   apply_hosts:
   - www.mongodb.com
+- name: MORSE Corp
+  slug: morsecorpcoop
 - name: Netskope
   slug: netskope
   security_company: true
@@ -225,6 +289,12 @@ greenhouse:
   - www.netskope.com
 - name: New Relic
   slug: newrelic
+- name: New York ISO
+  slug: nyisocoops
+- name: New York ISO
+  slug: nyisointernships
+- name: NinjaOne
+  slug: ninjaone
 - name: Nintendo
   slug: nintendo
   apply_hosts:
@@ -235,11 +305,16 @@ greenhouse:
 - name: Obsidian Security
   slug: obsidiansecurity
   security_company: true
+- name: Octaura
+  slug: octaura
 - name: Okta
   slug: okta
   security_company: true
   apply_hosts:
   - www.okta.com
+- name: Onapsis
+  slug: onapsis
+  security_company: true
 - name: OneTrust
   slug: onetrust
   security_company: true
@@ -268,11 +343,15 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.praetorian.com
+- name: Raft
+  slug: raft
 - name: Recorded Future
   slug: recordedfuture
   security_company: true
 - name: Reddit
   slug: reddit
+- name: Relativity Space
+  slug: relativity
 - name: Ripple
   slug: ripple
   apply_hosts:
@@ -320,6 +399,11 @@ greenhouse:
 - name: Shift5
   slug: shift5
   security_company: true
+- name: SixGen
+  slug: sixgeninc
+  security_company: true
+- name: Snorkel AI
+  slug: snorkelai
 - name: Socket
   slug: socket
   security_company: true
@@ -377,6 +461,8 @@ greenhouse:
   security_company: true
   apply_hosts:
   - www.transmitsecurity.com
+- name: True Anomaly
+  slug: trueanomalyinc
 - name: Twilio
   slug: twilio
 - name: Twitch
@@ -389,11 +475,17 @@ greenhouse:
   security_company: true
 - name: Vannevar Labs
   slug: vannevarlabs
+- name: Varda Space
+  slug: vardaspace
+- name: Vast
+  slug: vast
 - name: Vectra AI
   slug: vectranetworks
   security_company: true
   apply_hosts:
   - www.vectra.ai
+- name: Veeam
+  slug: veeamsoftware
 - name: Veracode
   slug: veracode
   security_company: true
@@ -401,6 +493,12 @@ greenhouse:
   - www.veracode.com
 - name: Verkada
   slug: verkada
+- name: Virtru
+  slug: virtru
+  security_company: true
+- name: VulnCheck
+  slug: vulncheck
+  security_company: true
 - name: Wiz
   slug: wizinc
   security_company: true
@@ -495,30 +593,48 @@ greenhouse:
   apply_hosts:
   - www.coalitioninc.com
 lever:
+- name: Agile Defense
+  slug: agile-defense
 - name: Anchorage Digital
   slug: anchorage
 - name: Apollo Research
   slug: apolloresearch
   security_company: true
+- name: CesiumAstro
+  slug: CesiumAstro
 - name: Coalfire
   slug: coalfire
   security_company: true
+- name: Emerson Collective
+  slug: emersoncollective
+- name: EP Wealth Advisors
+  slug: epwealth
 - name: Epoch AI
   slug: epoch-ai
   security_company: true
+- name: Hermeus
+  slug: hermeus
 - name: Immuta
   slug: immuta
   security_company: true
 - name: Ketch
   slug: Ketch
   security_company: true
+- name: Magnet Forensics
+  slug: magnetforensics
+  security_company: true
 - name: METR
   slug: metr
   security_company: true
 - name: Palantir
   slug: palantir
+- name: Redhorse
+  slug: redhorsecorp
 - name: Saviynt
   slug: saviynt
+  security_company: true
+- name: Secure Code Warrior
+  slug: securecodewarrior
   security_company: true
 - name: Sonatype
   slug: sonatype
@@ -534,6 +650,9 @@ lever:
   security_company: true
 - name: Very Good Security
   slug: verygoodsecurity
+  security_company: true
+- name: Zimperium
+  slug: zimperium
   security_company: true
 - name: Anomali
   slug: anomali
@@ -560,8 +679,19 @@ ashby:
   - abnormal.ai
 - name: Airbyte
   slug: airbyte
+- name: Amplitude
+  slug: amplitude
+- name: Apex Space
+  slug: apex-technology-inc
 - name: Applied Intuition
   slug: applied
+- name: Armadin
+  slug: armadin
+  security_company: true
+- name: Barnes & Thornburg
+  slug: barnes
+- name: Benchling
+  slug: benchling
 - name: Cartesia
   slug: cartesia
 - name: Chainalysis
@@ -574,6 +704,8 @@ ashby:
 - name: ConductorOne
   slug: C1
   security_company: true
+- name: Cowboy Space
+  slug: cowboyspace
 - name: Credal
   slug: credal
   security_company: true
@@ -581,11 +713,20 @@ ashby:
   slug: cribl
   apply_hosts:
   - cribl.io
+- name: Crogl
+  slug: crogl
+  security_company: true
 - name: Cyberhaven
   slug: cyberhaven
   security_company: true
+- name: Cylake
+  slug: cylake-inc
+  security_company: true
 - name: Delinea
   slug: delinea
+  security_company: true
+- name: depthfirst
+  slug: depthfirst
   security_company: true
 - name: Doppel
   slug: doppel
@@ -599,6 +740,8 @@ ashby:
 - name: FAR AI
   slug: far.ai
   security_company: true
+- name: Gritt Robotics
+  slug: gritt
 - name: HackerOne
   slug: hackerone
   security_company: true
@@ -608,12 +751,16 @@ ashby:
 - name: HUMAN Security
   slug: human
   security_company: true
+- name: Ibotta
+  slug: ibotta
 - name: Illumio
   slug: illumio
   security_company: true
 - name: Kindo
   slug: kindo
   security_company: true
+- name: Lambda
+  slug: lambda
 - name: Material Security
   slug: materialsecurity
   security_company: true
@@ -622,6 +769,9 @@ ashby:
   security_company: true
 - name: Miro
   slug: miro
+- name: Nebulock
+  slug: nebulock
+  security_company: true
 - name: Nightfall AI
   slug: nightfall-ai
   security_company: true
@@ -635,6 +785,11 @@ ashby:
   security_company: true
 - name: OpenAI
   slug: openai
+- name: Outtake
+  slug: outtake
+  security_company: true
+- name: Perplexity
+  slug: perplexity
 - name: Persona
   slug: persona
 - name: Plaid
@@ -644,8 +799,13 @@ ashby:
   security_company: true
 - name: Ramp
   slug: ramp
+- name: Reach Security
+  slug: reach
+  security_company: true
 - name: Redis
   slug: redis
+- name: REGENT
+  slug: regent
 - name: Sardine
   slug: sardine
   security_company: true
@@ -673,6 +833,9 @@ ashby:
   security_company: true
 - name: Snowflake
   slug: snowflake
+- name: Snyk
+  slug: snyk
+  security_company: true
 - name: Socure
   slug: socure
   security_company: true
@@ -681,6 +844,12 @@ ashby:
   security_company: true
 - name: Teleport
   slug: goteleport
+  security_company: true
+- name: TENEX.AI
+  slug: tenex
+  security_company: true
+- name: Tracebit
+  slug: tracebit
   security_company: true
 - name: TRM Labs
   slug: trm-labs
@@ -755,9 +924,15 @@ smartrecruiters:
 - name: Check Point
   slug: CheckPointSoftwareTechnologies
   security_company: true
+- name: City and County of San Francisco
+  slug: CityAndCountyOfSanFrancisco1
+- name: City of Philadelphia
+  slug: CityofPhiladelphia
 - name: Jscrambler
   slug: jscrambler
   security_company: true
+- name: LinkedIn
+  slug: LinkedIn3
 - name: Securiti
   slug: Securiti
   security_company: true
@@ -794,6 +969,10 @@ workable:
 - name: ReversingLabs
   slug: reversinglabs
   security_company: true
+- name: Saalex
+  slug: saalex
+- name: Sigma Defense
+  slug: sigmadefense
 - name: Trail of Bits
   slug: trailofbits
   security_company: true
