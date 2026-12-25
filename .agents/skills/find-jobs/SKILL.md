@@ -14,7 +14,7 @@ python3 .github/scripts/find_jobs.py --type intern --category soc --state VA --r
 
 ## Steps
 
-1. **Refresh the clone.** Run `git pull`. The bots add roles twice a day, and the script
+1. **Refresh the clone.** Run `git pull`. The bots add roles several times a day, and the script
    prints a note when the clone's data is older than a day.
 2. **Translate the request into filters.** Run `find_jobs.py --categories` for what each
    category covers, then map the student's words to flags:

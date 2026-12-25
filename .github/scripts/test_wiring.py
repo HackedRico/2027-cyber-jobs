@@ -23,6 +23,7 @@ SCRIPTS = Path(__file__).parent
 ROOT = SCRIPTS.parent.parent
 sys.path.insert(0, str(SCRIPTS))
 import classify  # noqa: E402
+import scrape_clock  # noqa: E402
 import yaml  # noqa: E402
 
 WORKFLOWS = {p.name: yaml.safe_load(p.read_text())
@@ -238,6 +239,31 @@ for name, workflow in WORKFLOWS.items():
 scrape_on = WORKFLOWS['scrape-jobs.yml'].get(True) or WORKFLOWS['scrape-jobs.yml'].get('on') or {}
 check('scrape-jobs.yml takes a dispatch and has no schedule of its own',
       'workflow_dispatch' in scrape_on and 'schedule' not in scrape_on)
+# The clock reads a run's kind off its title and picks it with the input, so a
+# renamed title or input would serve every full slot with a quick scrape.
+SCRAPE = WORKFLOWS['scrape-jobs.yml']
+check('scrape-jobs.yml titles a quick run the way scrape_clock.py reads it',
+      SCRAPE.get('run-name') == "${{ inputs.quick && '" + scrape_clock.QUICK_TITLE
+      + "' || '" + SCRAPE['name'] + "' }}")
+QUICK_INPUT = ((scrape_on.get('workflow_dispatch') or {}).get('inputs') or {}).get('quick', {})
+# As a string input, 'false' would be a true value and every run a quick one.
+check('scrape-jobs.yml has a boolean quick input, off by default',
+      (QUICK_INPUT.get('type'), QUICK_INPUT.get('default')) == ('boolean', False)
+      and QUICK_INPUT.get('default') is False)
+check('scrape-jobs.yml hands the quick input to the scraper',
+      any("scrape_jobs.py ${{ inputs.quick && '--quick' || '' }}" in str(step.get('run', ''))
+          for step in SCRAPE['jobs']['scrape']['steps']))
+# A data file the scrape writes and the workflow leaves out is lost with the
+# runner, and each run starts from the old copy with nothing failing.
+WRITTEN = set(re.findall(r"^[A-Z_]+_FILE = Path\('(\.github/data/[a-z_]+\.json)'\)",
+                         (SCRIPTS / 'scrape_jobs.py').read_text()
+                         + (SCRIPTS / 'reader.py').read_text(), re.M))
+ADDED = {word for step in SCRAPE['jobs']['scrape']['steps']
+         for line in str(step.get('run', '')).splitlines()
+         if line.strip().startswith('git add ') for word in line.split()}
+check('the scan finds the files the scrape keeps between runs',
+      '.github/data/described.json' in WRITTEN and '.github/data/readings.json' in WRITTEN)
+check('scrape-jobs.yml commits every data file the scrape writes', WRITTEN <= ADDED)
 clock = WORKFLOWS['scrape-clock.yml']
 clock_on = clock.get(True) or clock.get('on') or {}
 check('scrape-clock.yml runs on a schedule', 'schedule' in clock_on)

@@ -35,6 +35,8 @@ WRITERS = {
 }
 BAD_CONCLUSIONS = {'failure', 'cancelled', 'timed_out', 'startup_failure'}
 SCRAPE_STALE_HOURS = 30
+# scrape_clock.QUICK_TITLE, which imports this module.
+QUICK_SCRAPE_TITLE = 'Quick Scrape'
 WRITER_WINDOW_HOURS = 72
 QUIET_DAYS = 7
 # Aug to Nov is when 2027 internships and new-grad roles open; a quiet week
@@ -115,14 +117,22 @@ def latest_writer_runs(gh):
     for workflow in WRITERS:
         # add-listing fires on every label event and skips unless it is
         # 'approved', so the latest run is usually a skip that says nothing.
-        runs[workflow] = next((r for r in completed_runs(gh, workflow)
-                               if r.get('conclusion') != 'skipped'), None)
+        done = [r for r in completed_runs(gh, workflow) if r.get('conclusion') != 'skipped']
+        latest = next(iter(done), None)
+        # A quick scrape follows a full one within hours, and its success must
+        # not cover the full one's failure.
+        full = next((r for r in done if r.get('display_title') != QUICK_SCRAPE_TITLE), None)
+        failed = [r for r in (full, latest) if r and r.get('conclusion') in BAD_CONCLUSIONS]
+        runs[workflow] = failed[0] if failed else latest
     return runs
 
 
 def last_successful_scrape(gh):
+    # A quick scrape skips the boards that broke every full one from 2026-12-18
+    # to 20, so its success does not show the full scrape works.
     run = next((r for r in completed_runs(gh, 'scrape-jobs.yml')
-                if r.get('conclusion') == 'success'), None)
+                if r.get('conclusion') == 'success'
+                and r.get('display_title') != QUICK_SCRAPE_TITLE), None)
     return _parse_time(run.get('updated_at')) if run else None
 
 
@@ -226,8 +236,12 @@ def find_problems(now, writer_runs, last_success, health, baseline, listings,
             note = ''
             if run['conclusion'] == 'cancelled':
                 note = ', which is also how a job timeout shows'
+            kind = ''
+            if workflow == 'scrape-jobs.yml':
+                quick = run.get('display_title') == QUICK_SCRAPE_TITLE
+                kind = 'quick ' if quick else 'full '
             problems[f'writer:{workflow}'] = (
-                f"{WRITERS[workflow]}: the latest run was {run['conclusion']}{note} "
+                f"{WRITERS[workflow]}: the latest {kind}run was {run['conclusion']}{note} "
                 f"([run {run.get('id')}]({run.get('html_url')}))")
 
     baseline = baseline if isinstance(baseline, dict) else {}

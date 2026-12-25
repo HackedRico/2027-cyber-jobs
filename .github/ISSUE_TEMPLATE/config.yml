@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Browse the board
     url: https://github.com/HackedRico/2027-cyber-jobs#readme
-    about: Internship, new-grad and early-career cybersecurity roles in the US, updated twice a day.
+    about: Internship, new-grad and early-career cybersecurity roles in the US, updated several times a day.
   - name: What the board accepts
     url: https://github.com/HackedRico/2027-cyber-jobs/blob/main/CONTRIBUTING.md
     about: The rules a role must meet before you submit it.

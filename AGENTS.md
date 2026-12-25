@@ -44,7 +44,12 @@ starts each scheduled run 2 to 10 hours after its cron time, so read a run's sta
 the Actions tab, not from the cron line. Since the clock took over, the scrapes have started
 between 17:00 and 18:30 UTC and between 23:30 and 00:30 UTC. The scrape has no cron line for that reason: `scrape-clock.yml`
 ticks every half hour and `scrape_clock.py` dispatches the scrape once a slot has passed with
-no run, so the slot times live in `scrape_clock.SLOTS`. A run that `GITHUB_TOKEN` dispatched
+no run, so the slot times live in `scrape_clock.SLOTS`. `QUICK_SLOTS` holds six more a day for
+a quick scrape (`scrape_jobs.py --quick`), which reads the boards that answer in a request or
+two plus the first eight Workday tenants in `asking_order`. A quick run closes no row of a
+board it left out, holds that employer's Simplify postings, leaves renamed and removed companies
+to the next full run, and leaves the silent-board counts alone. The clock and the health check tell it apart by its `run-name`, "Quick Scrape", since a
+quick success must not cover a failed full scrape. A run that `GITHUB_TOKEN` dispatched
 raises no `workflow_run` event, so the clock also dispatches Pages and Scraper Health once
 that scrape finishes. `health.yml` and `pages.yml` each carry a `clock` job that runs the same
 tick, so the scrape does not hang on one schedule. Each writer runs
@@ -61,8 +66,9 @@ behind `main`. Rebase before opening a PR, and take `main` for any conflict in a
   only works when the scraper and the submission flow normalise identically.
 - `scrape_jobs.py` owns one `scrape_<ats>` function per platform, persistence (`seen_jobs.json`
   is per-posting last-seen, `board_baseline.json` is per-board counts for the silent-board
-  alarm), and `main()`, which stamps `twin` on later same-day twins (the number the board page
-  tells them apart by), then runs purge, renormalise, reclassify, the stored-row re-evaluation,
+  alarm, `described.json` is the day each Workday posting last gave its description), and
+  `main()`, which stamps `twin` on later same-day twins (the number the board page tells them
+  apart by), then runs purge, renormalise, reclassify, the stored-row re-evaluation,
   the location repair, the vanished-req retire, the orphan retire (a row whose company has no
   board for its source in `companies.yml`) and the unreachable retire (a board whose host has
   not answered for `UNREACHABLE_DAYS`, closed in batches under the mass-close limit, revived
@@ -163,6 +169,14 @@ never inside a rule change.
 3. A full `--dry-run` on `main` and on the branch, minutes apart, each redirected to a log,
    then `compare_runs.py before.log after.log`. A clean exit is the equivalence proof; the
    flipped rows it prints are the example titles the PR names.
+
+Workday's front refuses most GitHub runners after the first few tenants, so `asking_order`
+draws who goes first by days since each last answered times the rows it has had. A tenant that
+does answer often refuses midway, and a posting that needs its description and has none stays
+off the board. So `scrape_workday` asks for the description of a posting it has never read
+before it searches again, reads page one of every term before any page two, and leaves the
+postings `described.json` holds for last. Every refusal in the 63 scrapes to 2026-12-24 met a
+search and none met a description.
 
 Workday tenants are most of the wall clock. The scrape step stops at 25 minutes (the job at
 30), and a timed-out scrape fails the run and drops the whole scrape. Anything new that runs per

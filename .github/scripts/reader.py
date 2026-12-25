@@ -327,14 +327,22 @@ class Readings:
         return {'state': 'on' if self.reader_on else 'off', 'read': self.read,
                 'unanswered': self.unanswered, 'error': self.error}
 
-    def save(self, path=READINGS_FILE):
-        """Write the readings seen in the last `KEEP_DAYS` days and this run's status."""
+    def save(self, path=READINGS_FILE, quick=False):
+        """Write the readings seen in the last `KEEP_DAYS` days and this run's status.
+
+        A `quick` scrape often has nothing to ask, which would clear the health
+        check's reader-failing line until the next full scrape raised it again,
+        so it then keeps the status it found.
+        """
+        status = self.status()
+        if quick and not self.asked and Path(path).exists():
+            status = json.loads(Path(path).read_text()).get('reader', status)
         oldest = (date.fromisoformat(self.today) - timedelta(days=KEEP_DAYS)).isoformat()
         kept = {key: entry for key, entry in sorted(self.postings.items())
                 if entry.get('seen', '') >= oldest}
         Path(path).parent.mkdir(parents=True, exist_ok=True)
         Path(path).write_text(
-            json.dumps({'reader': self.status(), 'postings': kept}, indent=2) + '\n')
+            json.dumps({'reader': status, 'postings': kept}, indent=2) + '\n')
 
 
 def _title(job):

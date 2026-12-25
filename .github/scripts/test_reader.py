@@ -538,6 +538,19 @@ with tempfile.TemporaryDirectory() as tmp:
     book.save(path)
     found = problems(json.loads(path.read_text()))
 check('only the unsure posting is raised for a decision', len(found), 1)
+with tempfile.TemporaryDirectory() as tmp:
+    path = Path(tmp) / 'readings.json'
+    failing = {'state': 'on', 'read': 0, 'unanswered': 4, 'error': 'no credit'}
+    path.write_text(json.dumps({'reader': failing, 'postings': {}}))
+    readings(VERDICTS).save(path, quick=True)
+    check('a quick scrape with nothing to ask keeps the reader-failing line',
+          list(problems(json.loads(path.read_text()))), ['reader-failing'])
+    book.save(path, quick=True)
+    check('one that asked and was answered clears it',
+          'reader-failing' in problems(json.loads(path.read_text())), False)
+    path.write_text(json.dumps({'reader': failing, 'postings': {}}))
+    readings(VERDICTS).save(path)
+    check('and so does a full one', problems(json.loads(path.read_text())), {})
 check('an unsure simplify posting waits off the board without a health line',
       problems({'postings': {sj.posting_key('Simplify', SIMPLIFY_URL.format('X', 9)): {
           'company': 'Acme', 'title': 'X', 'url': 'https://x.example/9',
