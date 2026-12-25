@@ -240,7 +240,7 @@ def build_feed(rows, kind=None):
     feed = ET.Element(f'{{{ATOM_NS}}}feed')
     _sub(feed, 'id', f'{TAG_AUTHORITY}:{name}')
     _sub(feed, 'title', f'2027 Cyber Jobs: {title}')
-    _sub(feed, 'subtitle', 'US cybersecurity roles for students, scraped twice a day.')
+    _sub(feed, 'subtitle', 'US cybersecurity roles for students, scraped several times a day.')
     _sub(feed, 'updated', _stamp(picked[0]['date_added'] if picked else '2026-01-01'))
     _sub(feed, 'link', rel='self', type='application/atom+xml', href=SITE_URL + name)
     _sub(feed, 'link', rel='alternate', type='text/html',
@@ -282,7 +282,7 @@ def build_llms_txt(data):
     return f"""# 2027 Cyber Jobs
 
 > US cybersecurity internships, new-grad roles and early-career jobs asking 0 to 2 years, \
-for students. Scraped twice a day from hundreds of employers' job boards. Last scrape \
+for students. Scraped several times a day from hundreds of employers' job boards. Last scrape \
 {data['generated']}: {counts['intern']} internships, {counts['newgrad']} new grad and \
 {counts['earlycareer']} early career open.
 

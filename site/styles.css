@@ -524,12 +524,23 @@ select:hover { border-color: var(--ink); }
 .pill:hover svg { color: var(--ink); }
 .pill-clear { border-style: dashed; color: var(--ink-2); padding: 0 10px; }
 
+/* Shown only to a returning visitor with roles they have not seen. */
+.since {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px; padding: 10px 10px 10px 16px;
+  border: 1px solid var(--signal-mark); border-radius: 12px;
+  background: var(--signal-soft);
+}
+.since[hidden] { display: none; }
+.since p { margin: 0; font-size: 14px; }
+
 /* ---- Table -------------------------------------------------------------- */
 
 /* Each row is its own grid on the same column template, so the right-hand
    columns line up like a table while the role keeps the width it needs. */
 .table {
-  --cols: minmax(0, 1fr) 156px 76px 118px 28px;
+  --cols: minmax(0, 1fr) 148px 76px 154px 28px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
@@ -669,6 +680,8 @@ select:hover { border-color: var(--ink); }
 }
 .mark:hover { color: var(--ink); border-color: var(--ink-3); }
 .mark[aria-pressed='true'] { background: var(--signal-soft); border-color: var(--signal-mark); color: var(--signal-ink); }
+/* The saved bookmark fills, so it reads apart from the applied check. */
+.save[aria-pressed='true'] svg path { fill: currentColor; }
 .mark[aria-pressed='true'] svg { animation: pop 0.25s cubic-bezier(0.3, 1.6, 0.5, 1); }
 @keyframes pop { from { transform: scale(0.4); } }
 .report { width: 28px; border-color: transparent; }
@@ -701,6 +714,7 @@ select:hover { border-color: var(--ink); }
 .tag-flag { background: var(--flag-soft); color: var(--flag); }
 .tag-stale { border: 1px solid var(--line-2); color: var(--ink-3); }
 .tag-applied { background: var(--signal-soft); color: var(--signal-ink); }
+.tag-fresh { background: var(--signal); color: var(--on-signal); }
 
 mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px; margin: 0 -1px; }
 
@@ -910,7 +924,10 @@ dialog::backdrop {
   .row::before { display: none; }
   /* Pinned to the corner so the flag does not widen the action column. */
   .c-rep { position: absolute; top: 7px; right: 8px; }
-  .c-top { align-self: center; padding-right: 30px; }
+  /* So is the bookmark: beside Apply it cut "Cambridge, MA" to "Cambridg…". */
+  .save { position: absolute; top: 7px; right: 38px; width: 28px; height: 28px; }
+  .save:not([aria-pressed='true']) { border-color: transparent; }
+  .c-top { align-self: center; padding-right: 62px; }
   .c-role { margin-bottom: 6px; }
   .role { font-size: 15.5px; }
   .c-loc .loc { -webkit-line-clamp: 1; }
@@ -937,7 +954,7 @@ dialog::backdrop {
   .panel-meta { margin-bottom: 8px; }
 
   .apply { height: 36px; }
-  .mark { width: 36px; height: 36px; }
+  .done { width: 36px; height: 36px; }
   .modal { width: calc(100% - 24px); }
 }
 
