@@ -2830,7 +2830,7 @@ Campus - Internship Programme - Undergraduate - Staff Auditor - 2027 (UK - Londo
 Campus - Internship Programme - Undergraduate - Strategic Sourcing & Business Enablement Analyst - 2027 (UK - Brighton)	American Express	0	out|not-cyber
 Campus - Risk Analyst Program Intern	Fannie Mae	0	out|not-cyber
 Campus - Technology Program Intern	Fannie Mae	0	out|not-cyber
-Campus Graduate Full-Time Senior Associate - 2027 Digital Product Management, Enterprise Technology Services- New York, NY	American Express	0	out|rejected-title
+Campus Graduate Full-Time Senior Associate - 2027 Digital Product Management, Enterprise Technology Services- New York, NY	American Express	0	out|not-cyber
 Campus Graduate I Summer Internship Program - 2027 Data Science, Finance - New York, NY	American Express	0	out|rejected-title
 Campus Graduate I Summer Internship Program - 2027 Global Decision Science, Credit & Fraud Risk - New York, NY	American Express	0	out|not-cyber
 Campus Graduate II Summer Internship Program - 2027 Data Science, Finance - New York, NY	American Express	0	out|rejected-title
@@ -2848,10 +2848,10 @@ Campus Graduate Masters Full-Time Manager - 2027 Data Engineer II, Enterprise Te
 Campus Graduate Masters Full-Time Senior Analyst - 2027 Data & Analytics, Enterprise Technology Services- Charlotte, NC	American Express	0	out|rejected-title
 Campus Graduate Masters Full-Time Senior Analyst - 2027 Data & Analytics, Enterprise Technology Services- New York, NY	American Express	0	out|rejected-title
 Campus Graduate Masters Full-Time Senior Analyst - 2027 Data & Analytics, Enterprise Technology Services- Phoenix, AZ	American Express	0	out|rejected-title
-Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Atlanta, GA	American Express	0	out|rejected-title
-Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- New York, NY	American Express	0	out|rejected-title
-Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Phoenix, AZ	American Express	0	out|rejected-title
-Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Sunrise, FL	American Express	0	out|rejected-title
+Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Atlanta, GA	American Express	0	newgrad|Security Engineering
+Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- New York, NY	American Express	0	newgrad|Security Engineering
+Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Phoenix, AZ	American Express	0	newgrad|Security Engineering
+Campus Graduate Masters Full-Time Senior Associate - 2027 Cybersecurity Analyst, Enterprise Technology Services- Sunrise, FL	American Express	0	newgrad|Security Engineering
 Campus Graduate Masters Summer Internship Program - 2027 AI Engineer, Enterprise Technology Services- Atlanta, GA	American Express	0	out|not-cyber
 Campus Graduate Masters Summer Internship Program - 2027 AI Engineer, Enterprise Technology Services- New York, NY	American Express	0	out|not-cyber
 Campus Graduate Masters Summer Internship Program - 2027 AI Engineer, Enterprise Technology Services- Phoenix, AZ	American Express	0	out|not-cyber

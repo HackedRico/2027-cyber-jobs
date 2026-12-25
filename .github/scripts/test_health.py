@@ -453,6 +453,22 @@ check('a failed writer run behind 30 skipped runs is still seen',
       {(r or {}).get('conclusion') for r in hc.latest_writer_runs(gh).values()}, {'failure'})
 
 
+# Every full scrape failed from 2026-12-18 to 20 while the boards a quick one
+# reads all answered.
+quick_ok = {'status': 'completed', 'conclusion': 'success', 'display_title': clock.QUICK_TITLE,
+            'updated_at': '2026-11-16T14:22:00Z'}
+full_bad = {'status': 'completed', 'conclusion': 'failure', 'display_title': 'Scrape Job Boards'}
+full_ok = {'status': 'completed', 'conclusion': 'success', 'display_title': 'Scrape Job Boards',
+           'updated_at': '2026-11-15T23:50:00Z'}
+gh = FakeRuns([quick_ok, full_bad, full_ok])
+check('a quick success does not hide a failed full scrape',
+      hc.latest_writer_runs(gh)['scrape-jobs.yml'], full_bad)
+check('and the last success is the last full one',
+      hc.last_successful_scrape(gh), datetime(2026, 11, 15, 23, 50, tzinfo=UTC))
+check('health_check and the clock agree on the quick title',
+      hc.QUICK_SCRAPE_TITLE, clock.QUICK_TITLE)
+
+
 # --- the clock starts the scrape once per slot ---------------------------------
 def at(day, hour, minute):
     return datetime(2026, 11, day, hour, minute, tzinfo=UTC)
@@ -467,24 +483,42 @@ for name, now, want in (
     check(f'latest_slot: {name}', clock.latest_slot(now), want)
 
 
-def scrape_run(created, status='completed', conclusion='success'):
-    return {'created_at': created, 'status': status, 'conclusion': conclusion}
+def scrape_run(created, status='completed', conclusion='success', quick=False):
+    return {'created_at': created, 'status': status, 'conclusion': conclusion,
+            'display_title': clock.QUICK_TITLE if quick else 'Scrape Job Boards'}
 
 
 now = at(16, 12, 40)
 for name, runs, want in (
-        ('no run since the slot', [scrape_run('2026-11-16T02:30:00Z')], True),
-        ('no runs at all', [], True),
-        ('a run created after the slot', [scrape_run('2026-11-16T11:40:00Z')], False),
-        ('a run created on the slot minute', [scrape_run('2026-11-16T11:17:00Z')], False),
-        ('a queued run counts', [scrape_run('2026-11-16T11:40:00Z', 'queued', None)], False),
+        ('no run since the slot', [scrape_run('2026-11-16T02:30:00Z')], clock.FULL),
+        ('no runs at all', [], clock.FULL),
+        ('a run created after the slot', [scrape_run('2026-11-16T11:40:00Z')], None),
+        ('a run created on the slot minute', [scrape_run('2026-11-16T11:17:00Z')], None),
+        ('a queued run counts', [scrape_run('2026-11-16T11:40:00Z', 'queued', None)], None),
         ('a failed run counts, so the clock never retries',
-         [scrape_run('2026-11-16T11:40:00Z', conclusion='failure')], False),
+         [scrape_run('2026-11-16T11:40:00Z', conclusion='failure')], None),
         ('a run from before the slot does not',
-         [scrape_run('2026-11-16T11:16:59Z'), scrape_run('2026-11-15T23:40:00Z')], True),
-        ('a run with no timestamp is ignored', [{'status': 'queued'}], True),
+         [scrape_run('2026-11-16T11:16:59Z'), scrape_run('2026-11-15T23:40:00Z')], clock.FULL),
+        ('a run with no timestamp is ignored', [{'status': 'queued'}], clock.FULL),
+        ('a quick run does not serve a full slot',
+         [scrape_run('2026-11-16T11:40:00Z', quick=True),
+          scrape_run('2026-11-15T23:40:00Z')], clock.FULL),
 ):
-    check(f'scrape_is_due: {name}', clock.scrape_is_due(now, runs), want)
+    check(f'scrape_due: {name}', clock.scrape_due(now, runs), want)
+
+MORNING = scrape_run('2026-11-16T11:40:00Z')
+for name, now_, runs, want in (
+        ('a quick slot with no run since it', at(16, 14, 40), [MORNING], clock.QUICK),
+        ('a quick slot that had its quick run', at(16, 14, 40),
+         [scrape_run('2026-11-16T14:20:00Z', quick=True), MORNING], None),
+        ('a full run serves the quick slot before it', at(16, 14, 40),
+         [scrape_run('2026-11-16T14:20:00Z')], None),
+        # No tick came between 11:17 and 14:17. Judged on the latest slot alone,
+        # the quick scrape would start and the morning's full one never would.
+        ('a missed full slot outranks a later quick one', at(16, 14, 40),
+         [scrape_run('2026-11-15T23:40:00Z')], clock.FULL),
+):
+    check(f'scrape_due: {name}', clock.scrape_due(now_, runs), want)
 
 
 def scrape_done(created, finished, conclusion='success'):
@@ -513,6 +547,15 @@ for name, scrapes, follower_runs, want in (
          [scrape_run('2026-11-16T11:40:00Z', 'in_progress', None), OLD_SCRAPE],
          {'pages.yml': [scrape_run('2026-11-16T02:42:05Z')],
           'health.yml': [scrape_run('2026-11-16T02:42:06Z')]}, []),
+        # A quick scrape failing an hour later left the full one's rows unpublished.
+        ('a failed quick scrape does not hide the full one Pages still owes',
+         [scrape_done('2026-11-16T03:30:00Z', '2026-11-16T03:33:00Z', 'failure'), OLD_SCRAPE],
+         {'pages.yml': [scrape_run('2026-11-16T01:41:00Z')],
+          'health.yml': [scrape_run('2026-11-16T02:43:00Z')]}, ['pages.yml', 'health.yml']),
+        ('and Pages does not publish that one twice',
+         [scrape_done('2026-11-16T03:30:00Z', '2026-11-16T03:33:00Z', 'cancelled'), OLD_SCRAPE],
+         {'pages.yml': [scrape_run('2026-11-16T02:42:05Z')],
+          'health.yml': [scrape_run('2026-11-16T03:34:00Z')]}, []),
         ('no finished scrape at all', [scrape_run('2026-11-16T11:40:00Z', 'queued', None)], {},
          []),
 ):
@@ -571,6 +614,14 @@ check('the tick waits for the run to show, then for it to finish', waits,
       [clock.CONFIRM_DELAY, clock.FINISH_DELAY, clock.FINISH_DELAY])
 check('the run lists are read unfiltered (#44)',
       any('status=' in path for _, path, _ in gh.calls), False)
+
+gh = FakeActions([scrape_done('2026-11-16T05:20:00Z', '2026-11-16T05:22:00Z')], FOLLOWED)
+quick_now = at(16, 8, 40)
+gh.runs['scrape-jobs.yml'].insert(0, scrape_run('2026-11-15T23:40:00Z'))
+clock.tick(gh, quick_now, wait=lambda _: None)
+check('a quick slot dispatches the scrape with the quick input',
+      next(body for method, _, body in gh.calls if method == 'POST'),
+      {'ref': 'main', 'inputs': {'quick': 'true'}})
 
 gh = FakeActions([scrape_done('2026-11-16T11:40:00Z', '2026-11-16T11:52:00Z')],
                  [scrape_run('2026-11-16T11:52:04Z')])

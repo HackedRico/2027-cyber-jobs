@@ -60,6 +60,8 @@ from common import normalize_url, security_company_flags, write_run_events
 LISTINGS_FILE = Path('listings.json')
 SEEN_JOBS_FILE = Path('.github/data/seen_jobs.json')
 BOARD_BASELINE_FILE = Path('.github/data/board_baseline.json')
+# The day each Workday posting last gave its description, by `posting_key`.
+DESCRIBED_FILE = Path('.github/data/described.json')
 # Read by health_check.py, which opens the "Scraper health" issue.
 HEALTH_FILE = Path('.github/data/health.json')
 
@@ -792,10 +794,18 @@ def scrape_workable(company, slug):
     if data is None:
         return None
     check_container(data, 'jobs', f'{company} Workable')
-    jobs = []
+    jobs = {}
     for job in data.get('jobs', []):
         job_id = job.get('shortcode', job.get('id', ''))
-        jobs.append({
+        # The widget lists a req once per site under one shortcode: Saalex
+        # 'Cybersecurity Engineer I' came back for Tidewater, VA and again for
+        # San Diego, CA, and URL dedup kept the first alone.
+        held = jobs.get(job_id)
+        if held:
+            parts = f"{held['location']}; {workable_location(job)}".split('; ')
+            held['location'] = '; '.join(dict.fromkeys(p for p in parts if p))
+            continue
+        jobs[job_id] = {
             'id': f'workable_{slug}_{job_id}',
             'company': company,
             'title': job.get('title', ''),
@@ -803,8 +813,8 @@ def scrape_workable(company, slug):
             'url': f'https://apply.workable.com/{slug}/j/{job_id}/',
             'board': 'Workable',
             'description': job.get('description', ''),
-        })
-    return jobs
+        }
+    return list(jobs.values())
 
 
 def scrape_recruitee(company, slug, apply_hosts=()):
@@ -964,6 +974,8 @@ WORKDAY_MAX_PAGES = 15
 # a row. Keyed by board label and written once per sweep, so the worker
 # threads never share an entry.
 _workday_terms = {}
+# DESCRIBED_FILE as this run found it and has added to it. main() fills it.
+_described = {}
 
 _POSTED_RE = re.compile(r'\bposted\s+(today|yesterday|(\d+)\+?\s+days?\s+ago)', re.IGNORECASE)
 
@@ -1200,28 +1212,46 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
     # past that point went unseen, so their absence says nothing about closure
     # and retire_vanished_listings must not judge this board this run.
     complete = True
-    term_stats = {}
     # Every term that returned a path, before the dedup, so a candidate only
     # one term finds can be told from one every term finds.
     path_terms = {}
     candidates = set()
-    for term in search_terms:
-        offset = 0
-        total = None
-        stat = term_stats[term] = {'requests': 0, 'postings': 0, 'new': 0, 'total': None,
-                                   'capped': False, 'seconds': 0.0, 'ages': [],
-                                   'opt_in': term in opt_in_terms}
-        term_started = time.monotonic()
-        for page in range(WORKDAY_MAX_PAGES):
-            payload = {'appliedFacets': {}, 'limit': limit, 'offset': offset,
+    term_stats = {term: {'requests': 0, 'postings': 0, 'new': 0, 'total': None,
+                         'capped': False, 'seconds': 0.0, 'ages': [],
+                         'opt_in': term in opt_in_terms}
+                  for term in search_terms}
+    offsets = dict.fromkeys(search_terms, 0)
+    by_path = {}
+    queued = set()
+    read_before = []
+
+    # One page of every term, then the next page of each. A tenant behind the
+    # bot check answers a few requests and refuses the rest: F5 gave three pages
+    # of 'cyber' on 2026-12-22 and was never asked for 'new grad'. Results come
+    # newest first, so the first page of each term holds what is new.
+    #
+    # A posting that has never given its description is asked for it before the
+    # next search, since it cannot join the board without one. In the 63 scrapes
+    # to 2026-12-24 every refusal met a search and none a description, yet the
+    # descriptions came last: Software Engineering Institute 'AI Red Team
+    # Engineer' was found and dropped 35 scrapes in a row. One read on an
+    # earlier run waits for the end, so each run gets to the next unread one.
+    running = list(search_terms)
+    for page in range(WORKDAY_MAX_PAGES):
+        for term in list(running):
+            stat = term_stats[term]
+            asked_at = time.monotonic()
+            payload = {'appliedFacets': {}, 'limit': limit, 'offset': offsets[term],
                        'searchText': term}
             stat['requests'] += 1
             data = fetch_json(api_url, method='POST', json=payload,
                               headers=wd_headers,
                               label=f'{company} Workday "{term}"')
+            stat['seconds'] += time.monotonic() - asked_at
             if data is None:
                 complete = False
-                break
+                running.remove(term)
+                continue
             any_ok = True
             postings = data.get('jobPostings') or []
             if page == 0:
@@ -1229,8 +1259,7 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
                 # (Leidos 'security': 1662 at offset 0, 0 at offset 20). Re-read
                 # per page, it stopped every term after 40 postings and hid
                 # Booz Allen's 2027 Summer Games cyber interns at position 93.
-                total = data.get('total')
-                stat['total'] = total
+                stat['total'] = data.get('total')
             stat['postings'] += len(postings)
             for job in postings:
                 path = job.get('externalPath', '')
@@ -1259,25 +1288,45 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
                 stat['new'] += 1
                 # Job pages 404 without the board segment in the URL.
                 public_root = f'{base_url}/{board}' if board else base_url
-                jobs.append({
+                by_path[path] = {
                     'id': f'workday_{tenant}_{path}',
                     'company': company,
                     'title': job.get('title', ''),
                     'location': job.get('locationsText', ''),
                     'url': f'{public_root}{path}',
                     'board': 'Workday',
-                    '_path': path,
-                })
-            offset += len(postings)
+                }
+                jobs.append(by_path[path])
+            unread = []
+            for path in dict.fromkeys(job.get('externalPath', '') for job in postings):
+                if (path in by_path and path not in queued
+                        and _wants_workday_detail(by_path[path], security_company,
+                                                  path in opt_in_paths)):
+                    queued.add(path)
+                    read_on = _described.get(posting_key('Workday', by_path[path]['url']))
+                    if read_on:
+                        read_before.append((read_on, path))
+                    else:
+                        unread.append(path)
+            for path in unread:
+                _add_workday_detail(by_path[path], cxs_root, path, wd_headers)
+            offsets[term] += len(postings)
             # A short or empty page, the first page's `total`, or the page cap
             # ends the term, so a lying `total` can't run to the timeout.
-            if len(postings) < limit or (total and offset >= total):
-                break
+            if len(postings) < limit or (stat['total'] and offsets[term] >= stat['total']):
+                running.remove(term)
+                continue
             time.sleep(0.3)
-        else:
-            complete = False
-            stat['capped'] = True
-        stat['seconds'] = round(time.monotonic() - term_started, 1)
+        if not running:
+            break
+    # Longest unread first, so a tenant that never answers them all rotates.
+    for _, path in sorted(read_before, key=lambda pair: pair[0]):
+        _add_workday_detail(by_path[path], cxs_root, path, wd_headers)
+    for term in running:
+        complete = False
+        term_stats[term]['capped'] = True
+    for stat in term_stats.values():
+        stat['seconds'] = round(stat['seconds'], 1)
 
     # A board that never answered sent at most one request per term, or none
     # past a refused host, and the board health lines already name it.
@@ -1289,43 +1338,48 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
     # that lost pages and found nothing is not proof of an empty board either.
     if not any_ok or (not complete and not jobs):
         return None
+    if not complete:
+        for job in jobs:
+            job['partial_sweep'] = True
+    return jobs
 
+
+def _wants_workday_detail(job, security_company, opt_in):
     # The list view gives no description and hides multi-location postings
     # behind "N Locations". Fetch details for the few title-level candidates
     # so the US filter and clearance detection see real data.
-    for job in jobs:
-        path = job.pop('_path', None)
-        if not complete:
-            job['partial_sweep'] = True
-        title = job['title']
-        # A flat security title is not read here, though 601 sat on Workday on
-        # 2026-11-15 and 44 of them were early career. Workday answers 429 to
-        # one address across tenants, and the sweep already runs near that
-        # rate: 200 to 520 more detail requests a run (5, 30 or 50 per tenant,
-        # paused 0.3 or 1 second) took a dry run from 4 to 7 search terms or
-        # details lost to a 429 up to 27 to 34, most on tenants with no flat
-        # title at all.
-        if not path or not ((_wants_detail(title, job['location'], security_company)
-                             and not _is_flat_title(title))
-                            or (path in opt_in_paths
-                                and is_cyber_title(title, security_company)
-                                and not is_rejected_title(title))):
-            continue
-        # Parsons and Accenture leave locationsText out of the list view, and a
-        # blank location reads as non-US, so neither had ever had a row.
-        needs_locations = (not job['location'].strip()
-                           or MULTI_LOCATION_RE.search(job['location'].strip()))
-        location, description = fetch_workday_detail(cxs_root, path, wd_headers,
-                                                     label=f'{company} Workday')
-        if location is None:
-            job['detail_failed'] = True
-            job['detail_refused'] = _host_of(cxs_root) in _refused_hosts
-        if needs_locations and location:
-            job['location'] = location
-        if description:
-            job['description'] = description
-        time.sleep(0.3)
-    return jobs
+    #
+    # A flat security title is not read here, though 601 sat on Workday on
+    # 2026-11-15 and 44 of them were early career. Workday answers 429 to
+    # one address across tenants, and the sweep already runs near that
+    # rate: 200 to 520 more detail requests a run (5, 30 or 50 per tenant,
+    # paused 0.3 or 1 second) took a dry run from 4 to 7 search terms or
+    # details lost to a 429 up to 27 to 34, most on tenants with no flat
+    # title at all.
+    title = job['title']
+    if opt_in and is_cyber_title(title, security_company) and not is_rejected_title(title):
+        return True
+    return (_wants_detail(title, job['location'], security_company)
+            and not _is_flat_title(title))
+
+
+def _add_workday_detail(job, cxs_root, path, wd_headers):
+    # Parsons and Accenture leave locationsText out of the list view, and a
+    # blank location reads as non-US, so neither had ever had a row.
+    needs_locations = (not job['location'].strip()
+                       or MULTI_LOCATION_RE.search(job['location'].strip()))
+    location, description = fetch_workday_detail(cxs_root, path, wd_headers,
+                                                 label=f'{job["company"]} Workday')
+    if location is None:
+        job['detail_failed'] = True
+        job['detail_refused'] = _host_of(cxs_root) in _refused_hosts
+    else:
+        _described[posting_key('Workday', job['url'])] = datetime.now().strftime('%Y-%m-%d')
+    if needs_locations and location:
+        job['location'] = location
+    if description:
+        job['description'] = description
+    time.sleep(0.3)
 
 
 # Detail requests per Oracle board per run. JPMorgan's CX_1001 lists 7,500
@@ -2088,8 +2142,8 @@ def reevaluate_stored_listings(listings, raw_jobs, sec_flags, probe=None,
 
 
 # A row is retired once its requisition has been missing from a healthy board
-# for this many days. The scrape runs twice daily, so this is ~6 consecutive
-# misses: long enough to ride out one partial fetch of a paginated board, short
+# for this many days. A full scrape runs twice daily, so this is at least 6
+# consecutive misses: long enough to ride out one partial fetch of a paginated board, short
 # enough that a student is not sent to a req that closed last week.
 VANISHED_DAYS = 3
 
@@ -2816,9 +2870,12 @@ SIMPLIFY_FEEDS = (
 
 # The host, or host and first path segment, of each configured board, so a
 # Simplify apply link names the employer as companies.yml spells it: Simplify
-# writes "General Dynamics Information Technology" for gdit.wd5.
+# writes "General Dynamics Information Technology" for gdit.wd5. Greenhouse
+# hosts Veeam, Cymulate and Netcraft in the EU, and without that host a Simplify
+# 'Veeam Software' row passed for an employer no board of ours reads.
 _BOARD_KEYS = {
-    'greenhouse': ('boards.greenhouse.io/{slug}', 'job-boards.greenhouse.io/{slug}'),
+    'greenhouse': ('boards.greenhouse.io/{slug}', 'job-boards.greenhouse.io/{slug}',
+                   'boards.eu.greenhouse.io/{slug}', 'job-boards.eu.greenhouse.io/{slug}'),
     'lever': ('jobs.lever.co/{slug}',),
     'ashby': ('jobs.ashbyhq.com/{slug}',),
     'smartrecruiters': ('jobs.smartrecruiters.com/{slug}',),
@@ -2902,18 +2959,20 @@ def scrape_simplify(owners):
     return jobs
 
 
-def uncovered_simplify_jobs(raw_jobs):
+def uncovered_simplify_jobs(raw_jobs, unasked=frozenset()):
     """Drop each Simplify posting whose employer answered on a board of its own.
 
     That board's scraper judged the same req with its description, which
     Simplify does not carry, so the Simplify copy could only admit what the
     full pipeline turned down. A refused Workday tenant answers nothing, so
-    its employer's Simplify postings stay.
+    its employer's Simplify postings stay. A company in `unasked` has a board
+    a quick scrape left out, so its postings wait for a full one to ask it.
     """
     def name(job):
         return ' '.join(str(job.get('company') or '').split()).casefold()
 
     answered = {name(job) for job in raw_jobs if job.get('board') != 'Simplify'}
+    answered |= {name({'company': company}) for company in unasked}
     return [job for job in raw_jobs
             if job.get('board') != 'Simplify' or name(job) not in answered]
 
@@ -2957,8 +3016,30 @@ def save_seen_jobs(seen):
         json.dump(dict(sorted(seen.items())), f, indent=2)
 
 
+def load_described(postings):
+    """Return {posting key: day} for each Workday posting whose description was read.
+
+    `postings` is the reader's store. A posting it read with its description
+    counts from that day, so the postings read before DESCRIBED_FILE existed
+    do not all stand ahead of the new ones.
+    """
+    described = {key: entry.get('read') or '' for key, entry in postings.items()
+                 if key.startswith('Workday|') and entry.get('by') == 'reader'}
+    if DESCRIBED_FILE.exists():
+        described.update(json.loads(DESCRIBED_FILE.read_text()))
+    return described
+
+
+def save_described(described, today):
+    """Write DESCRIBED_FILE without the postings last read more than 120 days ago."""
+    DESCRIBED_FILE.parent.mkdir(parents=True, exist_ok=True)
+    DESCRIBED_FILE.write_text(json.dumps(prune_seen(described, today, ttl_days=120),
+                                         indent=2, sort_keys=True) + '\n')
+
+
 # A board that yields nothing for this many consecutive runs is reported as
-# likely dead. The scrape runs twice a day, so this is ~3 days of silence:
+# likely dead. The full scrape runs twice a day, and a quick one never adds to
+# the count, so this is ~3 days of silence:
 # long enough to ride out a genuine hiring pause at a small vendor, short
 # enough that a typo'd slug surfaces the week it lands.
 ZERO_RUN_ALERT = 6
@@ -3062,6 +3143,24 @@ def board_health(board_stats, baseline, today):
             dead.append((label, empty, prev.get('last_nonzero')))
     dead.sort(key=lambda d: (-d[1], d[0]))
     return history, regressed, dead
+
+
+def save_answers(board_stats, today):
+    """Record in the stored baseline which boards answered a quick scrape.
+
+    Only an answer is written. A quick scrape comes several times a day, and
+    counting its failures would end the empty and failing streaks, which are
+    measured in full scrapes, in a fraction of the days they stand for. An
+    empty answer moves the day alone, for the same reason.
+    """
+    history = load_board_baseline()
+    answered, _, _ = board_health([b for b in board_stats if b['count'] > 0], history, today)
+    for b in board_stats:
+        if b['status'] == 'zero' and b['label'] in history:
+            answered[b['label']] = {**history[b['label']], 'last_answered': today}
+    BOARD_BASELINE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    BOARD_BASELINE_FILE.write_text(
+        json.dumps({**history, **answered}, indent=2, sort_keys=True))
 
 
 def report_board_health(board_stats, today=None, persist=True):
@@ -3302,16 +3401,73 @@ def run_board(task):
     }
 
 
-def scrape_boards(tasks, workers=SCRAPE_WORKERS):
+def asking_order(tasks, history, today, posted=None, rng=random):
+    """Return the indexes of `tasks` in the order to start them.
+
+    Workday tasks trade places among themselves and every other task keeps its
+    own. Over the 60 scrapes that succeeded up to 2026-12-24, the first eight tenants
+    behind the bot check answered 78 of 480 times and the rest 139 of 5,906, and config
+    order gave the same eight the front every run, with Leidos tenth and Northrop
+    Grumman thirteenth. A tenant's chance of an early place is the days since it last
+    answered times the rows it has had, `posted` by company name. Days alone took turns
+    from Booz Allen Hamilton for tenants that never posted a cyber role. It is a draw
+    and not a sort, since a tenant that never answers would hold the front of a sort for
+    good.
+    """
+    posted = posted or {}
+
+    def weight(task):
+        last = (history.get(task.label) or {}).get('last_answered')
+        days = max(0, _days_since(last, today)) if last else UNREACHABLE_DAYS
+        return (1 + days) * (1 + posted.get(_labelled_board(task.label)[0], 0))
+
+    slots = [i for i, task in enumerate(tasks) if task.scraper is scrape_workday]
+    drawn = sorted(slots, key=lambda i: rng.random() ** (1 / weight(tasks[i])), reverse=True)
+    order = list(range(len(tasks)))
+    for slot, i in zip(slots, drawn, strict=True):
+        order[slot] = i
+    return order
+
+
+# A quick scrape reads the boards that answer with one or two requests, which
+# held 239 of the 428 open rows on 2026-12-22 and took 103 of that evening
+# scrape's 1,374 worker-seconds. The sites it leaves out are searched term by
+# term, and Jibe asks for five seconds between requests.
+QUICK_SCRAPERS = (*SIMPLE_BOARDS.values(), scrape_amazon, scrape_simplify)
+# How many Workday tenants a quick scrape asks: the places where one in six
+# answers, against one in forty past them (see `asking_order`).
+QUICK_WORKDAY_TENANTS = 8
+
+
+def quick_selection(tasks, order):
+    """Cut a run down to a quick scrape's boards.
+
+    Returns (tasks, order, unasked): the boards to scrape in config order, the
+    order to start them in, and the companies with a board left out.
+    """
+    workday = [i for i in order if tasks[i].scraper is scrape_workday]
+    chosen = sorted([i for i, task in enumerate(tasks) if task.scraper in QUICK_SCRAPERS]
+                    + workday[:QUICK_WORKDAY_TENANTS])
+    place = {i: n for n, i in enumerate(chosen)}
+    unasked = {_labelled_board(task.label)[0]
+               for i, task in enumerate(tasks) if i not in place}
+    return [tasks[i] for i in chosen], [place[i] for i in order if i in place], unasked
+
+
+def scrape_boards(tasks, workers=SCRAPE_WORKERS, order=None):
     """Run every board on a thread pool, yielding results in `tasks` order.
 
-    Config order (not completion order) keeps `raw_jobs` and the dedup passes
-    downstream on the same sequence a sequential sweep produced, and keeps the
-    log readable run to run. Results stream as boards finish, so a stalled run
-    still shows how far it got.
+    `order` is the order boards start in, `tasks` order without one. Results
+    come back in config order (not start or completion order), which keeps
+    `raw_jobs` and the dedup passes downstream on the same sequence a
+    sequential sweep produced, and keeps the log readable run to run. Results
+    stream as boards finish, so a stalled run still shows how far it got.
     """
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        yield from pool.map(run_board, tasks)
+        running = {i: pool.submit(run_board, tasks[i])
+                   for i in (range(len(tasks)) if order is None else order)}
+        for i in range(len(tasks)):
+            yield running.pop(i).result()
 
 
 def _defer(job, deferred):
@@ -3543,6 +3699,9 @@ def parse_args(argv=None):
                              'local iteration')
     parser.add_argument('--limit', type=int,
                         help='only scrape the first N configured companies per board')
+    parser.add_argument('--quick', action='store_true',
+                        help='only scrape the boards that answer in a request or two, plus '
+                             f'{QUICK_WORKDAY_TENANTS} Workday tenants')
     return parser.parse_args(argv)
 
 
@@ -3571,9 +3730,16 @@ def main():
     company_flags = security_company_flags(config)
     board_stats = []
 
+    _described.clear()
+    _described.update(load_described(reader.load_postings()))
     tasks = build_tasks(config, board=args.board, limit=args.limit)
     started = time.monotonic()
-    for result in scrape_boards(tasks):
+    order = asking_order(tasks, load_board_baseline(), datetime.now().strftime('%Y-%m-%d'),
+                         Counter(row.get('company', '') for row in load_listings()))
+    unasked = set()
+    if args.quick:
+        tasks, order, unasked = quick_selection(tasks, order)
+    for result in scrape_boards(tasks, order=order):
         print(f'Checking {_oneline(result["label"])}... {result["status"]} '
               f'({result["count"]} postings, {result["seconds"]:.1f}s)')
         for job in result['jobs']:
@@ -3589,9 +3755,11 @@ def main():
 
     # Only a full run may roll the baseline — a --board/--limit run holds counts
     # for a subset and would blind the zero-regression check for the rest.
-    full_run = not args.dry_run and not args.board and not args.limit
+    full_run = not (args.dry_run or args.board or args.limit or args.quick)
     today = datetime.now().strftime('%Y-%m-%d')
     report_board_health(board_stats, today, persist=full_run)
+    if args.quick and not (args.dry_run or args.board or args.limit):
+        save_answers(board_stats, today)
     terms_summary = report_workday_terms(_workday_terms)
     if terms_summary:
         print('\n'.join(terms_summary))
@@ -3642,6 +3810,8 @@ def main():
     # pre-gate "Engineer II @ 6 yrs" row would otherwise sit here forever
     # (issue #11), as would a category or 🇺🇸 flag set at insert.
     # A company with any failed or crashed board is judged like a partial sweep.
+    # So is one with a board this run did not ask: another of its boards
+    # answering says nothing about that board's rows.
     failed_companies = failed_board_companies(board_stats)
     # The re-eval and vanished passes both ask Workday about the same missed
     # rows; one detail request per row per run serves both.
@@ -3684,20 +3854,29 @@ def main():
     # no longer exists, so check_links.py never sees one die.
     # On a full run report_board_health has already rolled this run into the
     # baseline; a dry or partial run reads it one run behind, which only keeps.
+    # A quick scrape asks one of GDIT's two Workday boards, and neither that
+    # board's answer nor its silence says anything about the other one's rows.
+    judged = [e for e in listings if e.get('company') not in unasked]
     vanished = retire_vanished_listings(
-        listings, raw_jobs, today, long_silent_boards(board_stats, load_board_baseline()),
+        judged, raw_jobs, today, long_silent_boards(board_stats, load_board_baseline()),
         probe=lambda url: probe(url)[0], failed_companies=failed_companies)
     for entry in vanished:
         print(f'  RETIRED [vanished] {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}')
-    orphaned, renamed = retire_orphaned_listings(listings, config, today, own_jobs)
+    # The orphan pass tells a renamed company from a dropped one by finding its
+    # req in this run's postings, which a quick scrape did not all fetch.
+    orphaned, renamed = (([], []) if args.quick
+                         else retire_orphaned_listings(listings, config, today, own_jobs))
     for entry in orphaned:
         print(f'  RETIRED [orphaned] {_oneline(entry.get("company", ""))} — '
               f'{_oneline(entry.get("role", ""))}')
     # Rows of a host that has not answered for UNREACHABLE_DAYS, closed in
     # batches of half the mass-close limit so the rest of the run's closes fit
     # under it and every run still commits.
-    unreachable = unreachable_boards(board_stats, load_board_baseline(), today)
+    # A quick scrape asks one of a company's two Workday boards, which cannot
+    # show that both are gone.
+    unreachable = (set() if args.quick
+                   else unreachable_boards(board_stats, load_board_baseline(), today))
     # A repaired location, a folded duplicate or a renamed company moves a
     # row's key, which the guard counts as a close too.
     closed_so_far = sum(len(x) for x in (vanished, orphaned, drops, folded, repaired, renamed))
@@ -3720,7 +3899,8 @@ def main():
     readings = reader.Readings(reader.load_postings(), overrides, today,
                                reader=reader.connect() if reader_enabled else None)
     deferred = []
-    added_rows, revived_rows = insert_new_listings(listings, uncovered_simplify_jobs(raw_jobs),
+    added_rows, revived_rows = insert_new_listings(listings,
+                                                   uncovered_simplify_jobs(raw_jobs, unasked),
                                                    seen, sec_flags, today,
                                                    deferred, readings)
     # After the insert, so a backlog of unread rows never spends the reader's
@@ -3782,7 +3962,8 @@ def main():
         rebuild_readme.main()
 
     save_seen_jobs(seen)
-    readings.save()
+    save_described(_described, today)
+    readings.save(quick=args.quick)
     events_file = os.environ.get('RUN_EVENTS_FILE')
     if events_file:
         write_run_events(events_file, added_rows, revived_rows, vanished + orphaned + stale)

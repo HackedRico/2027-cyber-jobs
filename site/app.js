@@ -28,13 +28,21 @@
   };
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const DEFAULTS = { type: 'intern', q: '', cat: [], state: '', days: '', noclear: false, closed: false, sort: '' };
-  const KEYS = { applied: 'cj-applied', hideApplied: 'cj-hide-applied', theme: 'cj-theme' };
+  const KEYS = {
+    applied: 'cj-applied', hideApplied: 'cj-hide-applied', theme: 'cj-theme',
+    saved: 'cj-saved', visit: 'cj-visit',
+  };
+  // A page opened this long after the last one is a new visit. Shorter, a
+  // reload would clear the roles a student had not looked at yet.
+  const VISIT_GAP_MS = 4 * 3600 * 1000;
   const PULSE_DAYS = 30;
   const APPLIED_TAG = '<span class="tag tag-applied">Applied</span>';
+  const FRESH_TAG = '<span class="tag tag-fresh">New to you</span>';
 
   const ICON = {
     arrow: '<svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12"><path d="M5 3h8v8M13 3 3 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     check: '<svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15"><path d="m3 8.5 3.2 3.2L13 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    save: '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M4 2.5h8v11L8 10.6l-4 2.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>',
     flag: '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M3.5 14.5V2.5M3.5 3h8.5l-1.8 3.2L12 9.4H3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     x: '<svg aria-hidden="true" viewBox="0 0 16 16" width="10" height="10"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   };
@@ -50,6 +58,10 @@
     noclear: $('noclear'),
     hideclosed: $('hideclosed'),
     hideapplied: $('hideapplied'),
+    onlysaved: $('onlysaved'),
+    since: $('since'),
+    sinceText: $('since-text'),
+    sinceShow: $('since-show'),
     sort: $('sort'),
     count: $('result-count'),
     active: $('active'),
@@ -74,8 +86,13 @@
   let state = { ...DEFAULTS };
   let newDays = 7;
   let pulse = [];
-  const applied = new Set(load(KEYS.applied, []));
+  const applied = new Set(loadList(KEYS.applied));
   let hideApplied = load(KEYS.hideApplied, false) === true;
+  const saved = new Set(loadList(KEYS.saved));
+  // Both narrow the board to one browser's own marks, so neither goes in the
+  // URL: a shared link would show someone else an empty table.
+  let onlySaved = false;
+  let onlyFresh = false;
   const today = startOfDay(new Date());
 
   function startOfDay(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
@@ -119,8 +136,70 @@
     }
   }
 
+  // Returns whether it was stored.
   function save(key, value) {
-    try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* see load */ }
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; }
+  }
+
+  function loadList(key) {
+    const value = load(key, []);
+    return Array.isArray(value) ? value : [];
+  }
+
+  // Reads the stored list again first: two open tabs each wrote back the list
+  // they had loaded, so a mark in one erased every mark made in the other.
+  // A list the browser refused to store stays this tab's own.
+  const unstored = new Set();
+  function toggleMark(set, key, id, on) {
+    if (!unstored.has(key) && load(key, null) !== null) {
+      set.clear();
+      loadList(key).forEach((x) => set.add(x));
+    }
+    if (on) set.add(id); else set.delete(id);
+    if (save(key, [...set])) unstored.delete(key); else unstored.add(key);
+  }
+
+  // After a mark takes its row out of the view, the next row takes its place
+  // and the focus, so a keyboard user does not start again from the top.
+  function renderAndRefocus(button, index) {
+    render();
+    const next = el.rows.querySelectorAll('.row')[index] || el.rows.querySelector('.row:last-child');
+    (next?.querySelector(button.classList.contains('save') ? '.mark.save' : '.mark:not(.save)')
+      || el.rows).focus();
+  }
+
+  function rowIndex(li) { return [...el.rows.querySelectorAll('.row')].indexOf(li); }
+
+  // Marks each open row the last visit did not have. Matched by id and not by
+  // date_added, which has no time: a second look on one day would repeat the
+  // morning's roles or miss the evening's. A first visit marks nothing, since
+  // every row would be new, and is what the next look is held against.
+  function markFresh() {
+    const visit = load(KEYS.visit, null);
+    const now = Date.now();
+    const known = visit && Array.isArray(visit.ids) && Number.isFinite(visit.at) ? visit : null;
+    const again = known && now - known.at < VISIT_GAP_MS;
+    const ids = rows.map((r) => r.id);
+    const base = again ? known.base : known ? known.ids : ids;
+    const since = again ? known.since : known ? known.at : now;
+    if (Array.isArray(base)) {
+      const before = new Set(base);
+      for (const row of rows) row.fresh = !row.closed && !before.has(row.id);
+    }
+    save(KEYS.visit, {
+      at: now, ids, base: base || null, since: since || null,
+    });
+    return since || null;
+  }
+
+  function renderSince(since) {
+    const counts = TYPES.map((t) => [t, rows.filter((r) => r.fresh && r.type === t).length])
+      .filter(([, n]) => n);
+    if (!since || !counts.length) return;
+    const d = new Date(since);
+    const parts = counts.map(([t, n]) => plural(n, ...TYPE_NOUNS[t]));
+    el.sinceText.innerHTML = `<strong>${esc(parts.join(', '))}</strong> new to you since ${MONTHS[d.getMonth()]} ${d.getDate()}`;
+    el.since.hidden = false;
   }
 
   // ---- URL state ---------------------------------------------------------
@@ -164,7 +243,8 @@
 
   function activeCount() {
     return state.cat.length + (state.state ? 1 : 0) + (state.days ? 1 : 0)
-      + (state.noclear ? 1 : 0) + (state.closed ? 1 : 0) + (hideApplied ? 1 : 0);
+      + (state.noclear ? 1 : 0) + (state.closed ? 1 : 0) + (hideApplied ? 1 : 0)
+      + (onlySaved ? 1 : 0) + (onlyFresh ? 1 : 0);
   }
 
   function syncControls() {
@@ -183,6 +263,8 @@
     el.noclear.checked = state.noclear;
     el.hideclosed.checked = !state.closed;
     el.hideapplied.checked = hideApplied;
+    el.onlysaved.checked = onlySaved;
+    el.sinceShow.textContent = onlyFresh ? 'Show all roles' : 'Show only these';
     el.sort.value = state.sort;
     const active = activeCount();
     el.badge.hidden = active === 0;
@@ -202,7 +284,11 @@
   // Every filter except category, so the category list can show what each
   // box would add.
   function passes(row, needles) {
-    if (!state.closed && row.closed) return false;
+    // A saved role that has closed still shows in the saved list, so a student
+    // learns it went and does not hunt for it.
+    if (!state.closed && row.closed && !(onlySaved && saved.has(row.id))) return false;
+    if (onlySaved && !saved.has(row.id)) return false;
+    if (onlyFresh && !row.fresh) return false;
     if (state.noclear && row.clearance) return false;
     if (hideApplied && applied.has(row.id)) return false;
     if (state.state === 'remote' ? !row.remote : state.state && !row.states.includes(state.state)) return false;
@@ -283,6 +369,7 @@
   function rowHtml(row, repeat, re) {
     const isNew = !row.closed && row.age <= newDays;
     const isApplied = applied.has(row.id);
+    const isSaved = saved.has(row.id);
     const cls = ['row', row.closed && 'is-closed', isApplied && 'is-applied', repeat && 'is-repeat']
       .filter(Boolean).join(' ');
     const label = esc(`${row.company}, ${row.role}`);
@@ -300,11 +387,11 @@
       action = `<a class="apply" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Apply<span class="sr-only">: ${label}</span>${ICON.arrow}</a>`;
     }
     return `<li class="${cls}" data-id="${esc(row.id)}">
-<div class="c-top"><span class="company">${hl(row.company, re)}</span><span class="cat">${hl(row.category, re)}</span>${flag}${checked}${isApplied ? APPLIED_TAG : ''}</div>
+<div class="c-top"><span class="company">${hl(row.company, re)}</span><span class="cat">${hl(row.category, re)}</span>${flag}${checked}${row.fresh ? FRESH_TAG : ''}${isApplied ? APPLIED_TAG : ''}</div>
 <div class="c-role"><span class="role">${hl(row.role, re)}</span></div>
 <div class="c-loc">${locationHtml(row.location)}</div>
 <div class="c-date"><time class="age${isNew ? ' is-new' : ''}" datetime="${esc(row.date_added)}" title="Added ${esc(row.date_added)}">${esc(ageText(row.age, row.date_added))}${isNew ? '<span class="sr-only">, new</span>' : ''}</time></div>
-<div class="c-act">${action}<button type="button" class="mark" aria-pressed="${isApplied}" aria-label="Applied: ${label}" title="${isApplied ? 'Unmark as applied' : 'Mark as applied'}">${ICON.check}</button></div>
+<div class="c-act">${action}<button type="button" class="mark save" aria-pressed="${isSaved}" aria-label="Saved: ${label}" title="${isSaved ? 'Remove from saved' : 'Save for later'}">${ICON.save}</button><button type="button" class="mark done" aria-pressed="${isApplied}" aria-label="Applied: ${label}" title="${isApplied ? 'Unmark as applied' : 'Mark as applied'}">${ICON.check}</button></div>
 <div class="c-rep"><a class="report" href="${esc(reportUrl(row))}" target="_blank" rel="noopener noreferrer" title="Report this row">${ICON.flag}<span class="sr-only">Report ${label}</span></a></div>
 </li>`;
   }
@@ -321,6 +408,8 @@
     if (state.noclear) out.push(['noclear', 'No 🇺🇸 clearance']);
     if (state.closed) out.push(['closed', 'Closed roles shown']);
     if (hideApplied) out.push(['applied', 'Applied roles hidden']);
+    if (onlySaved) out.push(['saved', 'Saved roles only']);
+    if (onlyFresh) out.push(['fresh', 'New since your last visit']);
     const html = out.map(([key, text]) => (
       `<button type="button" class="pill" data-clear="${esc(key)}" aria-label="Remove filter: ${esc(text)}">${esc(text)}${ICON.x}</button>`
     ));
@@ -364,7 +453,8 @@
       item.classList.toggle('is-empty', n === 0);
     });
 
-    const total = rows.filter((r) => r.type === state.type && (state.closed || !r.closed)).length;
+    const total = rows.filter((r) => r.type === state.type
+      && (state.closed || !r.closed || (onlySaved && saved.has(r.id)))).length;
     el.count.innerHTML = shown.length !== total
       ? `${describe(shown.length, state.type)} of ${total}`
       : describe(shown.length, state.type);
@@ -380,7 +470,8 @@
     el.empty.hidden = shown.length !== 0;
     if (!shown.length) {
       const others = TYPES.filter((t) => t !== state.type && counts[t]);
-      $('empty-hint').textContent = others.length ? 'Other tabs have matches:' : 'Try fewer filters.';
+      $('empty-hint').textContent = others.length ? 'Other tabs have matches:'
+        : onlySaved && !saved.size ? 'You have not saved a role yet. The bookmark on a row saves it.' : 'Try fewer filters.';
       $('empty-jump').innerHTML = others.map((t) => (
         `<button type="button" class="btn btn-primary jump" data-type="${t}">Show ${counts[t]} ${TYPE_NOUNS[t][counts[t] === 1 ? 0 : 1]}</button>`
       )).join('');
@@ -508,12 +599,16 @@
 
   function reset() {
     setHideApplied(false);
+    onlySaved = false;
+    onlyFresh = false;
     set({ ...DEFAULTS, type: state.type, sort: state.sort });
   }
 
   function clearFilter(key) {
     if (key === 'all') return reset();
     if (key === 'applied') { setHideApplied(false); return render(); }
+    if (key === 'saved') { onlySaved = false; return render(); }
+    if (key === 'fresh') { onlyFresh = false; return render(); }
     if (key.startsWith('cat:')) return set({ cat: state.cat.filter((c) => c !== key.slice(4)) });
     return set({ [key]: DEFAULTS[key] });
   }
@@ -521,11 +616,9 @@
   function toggleApplied(button) {
     const li = button.closest('.row');
     const id = li.dataset.id;
-    if (applied.has(id)) applied.delete(id); else applied.add(id);
-    save(KEYS.applied, [...applied]);
+    toggleMark(applied, KEYS.applied, id, button.getAttribute('aria-pressed') !== 'true');
     if (hideApplied) {
-      render();
-      el.rows.focus();
+      renderAndRefocus(button, rowIndex(li));
       return;
     }
     // Patched in place so focus stays on the button.
@@ -537,6 +630,19 @@
     const tag = top.querySelector('.tag-applied');
     if (on && !tag) top.insertAdjacentHTML('beforeend', APPLIED_TAG);
     if (!on && tag) tag.remove();
+  }
+
+  function toggleSaved(button) {
+    const li = button.closest('.row');
+    const { id } = li.dataset;
+    toggleMark(saved, KEYS.saved, id, button.getAttribute('aria-pressed') !== 'true');
+    if (onlySaved) {
+      renderAndRefocus(button, rowIndex(li));
+      return;
+    }
+    const on = saved.has(id);
+    button.setAttribute('aria-pressed', String(on));
+    button.title = on ? 'Remove from saved' : 'Save for later';
   }
 
   // ---- Dialogs -----------------------------------------------------------
@@ -660,6 +766,21 @@
     el.noclear.addEventListener('change', () => set({ noclear: el.noclear.checked }));
     el.hideclosed.addEventListener('change', () => set({ closed: !el.hideclosed.checked }));
     el.hideapplied.addEventListener('change', () => { setHideApplied(el.hideapplied.checked); render(); });
+    el.onlysaved.addEventListener('change', () => { onlySaved = el.onlysaved.checked; render(); });
+    el.sinceShow.addEventListener('click', () => {
+      onlyFresh = !onlyFresh;
+      // Lands on a tab that has some, since the new roles may all be in another.
+      const here = rows.some((r) => r.fresh && r.type === state.type);
+      const type = onlyFresh && !here ? rows.find((r) => r.fresh).type : state.type;
+      // The banner counts every new role, so an older filter would break its
+      // promise: a search for one company showed none of 40.
+      if (onlyFresh) {
+        onlySaved = false;
+        set({ ...DEFAULTS, type });
+      } else {
+        set({ type });
+      }
+    });
     el.sort.addEventListener('change', () => set({ sort: el.sort.value }));
 
     $('reset').addEventListener('click', reset);
@@ -674,7 +795,8 @@
     });
     el.rows.addEventListener('click', (e) => {
       const btn = e.target.closest('.mark');
-      if (btn) toggleApplied(btn);
+      if (!btn) return;
+      if (btn.classList.contains('save')) toggleSaved(btn); else toggleApplied(btn);
     });
 
     window.addEventListener('popstate', () => { state = readUrl(); render(); });
@@ -718,6 +840,7 @@
     }
     buildControls();
     state = readUrl();
+    renderSince(markFresh());
     render();
     renderSummary(data.generated);
   }

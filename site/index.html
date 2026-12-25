@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>2027 Cyber Jobs board</title>
-  <meta name="description" content="US cybersecurity internships, new-grad roles and early-career jobs for students. Search and filter by category, state, remote and clearance, updated twice a day.">
+  <meta name="description" content="US cybersecurity internships, new-grad roles and early-career jobs for students. Search and filter by category, state, remote and clearance, updated several times a day.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1115" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="2027 Cyber Jobs board">
-  <meta property="og:description" content="Cybersecurity internships, new grad and early-career roles in the US, filterable and updated twice a day.">
+  <meta property="og:description" content="Cybersecurity internships, new grad and early-career roles in the US, filterable and updated several times a day.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hackedrico.github.io/2027-cyber-jobs/">
   <!-- Absolute URL: link unfurlers in Discord, Slack and LinkedIn do not resolve relative images. -->
@@ -76,9 +76,9 @@
   <section class="intro" aria-labelledby="intro-title">
     <div class="frame intro-inner">
       <div class="intro-copy">
-        <p class="status"><span class="live" aria-hidden="true"></span><span><span id="updated">Updated twice a day</span><span class="status-more" id="status-more"></span></span></p>
+        <p class="status"><span class="live" aria-hidden="true"></span><span><span id="updated">Updated several times a day</span><span class="status-more" id="status-more"></span></span></p>
         <h1 id="intro-title">US cybersecurity internships, new-grad and early-career roles</h1>
-        <p class="lede">Roles asking for 0 to 2 years, in the US or remote. Scraped twice a day from hundreds of employer job boards, plus roles students submit.</p>
+        <p class="lede">Roles asking for 0 to 2 years, in the US or remote. Scraped several times a day from hundreds of employer job boards, plus roles students submit.</p>
       </div>
       <div class="glance">
         <dl class="stats">
@@ -144,7 +144,12 @@
             <input type="checkbox" id="hideapplied" role="switch" aria-describedby="applied-hint">
             <span class="track" aria-hidden="true"></span>
           </label>
-          <p class="hint" id="applied-hint">Tick <span class="hint-check" aria-hidden="true">✓</span> on a row to mark it. Marks stay in this browser only.</p>
+          <label class="switch">
+            <span>Only roles I saved</span>
+            <input type="checkbox" id="onlysaved" role="switch" aria-describedby="applied-hint">
+            <span class="track" aria-hidden="true"></span>
+          </label>
+          <p class="hint" id="applied-hint">On a row, the bookmark saves it for later and <span class="hint-check" aria-hidden="true">✓</span><span class="sr-only">the check mark</span> marks it applied. Marks stay in this browser only.</p>
         </fieldset>
       </div>
     </aside>
@@ -162,6 +167,11 @@
             <span class="tab-label">Early career</span><span class="tab-count" data-count="earlycareer">0</span>
           </button>
         </div>
+      </div>
+
+      <div class="since" id="since" hidden>
+        <p id="since-text"></p>
+        <button type="button" class="btn" id="since-show">Show only these</button>
       </div>
 
       <section class="panel" id="panel" role="tabpanel" aria-labelledby="tab-intern">
@@ -210,6 +220,7 @@
         <div><dt><span class="age is-new">2d ago</span></dt><dd>Added in the last 7 days</dd></div>
         <div><dt><span class="tag tag-flag"><span aria-hidden="true">🇺🇸</span> Clearance</span></dt><dd>The posting mentions a clearance, public trust or U.S. citizenship</dd></div>
         <div><dt><span class="tag tag-stale">Last checked Dec 17</span></dt><dd>The employer's site has not answered since that day, so the role may have closed</dd></div>
+        <div><dt><span class="key-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4z"/></svg></span><span class="sr-only">Bookmark</span></dt><dd>Saves a role for later, in this browser only</dd></div>
         <div><dt><span class="key-icon" aria-hidden="true">✓</span><span class="sr-only">Check mark</span></dt><dd>Marks a role you applied to, in this browser only</dd></div>
         <div><dt><span class="key-icon" aria-hidden="true">⚑</span><span class="sr-only">Flag</span></dt><dd>Reports a row that is closed, wrong or does not belong</dd></div>
       </dl>

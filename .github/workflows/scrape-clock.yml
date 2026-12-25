@@ -3,8 +3,8 @@ name: Scrape Clock
 on:
   schedule:
     # GitHub starts a scheduled run hours after its cron time, so the scrape
-    # does not wait on one event. Each tick asks whether an 11:17 or 23:17 UTC
-    # slot has passed with no scrape run and dispatches the scrape if so.
+    # does not wait on one event. Each tick asks whether a slot in
+    # scrape_clock.py has passed with no scrape run and dispatches one if so.
     # Ticks arrive as late as any scheduled run, but spread across the day.
     # A run GITHUB_TOKEN dispatched raises no workflow_run event, so each tick
     # also dispatches Pages and Scraper Health when neither has run since the

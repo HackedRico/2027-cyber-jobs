@@ -54,10 +54,13 @@ SENIORITY_REJECT = [
 # Seniority words inside a level name or an org unit, not the role: Anthropic
 # 'Member of Technical Staff, Security - New Grad', MIT Lincoln Laboratory
 # 'Cyber Security Researcher - Associate Staff', 'Intern, Office of the Chief
-# Information Security Officer'. Removed before SENIORITY_REJECT runs, so a
+# Information Security Officer', American Express 'Campus Graduate Masters
+# Full-Time Senior Associate - 2027 Cybersecurity Analyst', where a master's
+# graduate starts. Removed before SENIORITY_REJECT runs, so a
 # plain 'Staff Security Engineer' or CISO title still rejects.
 SENIORITY_EXEMPT_RE = re.compile(
     r'\bmember of (?:the )?technical staff\b|\bassociate staff\b'
+    r'|\bcampus graduate (?:[a-z]+ )?full-time senior associate\b'
     r'|\boffice of the chief [a-z ]{0,40}?officer\b')
 
 # 'Architect' usually marks a senior IC, but named early-career cohorts run
@@ -153,6 +156,7 @@ FUNCTION_REJECT = [
     'hackathon', 'general interest', 'talent community', 'talent network',
     # Hardware/manufacturing — "SoC" (system-on-chip) titles are not SOC roles.
     'asic', 'rtl design', 'soc design', 'soc verification', 'soc architect',
+    'system on chip design', 'system on chip verification', 'system on chip architect',
     'chip design', 'tapeout', 'manufacturing engineer',
     'process engineer', 'mechanical engineer', 'electrical engineer',
     'chemical engineer', 'industrial engineer', 'civil engineer',
@@ -345,12 +349,15 @@ DEPARTMENT_REJECT_RE = re.compile(
 # Engineer I (m/f/d)'), facility security is the cleared-site office (MITRE
 # 'Facility Security Coordinator and Administrator—Albuquerque, NM'), and
 # security cooperation is the DoD's work with partner militaries (Booz Allen
-# 'Intelligence Security Cooperation and Engagement Planner').
+# 'Intelligence Security Cooperation and Engagement Planner'). Workplace
+# security is staff safety on site: San Francisco 'Workplace Security Analyst
+# Trainee (9910) - Department of Public Health'. A digital or modern workplace
+# is the staff's own IT ('IT Digital Workplace Analyst III'), so its security counts.
 NON_CYBER_SECURITY_RE = re.compile(
     r'\b(?:social|food|energy|border|homeland|campus|event|electronic|regional|global|'
     r'fire and|facility)\s+security\b'
     r'|\bsecurity\s+resilien\w*'
-    r'|\bcorporate\s+security\b(?!\s+engineer)'
+    r'|\b(?:corporate|(?<!digital )(?<!modern )(?<!it )workplace)\s+security\b(?!\s+engineer)'
     r'|\bsecurity\s+(?:forces|badging|cooperation)\b'
     r'|\bsecurity\s+(?:and\s+derivatives?|settlements?|master|valuations?|pricing|lending)\b')
 
@@ -455,7 +462,8 @@ SOC_ASSURANCE_GUARD = r'^(?!.*(?<!information )\bassurance\b.*\bsoc services\b).
 # a chip design team. Intel also names the discipline ahead of the acronym:
 # 'Microarchitecture and Design Engineer - AI SoC' wants "logic design, RTL
 # coding, and simulation". Microsoft abbreviates the hardware: 'SoC HW
-# (Digital, Analog or PnP) Validation Engineer'.
+# (Digital, Analog or PnP) Validation Engineer'. fold_title already reads the
+# mixed-case 'SoC' as a chip, so these hold the titles that write it 'SOC'.
 SOC_CHIP_GUARD = r'^(?!.*\b(?:[cg]pus?|embedded|microarchitecture|design engineer)\b)'
 SOC_PATTERN = (SOC_CHIP_GUARD + SOC_CONTROLS_GUARD + SOC_ASSURANCE_GUARD
                + r'\bsoc\b(?![\s,/-]+(?:asic|design|digital design|verification|rtl|'
@@ -548,7 +556,15 @@ TECH_KEYWORDS = [
     # CrowdStrike 'Readiness Services Consultant'.
     'solutions consultant', 'solution consultant', 'domain consultant',
     'services consultant', 'technical consultant', 'architect',
+    # Armadin 'Summer 2027 Internship - Member of Technical Staff - Agent
+    # Systems': the posting calls the job "Software Engineer Intern".
+    'member of technical staff',
 ]
+# A bare research intern at a security company is a security researcher: Two Six
+# Technologies 'Summer Research Intern' (reverse engineering and vulnerability
+# research), Horizon3.ai 'Research Intern, Adversarial Intelligence'. A word
+# before it names another field, as in 'UX Research Intern'.
+RESEARCH_INTERN_RE = re.compile(r'^(?:summer )?research intern\b')
 
 # A software team named for security work puts an engineer on a security team
 # even when the title never says 'security': Microsoft 'Software Engineer II -
@@ -594,6 +610,30 @@ def _names_security_team(t):
 CIP_RE = re.compile(r'\bcritical infrastructure protection\b')
 CIP_ROLE_RE = re.compile(
     r'\b(?:engineer|engineering|developer|scientist|researcher|intern|internship)s?\b')
+
+# Security engineering that names its product and not the field, from
+# Simplify's lists on 2026-12-22: General Dynamics Mission Systems 'Software
+# Engineer for Crypto & Cross Domain Solutions Intern', RTX 'Secure Software
+# Intern', Microsoft 'Research Intern - Crypto Agility for Hardware Root of
+# Trust' and 'Research Intern - Self-Improving & Secure AI Agents'. As keywords
+# these lifted the function rejects ('Recruiting Intern, Cross Domain
+# Solutions', 'Finance Intern - Secure AI'), so each needs a software builder, or a
+# research intern who opens the title: 'Market Research Intern, Secure Software'
+# and 'HVAC Engineer I - Secure AI Data Center' are other jobs.
+# 'Crypto' alone is also a currency, and 'secure' before systems, networks or
+# communications is often radio work: RTX 'Software Engineer 1 - Secure
+# Communications'.
+SECURE_PRODUCT_RE = re.compile(
+    r'\b(?:cross[- ]domain solutions?|crypto agility|root of trust|secure (?:software|ai))\b')
+SECURE_PRODUCT_ROLE_RE = re.compile(
+    r'\b(?:software (?:intern )?engineer(?:ing)?|software developer|secure software intern)s?\b'
+    r'|^research (?:intern|scientist)\b')
+
+
+def _builds_secure_product(t):
+    return (bool(SECURE_PRODUCT_RE.search(t)) and bool(SECURE_PRODUCT_ROLE_RE.search(t))
+            and not NON_TECH_ROLE_RE.search(t))
+
 
 # Cloud engineering is in the charter at any employer, with or without a
 # security word: the same students apply for both, and the work (IAM, VPCs,
@@ -655,10 +695,12 @@ SALES_ENGINEER_RE = re.compile(r'\b(?:pre-?sales|sales)\s+engineers?\b')
 # discipline is that discipline's engineer, not presales: Entegris 'Materials
 # Solutions Engineer Intern', Astera Labs 'Signal Integrity Solutions Architect
 # Intern', West Bend 'Data Solution Engineer Intern', Midland States Bank
-# 'Associate Solutions Engineer Intern - Data Warehouse'.
+# 'Associate Solutions Engineer Intern - Data Warehouse', Astera Labs 'Platform
+# Solutions Engineer Intern (MechE)', Astranis 'Network Planning Sales Engineer
+# Intern', which plans satellite links.
 SOLUTIONS_DOMAIN_RE = re.compile(
     r'\b(?:materials?|signal integrity|power integrity|hardware|mechanical|electrical|'
-    r'chemical|data)\s+solutions?\b|\bdata\s+warehous')
+    r'chemical|data)\s+solutions?\b|\bdata\s+warehous|\bmeche\b|\bnetwork planning\b')
 TECH_ANCHOR_RE = re.compile(
     r'\b(?:cloud|software|saas|security|cyber\w*|it|network\w*|data|ai|aws|azure|'
     r'gcp|platform)\b')
@@ -741,7 +783,8 @@ EARLYCAREER_SIGNALS = [
     # out, Leidos 'Jr. Security Specialist', now fails WEAK_SECURITY_ROLE_RE.
     'jr',
     # 'Security Analyst, Level I', 'L1 SOC Analyst', 'SOC Analyst L2'.
-    'level i', 'level ii', 'l1', 'l2',
+    # TAP Engineering 'CNO Analyst / Programmer Level 0' is the rung below them.
+    'level i', 'level ii', 'l1', 'l2', 'level 0',
     # A cohort, not the senior title 'Fellow' that SENIORITY_REJECT holds. It
     # keeps Anthropic 'Fellows Program, AI Safety & Security' once AI flat
     # titles need early-career evidence.
@@ -1431,7 +1474,10 @@ FACILITY_CODE_RE = re.compile(r'^[A-Z]{2,}\d[A-Z0-9]*$')
 WORKPLACE_TAG_RE = re.compile(
     r'\s*\((?:hybrid|remote|on-?site|in-?office|office|hq|ghq|external site)\)\s*$',
     re.IGNORECASE)
-OFFICE_AFFIX_RE = re.compile(r'^hq\s*-\s*|\s+office$', re.IGNORECASE)
+WORKPLACE_PREFIX_RE = re.compile(
+    r'^(?:hybrid|on-?site|in-?office)\s*[-–:]?\s+(?!.*\b(?:remote|in|or|at|work)\b)(?=[a-z])',
+    re.IGNORECASE)
+OFFICE_AFFIX_RE = re.compile(r'^hq\s*-\s*|\s+office(?:\s*\([^()]*\))?$', re.IGNORECASE)
 
 # Remote spellings that carry no US token: "Remote-Friendly (Travel-Required)",
 # "Remote (Any State)". A parenthetical naming a region ("Remote (EMEA)") is
@@ -1476,6 +1522,7 @@ SITE_CITY_STORE_RE = re.compile(r'^[A-Z .&\']+,\s*([A-Z .\']+?)\s*-\s*\d+$')
 # there, since bare "New York" shows up in Workday state lists.
 BARE_CITY_STATE = {
     'san francisco': 'CA', 'los angeles': 'CA', 'san jose': 'CA', 'san diego': 'CA',
+    'south san francisco': 'CA',
     'sunnyvale': 'CA', 'palo alto': 'CA', 'mountain view': 'CA', 'menlo park': 'CA',
     'santa clara': 'CA', 'redwood city': 'CA', 'irvine': 'CA', 'sacramento': 'CA',
     'seattle': 'WA', 'redmond': 'WA', 'bellevue': 'WA',
@@ -1528,6 +1575,7 @@ def _normalize_single_location(location):
     # "United States-California-Palmdale" form below still matches.
     location = COUNTRY_PREFIX_RE.sub('', location)
     location = MORE_SITES_RE.sub('', location).strip()
+    location = WORKPLACE_PREFIX_RE.sub('', location)
     # A leading code is a country as often as a state ("IL, Haifa"), so only a
     # city this module already places in that state is rewritten.
     m = STATE_COMMA_CITY_RE.fullmatch(location)
@@ -1696,7 +1744,19 @@ def _normalize_pass(location, mark_us):
     if not location:
         return location
     seen = []
+    pieces = []
     for raw in re.split(r'[;|]', location):
+        # 10a Labs lists its cities with commas: 'Washington DC, San
+        # Francisco, New York' kept the last as a state.
+        cities = [p.strip() for p in raw.split(',')]
+        state_last = re.search(r'\b(?:new york city|nyc), new york$', raw.strip().lower())
+        if len(cities) > 1 and not state_last and all(
+                p.lower() in BARE_CITY_STATE or p.lower() == 'new york'
+                or DC_SPELLING_RE.fullmatch(p) for p in cities):
+            pieces += ['New York, NY' if p.lower() == 'new york' else p for p in cities]
+        else:
+            pieces.append(raw)
+    for raw in pieces:
         if not raw.strip():
             continue
         norm = _normalize_single_location(raw)
@@ -1961,6 +2021,9 @@ ANALYST_TECH_KEYWORDS = {'analyst', 'data analyst', 'researcher'}
 SEC_ENGINEER_RE = re.compile(r'\bsec(?= engineer(?:s|ing)?\b)')
 
 
+SOC_CHIP_RE = re.compile(r'\bSoCs?\b(?!\s+Analyst)')
+
+
 def fold_title(title):
     """The lowercased title with its whitespace collapsed and a spaced '&' read as 'and'.
 
@@ -1973,8 +2036,13 @@ def fold_title(title):
     'sec engineer' is read as 'security engineer' here, before any rule runs,
     so every guard written for the full word holds for the short one:
     'Electronic Sec Engineer I' rejects as 'Electronic Security Engineer I' does.
+
+    'SoC' is a chip and 'SOC' an operations center in every real title that has
+    no other security word, and lowercasing lost the difference: Samsung '2027
+    Summer Intern, SoC Modeling' and Tenstorrent 'Hardware Intern - Architecture,
+    AI HW & SoC (USA)' read as SOC internships.
     """
-    t = ' '.join(title.lower().split()).replace(' & ', ' and ')
+    t = ' '.join(SOC_CHIP_RE.sub('system on chip', title).lower().split()).replace(' & ', ' and ')
     return SEC_ENGINEER_RE.sub('security', t)
 
 
@@ -2007,10 +2075,14 @@ def is_cyber_title(title, security_company=False):
         return True
     if CIP_RE.search(t) and CIP_ROLE_RE.search(t):
         return True
+    if _builds_secure_product(t):
+        return True
     if is_cloud_engineering_title(t) or is_solutions_title(title):
         return True
     if not security_company:
         return False
+    if RESEARCH_INTERN_RE.search(t):
+        return True
     tech = [kw for kw in TECH_KEYWORDS if kw in t]
     if INTEL_SUPPORT_RE.search(t) and all('analyst' in kw for kw in tech):
         return False
@@ -2103,7 +2175,8 @@ def is_security_title(title):
 # adjudicated.
 FACILITY_SECURITY_DESC_RE = re.compile(
     r'nispom|32 cfr (?:part )?117|classified document control'
-    r'|\bbackground investigators?\b|\badjudicators?\b')
+    r'|\bbackground investigators?\b|\badjudicators?\b'
+    r'|\bvisit requests?\b|\bbadge administration\b')
 INFOSEC_TITLE_RE = re.compile(
     r'\b(?:information|systems?|network|cloud|application|data|isso|issm)\b')
 
@@ -2320,14 +2393,14 @@ CLAUSE_REQUIREMENT_RE = re.compile(
 # matter: Northrop's 'Level 2/3 Cyber Systems Engineer - AISR&T Contingent'
 # reads "a Bachelors of Science degree in a STEM field and at least 2 years".
 DEGREE_ALT_RE = re.compile(
-    r"\b(bachelor'?s?|master'?s?|phd|ph\.d|doctorate|associate'?s degree|"
+    r"\b(bachelor'?s?|master'?s?|phd|ph\.d|doctorate|doctoral|associate'?s degree|"
     r"(?:bs|ms)(?= (?:degree|in)\b)|b\.s|m\.s|"
     r"hs diploma|high school|ged|undergraduate|graduate degree|"
     r"advanced degree|in lieu of|in place of|equivalent|additional)\b")
 # A doctoral route sets the floor only when it is the sole route on offer. SEI
 # 'AI Security Researcher' asks BS + 8, MS + 5 or PhD + 2 years, and the PhD
 # route alone read as an early-career floor of 2.
-DOCTORAL_RE = re.compile(r'phd|ph\.d|doctorate')
+DOCTORAL_RE = re.compile(r'phd|ph\.d|doctorate|doctoral')
 # How far back from a count DEGREE_ALT_RE looks, never past the start of the
 # count's own line. Degree routes run long ("a Bachelors of Science degree in
 # a STEM field and at least 5 years"), and the line bound keeps a degree named
@@ -2468,6 +2541,8 @@ def _experience_counts(description):
         # relevant experience"; both counts read as years a degree waives.
         before = low[max(line_start, start - 60):start]
         after = low[end:end + 60]
+        after = after[:min((m.start() for p in (YEARS_RE, SPELLED_YEARS_RE)
+                           for m in p.finditer(after)), default=len(after))]
         if ((DEGREE_SUB_BEFORE_RE.search(before) or DEGREE_SUB_AFTER_RE.search(after))
                 and DEGREE_NOUN_RE.search(low[max(0, start - 110):end + 60])):
             substituted.append(0)   # the degreed route needs no years
@@ -2623,7 +2698,7 @@ def judge_job(title, location, description='', security_company=False,
         # at most two years. A silent description is not evidence: Anthropic
         # says only that years "will correlate with the internal job level",
         # and that put its flat Safeguards titles on the early-career table.
-        elif AI_CATEGORY_RE.search(fold_title(title)) and (
+        elif AI_CATEGORY_RE.search(fold_title(title).replace('ai governance', ' ')) and (
                 permits_early_experience(description)
                 or 0 < required_years(description) <= MAX_ALLOWED_YEARS):
             level = 'earlycareer'

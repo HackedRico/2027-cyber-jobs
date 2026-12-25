@@ -12,6 +12,7 @@ import html
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -791,6 +792,14 @@ def test_simplify_names_each_employer_as_companies_yml_does():
 
 
 
+def test_an_eu_greenhouse_link_names_its_board_owner():
+    owners = sj.board_owners({'greenhouse': [{'name': 'Veeam', 'slug': 'veeamsoftware'}]})
+    check('a Simplify link on the EU host is read as our board',
+          [sj._board_owner(f'https://{host}/veeamsoftware/jobs/1', owners)
+           for host in ('job-boards.eu.greenhouse.io', 'boards.eu.greenhouse.io')],
+          [('Veeam', False)] * 2)
+
+
 def test_simplify_rows_keep_their_board_owners_flag_after_a_rename():
     owners = sj.board_owners({'workday': [
         {'name': 'Entrust Corporation', 'tenant': 'entrust', 'instance': 'wd1',
@@ -970,6 +979,115 @@ def test_scrape_boards_preserves_config_order():
     check('scrape_boards carries the security_company flag',
           [r['security_company'] for r in results], [True, False, False, False, False])
     check('a crashed board contributes no postings', results[3]['jobs'], [])
+
+
+def test_scrape_boards_starts_in_the_order_given():
+    started = []
+
+    def board(name):
+        def run():
+            started.append(name)
+            return [{'id': name}]
+        return sj.BoardTask(name, run, ())
+
+    results = list(sj.scrape_boards([board('A'), board('B'), board('C')], workers=1,
+                                    order=[2, 0, 1]))
+    check('boards start in the given order', started, ['C', 'A', 'B'])
+    check('and still come back in config order', [r['label'] for r in results], ['A', 'B', 'C'])
+
+
+def _mixed_tasks():
+    return [sj.BoardTask('G (greenhouse/g)', sj.scrape_greenhouse, ()),
+            *(sj.BoardTask(f'W{n} (workday/w{n})', sj.scrape_workday, ()) for n in range(12)),
+            sj.BoardTask('Two (workday/two)', sj.scrape_workday, ()),
+            sj.BoardTask('Two (workday/two/Interns)', sj.scrape_workday, ()),
+            sj.BoardTask('O (oracle/o)', sj.scrape_oracle, ()),
+            sj.BoardTask('J (jibe/j)', sj.scrape_jibe, ()),
+            sj.BoardTask('Simplify (simplify/github)', sj.scrape_simplify, ())]
+
+
+def test_asking_order_favours_the_tenant_unanswered_longest():
+    import random
+    tasks = _mixed_tasks()
+    history = {t.label: {'last_answered': '2026-12-22'} for t in tasks}
+    history['W11 (workday/w11)'] = {'last_answered': '2026-11-23'}
+    del history['W10 (workday/w10)']
+    rng = random.Random(7)
+    orders = [sj.asking_order(tasks, history, '2026-12-22', rng=rng) for _ in range(200)]
+    check('every order asks every board once',
+          all(sorted(o) == list(range(len(tasks))) for o in orders), True)
+    check('only Workday boards move',
+          all([o[0], *o[-3:]] == [0, 15, 16, 17] for o in orders), True)
+    first = sj.Counter(tasks[o[1]].label for o in orders)
+    check('the stalest tenant leads most often, then the one with no date',
+          [label for label, _ in first.most_common(2)],
+          ['W11 (workday/w11)', 'W10 (workday/w10)'])
+    # AeroVironment had not answered in a month; a plain sort would give it the
+    # front every run until it did.
+    check('and leaves the lead to others some of the time', len(first) > 2, True)
+    # Days alone gave Booz Allen Hamilton's turns to tenants with no cyber row.
+    even = {t.label: {'last_answered': '2026-12-20'} for t in tasks}
+    orders = [sj.asking_order(tasks, even, '2026-12-22', {'W3': 20, 'G': 50}, rng)
+              for _ in range(200)]
+    first = sj.Counter(tasks[o[1]].label for o in orders)
+    check('among tenants equally stale, the one with rows leads most often',
+          first.most_common(1)[0][0], 'W3 (workday/w3)')
+    check('and rows move no other platform', all(o[0] == 0 for o in orders), True)
+
+
+def test_quick_selection_keeps_the_fast_boards_and_a_few_tenants():
+    tasks = _mixed_tasks()
+    order = [0, *range(14, 0, -1), 15, 16, 17]
+    chosen, starts, unasked = sj.quick_selection(tasks, order)
+    labels = [t.label for t in chosen]
+    check('the searched platforms and Jibe are left out',
+          [x for x in labels if 'workday' not in x],
+          ['G (greenhouse/g)', 'Simplify (simplify/github)'])
+    check('the tenants at the front of the order are the ones asked',
+          [chosen[i].label for i in starts][1:9],
+          [tasks[i].label for i in order[1:9]])
+    check('boards stay in config order', labels, [t.label for t in tasks if t.label in labels])
+    check('a company with a board left out is unasked', {'O', 'J', 'W0', 'W5'} <= unasked, True)
+    check('and one asked in full is not', 'W11' in unasked, False)
+    chosen, _, unasked = sj.quick_selection(tasks, [0, 14, *range(1, 14), 15, 16, 17])
+    check('a company with one of its two boards asked is still unasked',
+          ('Two (workday/two/Interns)' in [t.label for t in chosen], 'Two' in unasked),
+          (True, True))
+
+
+def test_quick_scrape_holds_simplify_copies_of_boards_it_left_out():
+    raw = [{'company': 'Acme', 'board': 'Greenhouse'}, {'company': 'Acme', 'board': 'Simplify'},
+           {'company': 'Boeing', 'board': 'Simplify'}, {'company': 'Seagate', 'board': 'Simplify'}]
+    check('a Simplify posting waits while its employer has a board unasked',
+          [j['company'] for j in sj.uncovered_simplify_jobs(raw, {'Boeing '})
+           if j['board'] == 'Simplify'], ['Seagate'])
+
+
+def test_save_answers_records_answers_alone():
+    original = sj.BOARD_BASELINE_FILE
+    with tempfile.TemporaryDirectory() as folder:
+        try:
+            sj.BOARD_BASELINE_FILE = Path(folder) / 'baseline.json'
+            sj.BOARD_BASELINE_FILE.write_text(json.dumps({
+                'A (greenhouse/a)': {'count': 3, 'zero_runs': 5, 'empty_runs': 5,
+                                     'last_nonzero': '2026-12-01', 'last_answered': '2026-12-20'},
+                'B (workday/b)': {'count': 9, 'zero_runs': 4, 'empty_runs': 0,
+                                  'last_nonzero': '2026-12-01', 'last_answered': '2026-12-01'},
+                'C (oracle/c)': {'count': 2, 'zero_runs': 0, 'empty_runs': 0,
+                                 'last_nonzero': '2026-12-21', 'last_answered': '2026-12-21'}}))
+            before = sj.load_board_baseline()
+            sj.save_answers([{'label': 'A (greenhouse/a)', 'status': 'ok', 'count': 4},
+                             {'label': 'B (workday/b)', 'status': 'FAILED', 'count': 0}],
+                            '2026-12-22')
+            after = sj.load_board_baseline()
+        finally:
+            sj.BOARD_BASELINE_FILE = original
+    check('an answer clears the streaks and stamps the day',
+          (after['A (greenhouse/a)']['zero_runs'], after['A (greenhouse/a)']['last_answered']),
+          (0, '2026-12-22'))
+    check('a failure and an unasked board keep their entries',
+          [after[k] for k in ('B (workday/b)', 'C (oracle/c)')],
+          [before[k] for k in ('B (workday/b)', 'C (oracle/c)')])
 
 
 def test_build_tasks_honors_board_and_limit():
@@ -1471,6 +1589,107 @@ def test_workday_total_only_on_first_page():
           any(j.get('partial_sweep') for j in jobs), False)
     check('workday url keeps the board segment', jobs[0]['url'],
           'https://t.wd5.myworkdayjobs.com/B/job/Austin-TX/Acct_R0')
+
+
+@responses.activate
+def test_workday_reads_each_new_description_then_every_term():
+    """A tenant that refuses after a few requests has still shown each term's newest."""
+    asked = []
+
+    def answer(request):
+        if request.method == 'GET':
+            asked.append('detail')
+            return (200, {}, json.dumps({'jobPostingInfo': {
+                'location': 'Austin, TX', 'jobDescription': 'Defend networks.'}}))
+        body = json.loads(request.body)
+        asked.append((body['searchText'], body['offset']))
+        if body['offset']:
+            return (429, {'cf-mitigated': 'challenge'}, '')
+        slug = body['searchText'].replace(' ', '-')
+        rows = [{'title': f'Accountant {n}', 'externalPath': f'/job/Austin-TX/{slug}-{n}',
+                 'locationsText': 'Austin, TX'} for n in range(20)]
+        if body['searchText'] == 'new grad':
+            rows[0]['title'] = 'Cybersecurity Analyst New Grad'
+        return (200, {}, json.dumps({'total': 100, 'jobPostings': rows}))
+
+    responses.add_callback(responses.POST, WD_API, callback=answer)
+    responses.add_callback(responses.GET, sj.re.compile(r'https://t\.wd5\..*'), callback=answer)
+    sj._described.clear()
+    jobs = sj.scrape_workday('X', 't', 'wd5', 'B')
+    terms = ['cyber', 'security', 'cloud engineer', 'new grad', 'early career']
+    check('the first page of every term, a new candidate as it turns up, then page two',
+          asked, [(t, 0) for t in terms[:4]] + ['detail', (terms[4], 0), ('cyber', 20)])
+    found = next(j for j in jobs if 'New Grad' in j['title'])
+    check('the candidate has its description though the sweep was cut short',
+          (found['description'], found['partial_sweep'], 'detail_failed' in found),
+          ('Defend networks.', True, False))
+    check('no internal field reaches a posting', any('_path' in j for j in jobs), False)
+
+
+@responses.activate
+def test_a_strict_workday_tenant_gives_up_one_new_posting_a_run():
+    """The institute's 'AI Red Team Engineer' was found and dropped 35 runs in a row."""
+    left = []
+    asked = []
+
+    def answer(request):
+        if not left:
+            return (429, {'cf-mitigated': 'challenge'}, '')
+        left.pop()
+        if request.method == 'GET':
+            asked.append(request.url.rsplit('_', 1)[1])
+            return (200, {}, json.dumps({'jobPostingInfo': {
+                'location': 'Austin, TX', 'jobDescription': 'Entry level.'}}))
+        rows = [{'title': f'Security Engineer II - Team {n}', 'locationsText': 'Austin, TX',
+                 'externalPath': f'/job/Austin-TX/Eng_R{n}'} for n in range(3)]
+        return (200, {}, json.dumps({'total': 3, 'jobPostings': rows}))
+
+    responses.add_callback(responses.POST, WD_API, callback=answer)
+    responses.add_callback(responses.GET, sj.re.compile(r'https://t\.wd5\..*'), callback=answer)
+    sj._described.clear()
+
+    def run(answers):
+        sj._refused_hosts.clear()
+        left[:] = [1] * answers
+        asked.clear()
+        jobs = sj.scrape_workday('X', 't', 'wd5', 'B')
+        return list(asked), sum('description' in j for j in jobs)
+
+    try:
+        # Two answers a run: one search and one description.
+        check('each run reads the next posting, not the first one again',
+              [run(2) for _ in range(3)], [(['R0'], 1), (['R1'], 1), (['R2'], 1)])
+        for day, n in (('2026-09-03', 0), ('2026-09-01', 1), ('2026-09-02', 2)):
+            url = f'https://t.wd5.myworkdayjobs.com/B/job/Austin-TX/Eng_R{n}'
+            key = sj.posting_key('Workday', url)
+            check(f'R{n} is remembered by its req id', key in sj._described, True)
+            sj._described[key] = day
+        check('with nothing new, every search goes first and then the longest unread',
+              run(6), (['R1'], 1))
+        check('a tenant that answers everything still gives every description', run(20)[1], 3)
+    finally:
+        sj._refused_hosts.clear()
+        sj._described.clear()
+
+
+def test_described_file_round_trip():
+    original = sj.DESCRIBED_FILE
+    with tempfile.TemporaryDirectory() as folder:
+        sj.DESCRIBED_FILE = Path(folder) / 'data' / 'described.json'
+        try:
+            readings = {'Workday|R1|a': {'by': 'reader', 'read': '2026-09-20'},
+                        'Workday|R2|a': {'by': 'title-reader', 'read': '2026-09-20'},
+                        'Workday|R3|a': {'by': 'reader', 'read': '2026-09-20'},
+                        'Greenhouse|4|b': {'by': 'reader', 'read': '2026-09-20'}}
+            check('a posting read by its title alone still wants its description',
+                  sorted(sj.load_described(readings)), ['Workday|R1|a', 'Workday|R3|a'])
+            sj.save_described({'Workday|R1|a': '2026-09-30', 'Workday|R9|a': '2026-01-01'},
+                              '2026-10-01')
+            check('the file wins over the reading, and old entries are dropped',
+                  sj.load_described(readings),
+                  {'Workday|R1|a': '2026-09-30', 'Workday|R3|a': '2026-09-20'})
+        finally:
+            sj.DESCRIBED_FILE = original
 
 
 @responses.activate
@@ -2680,6 +2899,21 @@ def _workable_job(shortcode, title, *sites, telecommuting=False, city='', state=
 
 
 US_ANYWHERE = ('United States', 'US', '', None, False)
+
+
+@responses.activate
+def test_workable_joins_the_sites_of_one_req():
+    """Saalex 'Cybersecurity Engineer I' came back once for each of its two cities."""
+    title = 'Cybersecurity Engineer I'
+    responses.get(WORKABLE_API, json={'name': 'Saalex', 'jobs': [
+        _workable_job('7EC6013170', title, city='Tidewater', state='Virginia'),
+        _workable_job('A1B2C3D4E5', 'Help Desk Analyst', city='Austin', state='Texas'),
+        _workable_job('7EC6013170', title, city='San Diego', state='California'),
+        _workable_job('7EC6013170', title, city='San Diego', state='California')]})
+    check('one posting per req, holding every site',
+          [(j['title'], j['location']) for j in sj.scrape_workable('Saalex', 'trailofbits')],
+          [(title, 'Tidewater, Virginia; San Diego, California'),
+           ('Help Desk Analyst', 'Austin, Texas')])
 
 
 @responses.activate
@@ -4208,7 +4442,8 @@ def test_main_judges_a_simplify_row_under_its_renamed_owners_flag():
           {('TikTok — Machine Learning Engineer Intern - Trust and Safety', 'not-cyber'): 1})
 
 
-def _run_main(companies, listings, argv, seen=None):
+def _run_main(companies, listings, argv, seen=None, baseline=None):
+    # `baseline`, a dict, is the stored board history, and holds the run's afterwards.
     import contextlib
     import io
     saved = (sj.LISTINGS_FILE, sj.SEEN_JOBS_FILE, sj.BOARD_BASELINE_FILE,
@@ -4218,6 +4453,9 @@ def _run_main(companies, listings, argv, seen=None):
         (tmp / 'companies.yml').write_text(companies)
         (tmp / 'listings.json').write_text(json.dumps(listings))
         (tmp / 'seen_jobs.json').write_text(json.dumps(seen or {}))
+        (tmp / 'board_baseline.json').write_text(json.dumps(baseline or {}))
+        # A full run also writes health.json, by its path in the repo.
+        (tmp / '.github' / 'data').mkdir(parents=True)
         out = io.StringIO()
         try:
             os.chdir(tmp)
@@ -4229,11 +4467,158 @@ def _run_main(companies, listings, argv, seen=None):
             with contextlib.redirect_stdout(out):
                 sj.main()
             after = json.loads((tmp / 'listings.json').read_text())
+            if baseline is not None:
+                baseline.update(json.loads((tmp / 'board_baseline.json').read_text()))
         finally:
             (sj.LISTINGS_FILE, sj.SEEN_JOBS_FILE, sj.BOARD_BASELINE_FILE,
              sj.rebuild_readme.main, sys.argv, cwd) = saved
             os.chdir(cwd)
     return out.getvalue(), after
+
+
+@responses.activate
+def test_quick_run_judges_only_the_boards_it_asked():
+    """A quick run leaves Oracle out, and Acme's Oracle rows must not read as gone."""
+    responses.get('https://boards-api.greenhouse.io/v1/boards/acme/jobs', json={'jobs': [
+        {'id': 7, 'title': 'SOC Analyst I', 'location': {'name': 'Austin, TX'},
+         'absolute_url': 'https://boards.greenhouse.io/acme/jobs/7', 'content': 'Entry level.'}]})
+    responses.post(re.compile(r'https://gone\.wd1\.myworkdayjobs\.com/.*'), status=404)
+    responses.get(re.compile(r'https://acme\.fa\.us2\.oraclecloud\.com/.*'), status=404)
+    companies = ('greenhouse:\n  - name: Acme\n    slug: acme\n'
+                 'workday:\n  - name: Gone\n    tenant: gone\n    instance: wd1\n    board: Ext\n'
+                 'oracle:\n  - name: Acme\n    host: acme.fa.us2.oraclecloud.com\n    site: CX\n')
+    rows = [_stored('Acme', 'Cyber Analyst I', 5, source='Oracle', missing_since='2026-01-01',
+                    url='https://acme.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/'
+                        'sites/CX/job/5'),
+            _stored('Gone', 'Cyber Analyst I', 6, source='Workday',
+                    url='https://gone.wd1.myworkdayjobs.com/Ext/job/Austin-TX/Analyst_R6')]
+    old = {'count': 4, 'zero_runs': 2, 'empty_runs': 0, 'last_nonzero': '2026-01-01',
+           'last_answered': '2026-01-01'}
+    given = {}
+    real = (sj.asking_order, sj.uncovered_simplify_jobs)
+
+    def order(tasks, history, today, posted=None, **kw):
+        given['posted'] = dict(posted or {})
+        return real[0](tasks, history, today, posted, **kw)
+
+    def uncovered(raw_jobs, unasked=frozenset()):
+        given['unasked'] = set(unasked)
+        return real[1](raw_jobs, unasked)
+
+    runs = {}
+    sj.asking_order, sj.uncovered_simplify_jobs = order, uncovered
+    try:
+        for argv in (['--quick'], []):
+            sj._refused_hosts.clear()
+            baseline = {label: dict(old) for label in
+                        ('Acme (greenhouse/acme)', 'Gone (workday/gone)')}
+            _, after = _run_main(companies, [dict(r) for r in rows], argv, baseline=baseline)
+            runs[bool(argv)] = {(r['company'], r['source']): r for r in after}, baseline
+            if argv:
+                quick_given = dict(given)
+    finally:
+        sj.asking_order, sj.uncovered_simplify_jobs = real
+    quick, baseline = runs[True]
+    check('a quick run leaves a row of an unasked board as it was',
+          quick[('Acme', 'Oracle')], rows[0])
+    check('and closes no row for a long-silent host',
+          bool(quick[('Gone', 'Workday')].get('closed')), False)
+    check('a full run does close that one, so the check above means something',
+          bool(runs[False][0].get(('Gone', 'Workday'), {'closed': True}).get('closed')), True)
+    check('a quick run still adds what it finds', ('Acme', 'Greenhouse') in quick, True)
+    check('it records the board that answered and counts no failure',
+          (baseline['Acme (greenhouse/acme)']['last_answered'] > '2026-01-01',
+           baseline['Gone (workday/gone)']), (True, old))
+    check('it holds the Simplify postings of the companies it left out',
+          quick_given['unasked'], {'Acme'})
+    check('it draws the Workday order by the rows each employer has',
+          quick_given['posted'], {'Acme': 1, 'Gone': 1})
+
+
+def _run_pair(companies, rows, argv, baseline, answers, first):
+    # One quick or full run with only one Workday place on a quick one. `answers`
+    # maps a board's label to its postings, None for a board that fails, and
+    # `first` is the board that goes first. Returns (output, rows, start order).
+    started = []
+
+    def order(tasks, *args, **kw):
+        return sorted(range(len(tasks)), key=lambda i: tasks[i].label != first)
+
+    def boards(tasks, order=None):
+        started.extend(tasks[i].label for i in order or () if tasks[i].label in answers)
+        return real[1](tasks, order=order)
+
+    def board(task):
+        jobs = answers.get(task.label, [])
+        return {'label': task.label, 'security_company': False, 'refused': False,
+                'seconds': 0.0, 'jobs': [dict(j) for j in jobs or []], 'count': len(jobs or []),
+                'status': 'FAILED' if jobs is None else 'ok' if jobs else 'zero'}
+
+    real = (sj.asking_order, sj.scrape_boards, sj.run_board, sj.QUICK_WORKDAY_TENANTS,
+            sj.workday_posting)
+    sj.asking_order, sj.scrape_boards, sj.run_board = order, boards, board
+    sj.QUICK_WORKDAY_TENANTS = 1
+    sj.workday_posting = lambda url: (None, None)
+    try:
+        out, after = _run_main(companies, [dict(r) for r in rows], argv, baseline=baseline)
+    finally:
+        (sj.asking_order, sj.scrape_boards, sj.run_board, sj.QUICK_WORKDAY_TENANTS,
+         sj.workday_posting) = real
+    return out, after, started
+
+
+def test_quick_run_never_closes_a_row_of_the_board_it_left_out():
+    """GDIT, Boeing, PwC and Kyndryl each have two Workday boards."""
+    companies = ('workday:\n  - name: GDIT\n    tenant: gdit\n    instance: wd5\n    board: Main\n'
+                 '  - name: GDIT\n    tenant: gdit\n    instance: wd5\n    board: Early\n')
+    main, early = 'GDIT (workday/gdit)', 'GDIT (workday/gdit/Early)'
+
+    def job(board, n, title='Cyber Analyst I'):
+        url = f'https://gdit.wd5.myworkdayjobs.com/{board}/job/Austin-TX/Analyst_R{n}'
+        return _live('GDIT', title, n, 'Entry level.', url=url, board='Workday')
+
+    held = job('Main', 1)
+    rows = [_stored('GDIT', 'Cyber Analyst I', 1, source='Workday', url=held['url'],
+                    missing_since='2026-01-01')]
+    entry = {'count': 5, 'zero_runs': 0, 'empty_runs': 0, 'last_nonzero': '2026-09-30',
+             'last_answered': '2026-09-30'}
+    silent = {**entry, 'count': 0, 'zero_runs': 40, 'empty_runs': 40}
+    for name, answer in (('answers', [job('Early', 9, 'Chef')]), ('is long silent', [])):
+        baseline = {main: dict(entry), early: dict(entry if answer else silent)}
+        _, after, asked = _run_pair(companies, rows, ['--quick'], baseline,
+                                    {main: [held], early: answer}, early)
+        check(f'the quick run asked the sibling alone (it {name})', asked, [early])
+        check(f'and left the other board\u2019s row as it was (sibling {name})', after, rows)
+        check('an empty answer moves the day it answered and no streak',
+              (baseline[early]['last_answered'], baseline[early]['empty_runs']),
+              ('2026-10-01', 0 if answer else 40))
+    _, after, asked = _run_pair(companies, rows, [], {main: dict(entry), early: dict(entry)},
+                                {main: [], early: [job('Early', 9, 'Chef')]}, early)
+    check('main starts the boards in the order asking_order gives', asked[0], early)
+    check('a full run that finds the req gone does close it', bool(after[0].get('closed')), True)
+
+
+def test_quick_run_leaves_a_renamed_company_to_the_full_one():
+    url = 'https://x.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5'
+    companies = 'oracle:\n  - name: NewCo\n    host: x.fa.us2.oraclecloud.com\n    site: CX\n'
+    rows = [_stored('OldCo', 'Cyber Analyst I', 5, source='Oracle', url=url)]
+    answers = {'NewCo (oracle/x.fa.us2.oraclecloud.com/CX)': [
+        _live('NewCo', 'Cyber Analyst I', 5, 'Entry level.', url=url, board='Oracle')]}
+    _, after, asked = _run_pair(companies, rows, ['--quick'], {}, answers, '')
+    check('a quick run that asked nobody keeps the old name open', (asked, after), ([], rows))
+    _, after, _ = _run_pair(companies, rows, [], {}, answers, '')
+    check('the full run renames the row',
+          [(r['company'], r.get('closed')) for r in after], [('NewCo', None)])
+
+
+def test_quick_dry_run_writes_nothing():
+    baseline = {'Acme (greenhouse/acme)': {'count': 1, 'zero_runs': 3, 'empty_runs': 3,
+                                           'last_nonzero': '2026-01-01',
+                                           'last_answered': '2026-01-01'}}
+    before = json.loads(json.dumps(baseline))
+    _run_pair('greenhouse:\n  - name: Acme\n    slug: acme\n', [], ['--quick', '--dry-run'],
+              baseline, {'Acme (greenhouse/acme)': [_live('Acme', 'SOC Analyst I', 1)]}, '')
+    check('a quick dry run leaves the baseline alone', baseline, before)
 
 
 def test_insert_readds_a_dropped_row_while_its_posting_is_live():
@@ -4765,6 +5150,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_retire_vanished_listings,
            test_retire_vanished_needs_the_whole_board_not_one_posting,
            test_simplify_names_each_employer_as_companies_yml_does,
+           test_an_eu_greenhouse_link_names_its_board_owner,
            test_simplify_rows_keep_their_board_owners_flag_after_a_rename,
            test_main_judges_a_simplify_row_under_its_renamed_owners_flag,
            test_simplify_fails_whole_when_one_file_fails,
@@ -4773,11 +5159,23 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_retire_vanished_judges_simplify_rows_by_the_whole_feed,
            test_repair_broken_locations,
            test_scrape_boards_preserves_config_order,
+           test_scrape_boards_starts_in_the_order_given,
+           test_asking_order_favours_the_tenant_unanswered_longest,
+           test_quick_run_judges_only_the_boards_it_asked,
+           test_quick_run_never_closes_a_row_of_the_board_it_left_out,
+           test_quick_run_leaves_a_renamed_company_to_the_full_one,
+           test_quick_dry_run_writes_nothing,
+           test_quick_selection_keeps_the_fast_boards_and_a_few_tenants,
+           test_quick_scrape_holds_simplify_copies_of_boards_it_left_out,
+           test_save_answers_records_answers_alone,
            test_build_tasks_honors_board_and_limit, test_board_health_streaks,
            test_board_health_migrates_and_survives_a_corrupt_baseline,
            test_compare_runs_reports_flips_only,
            test_check_links_closes_after_two_dead_days,
-           test_workday_total_only_on_first_page, test_workday_flags_a_cut_short_sweep,
+           test_workday_total_only_on_first_page,
+           test_workday_reads_each_new_description_then_every_term,
+           test_a_strict_workday_tenant_gives_up_one_new_posting_a_run,
+           test_described_file_round_trip, test_workday_flags_a_cut_short_sweep,
            test_workday_counts_what_each_term_costs_and_finds,
            test_report_workday_terms_sums_each_term_over_tenants,
            test_incomplete_sweep_with_no_answer_retires_nothing_yet,
@@ -4811,6 +5209,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_main_writes_run_events_with_inserted_row,
            test_main_stamps_twins_before_the_purge,
            test_workable_reads_locations_and_description,
+           test_workable_joins_the_sites_of_one_req,
            test_lever_appends_lists_to_description,
            test_smartrecruiters_fetches_descriptions_for_candidates,
            test_oracle_and_smartrecruiters_use_the_security_flag,

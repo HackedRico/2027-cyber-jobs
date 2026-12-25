@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Start the scrape once a daily slot has passed with no run for it.
+"""Start a scrape once a slot has passed with no run for it.
+
+A full scrape has two slots a day and a quick one six between them. A full run
+serves a quick slot, a quick run never serves a full one, and a full slot that
+is still waiting goes first.
 
 GitHub starts a scheduled workflow hours after its cron time: over 30 days
 the 11:17 UTC scrape started a median 5.9 hours late and never less than 2.9,
@@ -25,9 +29,17 @@ from datetime import UTC, datetime, timedelta
 
 from health_check import GitHub
 
-# Daily scrape times, UTC, as (hour, minute).
+# Daily scrape times, UTC, as (hour, minute). A quick scrape reads the boards
+# that answer in a request or two (`scrape_jobs.QUICK_SCRAPERS`), so a role on
+# Greenhouse, Ashby, Lever, Amazon or Simplify lands within hours of posting
+# without asking the slower sites more than twice a day.
 SLOTS = ((11, 17), (23, 17))
+QUICK_SLOTS = ((2, 17), (5, 17), (8, 17), (14, 17), (17, 17), (20, 17))
 SCRAPE_WORKFLOW = 'scrape-jobs.yml'
+# The run-name scrape-jobs.yml gives a quick scrape. The run list carries no
+# inputs, so the title is all that tells the two kinds apart.
+QUICK_TITLE = 'Quick Scrape'
+FULL, QUICK = 'full', 'quick'
 # The workflows that follow a writer through workflow_run, and whether each
 # runs after a scrape that did not succeed. A failed scrape pushed nothing for
 # Pages to publish, and is what the health check is there to report.
@@ -45,11 +57,11 @@ CONFIRM_TRIES = 10
 CONFIRM_DELAY = 3
 
 
-def latest_slot(now):
-    """The most recent slot time at or before `now`."""
+def latest_slot(now, slots=SLOTS):
+    """The most recent of `slots` at or before `now`."""
     candidates = [(now - timedelta(days=back)).replace(hour=hour, minute=minute,
                                                        second=0, microsecond=0)
-                  for back in (0, 1) for hour, minute in SLOTS]
+                  for back in (0, 1) for hour, minute in slots]
     return max(t for t in candidates if t <= now)
 
 
@@ -58,15 +70,29 @@ def _created(run):
     return datetime.fromisoformat(value.replace('Z', '+00:00')) if value else None
 
 
-def scrape_is_due(now, runs):
-    """True when no scrape run, in any state, was created since the latest slot.
+def is_quick(run):
+    """Whether a scrape run was a quick one."""
+    return run.get('display_title') == QUICK_TITLE
 
-    A queued, running, failed or cancelled run counts: the slot got its run,
-    and health_check.py reports a failure. So does a run someone dispatched by
-    hand after the slot.
+
+def _ran_since(slot, runs):
+    return any(t and t >= slot for t in map(_created, runs))
+
+
+def scrape_due(now, runs):
+    """The kind of scrape to start now, FULL or QUICK, or None when no slot waits.
+
+    A slot is served by a run in any state created since it: a queued,
+    running, failed or cancelled run counts, and health_check.py reports a
+    failure. So does a run someone dispatched by hand. A full scrape serves a
+    quick slot, but a quick one never serves a full slot, or a late tick that
+    came after the next quick slot would skip the full scrape for the day.
     """
-    slot = latest_slot(now)
-    return not any(t and t >= slot for t in map(_created, runs))
+    if not _ran_since(latest_slot(now), [r for r in runs if not is_quick(r)]):
+        return FULL
+    if not _ran_since(latest_slot(now, SLOTS + QUICK_SLOTS), runs):
+        return QUICK
+    return None
 
 
 def workflow_runs(gh, workflow):
@@ -80,8 +106,9 @@ def scrape_runs(gh):
     return workflow_runs(gh, SCRAPE_WORKFLOW)
 
 
-def _dispatch(gh, workflow):
-    gh.call('POST', gh.repo_path(f'/actions/workflows/{workflow}/dispatches'), {'ref': 'main'})
+def _dispatch(gh, workflow, inputs=None):
+    body = {'ref': 'main', **({'inputs': inputs} if inputs else {})}
+    gh.call('POST', gh.repo_path(f'/actions/workflows/{workflow}/dispatches'), body)
 
 
 def _finished(run):
@@ -95,17 +122,19 @@ def followers_due(scrapes, follower_runs):
     `follower_runs` maps each follower's file name to its recent runs. A
     follower run in any state created after the scrape finished counts, so one
     that workflow_run started for a scrape dispatched by hand is not doubled,
-    and neither is one an earlier tick dispatched.
+    and neither is one an earlier tick dispatched. Pages looks for the newest
+    successful scrape past any failed one, or a quick scrape that failed an hour
+    after a full one would leave the full one's rows unpublished.
     """
-    done = next((r for r in scrapes if r.get('status') == 'completed' and _finished(r)), None)
-    if done is None:
-        return []
-    finished = _finished(done)
+    finished = [r for r in scrapes if r.get('status') == 'completed' and _finished(r)]
     due = []
     for workflow, after_failure in FOLLOWERS.items():
-        if done.get('conclusion') != 'success' and not after_failure:
+        done = next((r for r in finished
+                     if after_failure or r.get('conclusion') == 'success'), None)
+        if done is None:
             continue
-        if not any(t and t >= finished for t in map(_created, follower_runs.get(workflow, []))):
+        since = _finished(done)
+        if not any(t and t >= since for t in map(_created, follower_runs.get(workflow, []))):
             due.append(workflow)
     return due
 
@@ -119,24 +148,25 @@ def follow_up(gh):
 
 
 def _slot_run_finished(now, runs):
-    slot = latest_slot(now)
+    slot = latest_slot(now, SLOTS + QUICK_SLOTS)
     run = next((r for r in runs if _created(r) and _created(r) >= slot), None)
     return run is not None and run.get('status') == 'completed'
 
 
 def tick(gh, now, wait=time.sleep):
-    """Dispatch the scrape if its slot is due, then any follower that is due.
+    """Dispatch the scrape that is due, then any follower that is due.
 
     Returns (outcome, followers): outcome is 'not-due', 'started' or
     'unconfirmed', and followers lists the workflows dispatched.
     """
     outcome = 'not-due'
-    if scrape_is_due(now, scrape_runs(gh)):
-        _dispatch(gh, SCRAPE_WORKFLOW)
+    kind = scrape_due(now, scrape_runs(gh))
+    if kind:
+        _dispatch(gh, SCRAPE_WORKFLOW, {'quick': 'true'} if kind == QUICK else None)
         outcome = 'unconfirmed'
         for _ in range(CONFIRM_TRIES):
             wait(CONFIRM_DELAY)
-            if not scrape_is_due(now, scrape_runs(gh)):
+            if scrape_due(now, scrape_runs(gh)) != kind:
                 outcome = 'started'
                 break
         if outcome == 'started':
@@ -154,7 +184,8 @@ def main():
         sys.exit('GITHUB_TOKEN and GITHUB_REPOSITORY are required')
     now = datetime.now(UTC)
     outcome, followers = tick(GitHub(token, repo), now)
-    print(f'{now:%Y-%m-%d %H:%M} UTC, slot {latest_slot(now):%Y-%m-%d %H:%M}: {outcome}, '
+    slot = latest_slot(now, SLOTS + QUICK_SLOTS)
+    print(f'{now:%Y-%m-%d %H:%M} UTC, slot {slot:%Y-%m-%d %H:%M}: {outcome}, '
           f'followers started: {", ".join(followers) or "none"}')
     # The dispatch was accepted but no run appeared. Fail so the tick shows
     # red; the next tick dispatches again if the run never arrives.
