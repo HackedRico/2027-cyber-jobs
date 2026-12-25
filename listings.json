@@ -54,10 +54,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10444035/security-engineer-ii-amazon-stores-security-healthcare",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-07-12",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Amazon",
@@ -190,7 +191,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510",
     "source": "Workday",
     "date_added": "2026-07-17",
-    "missing_since": "2026-12-22"
+    "missing_since": "2026-12-22",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "ReliaQuest",
@@ -368,19 +370,6 @@
     "date_added": "2026-07-22",
     "closed": true,
     "closed_date": "2026-12-20"
-  },
-  {
-    "company": "Chainalysis",
-    "role": "Software Engineer II, Gov Systems",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": true,
-    "url": "",
-    "source": "Ashby",
-    "date_added": "2026-07-23",
-    "closed": true,
-    "closed_date": "2026-10-25"
   },
   {
     "company": "NVIDIA",
@@ -687,19 +676,6 @@
   },
   {
     "company": "Amentum",
-    "role": "Cyber Security Analyst 1",
-    "location": "Waimea, HI",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-25"
-  },
-  {
-    "company": "Amentum",
     "role": "Cyber Intelligence Analyst \u2013 Junior",
     "location": "Washington, DC",
     "type": "earlycareer",
@@ -827,19 +803,6 @@
     "date_added": "2026-09-08"
   },
   {
-    "company": "Rapid7",
-    "role": "Security Operations Analyst II",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-08",
-    "closed": true,
-    "closed_date": "2026-10-25"
-  },
-  {
     "company": "Tanium",
     "role": "Technical Support Engineer (TSE) Intern",
     "location": "Addison, TX",
@@ -865,19 +828,6 @@
     "twin": 1,
     "closed": true,
     "closed_date": "2026-11-02"
-  },
-  {
-    "company": "Immuta",
-    "role": "Full-Stack Engineering Internship - Summer 2027",
-    "location": "Columbus, OH",
-    "type": "intern",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Lever",
-    "date_added": "2026-09-09",
-    "closed": true,
-    "closed_date": "2026-10-25"
   },
   {
     "company": "Immuta",
@@ -1193,7 +1143,8 @@
     "clearance": false,
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344",
     "source": "Workday",
-    "date_added": "2026-09-18"
+    "date_added": "2026-09-18",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Tanium",
@@ -1353,7 +1304,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01877893",
     "source": "Phenom",
-    "date_added": "2026-09-24"
+    "date_added": "2026-09-24",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -1494,7 +1446,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1558,7 +1511,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1609,7 +1563,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1621,7 +1576,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1633,7 +1589,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249131-1",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1645,7 +1602,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-IT-Policy-Intern_R0249077",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1657,7 +1615,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249083",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Draper",
@@ -1746,7 +1705,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01872177",
     "source": "Phenom",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "AeroVironment",
@@ -2053,8 +2013,7 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29",
-    "missing_since": "2026-12-24"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Software Engineering Institute",
@@ -2511,10 +2470,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21624",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-09-30",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Tenable",
@@ -2779,7 +2739,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0241650",
     "source": "Workday",
     "date_added": "2026-10-02",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "CACI",
@@ -3364,7 +3325,8 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect---Graduate-Intern_JR0287524",
     "source": "Workday",
     "date_added": "2026-10-05",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Intel",
@@ -3376,7 +3338,8 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect-Graduate-Intern_JR0287530",
     "source": "Workday",
     "date_added": "2026-10-05",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Northrop Grumman",
@@ -3462,7 +3425,8 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Solution-Architect---Graduate-Intern_JR0287531",
     "source": "Workday",
     "date_added": "2026-10-06",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Northrop Grumman",
@@ -3787,7 +3751,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01881403",
     "source": "Phenom",
-    "date_added": "2026-10-10"
+    "date_added": "2026-10-10",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -4666,7 +4631,8 @@
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588",
     "source": "Workday",
     "date_added": "2026-10-22",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "BDO",
@@ -5121,7 +5087,8 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Cyber-Security-Intern---Lexington--MA_R0252278",
     "source": "Workday",
     "date_added": "2026-10-26",
-    "missing_since": "2026-12-14"
+    "missing_since": "2026-12-14",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Aerospace Corporation",
@@ -5310,10 +5277,11 @@
     "type": "earlycareer",
     "category": "GRC & Risk",
     "clearance": true,
-    "url": "https://jobs.baesystems.com/global/en/job/131921BR",
+    "url": "",
     "source": "Phenom",
     "date_added": "2026-10-27",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Johns Hopkins APL",
@@ -5560,7 +5528,8 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Saipan-Northern-Mariana-Islands/Associate-Triage-Analyst_R14923-1",
     "source": "Workday",
     "date_added": "2026-10-30",
-    "missing_since": "2026-12-21"
+    "missing_since": "2026-12-21",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -5571,7 +5540,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01885961",
     "source": "Phenom",
-    "date_added": "2026-10-30"
+    "date_added": "2026-10-30",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -5862,7 +5832,8 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Colorado/Associate-Triage-Analyst_R14848-1",
     "source": "Workday",
     "date_added": "2026-11-05",
-    "missing_since": "2026-12-21"
+    "missing_since": "2026-12-21",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Amazon",
@@ -6701,10 +6672,11 @@
     "type": "earlycareer",
     "category": "Identity & IAM",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Anduril",
@@ -7325,10 +7297,11 @@
     "type": "earlycareer",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38627",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Microsoft",
@@ -7551,10 +7524,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://salt.security/job-board?gh_jid=5301012007",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-19",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Lockheed Martin",
@@ -8538,10 +8512,11 @@
     "type": "earlycareer",
     "category": "Threat Intelligence",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8493906002",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-12-14",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "SAIC",
@@ -8695,10 +8670,11 @@
     "type": "intern",
     "category": "Cloud Engineering",
     "clearance": false,
-    "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967614003",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Genuine Parts Company",
@@ -8969,7 +8945,8 @@
     "clearance": false,
     "url": "https://lifeattiktok.com/search/7670387719826786565",
     "source": "Simplify",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "missing_since": "2026-12-25"
   },
   {
     "company": "ByteDance",
@@ -9208,10 +9185,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://microsoft.eightfold.ai/careers/job/1970393557114594",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-12-17",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Amazon",
@@ -10067,10 +10045,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000148918178",
+    "url": "",
     "source": "SmartRecruiters",
     "date_added": "2026-12-20",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "ProArch",
@@ -10201,10 +10180,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-20",
-    "missing_since": "2026-12-22"
+    "closed": true,
+    "closed_date": "2026-12-25"
   },
   {
     "company": "Idaho National Laboratory",
@@ -10314,7 +10294,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01892135",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -10325,7 +10306,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01890071",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -10336,7 +10318,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01892210",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -10348,7 +10331,8 @@
     "url": "https://careers.rtx.com/global/en/job/01894249",
     "source": "Phenom",
     "date_added": "2026-12-20",
-    "missing_since": "2026-12-22"
+    "missing_since": "2026-12-22",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "RTX",
@@ -10359,7 +10343,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01895383",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "State Street",
@@ -10505,7 +10490,8 @@
     "clearance": true,
     "url": "https://careers.rtx.com/global/en/job/01892619",
     "source": "Phenom",
-    "date_added": "2026-12-22"
+    "date_added": "2026-12-22",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Seagate Technology",
@@ -10538,7 +10524,8 @@
     "clearance": false,
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
     "source": "Workday",
-    "date_added": "2026-12-22"
+    "date_added": "2026-12-22",
+    "last_checked": "2026-12-22"
   },
   {
     "company": "Robinhood",
@@ -10695,5 +10682,16 @@
     "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015642",
     "source": "Oracle",
     "date_added": "2026-12-24"
+  },
+  {
+    "company": "Siemens",
+    "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+    "location": "Remote (US)",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+    "source": "Simplify",
+    "date_added": "2026-12-25"
   }
 ]

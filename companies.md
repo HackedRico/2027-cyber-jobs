@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **419 companies tracked.**
 
-## Hiring students now (124)
+## Hiring students now (119)
 
 Employers with open roles on the board today.
 
@@ -13,9 +13,9 @@ Employers with open roles on the board today.
 | Johns Hopkins APL | 4 | 13 | 4 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
-| Microsoft | 7 |  | 8 |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
+| Microsoft | 6 |  | 8 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
 | Lockheed Martin | 5 |  | 1 |
@@ -28,16 +28,16 @@ Employers with open roles on the board today.
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | BDO | 1 | 2 | 1 |
 | Oceaneering | 3 |  | 1 |
-| Honeywell | 3 |  |  |
 | Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Samsung Research America | 3 |  |  |
 | Tanium | 3 |  |  |
-| Amazon | 1 | 1 | 35 |
+| Amazon | 1 | 1 | 34 |
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
 | Adobe | 2 |  |  |
 | ByteDance | 1 | 1 |  |
+| Honeywell | 2 |  |  |
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Robinhood | 2 |  |  |
@@ -45,7 +45,7 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
-| BAE Systems | 1 |  | 8 |
+| BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
 | CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
@@ -75,7 +75,6 @@ Employers with open roles on the board today.
 | Leidos | 1 |  |  |
 | Lila Sciences | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
-| Meridian Partners | 1 |  |  |
 | Minitab | 1 |  |  |
 | Motorola Solutions | 1 |  |  |
 | National Laboratory of the Rockies | 1 |  |  |
@@ -90,14 +89,14 @@ Employers with open roles on the board today.
 | Secureframe |  | 1 |  |
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
+| Siemens | 1 |  |  |
 | State Street | 1 |  |  |
 | STR | 1 |  |  |
 | Tesla | 1 |  |  |
 | Thales |  | 1 |  |
 | The New York Times | 1 |  |  |
-| Wellmark | 1 |  |  |
-| Fortinet |  |  | 12 |
 | Accenture Federal Services |  |  | 11 |
+| Fortinet |  |  | 11 |
 | GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Anduril |  |  | 3 |
@@ -107,12 +106,10 @@ Employers with open roles on the board today.
 | Battelle |  |  | 2 |
 | ExtraHop |  |  | 2 |
 | Keyfactor |  |  | 2 |
-| Affirm |  |  | 1 |
 | Aikido Security |  |  | 1 |
 | American Express |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Avertium |  |  | 1 |
-| Chubb |  |  | 1 |
 | Citi |  |  | 1 |
 | Coalition |  |  | 1 |
 | HUMAN Security |  |  | 1 |
@@ -122,10 +119,8 @@ Employers with open roles on the board today.
 | Obsidian Security |  |  | 1 |
 | PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
-| Recorded Future |  |  | 1 |
 | Red Arch Solutions |  |  | 1 |
 | ReliaQuest |  |  | 1 |
-| Salt Security |  |  | 1 |
 | Scale AI |  |  | 1 |
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
