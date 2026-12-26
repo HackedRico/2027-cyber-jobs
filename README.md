@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**184** internships · **41** new grad · **261** early career open · **190** added in the last 7 days · **196** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 26, 2026
+**185** internships · **41** new grad · **262** early career open · **191** added in the last 7 days · **198** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 26, 2026
 
 <!-- /STATS -->
 
@@ -210,6 +210,7 @@ Cybersecurity internships and co-ops for current students.
 | Booz Allen Hamilton | University - 2027 Summer Games Cyber Security Intern - Lexington, MA 🇺🇸<br><sub>Security Engineering · last checked Dec 22</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Cyber-Security-Intern---Lexington--MA_R0252278"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton University - 2027 Summer Games Cyber Security Intern - Lexington, MA"></a> | Lexington, MA | Oct 26 |
 | Intel | Information Security Engineer Undergraduate Intern<br><sub>Security Engineering · last checked Dec 22</sub> | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Intel Information Security Engineer Undergraduate Intern"></a> | Folsom, CA | Oct 22 |
 | Adobe | 2027 Intern - Security Engineer<br><sub>Security Engineering</sub> | <a href="https://careers.adobe.com/us/en/job/R173001"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Adobe 2027 Intern - Security Engineer"></a> | San Jose, CA | Oct 21 |
+| Aerospace Corporation | 2027 Hardware Security Engineering Grad Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aerospace Corporation 2027 Hardware Security Engineering Grad Intern"></a> | <details><summary>**2 locations**</summary>El Segundo, CA<br>Chantilly, VA</details> | Oct 21 |
 | Illumio | Security Research, Intern<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/illumio/09d4895b-6de4-4d22-bbc3-aa45f2b24260"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Security Research, Intern"></a> | Sunnyvale, California - HQ | Oct 21 |
 | MITRE | Trustworthy AI Intern 🇺🇸<br><sub>AI Security &amp; Safety</sub> | <a href="https://careers.mitre.org/us/en/job/R117833"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Trustworthy AI Intern"></a> | McLean, VA | Oct 21 |
 | Salesforce | Summer 2027 Intern - Software Engineer (Security/Government) 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salesforce Summer 2027 Intern - Software Engineer (Security/Government)"></a> | <details><summary>**2 locations**</summary>San Francisco, CA<br>Bellevue, WA</details> | Oct 20 |
@@ -263,7 +264,7 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 182 closed in the last 60 days</summary>
+<details><summary>🔒 181 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -315,8 +316,7 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | Security Engineer Intern | Dec 9 |
 | ↳ | Forward Deployed Solution Engineer Intern (Masters Summer 2027) | Dec 9 |
 | ↳ | Security Software Engineer Intern | Dec 9 |
-| Aerospace Corporation | 2027 Hardware Security Engineering Grad Intern | Dec 8 |
-| ↳ | 2027 Hardware Security Engineering Undergrad Intern | Dec 8 |
+| Aerospace Corporation | 2027 Hardware Security Engineering Undergrad Intern | Dec 8 |
 | ↳ | 2027 Defensive Cyber Operations Undergrad Intern | Dec 8 |
 | Nightwing | Multidisciplinary Engineer Intern | Dec 8 |
 | Johns Hopkins APL | 2027 Internship – Reverse Engineer – Offensive Cyber Capabilities | Dec 6 |
@@ -567,6 +567,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Boeing | 🆕 Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) \[Associate or Mid-Level\] 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Boeing Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) [Associate or Mid-Level]"></a> | Berkeley, MO | Dec 26 |
 | 10a Labs | 🆕 AI Red Teamer<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4002005009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs AI Red Teamer"></a> | Washington, D.C. | Dec 25 |
 | ↳ | 🆕 AI Red Teamer, Cyber<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4266196009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs AI Red Teamer, Cyber"></a> | Washington, DC | Dec 25 |
 | ↳ | 🆕 Junior Cyber Investigator<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4292584009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs Junior Cyber Investigator"></a> | Washington, DC | Dec 25 |

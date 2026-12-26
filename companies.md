@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (165)
+## Hiring students now (166)
 
 Employers with open roles on the board today.
 
@@ -39,6 +39,7 @@ Employers with open roles on the board today.
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
 | Adobe | 2 |  |  |
+| Aerospace Corporation | 2 |  |  |
 | Armadin | 2 |  |  |
 | ByteDance | 1 | 1 |  |
 | Cylake | 1 | 1 |  |
@@ -61,7 +62,6 @@ Employers with open roles on the board today.
 | Echodyne | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
 | TENEX.AI | 1 |  | 1 |
-| Aerospace Corporation | 1 |  |  |
 | Ambiq | 1 |  |  |
 | Apex Space | 1 |  |  |
 | Applied Intuition |  | 1 |  |
@@ -143,6 +143,7 @@ Employers with open roles on the board today.
 | Avertium |  |  | 1 |
 | Barnes &amp; Thornburg |  |  | 1 |
 | Benchling |  |  | 1 |
+| Boeing |  |  | 1 |
 | Bot Auto |  |  | 1 |
 | Citi |  |  | 1 |
 | City and County of San Francisco |  |  | 1 |

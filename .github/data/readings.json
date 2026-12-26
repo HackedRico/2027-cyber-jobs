@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 1,
+    "read": 3,
     "unanswered": 0,
     "error": ""
   },
@@ -5126,6 +5126,16 @@
       "read": "2026-12-22",
       "seen": "2026-12-26"
     },
+    "Workday|JR2026531020-2|boeing.wd1.myworkdayjobs.com": {
+      "company": "Boeing",
+      "title": "Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) [Associate or Mid-Level]",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
+      "verdict": "accept",
+      "reason": "Cybersecurity ISSO/SOC role monitoring SIEM and EDR, triaging alerts, running incident response and RMF work with ACAS and STIGs on classified systems.",
+      "by": "reader",
+      "read": "2026-12-26",
+      "seen": "2026-12-26"
+    },
     "Workday|JR364911-1|salesforce.wd12.myworkdayjobs.com": {
       "company": "Salesforce",
       "title": "Summer 2027 Intern - Software Engineer (Security/Government)",
@@ -5156,14 +5166,24 @@
       "read": "2026-12-25",
       "seen": "2026-12-26"
     },
+    "Workday|R016953|aero.wd5.myworkdayjobs.com": {
+      "company": "Aerospace Corporation",
+      "title": "2027 Hardware Security Engineering Grad Intern",
+      "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
+      "verdict": "accept",
+      "reason": "Hardware security engineering internship in a cyber division: defining threat paths and vulnerability mitigations for FPGA/ASIC/embedded systems securing space systems.",
+      "by": "reader",
+      "read": "2026-12-26",
+      "seen": "2026-12-26"
+    },
     "Workday|R017106|aero.wd5.myworkdayjobs.com": {
       "company": "Aerospace Corporation",
       "title": "2027 Defensive Cyber Operations Grad Intern",
       "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
       "verdict": "accept",
-      "reason": "Defensive cyber operations internship at Aerospace Corporation; the title clearly names cybersecurity defense work even without a description.",
-      "by": "title-reader",
-      "read": "2026-12-24",
+      "reason": "Defensive cyber internship building tools to protect satellite and ground systems, doing vulnerability research and reverse engineering of space software.",
+      "by": "reader",
+      "read": "2026-12-26",
       "seen": "2026-12-26"
     },
     "Workday|R14555|nrel.wd5.myworkdayjobs.com": {

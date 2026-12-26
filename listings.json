@@ -4460,11 +4460,9 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
     "source": "Workday",
-    "date_added": "2026-10-21",
-    "closed": true,
-    "closed_date": "2026-12-08"
+    "date_added": "2026-10-21"
   },
   {
     "company": "Aerospace Corporation",
@@ -11284,6 +11282,17 @@
     "clearance": false,
     "url": "https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors",
     "source": "Simplify",
+    "date_added": "2026-12-26"
+  },
+  {
+    "company": "Boeing",
+    "role": "Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) [Associate or Mid-Level]",
+    "location": "Berkeley, MO",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
+    "source": "Workday",
     "date_added": "2026-12-26"
   }
 ]
