@@ -2534,11 +2534,11 @@
     "zero_runs": 0
   },
   "Red Hat (workday/redhat)": {
-    "count": 109,
+    "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-12-08",
-    "last_nonzero": "2026-12-08",
-    "zero_runs": 30
+    "last_answered": "2026-12-26",
+    "last_nonzero": "2026-12-26",
+    "zero_runs": 0
   },
   "Reddit (greenhouse/reddit)": {
     "count": 170,
