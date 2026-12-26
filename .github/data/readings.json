@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 2,
+    "read": 1,
     "unanswered": 0,
     "error": ""
   },
@@ -5164,6 +5164,16 @@
       "reason": "Defensive cyber operations internship at Aerospace Corporation; the title clearly names cybersecurity defense work even without a description.",
       "by": "title-reader",
       "read": "2026-12-24",
+      "seen": "2026-12-26"
+    },
+    "Workday|R14555|nrel.wd5.myworkdayjobs.com": {
+      "company": "National Laboratory of the Rockies",
+      "title": "Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research \u2013 5G",
+      "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
+      "verdict": "unsure",
+      "reason": "The title and team are cybersecurity research, but the listed duties are building 5G RIC apps and NWDAF ML analytics for network optimization, with little explicit security work.",
+      "by": "reader",
+      "read": "2026-12-26",
       "seen": "2026-12-26"
     },
     "Workday|R15092|proofpoint.wd5.myworkdayjobs.com": {

@@ -315,7 +315,7 @@
     "zero_runs": 0
   },
   "Astera Labs (greenhouse/asteraearlycareer2027)": {
-    "count": 66,
+    "count": 65,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
@@ -420,7 +420,7 @@
     "zero_runs": 0
   },
   "Benchling (ashby/benchling)": {
-    "count": 56,
+    "count": 54,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
@@ -1953,11 +1953,11 @@
     "zero_runs": 0
   },
   "Merck (workday/msd)": {
-    "count": 20,
+    "count": 47,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-20",
-    "zero_runs": 67
+    "last_answered": "2026-12-26",
+    "last_nonzero": "2026-12-26",
+    "zero_runs": 0
   },
   "Mercury (greenhouse/mercury)": {
     "count": 54,
@@ -2044,11 +2044,11 @@
     "zero_runs": 0
   },
   "National Laboratory of the Rockies (workday/nrel)": {
-    "count": 20,
+    "count": 6,
     "empty_runs": 0,
-    "last_answered": "2026-11-29",
-    "last_nonzero": "2026-11-29",
-    "zero_runs": 49
+    "last_answered": "2026-12-26",
+    "last_nonzero": "2026-12-26",
+    "zero_runs": 0
   },
   "Nationwide (workday/nationwide)": {
     "count": 0,
@@ -2324,18 +2324,18 @@
     "zero_runs": 0
   },
   "Palo Alto Networks (workday/paloaltonetworks)": {
-    "count": 20,
+    "count": 21,
     "empty_runs": 0,
-    "last_answered": "2026-12-07",
-    "last_nonzero": "2026-12-07",
-    "zero_runs": 33
+    "last_answered": "2026-12-26",
+    "last_nonzero": "2026-12-26",
+    "zero_runs": 0
   },
   "Parsons (workday/parsons)": {
-    "count": 120,
+    "count": 20,
     "empty_runs": 0,
-    "last_answered": "2026-12-21",
-    "last_nonzero": "2026-12-21",
-    "zero_runs": 11
+    "last_answered": "2026-12-26",
+    "last_nonzero": "2026-12-26",
+    "zero_runs": 0
   },
   "PayPal (eightfold/paypal)": {
     "count": 92,
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 311,
+    "count": 313,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9044,
+    "count": 9077,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
@@ -3101,7 +3101,7 @@
     "zero_runs": 0
   },
   "Tenable (greenhouse/tenableinc)": {
-    "count": 53,
+    "count": 52,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
@@ -3325,7 +3325,7 @@
     "zero_runs": 0
   },
   "Varda Space (greenhouse/vardaspace)": {
-    "count": 112,
+    "count": 110,
     "empty_runs": 0,
     "last_answered": "2026-12-26",
     "last_nonzero": "2026-12-26",
