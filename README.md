@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**184** internships · **41** new grad · **261** early career open · **189** added in the last 7 days · **197** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 26, 2026
+**184** internships · **41** new grad · **261** early career open · **190** added in the last 7 days · **196** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 26, 2026
 
 <!-- /STATS -->
 
@@ -74,6 +74,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Fujitsu | 🆕 Research Intern - AI Security<br><sub>AI Security &amp; Safety</sub> | <a href="https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fujitsu Research Intern - AI Security"></a> | United States | Dec 26 |
 | Apex Space | 🆕 Software Engineering, Flight Software Security (Summer 2027) 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Apex Space Software Engineering, Flight Software Security (Summer 2027)"></a> | Los Angeles, CA | Dec 25 |
 | Armadin | 🆕 Summer 2027 Internship - Member of Technical Staff - Agent Systems<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/armadin/8ddb9c3a-3031-42d4-ad68-adcc865e32cf"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Armadin Summer 2027 Internship - Member of Technical Staff - Agent Systems"></a> | Palo Alto, CA | Dec 25 |
 | ↳ | 🆕 Summer 2027 Internship - Member of Technical Staff - Frontend<br><sub>Engineering @ Security Co</sub> | <a href="https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Armadin Summer 2027 Internship - Member of Technical Staff - Frontend"></a> | Palo Alto, CA | Dec 25 |
@@ -180,7 +181,6 @@ Cybersecurity internships and co-ops for current students.
 | Lockheed Martin | Cyber Security Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478009368"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Cyber Security Intern"></a> | Cherry Hill Township, NJ | Dec 9 |
 | Oracle | Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027<br><sub>Cloud Engineering</sub> | <a href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353333"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Oracle Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027"></a> | Nashville, TN | Dec 9 |
 | Johns Hopkins APL | 2027 Internship - Security Analyst 🇺🇸<br><sub>Security Engineering · last checked Dec 17</sub> | <a href="https://careers.jhuapl.edu/jobs/61407"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Johns Hopkins APL 2027 Internship - Security Analyst"></a> | Laurel, MD | Dec 8 |
-| Lockheed Martin | Software Engineer (Cyber/Information Systems) - Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996478226301"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Software Engineer (Cyber/Information Systems) - Intern"></a> | Huntsville, AL | Dec 7 |
 | Nightwing | Vulnerability Researcher Intern – 2027 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Vulnerability Researcher Intern – 2027"></a> | Palm Bay, FL | Dec 5 |
 | Microsoft | Research Intern - Cryptography<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557114581"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - Cryptography"></a> | Redmond, WA | Dec 4 |
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557113289"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Research Intern - AI-Assisted Hardware Design and Security"></a> | Redmond, WA | Dec 2 |
@@ -263,10 +263,11 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 181 closed in the last 60 days</summary>
+<details><summary>🔒 182 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| Lockheed Martin | Software Engineer (Cyber/Information Systems) - Intern | Dec 26 |
 | Honeywell | Cybersecurity Data Engineering &amp; AI/Analytics Intern | Dec 25 |
 | Meridian Partners | Cloud Software Engineer Co-op | Dec 25 |
 | Microsoft | Security Research: Internship Opportunities, SPEAR Team | Dec 25 |

@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (164)
+## Hiring students now (165)
 
 Employers with open roles on the board today.
 
@@ -18,12 +18,12 @@ Employers with open roles on the board today.
 | SpaceX |  | 6 | 39 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
-| Lockheed Martin | 5 |  | 1 |
 | Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
 | Vanguard | 1 | 4 |  |
 | Software Engineering Institute | 4 |  | 4 |
 | Proofpoint | 4 |  | 2 |
+| Lockheed Martin | 4 |  | 1 |
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
 | Intel | 4 |  |  |
@@ -76,6 +76,7 @@ Employers with open roles on the board today.
 | EP Wealth Advisors | 1 |  |  |
 | Federal Reserve System | 1 |  |  |
 | Figma | 1 |  |  |
+| Fujitsu | 1 |  |  |
 | General Dynamics Mission Systems | 1 |  |  |
 | General Matter | 1 |  |  |
 | Genuine Parts Company | 1 |  |  |

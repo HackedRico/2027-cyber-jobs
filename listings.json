@@ -1951,8 +1951,7 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29",
-    "missing_since": "2026-12-25"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Software Engineering Institute",
@@ -8052,10 +8051,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
+    "url": "",
     "source": "Eightfold",
     "date_added": "2026-12-07",
-    "missing_since": "2026-12-23"
+    "closed": true,
+    "closed_date": "2026-12-26"
   },
   {
     "company": "GuidePoint Security",
@@ -11274,5 +11274,16 @@
     "url": "https://microsoft.eightfold.ai/careers/job/1970393557113294",
     "source": "Eightfold",
     "date_added": "2026-12-25"
+  },
+  {
+    "company": "Fujitsu",
+    "role": "Research Intern - AI Security",
+    "location": "United States",
+    "type": "intern",
+    "category": "AI Security & Safety",
+    "clearance": false,
+    "url": "https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors",
+    "source": "Simplify",
+    "date_added": "2026-12-26"
   }
 ]

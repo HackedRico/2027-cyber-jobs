@@ -3584,7 +3584,7 @@
       "reason": "Physical lab security administration: opening and securing a lab, escorting visitors, keeping visitor forms and access logs, and tracking inventory. This is not cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Oracle|2620025|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -3784,7 +3784,7 @@
       "reason": "Despite the solution consultant title, the work is remote post-sales technical support troubleshooting HPE compute and storage hardware and software, not security, cloud engineering or presales.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Phenom|1213629|careers.hpe.com": {
       "company": "HPE",
@@ -3884,7 +3884,7 @@
       "reason": "Fingerprint comparison and latent print casework support for the DHS biometric center, which is crime-lab forensic science, not digital forensics or cybersecurity.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Phenom|133562BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -3964,7 +3964,7 @@
       "reason": "AI risk governance internship in enterprise and model risk management: policy, AI use-case inventory and regulatory analysis over the firm's AI use, not securing computer systems.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Phenom|R115645|careers.mitre.org": {
       "company": "MITRE",
@@ -4004,7 +4004,7 @@
       "reason": "Cybersecurity internship work, but the posting says it is not a specific position, only a candidate pool for various MITRE internships, so it is a general-interest placeholder.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Phenom|R117380|careers.mitre.org": {
       "company": "MITRE",
@@ -4044,7 +4044,7 @@
       "reason": "Cybersecurity internship doing cyber operations: adversary emulation, detection engineering, threat hunting, malware analysis and digital forensics.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Phenom|R117833|careers.mitre.org": {
       "company": "MITRE",
@@ -4104,7 +4104,7 @@
       "reason": "A computer science/data engineering internship in a data platforms department; \"Cyber\" names only the parent division, and nothing indicates security or cloud engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-25"
+      "seen": "2026-12-26"
     },
     "Simplify|https://boards.greenhouse.io/ambiqmicroinc/jobs/4469944009|boards.greenhouse.io": {
       "company": "Ambiq",
@@ -4656,6 +4656,16 @@
       "read": "2026-12-15",
       "seen": "2026-12-26"
     },
+    "Simplify|https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850?ats=successfactors|www.jobs.global.fujitsu.com": {
+      "company": "Fujitsu",
+      "title": "Research Intern - AI Security",
+      "url": "https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors",
+      "verdict": "accept",
+      "reason": "A research internship in AI security, the security of AI systems, which the board counts as AI Security & Safety even though the posting has no description.",
+      "by": "title-reader",
+      "read": "2026-12-26",
+      "seen": "2026-12-26"
+    },
     "Simplify|https://www.metacareers.com/jobs/1903232531024141|www.metacareers.com": {
       "company": "Meta",
       "title": "Research Scientist Intern - PAR Safety Evals and Red Teaming",
@@ -4962,6 +4972,16 @@
       "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-AI-Security-Researcher_2024456-1",
       "verdict": "accept",
       "reason": "AI security research at CERT: vulnerability discovery and assessment of AI systems, reverse engineering malicious code and models, and evaluating defenses for AI systems.",
+      "by": "reader",
+      "read": "2026-12-26",
+      "seen": "2026-12-26"
+    },
+    "Workday|2024886-1|cmu.wd115.myworkdayjobs.com": {
+      "company": "Software Engineering Institute",
+      "title": "Associate Security Researcher",
+      "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
+      "verdict": "accept",
+      "reason": "Applied security research at SEI covering digital forensics, incident response, network traffic analysis, exploit development and vulnerability analysis for US Government stakeholders.",
       "by": "reader",
       "read": "2026-12-26",
       "seen": "2026-12-26"
