@@ -120,10 +120,10 @@ Employers with open roles on the board today.
 | Accenture Federal Services |  |  | 11 |
 | Fortinet |  |  | 11 |
 | 10a Labs |  |  | 5 |
-| GuidePoint Security |  |  | 4 |
 | Abnormal AI |  |  | 3 |
 | Anduril |  |  | 3 |
 | Brex |  |  | 3 |
+| GuidePoint Security |  |  | 3 |
 | Twitch |  |  | 3 |
 | Agile Defense |  |  | 2 |
 | At-Bay |  |  | 2 |

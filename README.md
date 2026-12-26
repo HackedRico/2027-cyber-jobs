@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**184** internships · **41** new grad · **262** early career open · **189** added in the last 7 days · **197** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 25, 2026
+**184** internships · **41** new grad · **261** early career open · **189** added in the last 7 days · **197** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 26, 2026
 
 <!-- /STATS -->
 
@@ -263,7 +263,7 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 184 closed in the last 60 days</summary>
+<details><summary>🔒 181 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -448,9 +448,6 @@ Cybersecurity internships and co-ops for current students.
 | Battelle | Hardware Reverse Engineer/Vulnerability Research Internship (Summer 2027) | Oct 28 |
 | ↳ | Reverse Engineering/Vulnerability Research Internship (Summer 2027) | Oct 28 |
 | Northrop Grumman | 2027 Cyber Software Engineer Intern - San Antonio TX | Oct 28 |
-| Boeing | Boeing Summer 2027 Internship Program (Paid) – Information Digital Technology &amp; Security (IDT&amp;S) | Oct 26 |
-| Northrop Grumman | 2027 Cyber Systems Engineer Intern-Tampa FL | Oct 26 |
-| Software Engineering Institute | AI Security Software Engineer Intern – Summer 2027 | Oct 26 |
 
 </details>
 
@@ -750,7 +747,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | GDIT | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Los Angeles, CA | Nov 16 |
 | ↳ | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-OH-Springfield/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231813-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Springfield, OH | Nov 16 |
 | GuidePoint Security | DFIR Consultant - Remote (Anywhere in the U.S.)<br><sub>Forensics &amp; IR</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6240609004?gh_jid=6240609004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security DFIR Consultant - Remote (Anywhere in the U.S.)"></a> | Remote (US) | Nov 16 |
-| ↳ | Fortinet Network Security Engineer - North Central region<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Fortinet Network Security Engineer - North Central region"></a> | Remote (US) | Nov 16 |
 | ↳ | Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)<br><sub>Engineering @ Security Co</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6212201004?gh_jid=6212201004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)"></a> | Remote (US) | Nov 16 |
 | HUMAN Security | Cyber Security Analyst<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/HUMAN/4cee05ca-901d-4179-87d5-70e38395a289"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: HUMAN Security Cyber Security Analyst"></a> | Chicago, IL | Nov 16 |
 | Illumio | Member of Technical Staff II - Cloud Security<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.ashbyhq.com/illumio/6c85c68b-214e-406e-9b08-663b4c1d493a"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Member of Technical Staff II - Cloud Security"></a> | Sunnyvale, CA | Nov 16 |
@@ -836,10 +832,11 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 228 closed in the last 60 days</summary>
+<details><summary>🔒 224 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
+| GuidePoint Security | Fortinet Network Security Engineer - North Central region | Dec 26 |
 | Affirm | Software Engineer II - CIAM | Dec 25 |
 | Amazon | Security Engineer II, Amazon Stores Security Healthcare | Dec 25 |
 | BAE Systems | Cyber Analyst II – ISSO | Dec 25 |
@@ -1063,11 +1060,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | RTX | Systems Security Engineer I – Anti-Tamper / Program Protection (On-site) | Oct 29 |
 | Amazon | Security Engineer I , Stores Security- Healthcare Security | Oct 28 |
 | Booz Allen Hamilton | Cyber Analyst, Junior | Oct 27 |
-| Cisco | Attack Surface Management Security Engineer I (Full-Time) – United States | Oct 26 |
-| ↳ | Attack Surface Management Security Engineer II (Full-Time) – United States | Oct 26 |
-| Northrop Grumman | Cyber Systems Engineer - Level 2 or 3 (AHT) | Oct 26 |
-| SAIC | Cyber Engineer Associate | Oct 26 |
-| Verizon | Junior Data Security Engineer | Oct 26 |
 
 </details>
 

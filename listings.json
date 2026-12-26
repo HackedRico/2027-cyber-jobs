@@ -662,19 +662,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "Boeing",
-    "role": "Boeing Summer 2027 Internship Program (Paid) \u2013 Information Digital Technology & Security (IDT&S)",
-    "location": "Everett, WA; Saint Charles, MO; Mukilteo, WA; Berkeley, MO; Hazelwood, MO; El Segundo, CA; Renton, WA; Seattle, WA; Auburn, WA; Bellevue, WA; Kent, WA; Plano, TX; Arlington, VA; Ridley Park, PA; Tukwila, WA; Mesa, AZ; North Charleston, SC",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-26"
-  },
-  {
     "company": "Amentum",
     "role": "Cyber Intelligence Analyst \u2013 Junior",
     "location": "Washington, DC",
@@ -1097,19 +1084,6 @@
   },
   {
     "company": "SAIC",
-    "role": "Cyber Engineer Associate",
-    "location": "Chantilly, VA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-09-17",
-    "closed": true,
-    "closed_date": "2026-10-26"
-  },
-  {
-    "company": "SAIC",
     "role": "DevSecOps Engineer Associate",
     "location": "Newport, RI",
     "type": "earlycareer",
@@ -1183,19 +1157,6 @@
   },
   {
     "company": "Northrop Grumman",
-    "role": "Cyber Systems Engineer - Level 2 or 3 (AHT)",
-    "location": "Boulder, CO",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-22",
-    "closed": true,
-    "closed_date": "2026-10-26"
-  },
-  {
-    "company": "Northrop Grumman",
     "role": "2027 Cyber Software Engineer Intern - Tampa FL",
     "location": "Tampa, FL",
     "type": "intern",
@@ -1206,19 +1167,6 @@
     "date_added": "2026-09-22",
     "closed": true,
     "closed_date": "2026-10-29"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2027 Cyber Systems Engineer Intern-Tampa FL",
-    "location": "Tampa, FL",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-22",
-    "closed": true,
-    "closed_date": "2026-10-26"
   },
   {
     "company": "Amazon",
@@ -2017,19 +1965,6 @@
     "source": "Workday",
     "date_added": "2026-09-29",
     "missing_since": "2026-12-14"
-  },
-  {
-    "company": "Verizon",
-    "role": "Junior Data Security Engineer",
-    "location": "Alpharetta, GA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-10-26"
   },
   {
     "company": "American Express",
@@ -3840,19 +3775,6 @@
   },
   {
     "company": "Software Engineering Institute",
-    "role": "AI Security Software Engineer Intern \u2013 Summer 2027",
-    "location": "Pittsburgh, PA",
-    "type": "intern",
-    "category": "AI Security & Safety",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-10",
-    "closed": true,
-    "closed_date": "2026-10-26"
-  },
-  {
-    "company": "Software Engineering Institute",
     "role": "AI Security Research Intern \u2013 Summer 2027",
     "location": "Pittsburgh, PA",
     "type": "intern",
@@ -4357,32 +4279,6 @@
     "last_url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
     "closed": true,
     "closed_date": "2026-12-20"
-  },
-  {
-    "company": "Cisco",
-    "role": "Attack Surface Management Security Engineer I (Full-Time) \u2013 United States",
-    "location": "RTP, NC; Knoxville, TN",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-19",
-    "closed": true,
-    "closed_date": "2026-10-26"
-  },
-  {
-    "company": "Cisco",
-    "role": "Attack Surface Management Security Engineer II (Full-Time) \u2013 United States",
-    "location": "RTP, NC; Knoxville, TN",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-19",
-    "closed": true,
-    "closed_date": "2026-10-26"
   },
   {
     "company": "Johns Hopkins APL",
@@ -6733,10 +6629,11 @@
     "type": "earlycareer",
     "category": "Cloud & Infra Security",
     "clearance": false,
-    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-23"
+    "closed": true,
+    "closed_date": "2026-12-26"
   },
   {
     "company": "GuidePoint Security",
