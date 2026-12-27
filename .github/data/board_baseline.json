@@ -735,7 +735,7 @@
     "zero_runs": 0
   },
   "Cloudflare (greenhouse/cloudflare)": {
-    "count": 541,
+    "count": 540,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -910,7 +910,7 @@
     "zero_runs": 0
   },
   "Databricks (greenhouse/databricks)": {
-    "count": 717,
+    "count": 716,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2240,7 +2240,7 @@
     "zero_runs": 0
   },
   "OpenAI (ashby/openai)": {
-    "count": 878,
+    "count": 877,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 319,
+    "count": 321,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -3059,7 +3059,7 @@
     "zero_runs": 0
   },
   "TRM Labs (ashby/trm-labs)": {
-    "count": 80,
+    "count": 81,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
