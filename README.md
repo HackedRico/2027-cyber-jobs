@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**183** internships · **41** new grad · **261** early career open · **189** added in the last 7 days · **199** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 27, 2026
+**182** internships · **41** new grad · **261** early career open · **188** added in the last 7 days · **199** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 27, 2026
 
 <!-- /STATS -->
 
@@ -134,8 +134,7 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | 🆕 IT Security Architecture Intern<br><sub>Security Engineering</sub> | <a href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11613"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Oceaneering IT Security Architecture Intern"></a> | Houston, TX | Dec 20 |
 | ↳ | 🆕 CyberSecurity SOC Intern<br><sub>SOC &amp; Detection</sub> | <a href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11594"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Oceaneering CyberSecurity SOC Intern"></a> | Houston, TX | Dec 20 |
 | ProArch | 🆕 Cybersecurity Intern - Security Consulting<br><sub>Security Engineering</sub> | <a href="https://apply.workable.com/proarch-3/j/BD5ADDAFB9/"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ProArch Cybersecurity Intern - Security Consulting"></a> | <details><summary>**2 locations**</summary>Atlanta, GA<br>Remote (US)</details> | Dec 20 |
-| Proofpoint | 🆕 AI Engineer Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Proofpoint AI Engineer Intern"></a> | <details><summary>**6 locations**</summary>WA (US)<br>CA (US)<br>TX (US)<br>FL (US)<br>NYC, NY<br>IL (US)</details> | Dec 20 |
-| ↳ | 🆕 Software Engineer Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Proofpoint Software Engineer Intern"></a> | Sunnyvale, CA | Dec 20 |
+| Proofpoint | 🆕 Software Engineer Intern<br><sub>Engineering @ Security Co</sub> | <a href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Proofpoint Software Engineer Intern"></a> | Sunnyvale, CA | Dec 20 |
 | Schonfeld | 🆕 2027 Cybersecurity Operations Intern<br><sub>SOC &amp; Detection</sub> | <a href="https://job-boards.greenhouse.io/schonfeld/jobs/8171696"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Schonfeld 2027 Cybersecurity Operations Intern"></a> | New York, NY | Dec 20 |
 | State Street | 🆕 AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)<br><sub>AI Security &amp; Safety</sub> | <a href="https://careers.statestreet.com/global/en/job/R-801284"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: State Street AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)"></a> | Austin, TX | Dec 20 |
 | Tanium | 🆕 AI Data Scientist Intern - Summer 2027 🇺🇸<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/tanium/jobs/8176472"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tanium AI Data Scientist Intern - Summer 2027"></a> | <details><summary>**2 locations**</summary>Durham, NC<br>Emeryville, CA</details> | Dec 20 |
@@ -262,12 +261,13 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 183 closed in the last 60 days</summary>
+<details><summary>🔒 184 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
 | Lila Sciences | Co-Op, IT/OT Security Analyst | Dec 27 |
 | Meta | Research Scientist Intern - GenAI Safety | Dec 27 |
+| Proofpoint | AI Engineer Intern | Dec 27 |
 | Lockheed Martin | Software Engineer (Cyber/Information Systems) - Intern | Dec 26 |
 | Honeywell | Cybersecurity Data Engineering &amp; AI/Analytics Intern | Dec 25 |
 | Meridian Partners | Cloud Software Engineer Co-op | Dec 25 |

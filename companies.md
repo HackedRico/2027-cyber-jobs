@@ -22,12 +22,12 @@ Employers with open roles on the board today.
 | TikTok | 2 | 3 |  |
 | Vanguard | 1 | 4 |  |
 | Software Engineering Institute | 4 |  | 4 |
-| Proofpoint | 4 |  | 2 |
 | Lockheed Martin | 4 |  | 1 |
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
+| Proofpoint | 3 |  | 2 |
 | Two Six Technologies | 3 |  | 2 |
 | BDO | 1 | 2 | 1 |
 | Oceaneering | 3 |  | 1 |

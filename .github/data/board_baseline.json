@@ -630,7 +630,7 @@
     "zero_runs": 0
   },
   "Cato Networks (greenhouse/catonetworks)": {
-    "count": 107,
+    "count": 106,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -1204,11 +1204,11 @@
     "zero_runs": 0
   },
   "Federal Reserve System (workday/rb)": {
-    "count": 9,
+    "count": 8,
     "empty_runs": 0,
-    "last_answered": "2026-12-25",
-    "last_nonzero": "2026-12-25",
-    "zero_runs": 2
+    "last_answered": "2026-12-27",
+    "last_nonzero": "2026-12-27",
+    "zero_runs": 0
   },
   "Fidelity Investments (workday/fmr)": {
     "count": 20,
@@ -2116,8 +2116,8 @@
   "Nightwing (workday/nwis)": {
     "count": 362,
     "empty_runs": 0,
-    "last_answered": "2026-12-26",
-    "last_nonzero": "2026-12-26",
+    "last_answered": "2026-12-27",
+    "last_nonzero": "2026-12-27",
     "zero_runs": 0
   },
   "Nike (workday/nike)": {
@@ -2562,11 +2562,11 @@
     "zero_runs": 0
   },
   "Regions Bank (workday/regions)": {
-    "count": 63,
+    "count": 20,
     "empty_runs": 0,
-    "last_answered": "2026-12-14",
-    "last_nonzero": "2026-12-14",
-    "zero_runs": 21
+    "last_answered": "2026-12-27",
+    "last_nonzero": "2026-12-27",
+    "zero_runs": 0
   },
   "Relativity Space (greenhouse/relativity)": {
     "count": 342,
@@ -2597,7 +2597,7 @@
     "zero_runs": 0
   },
   "Robinhood (greenhouse/robinhood)": {
-    "count": 217,
+    "count": 218,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9113,
+    "count": 9112,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
