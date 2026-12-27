@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (166)
+## Hiring students now (164)
 
 Employers with open roles on the board today.
 
@@ -31,7 +31,6 @@ Employers with open roles on the board today.
 | Two Six Technologies | 3 |  | 2 |
 | BDO | 1 | 2 | 1 |
 | Oceaneering | 3 |  | 1 |
-| Meta | 3 |  |  |
 | Palantir | 2 | 1 |  |
 | Samsung Research America | 3 |  |  |
 | Tanium | 3 |  |  |
@@ -44,6 +43,7 @@ Employers with open roles on the board today.
 | ByteDance | 1 | 1 |  |
 | Cylake | 1 | 1 |  |
 | Honeywell | 2 |  |  |
+| Meta | 2 |  |  |
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Robinhood | 2 |  |  |
@@ -91,7 +91,6 @@ Employers with open roles on the board today.
 | Langan | 1 |  |  |
 | Legend Biotech | 1 |  |  |
 | Leidos | 1 |  |  |
-| Lila Sciences | 1 |  |  |
 | LinkedIn | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
 | Minitab | 1 |  |  |
@@ -130,7 +129,6 @@ Employers with open roles on the board today.
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
 | City of Philadelphia |  |  | 2 |
-| ExtraHop |  |  | 2 |
 | GRVTY |  |  | 2 |
 | Keyfactor |  |  | 2 |
 | NinjaOne |  |  | 2 |
@@ -149,13 +147,13 @@ Employers with open roles on the board today.
 | City and County of San Francisco |  |  | 1 |
 | Coalition |  |  | 1 |
 | Cowboy Space |  |  | 1 |
+| ExtraHop |  |  | 1 |
 | Hermeus |  |  | 1 |
 | HUMAN Security |  |  | 1 |
 | Koddi |  |  | 1 |
 | Kroll |  |  | 1 |
 | Mach Industries |  |  | 1 |
 | MongoDB |  |  | 1 |
-| Northwestern Medicine |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Onapsis |  |  | 1 |
 | PNNL |  |  | 1 |
