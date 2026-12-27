@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (165)
+## Hiring students now (161)
 
 Employers with open roles on the board today.
 
@@ -18,13 +18,13 @@ Employers with open roles on the board today.
 | SpaceX |  | 6 | 39 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
-| Idaho National Laboratory | 5 |  |  |
 | TikTok | 2 | 3 |  |
 | Vanguard | 1 | 4 |  |
 | Software Engineering Institute | 4 |  | 4 |
 | Lockheed Martin | 4 |  | 1 |
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
+| Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | Proofpoint | 3 |  | 2 |
@@ -49,7 +49,6 @@ Employers with open roles on the board today.
 | Robinhood | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Trace3 | 2 |  |  |
-| Walmart | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
@@ -90,7 +89,6 @@ Employers with open roles on the board today.
 | Intuit | 1 |  |  |
 | Langan | 1 |  |  |
 | Legend Biotech | 1 |  |  |
-| Leidos | 1 |  |  |
 | LinkedIn | 1 |  |  |
 | M&amp;T Bank |  | 1 |  |
 | Minitab | 1 |  |  |
@@ -111,14 +109,13 @@ Employers with open roles on the board today.
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
 | Siemens | 1 |  |  |
-| State Street | 1 |  |  |
 | STR | 1 |  |  |
 | Tesla | 1 |  |  |
 | Thales |  | 1 |  |
 | The New York Times | 1 |  |  |
 | Varda Space | 1 |  |  |
 | Accenture Federal Services |  |  | 11 |
-| Fortinet |  |  | 11 |
+| Fortinet |  |  | 10 |
 | 10a Labs |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Anduril |  |  | 3 |
@@ -135,7 +132,6 @@ Employers with open roles on the board today.
 | Saalex |  |  | 2 |
 | AeroVironment |  |  | 1 |
 | Aikido Security |  |  | 1 |
-| American Express |  |  | 1 |
 | Amplitude |  |  | 1 |
 | Anthropic |  |  | 1 |
 | Astranis |  |  | 1 |

@@ -987,10 +987,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Cybersecurity-Undergrad_R-2630025",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-15",
-    "missing_since": "2026-12-13"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Walmart",
@@ -999,10 +1000,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Cybersecurity-Masters_R-2630026",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-15",
-    "missing_since": "2026-12-13"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "CrowdStrike",
@@ -1933,7 +1935,8 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29"
+    "date_added": "2026-09-29",
+    "missing_since": "2026-12-27"
   },
   {
     "company": "Software Engineering Institute",
@@ -5577,10 +5580,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-02",
-    "missing_since": "2026-12-24"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Lockheed Martin",
@@ -5819,10 +5823,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016025",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-06",
-    "missing_since": "2026-12-24"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Amazon",
@@ -6315,7 +6320,8 @@
     "clearance": false,
     "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14747",
     "source": "Oracle",
-    "date_added": "2026-11-12"
+    "date_added": "2026-11-12",
+    "missing_since": "2026-12-27"
   },
   {
     "company": "Lockheed Martin",
@@ -7678,10 +7684,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2500",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-11-26",
-    "missing_since": "2026-12-24"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Idaho National Laboratory",
@@ -10226,10 +10233,11 @@
     "type": "intern",
     "category": "AI Security & Safety",
     "clearance": false,
-    "url": "https://careers.statestreet.com/global/en/job/R-801284",
+    "url": "",
     "source": "Phenom",
     "date_added": "2026-12-20",
-    "missing_since": "2026-12-24"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Amazon",
@@ -10454,10 +10462,11 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-22",
-    "missing_since": "2026-12-24"
+    "closed": true,
+    "closed_date": "2026-12-27"
   },
   {
     "company": "Accenture Federal Services",
