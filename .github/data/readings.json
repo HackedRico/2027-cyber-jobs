@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 3,
+    "read": 1,
     "unanswered": 0,
     "error": ""
   },
@@ -5004,6 +5004,16 @@
       "reason": "Internship in CERT's cyber mission readiness team, building virtual cyber range labs and developing and testing hands-on cybersecurity training exercise scenarios.",
       "by": "reader",
       "read": "2026-12-25",
+      "seen": "2026-12-27"
+    },
+    "Workday|8153|avav.wd1.myworkdayjobs.com": {
+      "company": "AeroVironment",
+      "title": "Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly)",
+      "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153",
+      "verdict": "accept",
+      "reason": "Computer network defense analyst work: analyzing IDS, firewall and log data to detect and respond to cyber events, plus vulnerability analysis and forensics.",
+      "by": "reader",
+      "read": "2026-12-27",
       "seen": "2026-12-27"
     },
     "Workday|JR003189|draper.wd5.myworkdayjobs.com": {

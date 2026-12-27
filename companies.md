@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (164)
+## Hiring students now (165)
 
 Employers with open roles on the board today.
 
@@ -133,6 +133,7 @@ Employers with open roles on the board today.
 | Keyfactor |  |  | 2 |
 | NinjaOne |  |  | 2 |
 | Saalex |  |  | 2 |
+| AeroVironment |  |  | 1 |
 | Aikido Security |  |  | 1 |
 | American Express |  |  | 1 |
 | Amplitude |  |  | 1 |

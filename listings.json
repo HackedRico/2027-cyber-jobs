@@ -191,8 +191,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510",
     "source": "Workday",
     "date_added": "2026-07-17",
-    "missing_since": "2026-12-22",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-22"
   },
   {
     "company": "ReliaQuest",
@@ -1382,8 +1381,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1447,8 +1445,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1499,8 +1496,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1512,8 +1508,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1525,8 +1520,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249131-1",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1538,8 +1532,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-IT-Policy-Intern_R0249077",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1551,8 +1544,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249083",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Draper",
@@ -2654,8 +2646,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0241650",
     "source": "Workday",
     "date_added": "2026-10-02",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "CACI",
@@ -4961,8 +4952,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Cyber-Security-Intern---Lexington--MA_R0252278",
     "source": "Workday",
     "date_added": "2026-10-26",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-14"
   },
   {
     "company": "Aerospace Corporation",
@@ -11296,5 +11286,16 @@
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
     "source": "Workday",
     "date_added": "2026-12-26"
+  },
+  {
+    "company": "AeroVironment",
+    "role": "Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly)",
+    "location": "420 National Business Parkway, Jessup, MD",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": true,
+    "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153",
+    "source": "Workday",
+    "date_added": "2026-12-27"
   }
 ]
