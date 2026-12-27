@@ -1064,7 +1064,7 @@
     "zero_runs": 0
   },
   "Elastic (greenhouse/elastic)": {
-    "count": 316,
+    "count": 315,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -1869,7 +1869,7 @@
     "zero_runs": 0
   },
   "Lyft (greenhouse/lyft)": {
-    "count": 154,
+    "count": 153,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2793,7 +2793,7 @@
     "zero_runs": 0
   },
   "SentinelOne (greenhouse/sentinellabs)": {
-    "count": 164,
+    "count": 163,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9131,
+    "count": 9132,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -2940,7 +2940,7 @@
     "zero_runs": 0
   },
   "SpaceX (greenhouse/spacex)": {
-    "count": 3635,
+    "count": 3625,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",
@@ -3136,7 +3136,7 @@
     "zero_runs": 14
   },
   "The New York Times (greenhouse/thenewyorktimes)": {
-    "count": 120,
+    "count": 121,
     "empty_runs": 0,
     "last_answered": "2026-12-27",
     "last_nonzero": "2026-12-27",

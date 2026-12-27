@@ -9443,7 +9443,8 @@
     "clearance": true,
     "url": "https://boards.greenhouse.io/spacex/jobs/8893742002?gh_jid=8893742002",
     "source": "Greenhouse",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
@@ -9455,7 +9456,8 @@
     "url": "https://boards.greenhouse.io/spacex/jobs/8567571002?gh_jid=8567571002",
     "source": "Greenhouse",
     "date_added": "2026-12-20",
-    "twin": 1
+    "twin": 1,
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
@@ -9467,7 +9469,8 @@
     "url": "https://boards.greenhouse.io/spacex/jobs/8893743002?gh_jid=8893743002",
     "source": "Greenhouse",
     "date_added": "2026-12-20",
-    "twin": 2
+    "twin": 2,
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
@@ -9489,7 +9492,8 @@
     "clearance": true,
     "url": "https://boards.greenhouse.io/spacex/jobs/8611050002?gh_jid=8611050002",
     "source": "Greenhouse",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
@@ -9501,7 +9505,8 @@
     "url": "https://boards.greenhouse.io/spacex/jobs/8611223002?gh_jid=8611223002",
     "source": "Greenhouse",
     "date_added": "2026-12-20",
-    "twin": 1
+    "twin": 1,
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
@@ -9524,7 +9529,8 @@
     "url": "https://boards.greenhouse.io/spacex/jobs/8650242002?gh_jid=8650242002",
     "source": "Greenhouse",
     "date_added": "2026-12-20",
-    "twin": 1
+    "twin": 1,
+    "missing_since": "2026-12-27"
   },
   {
     "company": "SpaceX",
