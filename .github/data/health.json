@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "boards": 503,
-  "ok": 387,
+  "ok": 386,
   "empty": 13,
   "failed": [
     "AT&T (workday/att)",
@@ -38,6 +38,7 @@
     "F5 (workday/ffive)",
     "Fannie Mae (workday/fanniemae)",
     "Federal Reserve System (workday/rb)",
+    "Fidelity Investments (workday/fmr)",
     "Fifth Third (workday/fifththird)",
     "Flexera (workday/flexerasoftware)",
     "Forcepoint (workday/forcepoint)",
@@ -109,7 +110,7 @@
     "Zoom (workday/zoom)"
   ],
   "regressed": [],
-  "silent": 12,
+  "silent": 13,
   "refused": {
     "hosts": [
       "aero.wd5.myworkdayjobs.com",
@@ -244,6 +245,7 @@
       "F5 (workday/ffive)",
       "Fannie Mae (workday/fanniemae)",
       "Federal Reserve System (workday/rb)",
+      "Fidelity Investments (workday/fmr)",
       "Fifth Third (workday/fifththird)",
       "Flexera (workday/flexerasoftware)",
       "Forcepoint (workday/forcepoint)",

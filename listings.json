@@ -708,7 +708,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764",
     "source": "Workday",
-    "date_added": "2026-09-05"
+    "date_added": "2026-09-05",
+    "last_checked": "2026-12-25"
   },
   {
     "company": "The Home Depot",
@@ -1660,7 +1661,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-25"
   },
   {
     "company": "Vanguard",
@@ -1671,7 +1673,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-25"
   },
   {
     "company": "Vanguard",
@@ -1708,7 +1711,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-25"
   },
   {
     "company": "Vanguard",
@@ -1719,7 +1723,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-25"
   },
   {
     "company": "Microsoft",
@@ -1935,8 +1940,7 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29",
-    "missing_since": "2026-12-27"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Software Engineering Institute",
@@ -1945,10 +1949,11 @@
     "type": "earlycareer",
     "category": "Forensics & IR",
     "clearance": true,
-    "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Reverse-Engineer-Researcher_2025060-1",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-29",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-28"
   },
   {
     "company": "American Express",
@@ -3137,32 +3142,6 @@
   },
   {
     "company": "Battelle",
-    "role": "Hardware Reverse Engineer/Vulnerability Research Internship (Summer 2027)",
-    "location": "COLUMBUS, OH",
-    "type": "intern",
-    "category": "Offensive Security",
-    "clearance": true,
-    "url": "",
-    "source": "Phenom",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-28"
-  },
-  {
-    "company": "Battelle",
-    "role": "Reverse Engineering/Vulnerability Research Internship (Summer 2027)",
-    "location": "COLUMBUS, OH",
-    "type": "intern",
-    "category": "Offensive Security",
-    "clearance": true,
-    "url": "",
-    "source": "Phenom",
-    "date_added": "2026-10-03",
-    "closed": true,
-    "closed_date": "2026-10-28"
-  },
-  {
-    "company": "Battelle",
     "role": "Embedded Reverse Engineer/Vulnerability Researcher (Early Career)",
     "location": "COLUMBUS, OH",
     "type": "earlycareer",
@@ -3948,19 +3927,6 @@
     "date_added": "2026-10-15",
     "closed": true,
     "closed_date": "2026-11-20"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2027 Cyber Software Engineer Intern - San Antonio TX",
-    "location": "San Antonio, TX",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-15",
-    "closed": true,
-    "closed_date": "2026-10-28"
   },
   {
     "company": "NVIDIA",
@@ -4917,20 +4883,6 @@
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23622",
     "source": "Oracle",
     "date_added": "2026-10-24"
-  },
-  {
-    "company": "Amazon",
-    "role": "Security Engineer I , Stores Security- Healthcare Security",
-    "location": "Seattle, WA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-10-24",
-    "last_url": "https://www.amazon.jobs/en/jobs/10587725/security-engineer-i-stores-security-healthcare-security",
-    "closed": true,
-    "closed_date": "2026-10-28"
   },
   {
     "company": "Guidehouse",
@@ -6471,10 +6423,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-AI-Engineering-Intern--Spring-2027-_2025346-2",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-13",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-28"
   },
   {
     "company": "Software Engineering Institute",
@@ -6483,10 +6436,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cybersecurity-Engineer-Intern--Spring-2027-_2025347-1",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-13",
-    "missing_since": "2026-12-14"
+    "closed": true,
+    "closed_date": "2026-12-28"
   },
   {
     "company": "DXC Technology",
@@ -8822,10 +8776,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://lifeattiktok.com/search/7670387719826786565",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-15",
-    "missing_since": "2026-12-25"
+    "closed": true,
+    "closed_date": "2026-12-28"
   },
   {
     "company": "ByteDance",

@@ -18,15 +18,14 @@ Employers with open roles on the board today.
 | SpaceX |  | 6 | 39 |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
-| TikTok | 2 | 3 |  |
 | Vanguard | 1 | 4 |  |
-| Software Engineering Institute | 4 |  | 4 |
 | Lockheed Martin | 4 |  | 1 |
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
 | Idaho National Laboratory | 4 |  |  |
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
+| TikTok | 2 | 2 |  |
 | Proofpoint | 3 |  | 2 |
 | Two Six Technologies | 3 |  | 2 |
 | BDO | 1 | 2 | 1 |
@@ -37,6 +36,7 @@ Employers with open roles on the board today.
 | Amazon | 1 | 1 | 34 |
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
+| Software Engineering Institute | 2 |  | 3 |
 | Adobe | 2 |  |  |
 | Aerospace Corporation | 2 |  |  |
 | Armadin | 2 |  |  |
