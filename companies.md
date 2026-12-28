@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (161)
+## Hiring students now (163)
 
 Employers with open roles on the board today.
 
@@ -16,9 +16,9 @@ Employers with open roles on the board today.
 | Tevora | 8 |  |  |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 39 |
+| Vanguard | 2 | 4 |  |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
-| Vanguard | 1 | 4 |  |
 | Lockheed Martin | 4 |  | 1 |
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
@@ -26,8 +26,8 @@ Employers with open roles on the board today.
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | TikTok | 2 | 2 |  |
+| Two Six Technologies | 3 |  | 3 |
 | Proofpoint | 3 |  | 2 |
-| Two Six Technologies | 3 |  | 2 |
 | BDO | 1 | 2 | 1 |
 | Oceaneering | 3 |  | 1 |
 | Palantir | 2 | 1 |  |
@@ -73,6 +73,7 @@ Employers with open roles on the board today.
 | Emerson Electric | 1 |  |  |
 | Entrust | 1 |  |  |
 | EP Wealth Advisors | 1 |  |  |
+| Fannie Mae | 1 |  |  |
 | Federal Reserve System | 1 |  |  |
 | Figma | 1 |  |  |
 | Fujitsu | 1 |  |  |
@@ -120,14 +121,15 @@ Employers with open roles on the board today.
 | Abnormal AI |  |  | 3 |
 | Anduril |  |  | 3 |
 | Brex |  |  | 3 |
+| City of Philadelphia |  |  | 3 |
 | GuidePoint Security |  |  | 3 |
 | Twitch |  |  | 3 |
 | Agile Defense |  |  | 2 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
-| City of Philadelphia |  |  | 2 |
 | GRVTY |  |  | 2 |
 | Keyfactor |  |  | 2 |
+| Leidos |  |  | 2 |
 | NinjaOne |  |  | 2 |
 | Saalex |  |  | 2 |
 | AeroVironment |  |  | 1 |

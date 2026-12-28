@@ -30,11 +30,9 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Meade-MD/Junior-Cyber-Analyst_R-00183704",
     "source": "Workday",
-    "date_added": "2026-07-12",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-07-12"
   },
   {
     "company": "Amazon",
@@ -680,11 +678,9 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851",
     "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-09-05"
   },
   {
     "company": "Vanguard",
@@ -708,8 +704,7 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764",
     "source": "Workday",
-    "date_added": "2026-09-05",
-    "last_checked": "2026-12-25"
+    "date_added": "2026-09-05"
   },
   {
     "company": "The Home Depot",
@@ -1661,8 +1656,7 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "last_checked": "2026-12-25"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1673,8 +1667,7 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "last_checked": "2026-12-25"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1711,8 +1704,7 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "last_checked": "2026-12-25"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Vanguard",
@@ -1723,8 +1715,7 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760",
     "source": "Workday",
-    "date_added": "2026-09-28",
-    "last_checked": "2026-12-25"
+    "date_added": "2026-09-28"
   },
   {
     "company": "Microsoft",
@@ -2433,11 +2424,9 @@
     "type": "earlycareer",
     "category": "AppSec & ProdSec",
     "clearance": true,
-    "url": "",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/Junior-Cloud-SecDevOps-Engineer_R-00197888",
     "source": "Workday",
-    "date_added": "2026-10-01",
-    "closed": true,
-    "closed_date": "2026-12-04"
+    "date_added": "2026-10-01"
   },
   {
     "company": "Palo Alto Networks",
@@ -5285,7 +5274,8 @@
     "clearance": true,
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
     "source": "Greenhouse",
-    "date_added": "2026-10-29"
+    "date_added": "2026-10-29",
+    "missing_since": "2026-12-28"
   },
   {
     "company": "Leidos",
@@ -5347,8 +5337,7 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Saipan-Northern-Mariana-Islands/Associate-Triage-Analyst_R14923-1",
     "source": "Workday",
     "date_added": "2026-10-30",
-    "missing_since": "2026-12-21",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-21"
   },
   {
     "company": "RTX",
@@ -5652,8 +5641,7 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Colorado/Associate-Triage-Analyst_R14848-1",
     "source": "Workday",
     "date_added": "2026-11-05",
-    "missing_since": "2026-12-21",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-21"
   },
   {
     "company": "Amazon",
@@ -10346,7 +10334,8 @@
     "clearance": false,
     "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
     "source": "Simplify",
-    "date_added": "2026-12-22"
+    "date_added": "2026-12-22",
+    "missing_since": "2026-12-28"
   },
   {
     "company": "SpaceX",
@@ -10369,7 +10358,7 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
     "source": "Workday",
     "date_added": "2026-12-22",
-    "last_checked": "2026-12-22"
+    "missing_since": "2026-12-28"
   },
   {
     "company": "Robinhood",
@@ -10528,7 +10517,8 @@
     "clearance": false,
     "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015642",
     "source": "Oracle",
-    "date_added": "2026-12-24"
+    "date_added": "2026-12-24",
+    "missing_since": "2026-12-28"
   },
   {
     "company": "Siemens",
@@ -10915,7 +10905,8 @@
     "clearance": true,
     "url": "https://jobs.lever.co/agile-defense/d2aa2350-2f59-4451-a3ed-f7e1919d78d9",
     "source": "Lever",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "missing_since": "2026-12-28"
   },
   {
     "company": "Emerson Collective",
@@ -11268,5 +11259,38 @@
     "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153",
     "source": "Workday",
     "date_added": "2026-12-27"
+  },
+  {
+    "company": "Two Six Technologies",
+    "role": "Vulnerability Researcher",
+    "location": "Arlington, VA",
+    "type": "earlycareer",
+    "category": "Offensive Security",
+    "clearance": true,
+    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004",
+    "source": "Greenhouse",
+    "date_added": "2026-12-28"
+  },
+  {
+    "company": "City of Philadelphia",
+    "role": "Associate Solutions Architect",
+    "location": "Philadelphia, PA",
+    "type": "earlycareer",
+    "category": "Solutions Architecture",
+    "clearance": false,
+    "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169148784",
+    "source": "SmartRecruiters",
+    "date_added": "2026-12-28"
+  },
+  {
+    "company": "Fannie Mae",
+    "role": "Enterprise - Cybersecurity Program - Intern",
+    "location": "Reston, VA",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1",
+    "source": "Workday",
+    "date_added": "2026-12-28"
   }
 ]
