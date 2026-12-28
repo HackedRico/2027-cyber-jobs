@@ -70,7 +70,7 @@
     "zero_runs": 2
   },
   "Affirm (greenhouse/affirm)": {
-    "count": 202,
+    "count": 200,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -175,7 +175,7 @@
     "zero_runs": 0
   },
   "Amplitude (ashby/amplitude)": {
-    "count": 47,
+    "count": 48,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -210,7 +210,7 @@
     "zero_runs": 0
   },
   "Anthropic (greenhouse/anthropic)": {
-    "count": 738,
+    "count": 737,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -630,7 +630,7 @@
     "zero_runs": 0
   },
   "Cato Networks (greenhouse/catonetworks)": {
-    "count": 107,
+    "count": 106,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -721,7 +721,7 @@
     "zero_runs": 0
   },
   "City and County of San Francisco (smartrecruiters/CityAndCountyOfSanFrancisco1)": {
-    "count": 175,
+    "count": 174,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -735,7 +735,7 @@
     "zero_runs": 0
   },
   "Cloudflare (greenhouse/cloudflare)": {
-    "count": 540,
+    "count": 541,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -910,14 +910,14 @@
     "zero_runs": 0
   },
   "Databricks (greenhouse/databricks)": {
-    "count": 716,
+    "count": 715,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
     "zero_runs": 0
   },
   "Datadog (greenhouse/datadog)": {
-    "count": 375,
+    "count": 374,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1239,7 +1239,7 @@
     "zero_runs": 0
   },
   "Fireblocks (greenhouse/fireblocks)": {
-    "count": 37,
+    "count": 36,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1351,7 +1351,7 @@
     "zero_runs": 0
   },
   "GitLab (greenhouse/gitlab)": {
-    "count": 246,
+    "count": 245,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1652,7 +1652,7 @@
     "zero_runs": 0
   },
   "JFrog (greenhouse/jfrog)": {
-    "count": 85,
+    "count": 86,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1813,7 +1813,7 @@
     "zero_runs": 0
   },
   "Lawrence Livermore National Laboratory (smartrecruiters/LLNL)": {
-    "count": 209,
+    "count": 208,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1869,7 +1869,7 @@
     "zero_runs": 0
   },
   "Lyft (greenhouse/lyft)": {
-    "count": 153,
+    "count": 152,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2009,7 +2009,7 @@
     "zero_runs": 6
   },
   "MongoDB (greenhouse/mongodb)": {
-    "count": 441,
+    "count": 440,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2086,7 +2086,7 @@
     "zero_runs": 0
   },
   "New Relic (greenhouse/newrelic)": {
-    "count": 33,
+    "count": 34,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2128,7 +2128,7 @@
     "zero_runs": 5
   },
   "NinjaOne (greenhouse/ninjaone)": {
-    "count": 154,
+    "count": 153,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2618,7 +2618,7 @@
     "zero_runs": 0
   },
   "Rubrik (greenhouse/rubrik)": {
-    "count": 234,
+    "count": 233,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 319,
+    "count": 321,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2723,7 +2723,7 @@
     "zero_runs": 0
   },
   "Scale AI (greenhouse/scaleai)": {
-    "count": 150,
+    "count": 151,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2793,7 +2793,7 @@
     "zero_runs": 0
   },
   "SentinelOne (greenhouse/sentinellabs)": {
-    "count": 163,
+    "count": 162,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9158,
+    "count": 9144,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2877,7 +2877,7 @@
     "zero_runs": 0
   },
   "Snowflake (ashby/snowflake)": {
-    "count": 397,
+    "count": 396,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2989,7 +2989,7 @@
     "zero_runs": 0
   },
   "Stripe (greenhouse/stripe)": {
-    "count": 722,
+    "count": 721,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -3150,7 +3150,7 @@
     "zero_runs": 0
   },
   "Toast (greenhouse/toast)": {
-    "count": 306,
+    "count": 305,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -3500,7 +3500,7 @@
     "zero_runs": 11
   },
   "Zscaler (greenhouse/zscaler)": {
-    "count": 319,
+    "count": 315,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
