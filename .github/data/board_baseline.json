@@ -1015,7 +1015,7 @@
     "zero_runs": 0
   },
   "Dropbox (greenhouse/dropbox)": {
-    "count": 83,
+    "count": 84,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1421,7 +1421,7 @@
     "zero_runs": 6
   },
   "Gusto (greenhouse/gusto)": {
-    "count": 87,
+    "count": 86,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1512,7 +1512,7 @@
     "zero_runs": 0
   },
   "Horizon3.ai (ashby/horizon3ai)": {
-    "count": 178,
+    "count": 177,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1715,7 +1715,7 @@
     "zero_runs": 24
   },
   "Keeper Security (greenhouse/keepersecurity)": {
-    "count": 60,
+    "count": 59,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1799,7 +1799,7 @@
     "zero_runs": 0
   },
   "Langan (greenhouse/langanengineeringandenvironmentalservicesllc)": {
-    "count": 581,
+    "count": 580,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -1981,7 +1981,7 @@
     "zero_runs": 0
   },
   "Middesk (ashby/middesk)": {
-    "count": 15,
+    "count": 16,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2569,7 +2569,7 @@
     "zero_runs": 3
   },
   "Relativity Space (greenhouse/relativity)": {
-    "count": 340,
+    "count": 339,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9185,
+    "count": 9221,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -2940,7 +2940,7 @@
     "zero_runs": 0
   },
   "SpaceX (greenhouse/spacex)": {
-    "count": 3620,
+    "count": 3618,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -3150,7 +3150,7 @@
     "zero_runs": 0
   },
   "Toast (greenhouse/toast)": {
-    "count": 301,
+    "count": 299,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -3367,7 +3367,7 @@
     "zero_runs": 0
   },
   "Verkada (greenhouse/verkada)": {
-    "count": 365,
+    "count": 364,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
@@ -3472,7 +3472,7 @@
     "zero_runs": 41
   },
   "Yubico (greenhouse/yubico)": {
-    "count": 27,
+    "count": 26,
     "empty_runs": 0,
     "last_answered": "2026-12-28",
     "last_nonzero": "2026-12-28",
