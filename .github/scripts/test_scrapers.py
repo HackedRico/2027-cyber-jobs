@@ -1628,7 +1628,7 @@ def test_workday_reads_each_new_description_then_every_term():
 
 @responses.activate
 def test_a_strict_workday_tenant_gives_up_one_new_posting_a_run():
-    """The institute's 'AI Red Team Engineer' was found and dropped 35 runs in a row."""
+    """The institute's 'AI Red Team Engineer' was found and left unread 35 runs in a row."""
     left = []
     asked = []
 

@@ -175,8 +175,11 @@ draws who goes first by days since each last answered times the rows it has had.
 does answer often refuses midway, and a posting that needs its description and has none stays
 off the board. So `scrape_workday` asks for the description of a posting it has never read
 before it searches again, reads page one of every term before any page two, and leaves the
-postings `described.json` holds for last. Every refusal in the 63 scrapes to 2026-12-24 met a
-search and none met a description.
+postings `described.json` holds for last. A description request can be refused too: 6 of the 682
+bot checks in the 20 scrapes from 2026-12-25 to 28 met one. None of the 6,682 in the 63 scrapes
+before did, when descriptions came after every search. What a run read stays in
+`described.json`, so the tenant's next visit starts with the rest. A `DEFERRED [detail]` line for
+a posting that file holds is one an earlier run read and turned down, not a lost role.
 
 Workday tenants are most of the wall clock. The scrape step stops at 25 minutes (the job at
 30), and a timed-out scrape fails the run and drops the whole scrape. Anything new that runs per
