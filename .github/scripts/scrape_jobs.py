@@ -1231,11 +1231,13 @@ def scrape_workday(company, tenant, instance, board, security_company=False,
     # newest first, so the first page of each term holds what is new.
     #
     # A posting that has never given its description is asked for it before the
-    # next search, since it cannot join the board without one. In the 63 scrapes
-    # to 2026-12-24 every refusal met a search and none a description, yet the
-    # descriptions came last: Software Engineering Institute 'AI Red Team
-    # Engineer' was found and dropped 35 scrapes in a row. One read on an
-    # earlier run waits for the end, so each run gets to the next unread one.
+    # next search, since it cannot join the board without one. Read last, they
+    # met a host that had already refused a search: Software Engineering
+    # Institute 'AI Red Team Engineer' went unread for 35 scrapes, and its
+    # description then turned it down. A description can be refused as well, as
+    # Leidos 'Junior Cyber Analyst' was on 2026-12-25. One read on an earlier
+    # run waits for the end, so each run gets to the next unread one, and that
+    # Leidos role was on the board by 2026-12-28.
     running = list(search_terms)
     for page in range(WORKDAY_MAX_PAGES):
         for term in list(running):
