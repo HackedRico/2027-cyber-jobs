@@ -707,19 +707,6 @@
     "date_added": "2026-09-05"
   },
   {
-    "company": "The Home Depot",
-    "role": "2027 Summer Internship - Cybersecurity",
-    "location": "Atlanta, GA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-29"
-  },
-  {
     "company": "JPMorgan Chase",
     "role": "Red Team Assoc Security Engineer II",
     "location": "Plano, TX",
@@ -756,20 +743,6 @@
     "last_url": "https://www.amazon.jobs/en/jobs/10498424/security-engineer-ii-us-amazon-dedicated-cloud-security",
     "closed": true,
     "closed_date": "2026-11-08"
-  },
-  {
-    "company": "Amazon",
-    "role": "Security Engineer II, Enterprise Protection Program",
-    "location": "Herndon, VA",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Amazon Jobs",
-    "date_added": "2026-09-05",
-    "last_url": "https://www.amazon.jobs/en/jobs/10505020/security-engineer-ii-enterprise-protection-program",
-    "closed": true,
-    "closed_date": "2026-10-29"
   },
   {
     "company": "Semgrep",
@@ -951,19 +924,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "RTX",
-    "role": "Systems Security Engineer I \u2013 Anti-Tamper / Program Protection (On-site)",
-    "location": "Tucson, AZ",
-    "type": "earlycareer",
-    "category": "Cloud & Infra Security",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-14",
-    "closed": true,
-    "closed_date": "2026-10-29"
-  },
-  {
     "company": "Northrop Grumman",
     "role": "2027 Cyber Systems Engineer Intern - Roy UT",
     "location": "Roy, UT",
@@ -1115,19 +1075,6 @@
     "date_added": "2026-09-22"
   },
   {
-    "company": "Abnormal AI",
-    "role": "Software Engineer 1 - Data Platforms",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-09-22",
-    "closed": true,
-    "closed_date": "2026-10-29"
-  },
-  {
     "company": "Nightwing",
     "role": "Multidisciplinary Engineer Intern",
     "location": "Springfield, VA",
@@ -1139,19 +1086,6 @@
     "date_added": "2026-09-22",
     "closed": true,
     "closed_date": "2026-12-08"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "2027 Cyber Software Engineer Intern - Tampa FL",
-    "location": "Tampa, FL",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-22",
-    "closed": true,
-    "closed_date": "2026-10-29"
   },
   {
     "company": "Amazon",
@@ -1187,19 +1121,6 @@
     "date_added": "2026-09-23",
     "closed": true,
     "closed_date": "2026-12-06"
-  },
-  {
-    "company": "Northrop Grumman",
-    "role": "Associate Classified Cybersecurity Analyst - Secret",
-    "location": "Chandler, AZ",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-23",
-    "closed": true,
-    "closed_date": "2026-10-29"
   },
   {
     "company": "Expel",
@@ -1251,19 +1172,6 @@
     "date_added": "2026-09-24",
     "closed": true,
     "closed_date": "2026-11-01"
-  },
-  {
-    "company": "Arctic Wolf",
-    "role": "Professional Services Engineer 1",
-    "location": "Eden Prairie, MN; San Antonio, TX",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-28",
-    "closed": true,
-    "closed_date": "2026-10-29"
   },
   {
     "company": "CrowdStrike",
@@ -2520,19 +2428,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "Parsons",
-    "role": "CNO Development Intern/Co-op",
-    "location": "MD (Field Location)",
-    "type": "intern",
-    "category": "Offensive Security",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-01",
-    "closed": true,
-    "closed_date": "2026-10-29"
-  },
-  {
     "company": "Boeing",
     "role": "Information Digital Technology & Security Career Foundation Program - 2027 Cohort",
     "location": "Seattle, WA; Hazelwood, MO; North Charleston, SC",
@@ -2783,7 +2678,8 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/ISSO-II_RQ228643-1",
     "source": "Workday",
     "date_added": "2026-10-03",
-    "missing_since": "2026-12-13"
+    "missing_since": "2026-12-13",
+    "last_checked": "2026-12-26"
   },
   {
     "company": "KBR",
@@ -4512,19 +4408,6 @@
     "closed_date": "2026-12-13"
   },
   {
-    "company": "STR",
-    "role": "Data Analyst Intern - Summer 2027",
-    "location": "Arlington, VA",
-    "type": "intern",
-    "category": "Engineering @ Security Co",
-    "clearance": true,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-10-22",
-    "closed": true,
-    "closed_date": "2026-10-29"
-  },
-  {
     "company": "1Password",
     "role": "Developer Intern, Data Security - Winter 2027",
     "location": "Remote (US)",
@@ -5935,7 +5818,8 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-13"
+    "missing_since": "2026-12-13",
+    "last_checked": "2026-12-26"
   },
   {
     "company": "Northrop Grumman",
@@ -6843,7 +6727,8 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1",
     "source": "Workday",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-13"
+    "missing_since": "2026-12-13",
+    "last_checked": "2026-12-26"
   },
   {
     "company": "GDIT",
@@ -6856,7 +6741,8 @@
     "source": "Workday",
     "date_added": "2026-11-16",
     "twin": 1,
-    "missing_since": "2026-12-13"
+    "missing_since": "2026-12-13",
+    "last_checked": "2026-12-26"
   },
   {
     "company": "RTX",
@@ -11252,7 +11138,8 @@
     "clearance": true,
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
     "source": "Workday",
-    "date_added": "2026-12-26"
+    "date_added": "2026-12-26",
+    "last_checked": "2026-12-26"
   },
   {
     "company": "AeroVironment",

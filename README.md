@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**177** internships · **40** new grad · **262** early career open · **89** added in the last 7 days · **200** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 28, 2026
+**177** internships · **40** new grad · **262** early career open · **89** added in the last 7 days · **200** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 29, 2026
 
 <!-- /STATS -->
 
@@ -256,7 +256,7 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 187 closed in the last 60 days</summary>
+<details><summary>🔒 183 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -443,10 +443,6 @@ Cybersecurity internships and co-ops for current students.
 | Johns Hopkins APL | 2027 Internship - Cybersecurity - Mission Engineering | Oct 31 |
 | Lockheed Martin | Systems Engineer (Cyber) - Intern | Oct 31 |
 | T-Mobile | Summer 2027 Software Engineer – Cloud Security Summer Internship | Oct 30 |
-| Northrop Grumman | 2027 Cyber Software Engineer Intern - Tampa FL | Oct 29 |
-| Parsons | CNO Development Intern/Co-op | Oct 29 |
-| STR | Data Analyst Intern - Summer 2027 | Oct 29 |
-| The Home Depot | 2027 Summer Internship - Cybersecurity | Oct 29 |
 
 </details>
 
@@ -568,7 +564,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | City of Philadelphia | 🆕 Associate Solutions Architect<br><sub>Solutions Architecture</sub> | <a href="https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169148784"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: City of Philadelphia Associate Solutions Architect"></a> | Philadelphia, PA | Dec 28 |
 | Two Six Technologies | 🆕 Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Two Six Technologies Vulnerability Researcher"></a> | Arlington, VA | Dec 28 |
 | AeroVironment | 🆕 Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly) 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: AeroVironment Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly)"></a> | 420 National Business Parkway, Jessup, MD | Dec 27 |
-| Boeing | 🆕 Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) \[Associate or Mid-Level\] 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Boeing Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) [Associate or Mid-Level]"></a> | Berkeley, MO | Dec 26 |
+| Boeing | 🆕 Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) \[Associate or Mid-Level\] 🇺🇸<br><sub>SOC &amp; Detection · last checked Dec 26</sub> | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Boeing Cybersecurity - Information Systems Security Officer (ISSO) / Security Operations Center Officer (SOC) [Associate or Mid-Level]"></a> | Berkeley, MO | Dec 26 |
 | 10a Labs | 🆕 AI Red Teamer<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4002005009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs AI Red Teamer"></a> | Washington, D.C. | Dec 25 |
 | ↳ | 🆕 AI Red Teamer, Cyber<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4266196009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs AI Red Teamer, Cyber"></a> | Washington, DC | Dec 25 |
 | ↳ | 🆕 Junior Cyber Investigator<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/10alabs/jobs/4292584009"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: 10a Labs Junior Cyber Investigator"></a> | Washington, DC | Dec 25 |
@@ -745,8 +741,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Coinbase | Threat Intelligence Platform Engineer<br><sub>Threat Intelligence</sub> | <a href="https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Coinbase Threat Intelligence Platform Engineer"></a> | Remote (US) | Nov 16 |
 | Fortinet | Early Careers: Embedded Software Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Embedded Software Engineer"></a> | Sunnyvale, CA | Nov 16 |
 | ↳ | DevOps Engineer (FortiAppSec) 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22906"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet DevOps Engineer (FortiAppSec)"></a> | Sunnyvale, CA | Nov 16 |
-| GDIT | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Los Angeles, CA | Nov 16 |
-| ↳ | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-OH-Springfield/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231813-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Springfield, OH | Nov 16 |
+| GDIT | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk · last checked Dec 26</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Los Angeles, CA | Nov 16 |
+| ↳ | Information Technology/Assurance (IT/IA) Specialist I 🇺🇸<br><sub>GRC &amp; Risk · last checked Dec 26</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-OH-Springfield/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231813-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Technology/Assurance (IT/IA) Specialist I"></a> | Springfield, OH | Nov 16 |
 | GuidePoint Security | DFIR Consultant - Remote (Anywhere in the U.S.)<br><sub>Forensics &amp; IR</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6240609004?gh_jid=6240609004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security DFIR Consultant - Remote (Anywhere in the U.S.)"></a> | Remote (US) | Nov 16 |
 | ↳ | Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)<br><sub>Engineering @ Security Co</sub> | <a href="https://boards.greenhouse.io/guidepointsecurity/jobs/6212201004?gh_jid=6212201004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GuidePoint Security Vulnerability Management Engineer (ServiceNow) - Mid-Atlantic region (Remote)"></a> | Remote (US) | Nov 16 |
 | HUMAN Security | Cyber Security Analyst<br><sub>Security Engineering</sub> | <a href="https://jobs.ashbyhq.com/HUMAN/4cee05ca-901d-4179-87d5-70e38395a289"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: HUMAN Security Cyber Security Analyst"></a> | Chicago, IL | Nov 16 |
@@ -767,7 +763,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | BAE Systems | Cyber Analyst II - Information System Security Officer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.baesystems.com/global/en/job/132321BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Cyber Analyst II - Information System Security Officer"></a> | <details><summary>**2 locations**</summary>Broomfield, CO<br>Boulder, CO</details> | Nov 9 |
 | CrowdStrike | Data Center Capacity Engineer II (Remote) 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Data-Center-Capacity-Engineer-II---Remote-_R30720"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Data Center Capacity Engineer II (Remote)"></a> | Remote (US) | Nov 9 |
 | ↳ | Engineer II, Systems Integration 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Bend-OR/Engineer-II--Systems-Integration_R30851-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II, Systems Integration"></a> | Bend, OR | Nov 9 |
-| GDIT | Information Assurance Associate - Hickam AFB 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Assurance Associate - Hickam AFB"></a> | Hickam AFB, HI | Nov 9 |
+| GDIT | Information Assurance Associate - Hickam AFB 🇺🇸<br><sub>GRC &amp; Risk · last checked Dec 26</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Assurance Associate - Hickam AFB"></a> | Hickam AFB, HI | Nov 9 |
 | Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM)<br><sub>SOC &amp; Detection</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer – Cloud Platform (FortiSIEM)"></a> | Santa Clara, CA | Nov 7 |
 | Scale AI | AI Safety Residency - SLPreP<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/scaleai/jobs/4744402005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Scale AI AI Safety Residency - SLPreP"></a> | United States | Nov 7 |
 | SAIC | Junior Azure Cloud Administrator 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619768"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Junior Azure Cloud Administrator"></a> | Rockville, MD | Nov 6 |
@@ -792,7 +788,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Battelle | Embedded Reverse Engineer/Vulnerability Researcher (Early Career) 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://jobs.battelle.org/us/en/job/76524"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Battelle Embedded Reverse Engineer/Vulnerability Researcher (Early Career)"></a> | COLUMBUS, OH | Oct 3 |
 | ↳ | Junior Embedded Reverse Engineer/Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://jobs.battelle.org/us/en/job/76523"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Battelle Junior Embedded Reverse Engineer/Vulnerability Researcher"></a> | COLUMBUS, OH | Oct 3 |
 | ExtraHop | Support Engineer I - Seattle, WA<br><sub>Engineering @ Security Co</sub> | <a href="https://job-boards.greenhouse.io/extrahopnetworks/jobs/6215921004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: ExtraHop Support Engineer I - Seattle, WA"></a> | Seattle, WA | Oct 3 |
-| GDIT | ISSO II 🇺🇸<br><sub>GRC &amp; Risk</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/ISSO-II_RQ228643-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT ISSO II"></a> | Colorado Springs, CO | Oct 3 |
+| GDIT | ISSO II 🇺🇸<br><sub>GRC &amp; Risk · last checked Dec 26</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/ISSO-II_RQ228643-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT ISSO II"></a> | Colorado Springs, CO | Oct 3 |
 | Microsoft | Cloud Network Engineer II<br><sub>Cloud Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393556953139"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Cloud Network Engineer II"></a> | Redmond, WA | Oct 3 |
 | Booz Allen Hamilton | Cybersecurity Test Engineer, Junior 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0241650"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Booz Allen Hamilton Cybersecurity Test Engineer, Junior"></a> | Rome, NY | Oct 2 |
 | Leidos | Junior Cloud/SecDevOps Engineer 🇺🇸<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/Junior-Cloud-SecDevOps-Engineer_R-00197888"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Leidos Junior Cloud/SecDevOps Engineer"></a> | Clarksburg, WV | Oct 1 |
@@ -832,7 +828,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 225 closed in the last 60 days</summary>
+<details><summary>🔒 220 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -1056,11 +1052,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | JPMorgan Chase | Red Team Assoc Security Engineer II | Oct 30 |
 | Northrop Grumman | Associate Cloud Software Engineer (Level 1) | Oct 30 |
 | Trellix | Junior Solutions Engineer | Oct 30 |
-| Abnormal AI | Software Engineer 1 - Data Platforms | Oct 29 |
-| Amazon | Security Engineer II, Enterprise Protection Program | Oct 29 |
-| Arctic Wolf | Professional Services Engineer 1 | Oct 29 |
-| Northrop Grumman | Associate Classified Cybersecurity Analyst - Secret | Oct 29 |
-| RTX | Systems Security Engineer I – Anti-Tamper / Program Protection (On-site) | Oct 29 |
 
 </details>
 
