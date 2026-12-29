@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**177** internships · **40** new grad · **262** early career open · **89** added in the last 7 days · **200** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 29, 2026
+**177** internships · **40** new grad · **264** early career open · **91** added in the last 7 days · **202** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 29, 2026
 
 <!-- /STATS -->
 
@@ -561,6 +561,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Agile Defense | 🆕 Security Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.lever.co/agile-defense/b86ead18-1ef0-4847-a59a-b7e951d4de94"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Agile Defense Security Analyst"></a> | China Lake, CA | Dec 29 |
+| SAIC | 🆕 Cybersecurity Specialist 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620329"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Cybersecurity Specialist"></a> | Pensacola, FL | Dec 29 |
 | City of Philadelphia | 🆕 Associate Solutions Architect<br><sub>Solutions Architecture</sub> | <a href="https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169148784"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: City of Philadelphia Associate Solutions Architect"></a> | Philadelphia, PA | Dec 28 |
 | Two Six Technologies | 🆕 Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Two Six Technologies Vulnerability Researcher"></a> | Arlington, VA | Dec 28 |
 | AeroVironment | 🆕 Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly) 🇺🇸<br><sub>SOC &amp; Detection</sub> | <a href="https://avav.wd1.myworkdayjobs.com/AVAV/job/420-National-Business-Parkway-Jessup-MD/Computer-Network-Defense-Analyst--CNDA--Level-1_8153"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: AeroVironment Computer Network Defense Analyst (CNDA) Level 1 (TS/SCI w/ Poly)"></a> | 420 National Business Parkway, Jessup, MD | Dec 27 |

@@ -2334,7 +2334,8 @@
     "clearance": true,
     "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/Junior-Cloud-SecDevOps-Engineer_R-00197888",
     "source": "Workday",
-    "date_added": "2026-10-01"
+    "date_added": "2026-10-01",
+    "missing_since": "2026-12-29"
   },
   {
     "company": "Palo Alto Networks",
@@ -7770,7 +7771,8 @@
     "clearance": false,
     "url": "https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw",
     "source": "Amazon Jobs",
-    "date_added": "2026-12-04"
+    "date_added": "2026-12-04",
+    "missing_since": "2026-12-29"
   },
   {
     "company": "Oracle",
@@ -8122,7 +8124,8 @@
     "clearance": true,
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
     "source": "Workday",
-    "date_added": "2026-12-11"
+    "date_added": "2026-12-11",
+    "missing_since": "2026-12-29"
   },
   {
     "company": "Lockheed Martin",
@@ -11184,5 +11187,27 @@
     "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1",
     "source": "Workday",
     "date_added": "2026-12-28"
+  },
+  {
+    "company": "Agile Defense",
+    "role": "Security Analyst",
+    "location": "China Lake, CA",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://jobs.lever.co/agile-defense/b86ead18-1ef0-4847-a59a-b7e951d4de94",
+    "source": "Lever",
+    "date_added": "2026-12-29"
+  },
+  {
+    "company": "SAIC",
+    "role": "Cybersecurity Specialist",
+    "location": "Pensacola, FL",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620329",
+    "source": "Oracle",
+    "date_added": "2026-12-29"
   }
 ]

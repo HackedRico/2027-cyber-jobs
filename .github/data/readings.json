@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 0,
+    "read": 2,
     "unanswered": 0,
     "error": ""
   },
@@ -3116,6 +3116,16 @@
       "read": "2026-12-25",
       "seen": "2026-12-29"
     },
+    "Lever|b86ead18-1ef0-4847-a59a-b7e951d4de94|jobs.lever.co": {
+      "company": "Agile Defense",
+      "title": "Security Analyst",
+      "url": "https://jobs.lever.co/agile-defense/b86ead18-1ef0-4847-a59a-b7e951d4de94",
+      "verdict": "accept",
+      "reason": "DoD cybersecurity analyst doing RMF/A&A documentation in eMASS, security control assessments, STIG/SCAP checks, vulnerability analysis and continuous monitoring for Navy systems.",
+      "by": "reader",
+      "read": "2026-12-29",
+      "seen": "2026-12-29"
+    },
     "Lever|be90f883-2ec0-460f-8d20-241e4c54951f|jobs.lever.co": {
       "company": "Redhorse",
       "title": "Cloud Software Engineer (Full-Stack and AI) - Junior Level",
@@ -3594,7 +3604,7 @@
       "reason": "Physical lab security administration: opening and securing a lab, escorting visitors, keeping visitor forms and access logs, and tracking inventory. This is not cybersecurity work.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Oracle|2620025|eihu.fa.us8.oraclecloud.com": {
       "company": "SAIC",
@@ -3604,6 +3614,16 @@
       "reason": "ISSO role supporting RMF assessment and authorization, eMASS/Xacta package maintenance, vulnerability and compliance management \u2014 cybersecurity GRC work.",
       "by": "reader",
       "read": "2026-12-14",
+      "seen": "2026-12-29"
+    },
+    "Oracle|2620329|eihu.fa.us8.oraclecloud.com": {
+      "company": "SAIC",
+      "title": "Cybersecurity Specialist",
+      "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620329",
+      "verdict": "accept",
+      "reason": "Cybersecurity specialist work for Navy training systems: maintaining ATOs and RMF compliance in eMASS, vulnerability scanning, incident response, monitoring, and DevSecOps security.",
+      "by": "reader",
+      "read": "2026-12-29",
       "seen": "2026-12-29"
     },
     "Oracle|32334|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com": {
@@ -3794,7 +3814,7 @@
       "reason": "Despite the solution consultant title, the work is remote post-sales technical support troubleshooting HPE compute and storage hardware and software, not security, cloud engineering or presales.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Phenom|1213629|careers.hpe.com": {
       "company": "HPE",
@@ -3894,7 +3914,7 @@
       "reason": "Fingerprint comparison and latent print casework support for the DHS biometric center, which is crime-lab forensic science, not digital forensics or cybersecurity.",
       "by": "reader",
       "read": "2026-12-20",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Phenom|133562BR|jobs.baesystems.com": {
       "company": "BAE Systems",
@@ -4014,7 +4034,7 @@
       "reason": "Cybersecurity internship work, but the posting says it is not a specific position, only a candidate pool for various MITRE internships, so it is a general-interest placeholder.",
       "by": "reader",
       "read": "2026-12-14",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Phenom|R117380|careers.mitre.org": {
       "company": "MITRE",
@@ -4054,7 +4074,7 @@
       "reason": "Cybersecurity internship doing cyber operations: adversary emulation, detection engineering, threat hunting, malware analysis and digital forensics.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Phenom|R117833|careers.mitre.org": {
       "company": "MITRE",
@@ -4114,7 +4134,7 @@
       "reason": "A computer science/data engineering internship in a data platforms department; \"Cyber\" names only the parent division, and nothing indicates security or cloud engineering work.",
       "by": "reader",
       "read": "2026-12-15",
-      "seen": "2026-12-28"
+      "seen": "2026-12-29"
     },
     "Simplify|https://boards.greenhouse.io/ambiqmicroinc/jobs/4469944009|boards.greenhouse.io": {
       "company": "Ambiq",
@@ -5159,7 +5179,7 @@
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "SOC Cyber Defense Analyst, Tier 1",
-      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RDC99-Remote-District-of-Columbia/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
       "verdict": "accept",
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",

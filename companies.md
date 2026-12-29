@@ -52,10 +52,10 @@ Employers with open roles on the board today.
 | CrowdStrike | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
+| SAIC |  | 1 | 4 |
 | CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
 | Goldman Sachs | 1 |  | 3 |
-| SAIC |  | 1 | 3 |
 | Roblox |  | 1 | 2 |
 | Appian | 1 |  | 1 |
 | Echodyne | 1 |  | 1 |
@@ -119,12 +119,12 @@ Employers with open roles on the board today.
 | Fortinet |  |  | 10 |
 | 10a Labs |  |  | 5 |
 | Abnormal AI |  |  | 3 |
+| Agile Defense |  |  | 3 |
 | Anduril |  |  | 3 |
 | Brex |  |  | 3 |
 | City of Philadelphia |  |  | 3 |
 | GuidePoint Security |  |  | 3 |
 | Twitch |  |  | 3 |
-| Agile Defense |  |  | 2 |
 | At-Bay |  |  | 2 |
 | Battelle |  |  | 2 |
 | GRVTY |  |  | 2 |
