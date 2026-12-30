@@ -9719,7 +9719,8 @@
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32334",
     "source": "Oracle",
     "date_added": "2026-12-20",
-    "twin": 1
+    "twin": 1,
+    "missing_since": "2026-12-30"
   },
   {
     "company": "Navy Federal",
@@ -10579,7 +10580,8 @@
     "clearance": false,
     "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4512081009",
     "source": "Greenhouse",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "missing_since": "2026-12-30"
   },
   {
     "company": "NinjaOne",
@@ -10591,7 +10593,8 @@
     "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4512087009",
     "source": "Greenhouse",
     "date_added": "2026-12-25",
-    "twin": 1
+    "twin": 1,
+    "missing_since": "2026-12-30"
   },
   {
     "company": "Octaura",
