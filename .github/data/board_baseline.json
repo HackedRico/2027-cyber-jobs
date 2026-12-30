@@ -42,7 +42,7 @@
     "zero_runs": 0
   },
   "Action1 (workable/action1)": {
-    "count": 26,
+    "count": 25,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -721,7 +721,7 @@
     "zero_runs": 0
   },
   "City and County of San Francisco (smartrecruiters/CityAndCountyOfSanFrancisco1)": {
-    "count": 174,
+    "count": 173,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -917,7 +917,7 @@
     "zero_runs": 0
   },
   "Datadog (greenhouse/datadog)": {
-    "count": 374,
+    "count": 373,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -1512,7 +1512,7 @@
     "zero_runs": 0
   },
   "Horizon3.ai (ashby/horizon3ai)": {
-    "count": 172,
+    "count": 171,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -1652,7 +1652,7 @@
     "zero_runs": 0
   },
   "JFrog (greenhouse/jfrog)": {
-    "count": 94,
+    "count": 93,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -1813,7 +1813,7 @@
     "zero_runs": 0
   },
   "Lawrence Livermore National Laboratory (smartrecruiters/LLNL)": {
-    "count": 210,
+    "count": 209,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9294,
+    "count": 9292,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -3346,7 +3346,7 @@
     "zero_runs": 0
   },
   "Veeam (greenhouse/veeamsoftware)": {
-    "count": 235,
+    "count": 233,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
@@ -3500,7 +3500,7 @@
     "zero_runs": 15
   },
   "Zscaler (greenhouse/zscaler)": {
-    "count": 312,
+    "count": 315,
     "empty_runs": 0,
     "last_answered": "2026-12-30",
     "last_nonzero": "2026-12-30",
