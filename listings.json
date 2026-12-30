@@ -11157,5 +11157,16 @@
     "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635",
     "source": "Oracle",
     "date_added": "2026-12-30"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "Associate Cybersecurity Analyst - Roy Utah",
+    "location": "Roy, UT",
+    "type": "earlycareer",
+    "category": "Security Engineering",
+    "clearance": true,
+    "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222",
+    "source": "Workday",
+    "date_added": "2026-12-30"
   }
 ]

@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**179** internships · **40** new grad · **259** early career open · **83** added in the last 7 days · **197** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 30, 2026
+**179** internships · **40** new grad · **260** early career open · **84** added in the last 7 days · **198** need a clearance or U.S. citizenship 🇺🇸 · updated Dec 30, 2026
 
 <!-- /STATS -->
 
@@ -562,6 +562,7 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
 | Goldman Sachs | 🆕 Engineering - Cloud Security - Security Architecture &amp; Platform Engineering - Associate - Seattle<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Goldman Sachs Engineering - Cloud Security - Security Architecture &amp; Platform Engineering - Associate - Seattle"></a> | Seattle, WA | Dec 30 |
+| Northrop Grumman | 🆕 Associate Cybersecurity Analyst - Roy Utah 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Northrop Grumman Associate Cybersecurity Analyst - Roy Utah"></a> | Roy, UT | Dec 30 |
 | Agile Defense | 🆕 Security Analyst 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.lever.co/agile-defense/b86ead18-1ef0-4847-a59a-b7e951d4de94"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Agile Defense Security Analyst"></a> | China Lake, CA | Dec 29 |
 | SAIC | 🆕 Cybersecurity Specialist 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620329"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: SAIC Cybersecurity Specialist"></a> | Pensacola, FL | Dec 29 |
 | City of Philadelphia | 🆕 Associate Solutions Architect<br><sub>Solutions Architecture</sub> | <a href="https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169148784"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: City of Philadelphia Associate Solutions Architect"></a> | Philadelphia, PA | Dec 28 |

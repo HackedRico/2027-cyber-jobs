@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (165)
+## Hiring students now (166)
 
 Employers with open roles on the board today.
 
@@ -155,6 +155,7 @@ Employers with open roles on the board today.
 | Kroll |  |  | 1 |
 | Mach Industries |  |  | 1 |
 | MongoDB |  |  | 1 |
+| Northrop Grumman |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Onapsis |  |  | 1 |
 | PNNL |  |  | 1 |

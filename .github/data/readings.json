@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 4,
+    "read": 1,
     "unanswered": 0,
     "error": ""
   },
@@ -5149,7 +5149,7 @@
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "SOC Cyber Defense Analyst, Tier 1",
-      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RDC99-Remote-District-of-Columbia/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
       "verdict": "accept",
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",
@@ -5254,6 +5254,16 @@
       "reason": "Defensive cyber internship building tools to protect satellite and ground systems, doing vulnerability research and reverse engineering of space software.",
       "by": "reader",
       "read": "2026-12-26",
+      "seen": "2026-12-30"
+    },
+    "Workday|R10265222|ngc.wd1.myworkdayjobs.com": {
+      "company": "Northrop Grumman",
+      "title": "Associate Cybersecurity Analyst - Roy Utah",
+      "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222",
+      "verdict": "accept",
+      "reason": "Classified cybersecurity analyst doing system audits, continuous monitoring, security control assessments, and RMF Assessment and Authorization of information systems.",
+      "by": "reader",
+      "read": "2026-12-30",
       "seen": "2026-12-30"
     },
     "Workday|R14555|nrel.wd5.myworkdayjobs.com": {
