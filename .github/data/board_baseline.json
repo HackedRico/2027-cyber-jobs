@@ -196,7 +196,7 @@
     "zero_runs": 0
   },
   "Anduril (greenhouse/andurilindustries)": {
-    "count": 2639,
+    "count": 2637,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1430,9 +1430,9 @@
   "HP Inc (workday/hp)": {
     "count": 74,
     "empty_runs": 0,
-    "last_answered": "2026-12-30",
-    "last_nonzero": "2026-12-30",
-    "zero_runs": 2
+    "last_answered": "2026-12-31",
+    "last_nonzero": "2026-12-31",
+    "zero_runs": 0
   },
   "HPE (phenom/careers.hpe.com)": {
     "count": 429,
@@ -2009,7 +2009,7 @@
     "zero_runs": 12
   },
   "MongoDB (greenhouse/mongodb)": {
-    "count": 432,
+    "count": 431,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2618,7 +2618,7 @@
     "zero_runs": 0
   },
   "Rubrik (greenhouse/rubrik)": {
-    "count": 232,
+    "count": 235,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2814,7 +2814,7 @@
     "zero_runs": 25
   },
   "Shield AI (ashby/shield)": {
-    "count": 721,
+    "count": 722,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9326,
+    "count": 9321,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2940,7 +2940,7 @@
     "zero_runs": 0
   },
   "SpaceX (greenhouse/spacex)": {
-    "count": 3653,
+    "count": 3651,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
