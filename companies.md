@@ -4,13 +4,12 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (166)
+## Hiring students now (160)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
-| Johns Hopkins APL | 4 | 13 | 4 |
 | Microsoft | 8 |  | 8 |
 | Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
@@ -26,7 +25,6 @@ Employers with open roles on the board today.
 | Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | TikTok | 2 | 2 |  |
-| Two Six Technologies | 3 |  | 3 |
 | Proofpoint | 3 |  | 2 |
 | Oceaneering | 3 |  | 1 |
 | BDO | 1 | 2 |  |
@@ -37,6 +35,7 @@ Employers with open roles on the board today.
 | Amazon | 1 | 1 | 34 |
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 8 |
+| Two Six Technologies | 2 |  | 3 |
 | Adobe | 2 |  |  |
 | Aerospace Corporation | 2 |  |  |
 | Armadin | 2 |  |  |
@@ -105,7 +104,6 @@ Employers with open roles on the board today.
 | REGENT | 1 |  |  |
 | Rubrik |  | 1 |  |
 | Schonfeld | 1 |  |  |
-| Seagate Technology | 1 |  |  |
 | Secureframe |  | 1 |  |
 | Semgrep | 1 |  |  |
 | Shure | 1 |  |  |
@@ -117,8 +115,8 @@ Employers with open roles on the board today.
 | The New York Times | 1 |  |  |
 | Varda Space | 1 |  |  |
 | Wellmark | 1 |  |  |
-| Accenture Federal Services |  |  | 11 |
-| Fortinet |  |  | 10 |
+| Accenture Federal Services |  |  | 9 |
+| Fortinet |  |  | 9 |
 | 10a Labs |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Agile Defense |  |  | 3 |
@@ -146,19 +144,16 @@ Employers with open roles on the board today.
 | Bot Auto |  |  | 1 |
 | Citi |  |  | 1 |
 | City and County of San Francisco |  |  | 1 |
-| Coalition |  |  | 1 |
 | Cowboy Space |  |  | 1 |
 | ExtraHop |  |  | 1 |
 | Hermeus |  |  | 1 |
 | HUMAN Security |  |  | 1 |
 | Koddi |  |  | 1 |
-| Kroll |  |  | 1 |
 | Mach Industries |  |  | 1 |
 | MongoDB |  |  | 1 |
 | Northrop Grumman |  |  | 1 |
 | Obsidian Security |  |  | 1 |
 | Onapsis |  |  | 1 |
-| PNNL |  |  | 1 |
 | Praetorian |  |  | 1 |
 | Red Arch Solutions |  |  | 1 |
 | Redhorse |  |  | 1 |
@@ -169,7 +164,6 @@ Employers with open roles on the board today.
 | Snowflake |  |  | 1 |
 | Socure |  |  | 1 |
 | Sonatype |  |  | 1 |
-| Stripe |  |  | 1 |
 | TAP Engineering |  |  | 1 |
 | Tenable |  |  | 1 |
 | Trail of Bits |  |  | 1 |

@@ -477,19 +477,6 @@
     "closed_date": "2026-11-30"
   },
   {
-    "company": "Dragos",
-    "role": "Junior OT/ICS Lab Engineer",
-    "location": "Hanover, MD",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Fireblocks",
     "role": "Front Line Support Engineer - East Coast",
     "location": "United States",
@@ -512,19 +499,6 @@
     "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004",
     "source": "Greenhouse",
     "date_added": "2026-09-05"
-  },
-  {
-    "company": "ID.me",
-    "role": "SOC Analyst",
-    "location": "McLean, VA",
-    "type": "earlycareer",
-    "category": "SOC & Detection",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-09-05",
-    "closed": true,
-    "closed_date": "2026-10-31"
   },
   {
     "company": "Palantir",
@@ -681,7 +655,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851",
     "source": "Workday",
-    "date_added": "2026-09-05"
+    "date_added": "2026-09-05",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Vanguard",
@@ -705,7 +680,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764",
     "source": "Workday",
-    "date_added": "2026-09-05"
+    "date_added": "2026-09-05",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Amazon",
@@ -1546,7 +1522,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Engineer--NC--1_181451",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Vanguard",
@@ -1557,7 +1534,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Engineer--PA-_180075-1",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Vanguard",
@@ -1594,7 +1572,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Technology-Leadership-Program---Risk---Security-Analyst--PA-_181758",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Vanguard",
@@ -1605,7 +1584,8 @@
     "clearance": false,
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Technology-Leadership-Program---Risk---Security-Analyst--NC-_181760",
     "source": "Workday",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Microsoft",
@@ -2004,10 +1984,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59212",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2016,10 +1997,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59772",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2041,10 +2023,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59919",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2066,10 +2049,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60022",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2091,10 +2075,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59842",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2103,10 +2088,11 @@
     "type": "newgrad",
     "category": "Offensive Security",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59926",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2141,10 +2127,11 @@
     "type": "newgrad",
     "category": "Offensive Security",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59797",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2153,10 +2140,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59414",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2165,23 +2153,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59759",
-    "source": "Jibe",
-    "date_added": "2026-09-29",
-    "last_checked": "2026-12-17"
-  },
-  {
-    "company": "Johns Hopkins APL",
-    "role": "2027 Internship - Cybersecurity - Mission Engineering",
-    "location": "Laurel, MD",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
     "url": "",
     "source": "Jibe",
     "date_added": "2026-09-29",
     "closed": true,
-    "closed_date": "2026-10-31"
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3173,19 +3149,6 @@
     "closed_date": "2026-12-20"
   },
   {
-    "company": "CACI",
-    "role": "Cyber Analyst Intern - Summer 2027",
-    "location": "Ashburn, VA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-06",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Microsoft",
     "role": "Security Analyst II",
     "location": "Redmond, WA",
@@ -3429,10 +3392,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60428",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-08",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Pinterest",
@@ -3659,19 +3623,6 @@
     "closed_date": "2026-11-14"
   },
   {
-    "company": "Lockheed Martin",
-    "role": "Systems Engineer (Cyber) - Intern",
-    "location": "Orlando, FL",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Eightfold",
-    "date_added": "2026-10-12",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Microsoft",
     "role": "Cloud Network Engineering Internship Oportunities",
     "location": "Redmond, WA",
@@ -3691,23 +3642,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60429",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-12",
-    "last_checked": "2026-12-17"
-  },
-  {
-    "company": "Draper",
-    "role": "Classified Cybersecurity/IT Internship (Summer 2027)",
-    "location": "Cambridge, MA",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-13",
     "closed": true,
-    "closed_date": "2026-10-31"
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -3716,10 +3655,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59922",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-13",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Salt Security",
@@ -3796,19 +3736,6 @@
     "date_added": "2026-10-15",
     "closed": true,
     "closed_date": "2026-12-11"
-  },
-  {
-    "company": "1Password",
-    "role": "Junior Security Engineer",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Ashby",
-    "date_added": "2026-10-16",
-    "closed": true,
-    "closed_date": "2026-10-31"
   },
   {
     "company": "1Password",
@@ -4101,19 +4028,6 @@
     "date_added": "2026-10-20"
   },
   {
-    "company": "Aerospace Corporation",
-    "role": "2027 Cloud Solutions Engineer / Site Reliability Undergrad Intern",
-    "location": "El Segundo, CA; Chantilly, VA; Colorado Springs, CO",
-    "type": "intern",
-    "category": "Cloud Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-20",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Fortra",
     "role": "Associate Solutions Engineer",
     "location": "United States; TX (US); GA (US); CT (US); UT (US); NY (US); NJ (US); AZ (US)",
@@ -4233,7 +4147,8 @@
     "clearance": true,
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
     "source": "Workday",
-    "date_added": "2026-10-21"
+    "date_added": "2026-10-21",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Aerospace Corporation",
@@ -4273,19 +4188,6 @@
     "date_added": "2026-10-22",
     "missing_since": "2026-12-14",
     "last_checked": "2026-12-22"
-  },
-  {
-    "company": "BDO",
-    "role": "Assurance Experienced Associate, Technology Risk Assurance",
-    "location": "Los Angeles, CA; Costa Mesa, CA; San Diego, CA",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": false,
-    "url": "",
-    "source": "Oracle",
-    "date_added": "2026-10-22",
-    "closed": true,
-    "closed_date": "2026-10-31"
   },
   {
     "company": "Microsoft",
@@ -4459,19 +4361,6 @@
     "closed_date": "2026-11-05"
   },
   {
-    "company": "Northrop Grumman",
-    "role": "Cyber Systems Engineer - Level 2",
-    "location": "Boulder, CO",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-23",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Fortinet",
     "role": "Jr. Software QA Engineer",
     "location": "Union City, CA",
@@ -4561,19 +4450,6 @@
     "closed_date": "2026-12-04"
   },
   {
-    "company": "BeyondTrust",
-    "role": "Associate Data Engineer",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-10-24",
-    "closed": true,
-    "closed_date": "2026-10-31"
-  },
-  {
     "company": "Sardine",
     "role": "Summer Engineering Internship",
     "location": "North America; United States",
@@ -4652,19 +4528,6 @@
     "last_url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482",
     "closed": true,
     "closed_date": "2026-12-20"
-  },
-  {
-    "company": "HPE",
-    "role": "Cybersecurity Engineering Intern",
-    "location": "Spring, TX",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-24",
-    "closed": true,
-    "closed_date": "2026-10-31"
   },
   {
     "company": "Fortinet",
@@ -4788,10 +4651,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-10-27",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -4891,10 +4755,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60384",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-27",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Trace3",
@@ -4966,10 +4831,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59353",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-10-28",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Leidos",
@@ -5065,10 +4931,11 @@
     "type": "intern",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-10-29",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Leidos",
@@ -5130,7 +4997,8 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Saipan-Northern-Mariana-Islands/Associate-Triage-Analyst_R14923-1",
     "source": "Workday",
     "date_added": "2026-10-30",
-    "missing_since": "2026-12-21"
+    "missing_since": "2026-12-21",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "RTX",
@@ -5434,7 +5302,8 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Colorado/Associate-Triage-Analyst_R14848-1",
     "source": "Workday",
     "date_added": "2026-11-05",
-    "missing_since": "2026-12-21"
+    "missing_since": "2026-12-21",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Amazon",
@@ -5826,7 +5695,8 @@
     "clearance": true,
     "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106",
     "source": "Workday",
-    "date_added": "2026-11-10"
+    "date_added": "2026-11-10",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Honeywell",
@@ -6419,10 +6289,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-11-16",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Tenable",
@@ -6711,10 +6582,11 @@
     "type": "earlycareer",
     "category": "Offensive Security",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59003",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-16",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -6723,10 +6595,11 @@
     "type": "newgrad",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60567",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-16",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -6735,10 +6608,11 @@
     "type": "earlycareer",
     "category": "Forensics & IR",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59495",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-16",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Johns Hopkins APL",
@@ -6747,10 +6621,11 @@
     "type": "earlycareer",
     "category": "Forensics & IR",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59969",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-16",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Amazon",
@@ -7083,10 +6958,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/60979",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-17",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Illumio",
@@ -7166,10 +7042,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.pnnl.gov/jobs/14408",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-11-19",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Amazon",
@@ -7573,7 +7450,8 @@
     "clearance": true,
     "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619663",
     "source": "Oracle",
-    "date_added": "2026-12-03"
+    "date_added": "2026-12-03",
+    "missing_since": "2026-12-31"
   },
   {
     "company": "Lockheed Martin",
@@ -7810,10 +7688,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://www.coalitioninc.com/job-posting?gh_jid=4760677005",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-12-08",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Aikido Security",
@@ -7859,10 +7738,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/61407",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-12-08",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Honeywell",
@@ -8682,10 +8562,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://careers.jhuapl.edu/jobs/59865",
+    "url": "",
     "source": "Jibe",
     "date_added": "2026-12-15",
-    "last_checked": "2026-12-17"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Huntress",
@@ -8718,10 +8599,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": true,
-    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-12-16",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Amazon",
@@ -8798,10 +8680,11 @@
     "type": "earlycareer",
     "category": "Cloud Engineering",
     "clearance": true,
-    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006",
+    "url": "",
     "source": "Greenhouse",
     "date_added": "2026-12-17",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Microsoft",
@@ -9651,7 +9534,8 @@
     "clearance": false,
     "url": "https://jobs.ashbyhq.com/Abnormal.ai/3028f557-6064-4796-9964-c93be403d2d4",
     "source": "Ashby",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-31"
   },
   {
     "company": "Abnormal AI",
@@ -9993,7 +9877,8 @@
     "clearance": false,
     "url": "https://careers.statestreet.com/global/en/job/R-801284",
     "source": "Phenom",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2026-12-31"
   },
   {
     "company": "Amazon",
@@ -10142,10 +10027,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
+    "url": "",
     "source": "Simplify",
     "date_added": "2026-12-22",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "SpaceX",
@@ -10168,7 +10054,8 @@
     "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
     "source": "Workday",
     "date_added": "2026-12-22",
-    "missing_since": "2026-12-28"
+    "missing_since": "2026-12-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Robinhood",
@@ -10325,10 +10212,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015642",
+    "url": "",
     "source": "Oracle",
     "date_added": "2026-12-24",
-    "missing_since": "2026-12-28"
+    "closed": true,
+    "closed_date": "2026-12-31"
   },
   {
     "company": "Siemens",
@@ -10715,10 +10603,9 @@
     "type": "earlycareer",
     "category": "GRC & Risk",
     "clearance": true,
-    "url": "https://jobs.lever.co/agile-defense/d2aa2350-2f59-4451-a3ed-f7e1919d78d9",
+    "url": "https://jobs.lever.co/agile-defense/b314f9ae-2ab3-4c5f-94a8-46194cc4fe4e",
     "source": "Lever",
-    "date_added": "2026-12-25",
-    "missing_since": "2026-12-28"
+    "date_added": "2026-12-25"
   },
   {
     "company": "Emerson Collective",
@@ -10784,7 +10671,8 @@
     "clearance": true,
     "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915",
     "source": "Ashby",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "missing_since": "2026-12-31"
   },
   {
     "company": "Armadin",
@@ -11105,7 +10993,8 @@
     "clearance": false,
     "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1",
     "source": "Workday",
-    "date_added": "2026-12-28"
+    "date_added": "2026-12-28",
+    "last_checked": "2026-12-28"
   },
   {
     "company": "Agile Defense",
