@@ -28,7 +28,7 @@
     "zero_runs": 36
   },
   "Abnormal AI (ashby/Abnormal.ai)": {
-    "count": 74,
+    "count": 75,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -721,14 +721,14 @@
     "zero_runs": 0
   },
   "City and County of San Francisco (smartrecruiters/CityAndCountyOfSanFrancisco1)": {
-    "count": 173,
+    "count": 170,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
     "zero_runs": 0
   },
   "City of Philadelphia (smartrecruiters/CityofPhiladelphia)": {
-    "count": 76,
+    "count": 74,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -910,7 +910,7 @@
     "zero_runs": 0
   },
   "Databricks (greenhouse/databricks)": {
-    "count": 683,
+    "count": 684,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1106,7 +1106,7 @@
     "zero_runs": 5
   },
   "Epirus (greenhouse/epirus)": {
-    "count": 44,
+    "count": 43,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1463,7 +1463,7 @@
     "zero_runs": 0
   },
   "HackerOne (ashby/hackerone)": {
-    "count": 16,
+    "count": 15,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1512,7 +1512,7 @@
     "zero_runs": 0
   },
   "Horizon3.ai (ashby/horizon3ai)": {
-    "count": 169,
+    "count": 168,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1652,7 +1652,7 @@
     "zero_runs": 0
   },
   "JFrog (greenhouse/jfrog)": {
-    "count": 97,
+    "count": 94,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1813,7 +1813,7 @@
     "zero_runs": 0
   },
   "Lawrence Livermore National Laboratory (smartrecruiters/LLNL)": {
-    "count": 207,
+    "count": 206,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -1869,7 +1869,7 @@
     "zero_runs": 0
   },
   "Lyft (greenhouse/lyft)": {
-    "count": 156,
+    "count": 155,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2009,7 +2009,7 @@
     "zero_runs": 12
   },
   "MongoDB (greenhouse/mongodb)": {
-    "count": 431,
+    "count": 430,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2079,7 +2079,7 @@
     "zero_runs": 0
   },
   "Netskope (greenhouse/netskope)": {
-    "count": 129,
+    "count": 127,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2107,7 +2107,7 @@
     "zero_runs": 0
   },
   "Nightfall AI (ashby/nightfall-ai)": {
-    "count": 13,
+    "count": 9,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2268,7 +2268,7 @@
     "zero_runs": 0
   },
   "Orca Security (greenhouse/orcasecurity)": {
-    "count": 14,
+    "count": 13,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2366,7 +2366,7 @@
     "zero_runs": 4
   },
   "Pindrop (greenhouse/pindropsecurity)": {
-    "count": 15,
+    "count": 12,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2611,7 +2611,7 @@
     "zero_runs": 0
   },
   "Rocket Lab Corporation (greenhouse/rocketlab)": {
-    "count": 575,
+    "count": 576,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 307,
+    "count": 306,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2835,7 +2835,7 @@
     "zero_runs": 61
   },
   "Sift (ashby/sift)": {
-    "count": 6,
+    "count": 4,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9321,
+    "count": 9270,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2940,7 +2940,7 @@
     "zero_runs": 0
   },
   "SpaceX (greenhouse/spacex)": {
-    "count": 3651,
+    "count": 3652,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -2989,7 +2989,7 @@
     "zero_runs": 0
   },
   "Stripe (greenhouse/stripe)": {
-    "count": 718,
+    "count": 717,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -3073,7 +3073,7 @@
     "zero_runs": 0
   },
   "Tanium (greenhouse/tanium)": {
-    "count": 70,
+    "count": 71,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -3346,7 +3346,7 @@
     "zero_runs": 0
   },
   "Veeam (greenhouse/veeamsoftware)": {
-    "count": 230,
+    "count": 232,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
@@ -3500,7 +3500,7 @@
     "zero_runs": 17
   },
   "Zscaler (greenhouse/zscaler)": {
-    "count": 305,
+    "count": 303,
     "empty_runs": 0,
     "last_answered": "2026-12-31",
     "last_nonzero": "2026-12-31",
