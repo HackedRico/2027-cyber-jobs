@@ -10624,7 +10624,8 @@
     "clearance": false,
     "url": "https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
     "source": "Lever",
-    "date_added": "2026-12-25"
+    "date_added": "2026-12-25",
+    "missing_since": "2026-12-31"
   },
   {
     "company": "Hermeus",
