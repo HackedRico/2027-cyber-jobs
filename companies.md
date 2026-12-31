@@ -34,7 +34,7 @@ Employers with open roles on the board today.
 | Tanium | 3 |  |  |
 | Amazon | 1 | 1 | 34 |
 | Nightwing | 2 |  | 10 |
-| RTX | 2 |  | 8 |
+| RTX | 2 |  | 7 |
 | Two Six Technologies | 2 |  | 3 |
 | Adobe | 2 |  |  |
 | Aerospace Corporation | 2 |  |  |

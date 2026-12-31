@@ -3758,12 +3758,12 @@
     },
     "Phenom|01881403|careers.rtx.com": {
       "company": "RTX",
-      "title": "Systems Security Cyber Engineer II - Contingent (Onsite - Aurora, CO) TS/SCI required",
+      "title": "Systems Security Cyber Engineer II - Contingent (Onsite)",
       "url": "https://careers.rtx.com/global/en/job/01881403",
       "verdict": "accept",
-      "reason": "Systems security cyber engineer doing RMF documentation, STIG checklists, ACAS vulnerability scans and A&A controls testing for DoD ATOs on defense software systems.",
+      "reason": "Systems security cyber engineer doing DoD RMF documentation, controls validation, STIG checklists and ACAS vulnerability scans for ATOs, which is cybersecurity GRC and engineering work.",
       "by": "reader",
-      "read": "2026-12-20",
+      "read": "2026-12-31",
       "seen": "2026-12-31"
     },
     "Phenom|01885961|careers.rtx.com": {
@@ -5159,7 +5159,7 @@
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "SOC Cyber Defense Analyst, Tier 1",
-      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RDC99-Remote-District-of-Columbia/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
       "verdict": "accept",
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",
