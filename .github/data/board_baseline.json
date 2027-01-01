@@ -196,7 +196,7 @@
     "zero_runs": 0
   },
   "Anduril (greenhouse/andurilindustries)": {
-    "count": 2637,
+    "count": 2638,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -490,7 +490,7 @@
     "zero_runs": 0
   },
   "Block (greenhouse/block)": {
-    "count": 173,
+    "count": 172,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -1939,11 +1939,11 @@
     "zero_runs": 1
   },
   "Medtronic (workday/medtronic)": {
-    "count": 110,
+    "count": 31,
     "empty_runs": 0,
-    "last_answered": "2026-11-24",
-    "last_nonzero": "2026-11-24",
-    "zero_runs": 71
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Menlo Security (ashby/menlosecurity)": {
     "count": 22,
@@ -2380,7 +2380,7 @@
     "zero_runs": 0
   },
   "Pinterest (greenhouse/pinterest)": {
-    "count": 135,
+    "count": 136,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 304,
+    "count": 306,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9194,
+    "count": 9164,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -3234,11 +3234,11 @@
     "zero_runs": 0
   },
   "Truist (workday/truist)": {
-    "count": 0,
+    "count": 44,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 88
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Twilio (greenhouse/twilio)": {
     "count": 111,
