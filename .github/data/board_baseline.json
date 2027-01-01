@@ -21,11 +21,11 @@
     "zero_runs": 0
   },
   "AT&T (workday/att)": {
-    "count": 20,
+    "count": 28,
     "empty_runs": 0,
-    "last_answered": "2026-12-11",
-    "last_nonzero": "2026-12-11",
-    "zero_runs": 38
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Abnormal AI (ashby/Abnormal.ai)": {
     "count": 75,
@@ -147,7 +147,7 @@
     "zero_runs": 7
   },
   "Amazon (amazon.jobs)": {
-    "count": 376,
+    "count": 375,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -525,11 +525,11 @@
     "zero_runs": 10
   },
   "Boeing (workday/boeing/INTERN)": {
-    "count": 0,
+    "count": 5,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 87
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Booz Allen Hamilton (workday/bah)": {
     "count": 39,
@@ -644,7 +644,7 @@
     "zero_runs": 0
   },
   "Center for AI Safety (greenhouse/centerforartificialintelligencesafetyinc)": {
-    "count": 8,
+    "count": 9,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -721,7 +721,7 @@
     "zero_runs": 0
   },
   "City and County of San Francisco (smartrecruiters/CityAndCountyOfSanFrancisco1)": {
-    "count": 174,
+    "count": 170,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -861,7 +861,7 @@
     "zero_runs": 14
   },
   "Cyberhaven (ashby/cyberhaven)": {
-    "count": 25,
+    "count": 24,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -1190,11 +1190,11 @@
     "zero_runs": 0
   },
   "Fannie Mae (workday/fanniemae)": {
-    "count": 34,
+    "count": 29,
     "empty_runs": 0,
-    "last_answered": "2026-12-28",
-    "last_nonzero": "2026-12-28",
-    "zero_runs": 7
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Fastly (greenhouse/fastly)": {
     "count": 49,
@@ -1206,9 +1206,9 @@
   "Federal Reserve System (workday/rb)": {
     "count": 8,
     "empty_runs": 0,
-    "last_answered": "2026-12-27",
-    "last_nonzero": "2026-12-27",
-    "zero_runs": 10
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Fidelity Investments (workday/fmr)": {
     "count": 34,
@@ -1442,7 +1442,7 @@
     "zero_runs": 0
   },
   "HUMAN Security (ashby/human)": {
-    "count": 8,
+    "count": 7,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -1624,11 +1624,11 @@
     "zero_runs": 0
   },
   "Intel (workday/intel)": {
-    "count": 12,
+    "count": 27,
     "empty_runs": 0,
-    "last_answered": "2026-12-22",
-    "last_nonzero": "2026-12-22",
-    "zero_runs": 19
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Invicti (workable/invicti-security)": {
     "count": 6,
@@ -2324,18 +2324,18 @@
     "zero_runs": 0
   },
   "Palo Alto Networks (workday/paloaltonetworks)": {
-    "count": 21,
+    "count": 34,
     "empty_runs": 0,
-    "last_answered": "2026-12-26",
-    "last_nonzero": "2026-12-26",
-    "zero_runs": 11
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Parsons (workday/parsons)": {
     "count": 20,
     "empty_runs": 0,
-    "last_answered": "2026-12-26",
-    "last_nonzero": "2026-12-26",
-    "zero_runs": 11
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "PayPal (eightfold/paypal)": {
     "count": 98,
@@ -2366,7 +2366,7 @@
     "zero_runs": 6
   },
   "Pindrop (greenhouse/pindropsecurity)": {
-    "count": 12,
+    "count": 10,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2478,7 +2478,7 @@
     "zero_runs": 10
   },
   "REGENT (ashby/regent)": {
-    "count": 85,
+    "count": 77,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2527,7 +2527,7 @@
     "zero_runs": 0
   },
   "Recorded Future (greenhouse/recordedfuture)": {
-    "count": 68,
+    "count": 67,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2597,7 +2597,7 @@
     "zero_runs": 0
   },
   "Robinhood (greenhouse/robinhood)": {
-    "count": 214,
+    "count": 199,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 303,
+    "count": 304,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9250,
+    "count": 9196,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -3122,11 +3122,11 @@
     "zero_runs": 10
   },
   "The Hartford (workday/thehartford)": {
-    "count": 7,
+    "count": 23,
     "empty_runs": 0,
-    "last_answered": "2026-11-22",
-    "last_nonzero": "2026-11-22",
-    "zero_runs": 74
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "The Home Depot (workday/homedepot)": {
     "count": 26,
@@ -3136,7 +3136,7 @@
     "zero_runs": 23
   },
   "The New York Times (greenhouse/thenewyorktimes)": {
-    "count": 122,
+    "count": 121,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",

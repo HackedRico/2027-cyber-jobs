@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (160)
+## Hiring students now (159)
 
 Employers with open roles on the board today.
 
@@ -21,7 +21,6 @@ Employers with open roles on the board today.
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
 | Idaho National Laboratory | 4 |  |  |
-| Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | TikTok | 2 | 2 |  |
 | Proofpoint | 3 |  | 2 |

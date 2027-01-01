@@ -2675,8 +2675,7 @@
     "clearance": true,
     "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1",
     "source": "Workday",
-    "date_added": "2026-10-03",
-    "last_checked": "2026-12-27"
+    "date_added": "2026-10-03"
   },
   {
     "company": "Federal Reserve System",
@@ -2986,11 +2985,11 @@
     "type": "intern",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect---Graduate-Intern_JR0287524",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-05",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Intel",
@@ -2999,11 +2998,11 @@
     "type": "intern",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solution-Architect-Graduate-Intern_JR0287530",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-05",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Northrop Grumman",
@@ -3073,11 +3072,11 @@
     "type": "intern",
     "category": "Solutions Architecture",
     "clearance": false,
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Solution-Architect---Graduate-Intern_JR0287531",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-06",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Northrop Grumman",
@@ -4088,11 +4087,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": false,
-    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-22",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-22"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Microsoft",
@@ -7255,7 +7254,8 @@
     "clearance": false,
     "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
     "source": "Greenhouse",
-    "date_added": "2026-12-01"
+    "date_added": "2026-12-01",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Lockheed Martin",
@@ -9946,7 +9946,8 @@
     "clearance": false,
     "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
     "source": "Greenhouse",
-    "date_added": "2026-12-22"
+    "date_added": "2026-12-22",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Draper",
@@ -10829,8 +10830,7 @@
     "clearance": true,
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
     "source": "Workday",
-    "date_added": "2026-12-26",
-    "last_checked": "2026-12-26"
+    "date_added": "2026-12-26"
   },
   {
     "company": "AeroVironment",
@@ -10875,8 +10875,7 @@
     "clearance": false,
     "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1",
     "source": "Workday",
-    "date_added": "2026-12-28",
-    "last_checked": "2026-12-28"
+    "date_added": "2026-12-28"
   },
   {
     "company": "Agile Defense",
