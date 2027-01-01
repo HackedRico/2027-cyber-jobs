@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 1,
+    "read": 2,
     "unanswered": 0,
     "error": ""
   },
@@ -4934,6 +4934,26 @@
       "reason": "Internship in CERT's cyber mission readiness team, building virtual cyber range labs and developing and testing hands-on cybersecurity training exercise scenarios.",
       "by": "reader",
       "read": "2026-12-25",
+      "seen": "2027-01-01"
+    },
+    "Workday|775931WD|pwc.wd3.myworkdayjobs.com": {
+      "company": "PwC",
+      "title": "Oracle Application Security & Controls - Experienced Associate",
+      "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/GA-Atlanta/Oracle-Application-Security---Controls---Experienced-Associate_775931WD",
+      "verdict": "accept",
+      "reason": "Oracle application security and IT controls advisory: role-based access design, least privilege, segregation of duties reviews and security assessments, which is IAM/GRC work.",
+      "by": "reader",
+      "read": "2027-01-01",
+      "seen": "2027-01-01"
+    },
+    "Workday|780689WD|pwc.wd3.myworkdayjobs.com": {
+      "company": "PwC",
+      "title": "Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate",
+      "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Cyber-Defense--Disaster-Recovery---Operational-Resilience--Experienced-Associate_780689WD",
+      "verdict": "accept",
+      "reason": "Cybersecurity incident response consulting: investigating incidents through log and firewall analysis, vulnerability assessments and cyber disaster recovery planning for clients.",
+      "by": "reader",
+      "read": "2027-01-01",
       "seen": "2027-01-01"
     },
     "Workday|8153|avav.wd1.myworkdayjobs.com": {

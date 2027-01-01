@@ -147,7 +147,7 @@
     "zero_runs": 8
   },
   "Amazon (amazon.jobs)": {
-    "count": 375,
+    "count": 374,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -364,7 +364,7 @@
     "zero_runs": 0
   },
   "Axon (greenhouse/axon)": {
-    "count": 444,
+    "count": 443,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2086,7 +2086,7 @@
     "zero_runs": 0
   },
   "New Relic (greenhouse/newrelic)": {
-    "count": 35,
+    "count": 34,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2457,11 +2457,11 @@
     "zero_runs": 88
   },
   "PwC (workday/pwc/US_Experienced_Careers)": {
-    "count": 74,
+    "count": 20,
     "empty_runs": 0,
-    "last_answered": "2026-12-11",
-    "last_nonzero": "2026-12-11",
-    "zero_runs": 39
+    "last_answered": "2027-01-01",
+    "last_nonzero": "2027-01-01",
+    "zero_runs": 0
   },
   "Qualcomm (eightfold/qualcomm)": {
     "count": 133,
@@ -2597,14 +2597,14 @@
     "zero_runs": 0
   },
   "Robinhood (greenhouse/robinhood)": {
-    "count": 199,
+    "count": 201,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
     "zero_runs": 0
   },
   "Roblox (greenhouse/roblox)": {
-    "count": 251,
+    "count": 249,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9164,
+    "count": 9163,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",
@@ -3164,7 +3164,7 @@
     "zero_runs": 0
   },
   "Torq (greenhouse/torq)": {
-    "count": 43,
+    "count": 42,
     "empty_runs": 0,
     "last_answered": "2027-01-01",
     "last_nonzero": "2027-01-01",

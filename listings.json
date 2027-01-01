@@ -10970,5 +10970,27 @@
     "url": "https://areteir.wd1.myworkdayjobs.com/Arete-Careers/job/US---FL---Boca-Raton/Security-Analyst-Intern_REQ-2026-1411",
     "source": "Workday",
     "date_added": "2027-01-01"
+  },
+  {
+    "company": "PwC",
+    "role": "Oracle Application Security & Controls - Experienced Associate",
+    "location": "Atlanta, GA; Tampa, FL; Charlotte, NC; Austin, TX; Chicago, IL; Washington, DC; Dallas, TX; Los Angeles, CA; Boston, MA; Florham Park, NJ; New York, NY; San Francisco, CA; Silicon Valley, CA; Philadelphia, PA; Houston, TX",
+    "type": "earlycareer",
+    "category": "AppSec & ProdSec",
+    "clearance": false,
+    "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/GA-Atlanta/Oracle-Application-Security---Controls---Experienced-Associate_775931WD",
+    "source": "Workday",
+    "date_added": "2027-01-01"
+  },
+  {
+    "company": "PwC",
+    "role": "Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate",
+    "location": "New York, NY; Tampa, FL; Chicago, IL; Washington, DC; Dallas, TX; Los Angeles, CA; Denver, CO; Minneapolis, MN; Boston, MA; Detroit, MI; Florham Park, NJ; San Francisco, CA; Philadelphia, PA; Seattle, WA; Houston, TX",
+    "type": "earlycareer",
+    "category": "SOC & Detection",
+    "clearance": false,
+    "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Cyber-Defense--Disaster-Recovery---Operational-Resilience--Experienced-Associate_780689WD",
+    "source": "Workday",
+    "date_added": "2027-01-01"
   }
 ]
