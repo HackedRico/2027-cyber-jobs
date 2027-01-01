@@ -11,7 +11,6 @@ Employers with open roles on the board today.
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
 | Microsoft | 8 |  | 8 |
-| Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
 | Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 34 |
@@ -29,10 +28,9 @@ Employers with open roles on the board today.
 | Oceaneering | 3 |  | 1 |
 | BDO | 1 | 2 |  |
 | Palantir | 2 | 1 |  |
-| Salesforce | 3 |  |  |
 | Samsung Research America | 3 |  |  |
 | Tanium | 3 |  |  |
-| Amazon | 1 | 1 | 34 |
+| Amazon | 1 | 1 | 33 |
 | Nightwing | 2 |  | 10 |
 | RTX | 2 |  | 7 |
 | Two Six Technologies | 2 |  | 3 |
@@ -46,6 +44,7 @@ Employers with open roles on the board today.
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Robinhood | 2 |  |  |
+| Salesforce | 2 |  |  |
 | Trace3 | 2 |  |  |
 | CrowdStrike | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
@@ -115,8 +114,8 @@ Employers with open roles on the board today.
 | The New York Times | 1 |  |  |
 | Varda Space | 1 |  |  |
 | Wellmark | 1 |  |  |
+| Fortinet |  |  | 10 |
 | Accenture Federal Services |  |  | 9 |
-| Fortinet |  |  | 9 |
 | 10a Labs |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Agile Defense |  |  | 3 |
@@ -141,6 +140,7 @@ Employers with open roles on the board today.
 | Barnes &amp; Thornburg |  |  | 1 |
 | Benchling |  |  | 1 |
 | Boeing |  |  | 1 |
+| Booz Allen Hamilton |  |  | 1 |
 | Bot Auto |  |  | 1 |
 | Citi |  |  | 1 |
 | City and County of San Francisco |  |  | 1 |

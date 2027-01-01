@@ -189,8 +189,7 @@
     "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0252510",
     "source": "Workday",
     "date_added": "2026-07-17",
-    "missing_since": "2026-12-22",
-    "last_checked": "2026-12-27"
+    "missing_since": "2026-12-22"
   },
   {
     "company": "ReliaQuest",
@@ -1111,19 +1110,6 @@
     "date_added": "2026-09-24"
   },
   {
-    "company": "RTX",
-    "role": "Software Security Engineer II",
-    "location": "McKinney, TX",
-    "type": "earlycareer",
-    "category": "AppSec & ProdSec",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-09-24",
-    "closed": true,
-    "closed_date": "2026-11-01"
-  },
-  {
     "company": "CrowdStrike",
     "role": "CrowdStrike Platform Associate Resident Consultant (Remote)",
     "location": "Remote (US)",
@@ -1234,11 +1220,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1299,11 +1285,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1351,11 +1337,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1364,11 +1350,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1377,11 +1363,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249131-1",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1390,11 +1376,11 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-IT-Policy-Intern_R0249077",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Booz Allen Hamilton",
@@ -1403,11 +1389,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249083",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Draper",
@@ -1478,7 +1464,7 @@
     "company": "Northrop Grumman",
     "role": "2026 Associate Cyber Systems Engineer - Boulder CO (AHT)",
     "location": "Boulder, CO",
-    "type": "newgrad",
+    "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
     "url": "",
@@ -1799,8 +1785,7 @@
     "clearance": true,
     "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1",
     "source": "Workday",
-    "date_added": "2026-09-29",
-    "missing_since": "2026-12-31"
+    "date_added": "2026-09-29"
   },
   {
     "company": "Software Engineering Institute",
@@ -2027,19 +2012,6 @@
     "date_added": "2026-09-29",
     "closed": true,
     "closed_date": "2026-12-31"
-  },
-  {
-    "company": "Johns Hopkins APL",
-    "role": "2027 Internship -Cyber Software Engineer - Capabilities Development",
-    "location": "Laurel, MD",
-    "type": "intern",
-    "category": "Security Engineering",
-    "clearance": true,
-    "url": "",
-    "source": "Jibe",
-    "date_added": "2026-09-29",
-    "closed": true,
-    "closed_date": "2026-11-01"
   },
   {
     "company": "Johns Hopkins APL",
@@ -2480,11 +2452,11 @@
     "type": "earlycareer",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0241650",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-02",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "CACI",
@@ -3069,19 +3041,6 @@
     "url": "https://www.amazon.jobs/en/jobs/10568811/security-engineer-ii-amazon-vulnerability-management-container-domain",
     "source": "Amazon Jobs",
     "date_added": "2026-10-05"
-  },
-  {
-    "company": "Huntress",
-    "role": "Sales Engineer II, Mid-Market",
-    "location": "United States of America",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Greenhouse",
-    "date_added": "2026-10-06",
-    "closed": true,
-    "closed_date": "2026-11-01"
   },
   {
     "company": "ID.me",
@@ -3697,19 +3656,6 @@
     "date_added": "2026-10-15"
   },
   {
-    "company": "Salesforce",
-    "role": "Summer 2027 Intern - Solution Engineer",
-    "location": "New York, NY",
-    "type": "intern",
-    "category": "Solutions Architecture",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-15",
-    "closed": true,
-    "closed_date": "2026-11-01"
-  },
-  {
     "company": "Elevance Health",
     "role": "Internal IT Audit Intern - Summer 2027",
     "location": "Tampa, FL",
@@ -3734,19 +3680,6 @@
     "date_added": "2026-10-15",
     "closed": true,
     "closed_date": "2026-12-11"
-  },
-  {
-    "company": "1Password",
-    "role": "Junior Developer",
-    "location": "Remote (US)",
-    "type": "earlycareer",
-    "category": "Engineering @ Security Co",
-    "clearance": false,
-    "url": "",
-    "source": "Ashby",
-    "date_added": "2026-10-16",
-    "closed": true,
-    "closed_date": "2026-11-01"
   },
   {
     "company": "Lawrence Livermore National Laboratory",
@@ -4002,19 +3935,6 @@
     "closed_date": "2026-11-06"
   },
   {
-    "company": "Cisco",
-    "role": "Information Security Engineer II (Full-Time) \u2013 United States",
-    "location": "RTP, NC",
-    "type": "earlycareer",
-    "category": "Security Engineering",
-    "clearance": false,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-20",
-    "closed": true,
-    "closed_date": "2026-11-01"
-  },
-  {
     "company": "Salesforce",
     "role": "Summer 2027 Intern - Software Engineer (Security/Government)",
     "location": "San Francisco, CA; Bellevue, WA",
@@ -4098,19 +4018,6 @@
     "source": "Phenom",
     "date_added": "2026-10-21",
     "last_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001"
-  },
-  {
-    "company": "Federal Reserve System",
-    "role": "2027 Intern - Technology Risk",
-    "location": "Dallas, TX",
-    "type": "intern",
-    "category": "GRC & Risk",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-21",
-    "closed": true,
-    "closed_date": "2026-11-01"
   },
   {
     "company": "Honeywell",
@@ -4307,19 +4214,6 @@
     "closed_date": "2026-11-05"
   },
   {
-    "company": "Booz Allen Hamilton",
-    "role": "ISSO Security Analyst, Junior",
-    "location": "McLean, VA",
-    "type": "earlycareer",
-    "category": "GRC & Risk",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-22",
-    "closed": true,
-    "closed_date": "2026-11-01"
-  },
-  {
     "company": "GDIT",
     "role": "Tier I Security Operations Center (SOC) Analyst",
     "location": "Bossier City, LA",
@@ -4461,19 +4355,6 @@
     "closed_date": "2026-11-09"
   },
   {
-    "company": "RTX",
-    "role": "Embedded Software Security Engineer I",
-    "location": "El Segundo, CA",
-    "type": "earlycareer",
-    "category": "AppSec & ProdSec",
-    "clearance": true,
-    "url": "",
-    "source": "Workday",
-    "date_added": "2026-10-24",
-    "closed": true,
-    "closed_date": "2026-11-01"
-  },
-  {
     "company": "Amentum",
     "role": "Junior Information Systems Security Officer (ISSO) MDX - SSFB/HSV",
     "location": "Colorado Springs, CO; Redstone Arsenal, AL",
@@ -4545,11 +4426,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/University---2027-Summer-Games-Cyber-Security-Intern---Lexington--MA_R0252278",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-26",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-27"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Aerospace Corporation",
@@ -7553,10 +7434,11 @@
     "type": "earlycareer",
     "category": "AppSec & ProdSec",
     "clearance": false,
-    "url": "https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw",
+    "url": "",
     "source": "Amazon Jobs",
     "date_added": "2026-12-04",
-    "missing_since": "2026-12-29"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Oracle",
@@ -7908,10 +7790,11 @@
     "type": "intern",
     "category": "Security Engineering",
     "clearance": true,
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-12-11",
-    "missing_since": "2026-12-29"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Lockheed Martin",
@@ -9750,7 +9633,8 @@
     "clearance": true,
     "url": "https://caci.eightfold.ai/careers/job/1443154169830",
     "source": "Eightfold",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Citi",
@@ -11060,5 +10944,16 @@
     "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222",
     "source": "Workday",
     "date_added": "2026-12-30"
+  },
+  {
+    "company": "Fortinet",
+    "role": "Early Careers: Applied AI Engineer",
+    "location": "Sunnyvale, CA",
+    "type": "earlycareer",
+    "category": "Engineering @ Security Co",
+    "clearance": false,
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+    "source": "Oracle",
+    "date_added": "2027-01-01"
   }
 ]
