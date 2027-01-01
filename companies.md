@@ -45,7 +45,6 @@ Employers with open roles on the board today.
 | Robinhood | 2 |  |  |
 | Salesforce | 2 |  |  |
 | Trace3 | 2 |  |  |
-| CrowdStrike | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
 | Goldman Sachs | 1 |  | 4 |
@@ -61,6 +60,7 @@ Employers with open roles on the board today.
 | Ambiq | 1 |  |  |
 | Apex Space | 1 |  |  |
 | Applied Intuition |  | 1 |  |
+| Arete | 1 |  |  |
 | Astera Labs | 1 |  |  |
 | Blue Sky Innovators | 1 |  |  |
 | Braze | 1 |  |  |

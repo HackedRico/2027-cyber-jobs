@@ -1,7 +1,7 @@
 {
   "reader": {
     "state": "on",
-    "read": 2,
+    "read": 1,
     "unanswered": 0,
     "error": ""
   },
@@ -3714,7 +3714,7 @@
       "reason": "Systems security cyber engineer doing DoD RMF documentation, controls validation, STIG checklists and ACAS vulnerability scans for ATOs, which is cybersecurity GRC and engineering work.",
       "by": "reader",
       "read": "2026-12-31",
-      "seen": "2026-12-31"
+      "seen": "2027-01-01"
     },
     "Phenom|01885961|careers.rtx.com": {
       "company": "RTX",
@@ -5059,7 +5059,7 @@
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "SOC Cyber Defense Analyst, Tier 1",
-      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RDC99-Remote-District-of-Columbia/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
       "verdict": "accept",
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",
@@ -5224,6 +5224,16 @@
       "reason": "A cybersecurity summer internship at Motorola Solutions; the title plainly names cyber security work, and no description contradicts it.",
       "by": "title-reader",
       "read": "2026-12-22",
+      "seen": "2027-01-01"
+    },
+    "Workday|REQ-2026-1411|areteir.wd1.myworkdayjobs.com": {
+      "company": "Arete",
+      "title": "Security Analyst Intern",
+      "url": "https://areteir.wd1.myworkdayjobs.com/Arete-Careers/job/US---FL---Boca-Raton/Security-Analyst-Intern_REQ-2026-1411",
+      "verdict": "accept",
+      "reason": "Security analyst internship at Arete, a Boca Raton cyber incident response firm marked as a security company, so the work is cybersecurity analysis despite no description.",
+      "by": "title-reader",
+      "read": "2027-01-01",
       "seen": "2027-01-01"
     }
   }

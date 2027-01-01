@@ -919,11 +919,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "CrowdStrike",
@@ -1092,11 +1092,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Virtualization--Remote-_R30160",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-24",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "RTX",
@@ -1116,11 +1116,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-09-28",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "GuidePoint Security",
@@ -1619,7 +1619,8 @@
     "clearance": false,
     "url": "https://microsoft.eightfold.ai/careers/job/1970393556988227",
     "source": "Eightfold",
-    "date_added": "2026-09-28"
+    "date_added": "2026-09-28",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Qualcomm",
@@ -3731,11 +3732,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "CrowdStrike",
@@ -3744,11 +3745,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote-_R29479",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-10-16",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "National Laboratory of the Rockies",
@@ -5444,11 +5445,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Data-Center-Capacity-Engineer-II---Remote-_R30720",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "CrowdStrike",
@@ -5457,11 +5458,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Bend-OR/Engineer-II--Systems-Integration_R30851-1",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-09",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "GDIT",
@@ -5773,11 +5774,11 @@
     "type": "earlycareer",
     "category": "SOC & Detection",
     "clearance": true,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sr-Engineer-II---SDET--NG-SIEM--Hybrid-_R29401",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-12",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Idaho National Laboratory",
@@ -5914,11 +5915,11 @@
     "type": "earlycareer",
     "category": "Engineering @ Security Co",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Front-End-Engineer-II--Remote-_R30597",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-13",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Boeing",
@@ -6018,11 +6019,11 @@
     "type": "intern",
     "category": "GRC & Risk",
     "clearance": false,
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718",
+    "url": "",
     "source": "Workday",
     "date_added": "2026-11-14",
-    "missing_since": "2026-12-14",
-    "last_checked": "2026-12-24"
+    "closed": true,
+    "closed_date": "2027-01-01"
   },
   {
     "company": "Affirm",
@@ -6739,7 +6740,8 @@
     "clearance": true,
     "url": "https://jobs.baesystems.com/global/en/job/129518BR",
     "source": "Phenom",
-    "date_added": "2026-11-16"
+    "date_added": "2026-11-16",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "BAE Systems",
@@ -9498,7 +9500,8 @@
     "clearance": false,
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32339",
     "source": "Oracle",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Navy Federal",
@@ -9509,7 +9512,8 @@
     "clearance": false,
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32352",
     "source": "Oracle",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Navy Federal",
@@ -9520,7 +9524,8 @@
     "clearance": false,
     "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32360",
     "source": "Oracle",
-    "date_added": "2026-12-20"
+    "date_added": "2026-12-20",
+    "missing_since": "2027-01-01"
   },
   {
     "company": "Navy Federal",
@@ -10953,6 +10958,17 @@
     "clearance": false,
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
     "source": "Oracle",
+    "date_added": "2027-01-01"
+  },
+  {
+    "company": "Arete",
+    "role": "Security Analyst Intern",
+    "location": "FL - Boca Raton",
+    "type": "intern",
+    "category": "Security Engineering",
+    "clearance": false,
+    "url": "https://areteir.wd1.myworkdayjobs.com/Arete-Careers/job/US---FL---Boca-Raton/Security-Analyst-Intern_REQ-2026-1411",
+    "source": "Workday",
     "date_added": "2027-01-01"
   }
 ]

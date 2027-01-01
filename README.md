@@ -17,7 +17,7 @@ US cybersecurity internships, new-grad roles and early-career openings for stude
 
 <!-- STATS -->
 
-**160** internships · **27** new grad · **247** early career open · **77** added in the last 7 days · **162** need a clearance or U.S. citizenship 🇺🇸 · updated Jan 1, 2027
+**160** internships · **27** new grad · **238** early career open · **78** added in the last 7 days · **157** need a clearance or U.S. citizenship 🇺🇸 · updated Jan 1, 2027
 
 <!-- /STATS -->
 
@@ -74,6 +74,7 @@ Cybersecurity internships and co-ops for current students.
 
 | Company | Role | Apply | Location | Added |
 | ------- | ---- | ----- | -------- | ----- |
+| Arete | 🆕 Security Analyst Intern<br><sub>Security Engineering</sub> | <a href="https://areteir.wd1.myworkdayjobs.com/Arete-Careers/job/US---FL---Boca-Raton/Security-Analyst-Intern_REQ-2026-1411"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Arete Security Analyst Intern"></a> | FL - Boca Raton | Jan 1 |
 | Salesforce | 🆕 Summer 2027 Intern - Product Management, Enterprise Security<br><sub>Security Engineering</sub> | <a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Salesforce Summer 2027 Intern - Product Management, Enterprise Security"></a> | <details><summary>**3 locations**</summary>San Francisco, CA<br>Seattle, WA<br>Bellevue, WA</details> | Dec 30 |
 | Wellmark | 🆕 Security Analyst Internship<br><sub>Security Engineering</sub> | <a href="https://jobs.smartrecruiters.com/WellmarkInc/744000169291728"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Wellmark Security Analyst Internship"></a> | Des Moines, IA | Dec 30 |
 | Fannie Mae | 🆕 Enterprise - Cybersecurity Program - Intern<br><sub>Security Engineering</sub> | <a href="https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fannie Mae Enterprise - Cybersecurity Program - Intern"></a> | Reston, VA | Dec 28 |
@@ -189,7 +190,6 @@ Cybersecurity internships and co-ops for current students.
 | Illumio | Security and Compliance Analyst Intern<br><sub>GRC &amp; Risk</sub> | <a href="https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Illumio Security and Compliance Analyst Intern"></a> | Sunnyvale, California - HQ | Nov 17 |
 | Microsoft | Security Research: PhD Internship Opportunities<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393557074642"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Research: PhD Internship Opportunities"></a> | Redmond, WA | Nov 17 |
 | MITRE | Critical Infrastructure Protection Intern 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117877"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Critical Infrastructure Protection Intern"></a> | <details><summary>**2 locations**</summary>McLean, VA<br>Bedford, MA</details> | Nov 16 |
-| CrowdStrike | Insider Risk Engineering Intern - Summer 2027<br><sub>GRC &amp; Risk · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Insider-Risk-Engineering-Intern---Summer-2027_R30718"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Insider Risk Engineering Intern - Summer 2027"></a> | <details><summary>**3 locations**</summary>Arlington, VA<br>Redmond, WA<br>Sunnyvale, CA</details> | Nov 14 |
 | Trace3 | Security Intern<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/trace3/jobs/8274792"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trace3 Security Intern"></a> | Irvine, CA | Nov 13 |
 | Lockheed Martin | Cyber Software Engineer Intern - Summer 2027 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://lockheedmartin.eightfold.ai/careers/job/996477642584"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Lockheed Martin Cyber Software Engineer Intern - Summer 2027"></a> | Herndon, VA | Nov 11 |
 | Aerospace Corporation | 2027 Defensive Cyber Operations Grad Intern 🇺🇸<br><sub>SOC &amp; Detection · last checked Dec 28</sub> | <a href="https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Aerospace Corporation 2027 Defensive Cyber Operations Grad Intern"></a> | El Segundo, CA | Nov 10 |
@@ -239,7 +239,7 @@ Cybersecurity internships and co-ops for current students.
 
 <!-- CLOSED_START intern -->
 
-<details><summary>🔒 192 closed in the last 60 days</summary>
+<details><summary>🔒 193 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
@@ -251,6 +251,7 @@ Cybersecurity internships and co-ops for current students.
 | ↳ | University – Summer 27, Enterprise Cybersecurity IT Policy Intern | Jan 1 |
 | ↳ | University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern | Jan 1 |
 | ↳ | University - 2027 Summer Games Cyber Security Intern - Lexington, MA | Jan 1 |
+| CrowdStrike | Insider Risk Engineering Intern - Summer 2027 | Jan 1 |
 | Intel | AI Solution Architect - Graduate Intern | Jan 1 |
 | ↳ | AI Solution Architect Graduate Intern | Jan 1 |
 | ↳ | AI Solution Architect - Undergraduate Intern | Jan 1 |
@@ -734,12 +735,8 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Snowflake | Software Engineer - Trust &amp; Platform Security<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Snowflake Software Engineer - Trust &amp; Platform Security"></a> | Bellevue, WA | Nov 16 |
 | Tenable | AI Information Security Engineer<br><sub>Security Engineering</sub> | <a href="https://job-boards.greenhouse.io/tenableinc/jobs/5468272008"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Tenable AI Information Security Engineer"></a> | Headquarters - Maryland - Columbia | Nov 16 |
 | Two Six Technologies | Information Systems Security Officer 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/6240523004"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Two Six Technologies Information Systems Security Officer"></a> | Arlington, VA | Nov 16 |
-| CrowdStrike | Front End Engineer II (Remote)<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Front-End-Engineer-II--Remote-_R30597"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Front End Engineer II (Remote)"></a> | Remote, CA | Nov 13 |
-| CrowdStrike | Engineer II - SDET, NG-SIEM (Hybrid) 🇺🇸<br><sub>SOC &amp; Detection · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Sr-Engineer-II---SDET--NG-SIEM--Hybrid-_R29401"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II - SDET, NG-SIEM (Hybrid)"></a> | Austin, TX | Nov 12 |
 | Amazon | Security Engineer II–AMZ011502<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10601784/security-engineer-ii-amz011502"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II–AMZ011502"></a> | Austin, TX | Nov 11 |
 | BAE Systems | Cyber Analyst II - Information System Security Officer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.baesystems.com/global/en/job/132321BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Cyber Analyst II - Information System Security Officer"></a> | <details><summary>**2 locations**</summary>Broomfield, CO<br>Boulder, CO</details> | Nov 9 |
-| CrowdStrike | Data Center Capacity Engineer II (Remote) 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Data-Center-Capacity-Engineer-II---Remote-_R30720"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Data Center Capacity Engineer II (Remote)"></a> | Remote (US) | Nov 9 |
-| ↳ | Engineer II, Systems Integration 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Bend-OR/Engineer-II--Systems-Integration_R30851-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II, Systems Integration"></a> | Bend, OR | Nov 9 |
 | GDIT | Information Assurance Associate - Hickam AFB 🇺🇸<br><sub>GRC &amp; Risk · last checked Dec 26</sub> | <a href="https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: GDIT Information Assurance Associate - Hickam AFB"></a> | Hickam AFB, HI | Nov 9 |
 | Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM)<br><sub>SOC &amp; Detection</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Engineer – Cloud Platform (FortiSIEM)"></a> | Santa Clara, CA | Nov 7 |
 | Scale AI | AI Safety Residency - SLPreP<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/scaleai/jobs/4744402005"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Scale AI AI Safety Residency - SLPreP"></a> | United States | Nov 7 |
@@ -755,8 +752,6 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | Fortinet | Early Careers: Verification Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23622"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Verification Engineer"></a> | Sunnyvale, CA | Oct 24 |
 | Fortinet | Jr. Software QA Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24747"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Jr. Software QA Engineer"></a> | Union City, CA | Oct 23 |
 | Fortinet | Early Careers: Software Development Engineer<br><sub>Engineering @ Security Co</sub> | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Fortinet Early Careers: Software Development Engineer"></a> | Sunnyvale, CA | Oct 20 |
-| CrowdStrike | Analyst I, Falcon Complete (Hybrid, San Antonio)<br><sub>SOC &amp; Detection · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Hybrid--San-Antonio-_R30220"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Hybrid, San Antonio)"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>San Antonio, TX</details> | Oct 16 |
-| ↳ | Analyst I, Falcon Complete GovCloud (Hybrid, St. Louis)<br><sub>SOC &amp; Detection · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote-_R29479"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete GovCloud (Hybrid, St. Louis)"></a> | <details><summary>**2 locations**</summary>Remote (US)<br>St. Louis, MO</details> | Oct 16 |
 | RTX | Systems Security Cyber Engineer II - Contingent (Onsite - Aurora, CO) TS/SCI required 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://careers.rtx.com/global/en/job/01881403"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: RTX Systems Security Cyber Engineer II - Contingent (Onsite - Aurora, CO) TS/SCI required"></a> | Aurora, CO | Oct 10 |
 | MITRE | Associate Cloud Developer 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R117424"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Associate Cloud Developer"></a> | McLean, VA | Oct 8 |
 | ↳ | Associate Wireless Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://careers.mitre.org/us/en/job/R116389"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE Associate Wireless Security Engineer"></a> | <details><summary>**2 locations**</summary>Bedford, MA<br>McLean, VA</details> | Oct 8 |
@@ -774,13 +769,10 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 | ↳ | Associate Security Researcher 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Associate-Security-Researcher_2024886-1"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Software Engineering Institute Associate Security Researcher"></a> | Pittsburgh, PA | Sep 29 |
 | Trail of Bits | Security Engineer II, Application Security<br><sub>AppSec &amp; ProdSec</sub> | <a href="https://apply.workable.com/trailofbits/j/C7FEA82CF5/"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Trail of Bits Security Engineer II, Application Security"></a> | Remote (US) | Sep 29 |
 | BAE Systems | Engineer II - Information System Security 🇺🇸<br><sub>Security Engineering</sub> | <a href="https://jobs.baesystems.com/global/en/job/133812BR"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: BAE Systems Engineer II - Information System Security"></a> | <details><summary>**2 locations**</summary>Broomfield, CO<br>Boulder, CO</details> | Sep 28 |
-| CrowdStrike | CrowdStrike Platform Associate Resident Consultant (Remote) 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike CrowdStrike Platform Associate Resident Consultant (Remote)"></a> | Remote (US) | Sep 28 |
 | Microsoft | Security Engineer II<br><sub>Security Engineering</sub> | <a href="https://microsoft.eightfold.ai/careers/job/1970393556988227"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Microsoft Security Engineer II"></a> | <details><summary>**2 locations**</summary>US<br>Redmond, WA</details> | Sep 28 |
 | MITRE | AI Security Engineer 🇺🇸<br><sub>AI Security &amp; Safety</sub> | <a href="https://careers.mitre.org/us/en/job/R116626"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: MITRE AI Security Engineer"></a> | <details><summary>**2 locations**</summary>McLean, VA<br>Bedford, MA</details> | Sep 28 |
-| CrowdStrike | Engineer II - Virtualization (Remote) 🇺🇸<br><sub>Engineering @ Security Co · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-II---Virtualization--Remote-_R30160"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Engineer II - Virtualization (Remote)"></a> | Remote (US) | Sep 24 |
 | RTX | Systems Security Engineer II - P2 (Onsite - McKinney, TX) 🇺🇸<br><sub>Cloud &amp; Infra Security</sub> | <a href="https://careers.rtx.com/global/en/job/01877893"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: RTX Systems Security Engineer II - P2 (Onsite - McKinney, TX)"></a> | McKinney, TX | Sep 24 |
 | Appian | AI Security Engineer<br><sub>AI Security &amp; Safety</sub> | <a href="https://job-boards.greenhouse.io/appian/jobs/8201099"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Appian AI Security Engineer"></a> | McLean, VA | Sep 18 |
-| CrowdStrike | Analyst I, Falcon Complete (Remote, PST/MST)<br><sub>SOC &amp; Detection · last checked Dec 24</sub> | <a href="https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Analyst-I--Falcon-Complete--Remote--PST-MST-_R30575"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: CrowdStrike Analyst I, Falcon Complete (Remote, PST/MST)"></a> | Remote (US) | Sep 16 |
 | Amazon | Security Engineer II - AMZ9802161<br><sub>Security Engineering</sub> | <a href="https://www.amazon.jobs/en/jobs/10487669/security-engineer-ii-amz9802161"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Amazon Security Engineer II - AMZ9802161"></a> | Austin, TX | Sep 5 |
 | Nightwing | Vulnerability Researcher/ CNO Developer II (Onsite) 🇺🇸<br><sub>Offensive Security</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/San-Antonio-TX/Vulnerability-Researcher-II_JR100412"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Vulnerability Researcher/ CNO Developer II (Onsite)"></a> | San Antonio, TX | Sep 5 |
 | ↳ | Cloud Infrastructure Systems Engineer I 🇺🇸<br><sub>Cloud Engineering</sub> | <a href="https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Cloud-Infrastructure-Systems-Engineer-I_JR101957"><img src="https://img.shields.io/badge/Apply-0969da?style=flat-square" alt="Apply: Nightwing Cloud Infrastructure Systems Engineer I"></a> | Sterling, VA | Sep 5 |
@@ -803,12 +795,21 @@ Full-time roles asking for 0 to 2 years of experience: Analyst I/II, Associate, 
 
 <!-- CLOSED_START earlycareer -->
 
-<details><summary>🔒 223 closed in the last 60 days</summary>
+<details><summary>🔒 232 closed in the last 60 days</summary>
 
 | Company | Role | Closed |
 | ------- | ---- | ------ |
 | Amazon | AWS Application Security Engineer, AppSec - SW | Jan 1 |
 | Booz Allen Hamilton | Cybersecurity Test Engineer, Junior | Jan 1 |
+| CrowdStrike | Analyst I, Falcon Complete (Remote, PST/MST) | Jan 1 |
+| ↳ | Engineer II - Virtualization (Remote) | Jan 1 |
+| ↳ | CrowdStrike Platform Associate Resident Consultant (Remote) | Jan 1 |
+| ↳ | Analyst I, Falcon Complete (Hybrid, San Antonio) | Jan 1 |
+| ↳ | Analyst I, Falcon Complete GovCloud (Hybrid, St. Louis) | Jan 1 |
+| ↳ | Data Center Capacity Engineer II (Remote) | Jan 1 |
+| ↳ | Engineer II, Systems Integration | Jan 1 |
+| ↳ | Engineer II - SDET, NG-SIEM (Hybrid) | Jan 1 |
+| ↳ | Front End Engineer II (Remote) | Jan 1 |
 | Accenture Federal Services | Junior Cloud Administrator | Dec 31 |
 | ↳ | Junior Cloud Infrastructure Engineer | Dec 31 |
 | Coalition | Associate Incident Response Analyst | Dec 31 |
