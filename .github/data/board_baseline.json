@@ -777,7 +777,7 @@
     "zero_runs": 0
   },
   "Coinbase (greenhouse/coinbase)": {
-    "count": 211,
+    "count": 210,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -1351,7 +1351,7 @@
     "zero_runs": 0
   },
   "GitLab (greenhouse/gitlab)": {
-    "count": 242,
+    "count": 240,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -2051,11 +2051,11 @@
     "zero_runs": 2
   },
   "Nationwide (workday/nationwide)": {
-    "count": 0,
+    "count": 14,
     "empty_runs": 0,
-    "last_answered": "2026-11-20",
-    "last_nonzero": "2026-11-16",
-    "zero_runs": 89
+    "last_answered": "2027-01-02",
+    "last_nonzero": "2027-01-02",
+    "zero_runs": 0
   },
   "Navy Federal (oracle/fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/nfcu)": {
     "count": 79,
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9168,
+    "count": 9152,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
