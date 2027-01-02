@@ -756,7 +756,7 @@
     "zero_runs": 0
   },
   "Cobalt (greenhouse/cobaltio)": {
-    "count": 6,
+    "count": 5,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -1015,7 +1015,7 @@
     "zero_runs": 0
   },
   "Dropbox (greenhouse/dropbox)": {
-    "count": 88,
+    "count": 87,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -1162,7 +1162,7 @@
     "zero_runs": 27
   },
   "Expel (greenhouse/expel)": {
-    "count": 3,
+    "count": 4,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -1246,7 +1246,7 @@
     "zero_runs": 0
   },
   "Fireworks AI (ashby/fireworks)": {
-    "count": 102,
+    "count": 101,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -2373,7 +2373,7 @@
     "zero_runs": 0
   },
   "Ping Identity (greenhouse/pingidentity)": {
-    "count": 59,
+    "count": 60,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -2688,7 +2688,7 @@
     "zero_runs": 0
   },
   "Samsara (greenhouse/samsara)": {
-    "count": 310,
+    "count": 309,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
@@ -2849,7 +2849,7 @@
     "zero_runs": 0
   },
   "Simplify (simplify/github)": {
-    "count": 9146,
+    "count": 9148,
     "empty_runs": 0,
     "last_answered": "2027-01-02",
     "last_nonzero": "2027-01-02",
