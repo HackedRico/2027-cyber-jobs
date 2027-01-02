@@ -3472,9 +3472,24 @@ def scrape_boards(tasks, workers=SCRAPE_WORKERS, order=None):
             yield running.pop(i).result()
 
 
-def _defer(job, deferred):
-    print(f'  DEFERRED [detail] {_oneline(job["company"])} — {_oneline(job["title"])}')
-    if deferred is not None:
+def _turned_down_before(job, readings):
+    # A req read, accepted and since closed can join again once it loads, so a
+    # stored accept keeps it among the postings that wait.
+    if job.get('board') != 'Workday':
+        return False
+    key = posting_key('Workday', job.get('url', ''))
+    stored = readings.postings.get(key, {}) if readings is not None else {}
+    return key in _described and stored.get('verdict') != reader.ACCEPT
+
+
+def _defer(job, deferred, readings):
+    # Counted as waiting, four Software Engineering Institute reqs that had been
+    # read and turned down made 16 of the 23 deferrals in four full scrapes, and
+    # hid Arete 'Cyber Threat Intelligence Intern', which had not been read.
+    before = _turned_down_before(job, readings)
+    print(f'  DEFERRED [{"read-before" if before else "detail"}] '
+          f'{_oneline(job["company"])} — {_oneline(job["title"])}')
+    if deferred is not None and not before:
         deferred.append(job)
 
 
@@ -3485,7 +3500,7 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
     Mutates `listings` and `seen` and returns (added_rows, revived_rows).
     `sec_flags` maps a posting id to its board's `security_company` flag.
     Each posting deferred for a failed detail fetch is appended to `deferred`
-    when one is given.
+    when one is given, except one an earlier run read and turned down.
 
     A seen posting is skipped only while a row already holds its normalized
     URL, dedup key or fingerprint, or, for a Workday posting, an open
@@ -3572,7 +3587,7 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
         title_decides = (readings is not None and job.get('detail_refused')
                          and verdict is not None and verdict[0] == 'intern')
         if unread and not title_decides:
-            _defer(job, deferred)
+            _defer(job, deferred, readings)
             continue
         if verdict is None:
             # The one gate that reads an internship's description. Unrecorded,
@@ -3608,7 +3623,7 @@ def insert_new_listings(listings, raw_jobs, seen, sec_flags, today, deferred=Non
                                                or unread))
                 if reading is None:
                     if unread:
-                        _defer(job, deferred)
+                        _defer(job, deferred, readings)
                         continue
                     if from_simplify:
                         # A Simplify posting never gains a description, and the title
