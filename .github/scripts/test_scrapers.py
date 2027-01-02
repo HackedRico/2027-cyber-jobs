@@ -3227,6 +3227,42 @@ def test_a_failed_detail_defers_only_an_unheld_posting():
           'deferred' in (compare_runs.parse_log(out).summary or 'deferred'), False)
 
 
+def test_a_posting_an_earlier_run_read_is_not_counted_as_deferred():
+    """Software Engineering Institute's four reqs were read and turned down by
+    2026-12-26, and made 16 of the 23 deferrals in the four full scrapes after
+    2026-12-31, beside Arete 'Cyber Threat Intelligence Intern', which no run had read."""
+    def job(company, title, req):
+        path = f'/job/Pittsburgh-PA/{req}'
+        return {'id': f'workday_t_{path}', 'company': company, 'title': title,
+                'location': 'Pittsburgh, PA', 'board': 'Workday', 'detail_failed': True,
+                'url': f'https://t.wd5.myworkdayjobs.com/B{path}'}
+
+    turned_down = job('Software Engineering Institute', 'AI Red Team Engineer', 'AI_R1')
+    unread = job('Arete', 'Cyber Threat Intelligence Intern', 'CTI_R2')
+    # Read, accepted and on the board until its row closed, so it can join again.
+    accepted = job('AeroVironment', 'Computer Network Defense Analyst (CNDA) Level 1', 'CNDA_R3')
+    keys = {j['id']: sj.posting_key('Workday', j['url']) for j in (turned_down, accepted)}
+    store = {keys[accepted['id']]: {'title': accepted['title'], 'verdict': 'accept',
+                                    'reason': 'SOC work.', 'by': 'reader'}}
+    deferred, out = [], io.StringIO()
+    sj._described.clear()
+    sj._described.update(dict.fromkeys(keys.values(), '2026-12-26'))
+    try:
+        with contextlib.redirect_stdout(out):
+            added, _ = sj.insert_new_listings(
+                [], [turned_down, unread, accepted], {}, {}, '2027-01-02', deferred,
+                sj.reader.Readings(store, {}, '2027-01-02'))
+    finally:
+        sj._described.clear()
+    check('a posting read before and turned down is not counted, one that can still join is',
+          ([j['company'] for j in deferred], added), (['Arete', 'AeroVironment'], []))
+    check('the log tells the two apart, and compare_runs reads both',
+          dict(compare_runs.parse_log(out.getvalue()).deferred),
+          {('Software Engineering Institute — AI Red Team Engineer', 'read-before'): 1,
+           ('Arete — Cyber Threat Intelligence Intern', 'detail'): 1,
+           ('AeroVironment — Computer Network Defense Analyst (CNDA) Level 1', 'detail'): 1})
+
+
 @responses.activate
 def test_failed_detail_fetches_are_marked_on_every_detail_source():
     host = 'acme.fa.us2.oraclecloud.com'
@@ -5218,6 +5254,7 @@ for fn in (test_greenhouse_location_reads_only_location_fields,
            test_workday_opt_in_term_hits_fetch_details,
            test_a_failed_workday_detail_defers_the_posting,
            test_a_failed_detail_defers_only_an_unheld_posting,
+           test_a_posting_an_earlier_run_read_is_not_counted_as_deferred,
            test_failed_detail_fetches_are_marked_on_every_detail_source,
            test_workday_leaves_flat_security_titles_unread,
            test_oracle_and_smartrecruiters_read_leveled_titles_before_flat_ones,
