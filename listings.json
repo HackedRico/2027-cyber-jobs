@@ -2355,7 +2355,8 @@
     "clearance": false,
     "url": "https://microsoft.eightfold.ai/careers/job/1970393557007527",
     "source": "Eightfold",
-    "date_added": "2026-10-01"
+    "date_added": "2026-10-01",
+    "missing_since": "2027-01-02"
   },
   {
     "company": "Microsoft",
@@ -10778,7 +10779,8 @@
     "clearance": true,
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cybersecurity---Information-Systems-Security-Officer--ISSO----Security-Operations-Center-Officer--SOC---Associate-or-Mid-Level-_JR2026531020-2",
     "source": "Workday",
-    "date_added": "2026-12-26"
+    "date_added": "2026-12-26",
+    "missing_since": "2027-01-02"
   },
   {
     "company": "AeroVironment",

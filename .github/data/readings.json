@@ -5079,7 +5079,7 @@
     "Workday|JR102364|nwis.wd12.myworkdayjobs.com": {
       "company": "Nightwing",
       "title": "SOC Cyber Defense Analyst, Tier 1",
-      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+      "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RDC99-Remote-District-of-Columbia/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
       "verdict": "accept",
       "reason": "Tier 1 SOC cyber defense analyst who monitors, triages and escalates SIEM/EDR/IDS security alerts for the Supreme Court's IT security operations center.",
       "by": "reader",
@@ -5214,7 +5214,7 @@
       "reason": "The title and team are cybersecurity research, but the listed duties are building 5G RIC apps and NWDAF ML analytics for network optimization, with little explicit security work.",
       "by": "reader",
       "read": "2026-12-26",
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     "Workday|R14673|nrel.wd5.myworkdayjobs.com": {
       "company": "National Laboratory of the Rockies",
@@ -5224,7 +5224,7 @@
       "reason": "Power systems research on PMU-based modeling and dynamic stability assessment of the bulk grid; 'dynamic security' is an electrical power-engineering term, not cybersecurity.",
       "by": "reader",
       "read": "2026-12-30",
-      "seen": "2026-12-30"
+      "seen": "2027-01-02"
     },
     "Workday|R15092|proofpoint.wd5.myworkdayjobs.com": {
       "company": "Proofpoint",
