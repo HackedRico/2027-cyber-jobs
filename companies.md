@@ -4,7 +4,7 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (160)
+## Hiring students now (157)
 
 Employers with open roles on the board today.
 
@@ -12,8 +12,8 @@ Employers with open roles on the board today.
 | ------- | ----------- | -------- | ------------ |
 | Microsoft | 8 |  | 8 |
 | Tevora | 8 |  |  |
-| Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 34 |
+| Navy Federal | 6 |  |  |
 | Vanguard | 2 | 4 |  |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
@@ -47,7 +47,6 @@ Employers with open roles on the board today.
 | Trace3 | 2 |  |  |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
-| Goldman Sachs | 1 |  | 4 |
 | SAIC |  | 1 | 4 |
 | CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
@@ -55,6 +54,7 @@ Employers with open roles on the board today.
 | Roblox |  | 1 | 2 |
 | Appian | 1 |  | 1 |
 | Echodyne | 1 |  | 1 |
+| Goldman Sachs | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
 | TENEX.AI | 1 |  | 1 |
 | Ambiq | 1 |  |  |
@@ -62,7 +62,6 @@ Employers with open roles on the board today.
 | Applied Intuition |  | 1 |  |
 | Arete | 1 |  |  |
 | Astera Labs | 1 |  |  |
-| Blue Sky Innovators | 1 |  |  |
 | Braze | 1 |  |  |
 | Data Systems Analysts | 1 |  |  |
 | Draper | 1 |  |  |
@@ -112,7 +111,6 @@ Employers with open roles on the board today.
 | Thales |  | 1 |  |
 | The New York Times | 1 |  |  |
 | Varda Space | 1 |  |  |
-| Wellmark | 1 |  |  |
 | Fortinet |  |  | 10 |
 | Accenture Federal Services |  |  | 9 |
 | 10a Labs |  |  | 5 |
@@ -128,7 +126,6 @@ Employers with open roles on the board today.
 | GRVTY |  |  | 2 |
 | Keyfactor |  |  | 2 |
 | Leidos |  |  | 2 |
-| NinjaOne |  |  | 2 |
 | PwC |  |  | 2 |
 | Saalex |  |  | 2 |
 | AeroVironment |  |  | 1 |
