@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "boards": 503,
-  "ok": 385,
+  "ok": 388,
   "empty": 13,
   "failed": [
     "AT&T (workday/att)",
@@ -45,7 +45,6 @@
     "Freddie Mac (workday/freddiemac)",
     "GDIT (workday/gdit)",
     "GDIT (workday/gdit/GDIT_EarlyTalent)",
-    "Guidehouse (workday/guidehouse)",
     "HP Inc (workday/hp)",
     "Humana (workday/humana)",
     "Intel (workday/intel)",
@@ -87,7 +86,6 @@
     "ReliaQuest (workday/reliaquest)",
     "SailPoint (workday/sailpoint)",
     "Sierra Nevada Corporation (workday/snc)",
-    "Software Engineering Institute (workday/cmu)",
     "State Farm (jibe/jobs.statefarm.com)",
     "Synchrony (workday/synchronyfinancial)",
     "T-Mobile (workday/tmobile)",
@@ -105,7 +103,6 @@
     "Unisys (workday/unisys)",
     "Vanguard (workday/vanguard)",
     "Visa (workday/visa)",
-    "Walmart (workday/walmart)",
     "Wells Fargo (workday/wf)",
     "Workday (workday/workday)",
     "Zoom (workday/zoom)"
@@ -253,7 +250,6 @@
       "Freddie Mac (workday/freddiemac)",
       "GDIT (workday/gdit)",
       "GDIT (workday/gdit/GDIT_EarlyTalent)",
-      "Guidehouse (workday/guidehouse)",
       "HP Inc (workday/hp)",
       "Humana (workday/humana)",
       "Intel (workday/intel)",
@@ -293,7 +289,6 @@
       "ReliaQuest (workday/reliaquest)",
       "SailPoint (workday/sailpoint)",
       "Sierra Nevada Corporation (workday/snc)",
-      "Software Engineering Institute (workday/cmu)",
       "Synchrony (workday/synchronyfinancial)",
       "T-Mobile (workday/tmobile)",
       "TD Bank (workday/td)",
@@ -310,7 +305,6 @@
       "Unisys (workday/unisys)",
       "Vanguard (workday/vanguard)",
       "Visa (workday/visa)",
-      "Walmart (workday/walmart)",
       "Wells Fargo (workday/wf)",
       "Workday (workday/workday)",
       "Zoom (workday/zoom)"

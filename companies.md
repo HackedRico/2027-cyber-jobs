@@ -4,17 +4,16 @@ Employers whose job boards are scraped automatically (see [companies.yml](compan
 
 **493 companies tracked.**
 
-## Hiring students now (160)
+## Hiring students now (157)
 
 Employers with open roles on the board today.
 
 | Company | Internships | New grad | Early career |
 | ------- | ----------- | -------- | ------------ |
 | Microsoft | 8 |  | 8 |
-| Booz Allen Hamilton | 8 |  | 2 |
 | Tevora | 8 |  |  |
-| Navy Federal | 7 |  |  |
 | SpaceX |  | 6 | 34 |
+| Navy Federal | 6 |  |  |
 | Vanguard | 2 | 4 |  |
 | MITRE | 5 |  | 4 |
 | Illumio | 5 |  | 3 |
@@ -22,19 +21,17 @@ Employers with open roles on the board today.
 | HPE | 4 |  |  |
 | ID.me | 2 | 2 |  |
 | Idaho National Laboratory | 4 |  |  |
-| Intel | 4 |  |  |
 | Lawrence Livermore National Laboratory | 4 |  |  |
 | TikTok | 2 | 2 |  |
 | Proofpoint | 3 |  | 2 |
 | Oceaneering | 3 |  | 1 |
 | BDO | 1 | 2 |  |
 | Palantir | 2 | 1 |  |
-| Salesforce | 3 |  |  |
 | Samsung Research America | 3 |  |  |
 | Tanium | 3 |  |  |
-| Amazon | 1 | 1 | 34 |
+| Amazon | 1 | 1 | 33 |
 | Nightwing | 2 |  | 10 |
-| RTX | 2 |  | 8 |
+| RTX | 2 |  | 7 |
 | Two Six Technologies | 2 |  | 3 |
 | Adobe | 2 |  |  |
 | Aerospace Corporation | 2 |  |  |
@@ -46,11 +43,10 @@ Employers with open roles on the board today.
 | NVIDIA | 2 |  |  |
 | Qualcomm | 2 |  |  |
 | Robinhood | 2 |  |  |
+| Salesforce | 2 |  |  |
 | Trace3 | 2 |  |  |
-| CrowdStrike | 1 |  | 9 |
 | BAE Systems | 1 |  | 7 |
 | GDIT | 1 |  | 4 |
-| Goldman Sachs | 1 |  | 4 |
 | SAIC |  | 1 | 4 |
 | CACI | 1 |  | 3 |
 | Coinbase | 1 |  | 3 |
@@ -58,13 +54,14 @@ Employers with open roles on the board today.
 | Roblox |  | 1 | 2 |
 | Appian | 1 |  | 1 |
 | Echodyne | 1 |  | 1 |
+| Goldman Sachs | 1 |  | 1 |
 | Peraton | 1 |  | 1 |
 | TENEX.AI | 1 |  | 1 |
 | Ambiq | 1 |  |  |
 | Apex Space | 1 |  |  |
 | Applied Intuition |  | 1 |  |
+| Arete | 1 |  |  |
 | Astera Labs | 1 |  |  |
-| Blue Sky Innovators | 1 |  |  |
 | Braze | 1 |  |  |
 | Data Systems Analysts | 1 |  |  |
 | Draper | 1 |  |  |
@@ -114,9 +111,8 @@ Employers with open roles on the board today.
 | Thales |  | 1 |  |
 | The New York Times | 1 |  |  |
 | Varda Space | 1 |  |  |
-| Wellmark | 1 |  |  |
+| Fortinet |  |  | 10 |
 | Accenture Federal Services |  |  | 9 |
-| Fortinet |  |  | 9 |
 | 10a Labs |  |  | 5 |
 | Abnormal AI |  |  | 3 |
 | Agile Defense |  |  | 3 |
@@ -130,7 +126,7 @@ Employers with open roles on the board today.
 | GRVTY |  |  | 2 |
 | Keyfactor |  |  | 2 |
 | Leidos |  |  | 2 |
-| NinjaOne |  |  | 2 |
+| PwC |  |  | 2 |
 | Saalex |  |  | 2 |
 | AeroVironment |  |  | 1 |
 | Aikido Security |  |  | 1 |
@@ -141,6 +137,7 @@ Employers with open roles on the board today.
 | Barnes &amp; Thornburg |  |  | 1 |
 | Benchling |  |  | 1 |
 | Boeing |  |  | 1 |
+| Booz Allen Hamilton |  |  | 1 |
 | Bot Auto |  |  | 1 |
 | Citi |  |  | 1 |
 | City and County of San Francisco |  |  | 1 |
